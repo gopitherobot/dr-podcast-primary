@@ -1,5 +1,4 @@
-# Audio and video files (too large for GitHub)
-*.mp3
+# Video files (too large for GitHub)
 *.mkv
 *.wav
 *.m4a
