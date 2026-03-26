@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Antiarhthymics Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Antiarhthymics Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Antiarhthymics_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 171 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.12" title="0:00">Anti-arithmics. How are anti-arithmic drugs classified? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.12" data-end="16.32" title="0:11">Anti-arithmic drugs can be classified in two ways. There is the Vaughan-Williams system, </span></li>
+    <li><span class="segment a-seg" data-start="16.32" data-end="21.04" title="0:16">or they can be classified according to their clinical uses. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="21.04" onclick="seekTo(21.04)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="21.04" data-end="26.9" title="0:21">Tell me about the Vaughan-Williams classification and give examples. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="26.9" data-end="31.22" title="0:26">To answer a question about anti-arithmics, it is helpful to draw the action potentials </span></li>
+    <li><span class="segment a-seg" data-start="31.22" data-end="36.14" title="0:31">for cardiac muscle and pacemaker cells. It is essential you have a thorough understanding </span></li>
+    <li><span class="segment a-seg" data-start="36.14" data-end="42.0" title="0:36">of these action potentials before you can describe the mechanism of action of anti-arithmic drugs. </span></li>
+    <li><span class="segment a-seg" data-start="42.0" data-end="46.58" title="0:42">You must be able to draw the action potentials quickly and clearly. Please refer to the </span></li>
+    <li><span class="segment a-seg" data-start="46.58" data-end="51.14" title="0:46">action potentials podcast for more details. </span></li>
+    <li><span class="segment a-seg" data-start="51.14" data-end="55.3" title="0:51">The Vaughan-Williams classification is based on the mechanism of action of anti-arithmic </span></li>
+    <li><span class="segment a-seg" data-start="55.3" data-end="65.16" title="0:55">drugs. Anti-arithmic drugs are classified into classes 1A, 1B, 1C, 2, 3 and 4. Class </span></li>
+    <li><span class="segment a-seg" data-start="65.16" data-end="70.86" title="1:05">1 contains drugs which act like local anesthetics, blocking sodium channels. </span></li>
+    <li><span class="segment a-seg" data-start="70.86" data-end="77.46" title="1:10">These drugs affect non-noodal areas of the heart that are characterised by fast depolarisation. </span></li>
+    <li><span class="segment a-seg" data-start="77.46" data-end="82.32" title="1:17">They also affect phase 4 of the action potential of pacemaker cells, reducing the rate of </span></li>
+    <li><span class="segment a-seg" data-start="82.32" data-end="88.62" title="1:22">spontaneous depolarisation and so reducing the spontaneous automaticity. </span></li>
+    <li><span class="segment a-seg" data-start="88.62" data-end="93.96" title="1:28">Class 1 is subdivided into class 1A which includes drugs that prolong the refractory period of </span></li>
+    <li><span class="segment a-seg" data-start="93.96" data-end="100.32" title="1:33">cardiac muscle such as quinidine and prokainamide. Class 1B includes drugs that shorten the refractory </span></li>
+    <li><span class="segment a-seg" data-start="100.32" data-end="106.12" title="1:40">period of cardiac muscle such as lidocaine and phenetoen. Class 1C includes drugs that </span></li>
+    <li><span class="segment a-seg" data-start="106.12" data-end="112.04" title="1:46">have no effect on the refractory period of cardiac muscle and includes flecanide. Class </span></li>
+    <li><span class="segment a-seg" data-start="112.04" data-end="119.0" title="1:52">2 includes beta blockers such as propanolol, ethanolol, esmalol and sotolol. These drugs </span></li>
+    <li><span class="segment a-seg" data-start="119.0" data-end="124.72" title="1:59">block the effects of catecholamines that cardiac B1 adrenaceptors. It is phase 4 of </span></li>
+    <li><span class="segment a-seg" data-start="124.72" data-end="128.68" title="2:04">the action potential that is shortened by adrenaline and noradrenaline so by blocking </span></li>
+    <li><span class="segment a-seg" data-start="128.68" data-end="134.36" title="2:08">this action beta blockers increase the duration of this phase and slow the heart rate. They </span></li>
+    <li><span class="segment a-seg" data-start="134.36" data-end="140.36" title="2:14">also reduce the force of contraction. Class 3 contains drugs that block potassium channels </span></li>
+    <li><span class="segment a-seg" data-start="140.36" data-end="145.12" title="2:20">therefore prolonging repolarisation and so prolonging the action potential and increasing </span></li>
+    <li><span class="segment a-seg" data-start="145.12" data-end="154.36" title="2:25">the refractory period. This class includes amiodarone, bratilium and sotolol. Class 4 are calcium </span></li>
+    <li><span class="segment a-seg" data-start="154.36" data-end="160.84" title="2:34">antagonists such as verapamil and diltiazem. They block the L-type calcium channels therefore </span></li>
+    <li><span class="segment a-seg" data-start="160.84" data-end="165.88" title="2:40">slowing the calcium influx and reducing the automaticity and rate of conduction of the </span></li>
+    <li><span class="segment a-seg" data-start="165.88" data-end="170.48" title="2:45">heart. What are the limitations of the Vaughn-Williams </span></li>
+    <li><span class="segment a-seg" data-start="170.48" data-end="177.16" title="2:50">classification? There are several limitations to the Vaughn-Williams classification of antiarhythmic </span></li>
+    <li><span class="segment a-seg" data-start="177.16" data-end="182.72" title="2:57">drugs resulting in it being less of a clinically useful classification system. There are some </span></li>
+    <li><span class="segment a-seg" data-start="182.72" data-end="187.84" title="3:02">drugs now in regular use that don't come into the Vaughn-Williams classification often </span></li>
+    <li><span class="segment a-seg" data-start="187.84" data-end="193.6" title="3:07">because this classification system excludes some potential sites of action. For example, </span></li>
+    <li><span class="segment a-seg" data-start="193.6" data-end="198.64" title="3:13">de joxin and adenosine find no place in this system. There are also drugs that fall into </span></li>
+    <li><span class="segment a-seg" data-start="198.64" data-end="203.72" title="3:18">the same category that are not necessarily clinically similar. There are drugs which have multiple </span></li>
+    <li><span class="segment a-seg" data-start="203.72" data-end="209.6" title="3:23">actions such as sotolol which falls into category 1, 2 and 3 and it is not clear which </span></li>
+    <li><span class="segment a-seg" data-start="209.6" data-end="215.16" title="3:29">of its actions are responsible for the antiarhythmic effects. Therefore, it is difficult to accurately </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="215.16" onclick="seekTo(215.16)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="215.16" data-end="221.2" title="3:35">classify such drugs. Some drugs have multiple mechanisms of action which makes them difficult </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="221.2" data-end="226.56" title="3:41">to fit into one category. In addition to these points, the Vaughn-Williams classification does </span></li>
+    <li><span class="segment a-seg" data-start="226.56" data-end="234.12" title="3:46">not allow for the fact that drugs may act differently on healthy and diseased heart tissue. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="234.12" onclick="seekTo(234.12)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="234.12" data-end="238.8" title="3:54">Tell me more about the classification of antiarhythmic according to their clinical uses and give </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="238.8" data-end="246.24" title="3:58">some examples. Antiarhythmics can be classified into those which are effective in superventricular </span></li>
+    <li><span class="segment a-seg" data-start="246.24" data-end="252.4" title="4:06">arrhythmias such as adenosine. Those effective in ventricular arrhythmias such as lignacane </span></li>
+    <li><span class="segment a-seg" data-start="252.4" data-end="258.72" title="4:12">and those effective in both types of arrhythmia such as amiodarone. Give more information about </span></li>
+    <li><span class="segment a-seg" data-start="258.72" data-end="265.32" title="4:18">the drugs that may be used for superventricular arrhythmias. Drugs used for superventricular </span></li>
+    <li><span class="segment a-seg" data-start="265.4" data-end="271.48" title="4:25">arrhythmias can be divided into those used for tachyarrhythmias and those used for bradyarrhythmias. </span></li>
+    <li><span class="segment a-seg" data-start="271.48" data-end="277.84" title="4:31">The drugs used for superventricular tachycardias can be further divided into those used for SVTs </span></li>
+    <li><span class="segment a-seg" data-start="277.84" data-end="284.6" title="4:37">and those used for fast atrial fibrillation. In cases of SVT, adenosine or verapamol can </span></li>
+    <li><span class="segment a-seg" data-start="284.6" data-end="292.28" title="4:44">be used, for fast AF, digoxin or amiodarone may be used, for bradyarrhythmias, atropine </span></li>
+    <li><span class="segment a-seg" data-start="292.28" data-end="300.8" title="4:52">or glycopyrinium may be used. Tell me about adenosine. Whenever you are asked to describe </span></li>
+    <li><span class="segment a-seg" data-start="300.8" data-end="305.08" title="5:00">a drug, you must have a structure you use to help you start your answer in a logical, </span></li>
+    <li><span class="segment a-seg" data-start="305.08" data-end="309.28" title="5:05">well-presented way. This will help to prevent you from getting information to support your </span></li>
+    <li><span class="segment a-seg" data-start="309.28" data-end="313.6" title="5:09">answer. If you learn a structure, you will be surprised how much you can say about a </span></li>
+    <li><span class="segment a-seg" data-start="313.6" data-end="318.92" title="5:13">drug you feel you know relatively little about. The structure used here will allow you to </span></li>
+    <li><span class="segment a-seg" data-start="318.92" data-end="324.64" title="5:18">classify, describe presentation, the roots of administration and dose of drugs. It will </span></li>
+    <li><span class="segment a-seg" data-start="324.64" data-end="330.48" title="5:24">also allow you to then go on to describe the uses, mechanisms of action, side effects, </span></li>
+    <li><span class="segment a-seg" data-start="330.48" data-end="338.4" title="5:30">interactions and kinetics. Adenosine is a natural purine nucleoside. It is presented </span></li>
+    <li><span class="segment a-seg" data-start="338.4" data-end="343.76" title="5:38">as a colourless solution in vials and stored at room temperature. It is given in doses </span></li>
+    <li><span class="segment a-seg" data-start="343.76" data-end="351.0" title="5:43">of 3, 6 and 12 milligrams at 1 to 2 minute intervals until an effect is observed. It </span></li>
+    <li><span class="segment a-seg" data-start="351.0" data-end="357.32" title="5:51">is used to terminate SVT or identify the underlying rhythm by transiently slowing the rate. It </span></li>
+    <li><span class="segment a-seg" data-start="357.32" data-end="364.6" title="5:57">acts on A1 adenosine receptors found in the SA and AV nodes. These open potassium channels </span></li>
+    <li><span class="segment a-seg" data-start="364.6" data-end="371.68" title="6:04">that are also sensitive to acetylcholine binding to muscarinic receptors. The opening of these </span></li>
+    <li><span class="segment a-seg" data-start="371.72" data-end="377.16" title="6:11">channels hyperpolarizes the myocardium and voltage sensitive calcium channels open less </span></li>
+    <li><span class="segment a-seg" data-start="377.16" data-end="383.48" title="6:17">frequently. The effect is to reduce the rate of firing of the SA node and slow conduction </span></li>
+    <li><span class="segment a-seg" data-start="383.48" data-end="389.96" title="6:23">through the AV node. The side effects of adenosine include flushing, bronchospasm, chest pain </span></li>
+    <li><span class="segment a-seg" data-start="389.96" data-end="397.4" title="6:29">and dyspnea. It is contraindicated in asthmatics, six sinus syndrome and second and third degree </span></li>
+    <li><span class="segment a-seg" data-start="397.4" data-end="403.84" title="6:37">AV block. The half-life of adenosine is 8 to 10 seconds due to rapid deamination and </span></li>
+    <li><span class="segment a-seg" data-start="403.84" data-end="407.84" title="6:43">uptake by red blood cells so it has a short duration of action. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="407.84" onclick="seekTo(407.84)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="407.84" data-end="417.32" title="6:47">Tell me about verapamil. Verapamil is a calcium channel antagonist. It is presented as tablets </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="417.32" data-end="423.72" title="6:57">from 40 to 240 milligrams or as a solution for injection containing 2.5 milligrams per </span></li>
+    <li><span class="segment a-seg" data-start="423.76" data-end="431.72" title="7:03">mill. It is given in divided doses up to 480 milligrams daily. It is used to treat SVT </span></li>
+    <li><span class="segment a-seg" data-start="431.72" data-end="436.56" title="7:11">and atrial fibrillation or flutter and it can also be used in the treatment of hypertension </span></li>
+    <li><span class="segment a-seg" data-start="436.56" data-end="442.28" title="7:16">and is prophylaxis for angina. It acts by preventing calcium influx through the voltage </span></li>
+    <li><span class="segment a-seg" data-start="442.28" data-end="448.76" title="7:22">gated L type calcium channels in the SA and AV nodes and it reduces calcium influx during </span></li>
+    <li><span class="segment a-seg" data-start="448.76" data-end="455.4" title="7:28">the plateau phase of cardiac action potential. This reduces automaticity, reduces rate of </span></li>
+    <li><span class="segment a-seg" data-start="455.4" data-end="462.72" title="7:35">conduction and it causes coronary artery dilatation. Side effects of arapamil with oral administration </span></li>
+    <li><span class="segment a-seg" data-start="462.72" data-end="470.36" title="7:42">include dizziness, flushing, nausea and second or third degree heart block. IV administration </span></li>
+    <li><span class="segment a-seg" data-start="470.36" data-end="475.36" title="7:50">can precipitate LV failure or in patients with wall parking and white syndrome it can </span></li>
+    <li><span class="segment a-seg" data-start="475.4" data-end="481.36" title="7:55">precipitate VT or VF. It can cause bradicardia in combination with other agents that slow </span></li>
+    <li><span class="segment a-seg" data-start="481.36" data-end="487.0" title="8:01">AV conduction and it may increase serum to jocksin levels. It can be potentiated by grape </span></li>
+    <li><span class="segment a-seg" data-start="487.0" data-end="493.32" title="8:07">fruit juice. Verapamil is completely absorbed but has a high first pass metabolism and oral </span></li>
+    <li><span class="segment a-seg" data-start="493.32" data-end="501.36" title="8:13">bioavailability of 25%. It is 90% protein bound, metabolised in the liver and excreted </span></li>
+    <li><span class="segment a-seg" data-start="501.4" data-end="506.92" title="8:21">by the kidneys. Its elimination half life is 3 to 7 hours but the liver enzymes become </span></li>
+    <li><span class="segment a-seg" data-start="506.92" data-end="513.04" title="8:26">saturated so increase dose intervals are necessary in hepatic impairment. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="513.04" onclick="seekTo(513.04)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="513.04" data-end="522.52" title="8:33">What drugs can be used to treat atrial fibrillation? Define and Classify. Atrial fibrillation is </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="522.52" data-end="528.64" title="8:42">uncordinated atrial activity with a ventricular rate dependent on the AV node transmission. </span></li>
+    <li><span class="segment a-seg" data-start="528.64" data-end="534.32" title="8:48">It is classified according to time of onset and may be fast or rate controlled. Onset </span></li>
+    <li><span class="segment a-seg" data-start="534.32" data-end="541.08" title="8:54">of fast AF within 48 hours would be treated with a DC cardioversion or fleconide. If onset </span></li>
+    <li><span class="segment a-seg" data-start="541.08" data-end="547.6" title="9:01">is greater than 48 hours drug treatment options include digoxin, beta blockers, amiodarone </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="547.6" onclick="seekTo(547.6)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="547.6" data-end="555.12" title="9:07">or vorapamil. What are the clinical uses of digoxin? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="555.12" data-end="559.44" title="9:15">If you are asked any specific question about an individual drug, stick to your structure </span></li>
+    <li><span class="segment a-seg" data-start="559.44" data-end="564.08" title="9:19">for answering. This will aid your thought process and the examiner will get the impression you </span></li>
+    <li><span class="segment a-seg" data-start="564.08" data-end="569.6" title="9:24">know a lot about the drug and may move on. If, for example, in answer to this question </span></li>
+    <li><span class="segment a-seg" data-start="569.6" data-end="574.0" title="9:29">you simply listed the uses of digoxin, the examiner would ask more questions and may </span></li>
+    <li><span class="segment a-seg" data-start="574.0" data-end="578.64" title="9:34">lead you into difficulty. The examiner can always interrupt you and ask you more questions </span></li>
+    <li><span class="segment a-seg" data-start="578.64" data-end="581.84" title="9:38">if he wants to. </span></li>
+    <li><span class="segment a-seg" data-start="581.84" data-end="588.72" title="9:41">Digoxin is a cardiac glycoside extracted from the leaves of Digitailus Lanata, the fox glove. </span></li>
+    <li><span class="segment a-seg" data-start="588.72" data-end="594.36" title="9:48">It is available as tablets or solution for intravenous injection. It has a loading dose </span></li>
+    <li><span class="segment a-seg" data-start="594.36" data-end="605.08" title="9:54">of 1 to 1.5mg in divided doses over 24 hours and a maintenance dose of 125 to 500mg daily. </span></li>
+    <li><span class="segment a-seg" data-start="605.08" data-end="611.68" title="10:05">The therapeutic range is 1 to 2mg per litre. The uses of digoxin are in the treatment of </span></li>
+    <li><span class="segment a-seg" data-start="611.68" data-end="617.96" title="10:11">or rarely the prevention of atrial fibrillation and flutter and in heart failure. It has direct </span></li>
+    <li><span class="segment a-seg" data-start="617.96" data-end="624.16" title="10:17">and indirect actions. Its direct action is mediated by binding to the sodium-potassium </span></li>
+    <li><span class="segment a-seg" data-start="624.16" data-end="631.92" title="10:24">ATPase receptor in the cell membrane. This causes increased intracellular sodium and decreased </span></li>
+    <li><span class="segment a-seg" data-start="631.92" data-end="637.92" title="10:31">intracellular potassium concentrations. The increased intracellular sodium leads to an increase </span></li>
+    <li><span class="segment a-seg" data-start="638.0" data-end="643.64" title="10:38">of the exchange with extracellular calcium, therefore increasing the availability of intracellular </span></li>
+    <li><span class="segment a-seg" data-start="643.64" data-end="651.96" title="10:43">calcium, producing positively inotropic effects. Decreased intracellular potassium concentrations </span></li>
+    <li><span class="segment a-seg" data-start="651.96" data-end="659.12" title="10:51">reduces the automaticity and slows AV conduction. The indirect action is via enhancing the release </span></li>
+    <li><span class="segment a-seg" data-start="659.12" data-end="664.8" title="10:59">of acetylcholine at cardiac muscarinic receptors, further prolonging the refractory period in </span></li>
+    <li><span class="segment a-seg" data-start="664.8" data-end="670.44" title="11:04">the AV node and bundle of hiss. The reduced rate of contraction allows better coronary </span></li>
+    <li><span class="segment a-seg" data-start="670.44" data-end="676.72" title="11:10">blood flow and more time for ventricular filling and so an increased cardiac output. Side effects </span></li>
+    <li><span class="segment a-seg" data-start="676.72" data-end="681.32" title="11:16">of digoxin are common as it does have a narrow therapeutic range which can therefore easily </span></li>
+    <li><span class="segment a-seg" data-start="681.32" data-end="687.96" title="11:21">be exceeded. They can be divided into cardiac, gastrointestinal, neurological and other side </span></li>
+    <li><span class="segment a-seg" data-start="687.96" data-end="693.88" title="11:27">effects. The cardiac side effects include arrhythmias and conduction defects, most commonly </span></li>
+    <li><span class="segment a-seg" data-start="693.88" data-end="700.28" title="11:33">junctional baricardia, bi-gemini and second or third degree heart block. These effects </span></li>
+    <li><span class="segment a-seg" data-start="700.28" data-end="708.2" title="11:40">can be precipitated by hypokalemia, hypokalemia or altered pH. Gastrin testinol side effects </span></li>
+    <li><span class="segment a-seg" data-start="708.2" data-end="715.28" title="11:48">include anorexia, nausea and vomiting, diarrhea and abdominal pain. Neurological side effects </span></li>
+    <li><span class="segment a-seg" data-start="715.28" data-end="721.84" title="11:55">include headache, drowsiness and confusion, visual disturbances, impaired color vision, muscular </span></li>
+    <li><span class="segment a-seg" data-start="721.84" data-end="728.52" title="12:01">weakness and coma. Other side effects are gynecomastia and rashes. </span></li>
+    <li><span class="segment a-seg" data-start="728.52" data-end="732.32" title="12:08">Digoxin levels can be influenced by some other drugs, the plasma levels are increased by </span></li>
+    <li><span class="segment a-seg" data-start="732.32" data-end="740.0" title="12:12">amiodarone, erythromycin and kaptopril and decreased by antacids, phenotoneometaclopromide. </span></li>
+    <li><span class="segment a-seg" data-start="740.0" data-end="744.64" title="12:20">Digoxin is unpredictably absorbed from the gut and has an oral bioavailability of greater </span></li>
+    <li><span class="segment a-seg" data-start="744.64" data-end="751.4" title="12:24">than 70%. It is excreted largely unchanged by filtration in the glomerulus and active </span></li>
+    <li><span class="segment a-seg" data-start="751.4" data-end="757.04" title="12:31">tubulus accretion, so its elimination is reduced in renal impairment. Its elimination </span></li>
+    <li><span class="segment a-seg" data-start="757.04" data-end="761.84" title="12:37">half-life is around 35 hours. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="761.84" onclick="seekTo(761.84)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="761.84" data-end="767.32" title="12:41">What are the symptoms and signs at joxyn toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="767.32" data-end="773.2" title="12:47">Digoxin toxicity is generally seen with levels above 2.5 micrograms per litre. Serious </span></li>
+    <li><span class="segment a-seg" data-start="773.2" data-end="779.24" title="12:53">toxicity occurs with levels above 10 micrograms per litre. The symptoms are nausea, vomiting, </span></li>
+    <li><span class="segment a-seg" data-start="779.24" data-end="786.7" title="12:59">diarrhea, headache, malaise and confusion. Impaired color vision is an early symptom. </span></li>
+    <li><span class="segment a-seg" data-start="786.7" data-end="791.94" title="13:06">Signs include any cardiac arrhythmia, an ECG findings of a prolonged PR interval, heart </span></li>
+    <li><span class="segment a-seg" data-start="791.94" data-end="798.92" title="13:11">block, T-wave inversion, an ST segment depression in a reverse tick pattern, may occur in toxicity, </span></li>
+    <li><span class="segment a-seg" data-start="798.92" data-end="803.52" title="13:18">but are not necessarily indicators of toxicity. </span></li>
+    <li><span class="segment a-seg" data-start="808.8" data-end="815.88" title="13:28">or distribute it on amongst your friends you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="815.88" onclick="seekTo(815.88)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="815.88" data-end="820.08" title="13:35">How would you treat de joxyn toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="820.08" data-end="825.76" title="13:40">In a patient with suspected de joxyn toxicity, you would follow the ABC approach to treatment, </span></li>
+    <li><span class="segment a-seg" data-start="825.76" data-end="831.6" title="13:45">administering oxygen and requesting senior assistance if required. Electrolytes should be checked </span></li>
+    <li><span class="segment a-seg" data-start="831.6" data-end="837.32" title="13:51">and any hyperkalemia which may be a feature should be corrected. Likewise, hypokalemia </span></li>
+    <li><span class="segment a-seg" data-start="837.32" data-end="843.24" title="13:57">may exacerbate the toxicity, so should be corrected. Atropine or pacing may be required </span></li>
+    <li><span class="segment a-seg" data-start="843.24" data-end="849.68" title="14:03">for brady arrhythmias. Ventricular arrhythmias should be treated with lidocaine or phenetoen. </span></li>
+    <li><span class="segment a-seg" data-start="849.68" data-end="854.4" title="14:09">Levels greater than 20 micrograms per litre should be treated with de joxyn specific antibody </span></li>
+    <li><span class="segment a-seg" data-start="854.4" data-end="860.84" title="14:14">fragments. These IgG fragments bind de joxyn with greater affinity than its receptor, therefore </span></li>
+    <li><span class="segment a-seg" data-start="860.84" data-end="867.28" title="14:20">terminating its action. The complex of antibody fragment and de joxyn is removed by the kidney. </span></li>
+    <li><span class="segment a-seg" data-start="867.92" data-end="873.36" title="14:27">The antibody fragments carry the risk of anaphylaxis on re-exposure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="873.36" onclick="seekTo(873.36)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="873.36" data-end="876.28" title="14:33">How does amioderone work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="876.28" data-end="881.32" title="14:36">Again, however the question on a particular drug is asked, stick to your structure and you </span></li>
+    <li><span class="segment a-seg" data-start="881.32" data-end="886.04" title="14:41">will answer it picking up bonus points along the way. </span></li>
+    <li><span class="segment a-seg" data-start="886.04" data-end="892.12" title="14:46">Amioderone is a benzo-fure and durovative and a class 3 antirethmic agent. It is presented </span></li>
+    <li><span class="segment a-seg" data-start="892.12" data-end="897.24" title="14:52">as tablets or as a solution for mixture with 5% dextrose prior to injection. It is a </span></li>
+    <li><span class="segment a-seg" data-start="897.24" data-end="903.16" title="14:57">administered as a loading dose of 5 milligrams per kilogram over 1 hour, followed by 15 milligrams </span></li>
+    <li><span class="segment a-seg" data-start="903.16" data-end="910.24" title="15:03">per kilogram over 24 hours. The starting oral dose is 200 milligrams TDS, then reduced slowly </span></li>
+    <li><span class="segment a-seg" data-start="910.24" data-end="915.8" title="15:10">to 200 milligrams once daily. It is used for the treatment of supraventricular tachycardias, </span></li>
+    <li><span class="segment a-seg" data-start="915.8" data-end="921.16" title="15:15">ventricular tachycardias and Wolf Parkinson White syndrome. It acts by blocking potassium </span></li>
+    <li><span class="segment a-seg" data-start="921.16" data-end="925.96" title="15:21">channels, therefore slowing the rate of repolarization and increasing the duration of the action </span></li>
+    <li><span class="segment a-seg" data-start="925.96" data-end="930.08" title="15:25">potential and the refractory period. </span></li>
+    <li><span class="segment a-seg" data-start="930.08" data-end="934.08" title="15:30">You may be asked to draw the normal action potential and show the differences amioderone </span></li>
+    <li><span class="segment a-seg" data-start="934.08" data-end="936.76" title="15:34">will make. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="936.76" onclick="seekTo(936.76)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="936.76" data-end="941.6" title="15:36">What are the side effects of amioderone? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="941.6" data-end="946.08" title="15:41">Amioderone has numerous side effects, some of which can be severe and have led to the reduced </span></li>
+    <li><span class="segment a-seg" data-start="946.08" data-end="952.84" title="15:46">use of long-term amioderone treatment. The side effects can be divided into systems. Cardiac </span></li>
+    <li><span class="segment a-seg" data-start="952.84" data-end="958.48" title="15:52">side effects include bradicardia and hypotension if rapidly administered. It can prolong the </span></li>
+    <li><span class="segment a-seg" data-start="958.48" data-end="965.64" title="15:58">QT interval. Pulmonary side effects include a 10% incidence of developing humanitis, fibrosis </span></li>
+    <li><span class="segment a-seg" data-start="965.64" data-end="972.88" title="16:05">or pleuritis. Hippatic side effects include cirrhosis, jaundice and hepatitis, so LFT should </span></li>
+    <li><span class="segment a-seg" data-start="972.88" data-end="978.28" title="16:12">be monitored in long-term treatment. Eye side effects are corneal micro deposits which are </span></li>
+    <li><span class="segment a-seg" data-start="978.28" data-end="984.6" title="16:18">reversible on withdrawal of treatment. The thyroid can be affected and there is a 0.9% </span></li>
+    <li><span class="segment a-seg" data-start="984.6" data-end="992.24" title="16:24">incidence of hyperthyroidism and 6% incidence of hypothyroidism, which is also reversible. </span></li>
+    <li><span class="segment a-seg" data-start="992.24" data-end="998.0" title="16:32">Neurological side effects include a peripheral neuropathy or a myopathy. Dermatological side </span></li>
+    <li><span class="segment a-seg" data-start="998.0" data-end="1003.52" title="16:38">effects are photosensitivity in a slate-gray skin colour. Amioderone has numerous interactions </span></li>
+    <li><span class="segment a-seg" data-start="1003.52" data-end="1010.28" title="16:43">with other drugs as it is a potent inhibitor of the cytochrome P450 enzyme system. It also </span></li>
+    <li><span class="segment a-seg" data-start="1010.28" data-end="1016.08" title="16:50">affects other highly protein-bound drugs such as phenotone, digoxin and warfarin as it </span></li>
+    <li><span class="segment a-seg" data-start="1016.08" data-end="1020.92" title="16:56">replaces them increasing their actions. It should be used cautiously with other drugs </span></li>
+    <li><span class="segment a-seg" data-start="1020.92" data-end="1026.4" title="17:00">slowing AV conduction such as beta blockers and avoided in those increasing the QT interval </span></li>
+    <li><span class="segment a-seg" data-start="1026.4" data-end="1028.68" title="17:06">such as tricyclic antidepressants. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

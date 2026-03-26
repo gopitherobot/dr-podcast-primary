@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Anti hypertensive Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Anti hypertensive Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Anti_hypertensive_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 156 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="12.16" title="0:00">Anti-hypertensive Can you classify anti-hypertensive drugs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="12.16" data-end="17.4" title="0:12">These can easily be divided into centrally acting, those acting on the heart and vasculature </span></li>
+    <li><span class="segment a-seg" data-start="17.4" data-end="22.64" title="0:17">and those acting on the kidneys. There is some overlap, for example the calcium antagonists </span></li>
+    <li><span class="segment a-seg" data-start="22.64" data-end="30.12" title="0:22">act mainly on the vasculature, but some also have negative anotropic effects. </span></li>
+    <li><span class="segment a-seg" data-start="30.12" data-end="35.72" title="0:30">Centrally acting anti-hypertensives include clonidine, methyldoper and recerping. The </span></li>
+    <li><span class="segment a-seg" data-start="35.72" data-end="40.32" title="0:35">main anti-hypertensives acting on the heart are the beta blockers. </span></li>
+    <li><span class="segment a-seg" data-start="40.32" data-end="46.12" title="0:40">Most of the anti-hypertensives in use act on the vasculature and include alpha blockers, </span></li>
+    <li><span class="segment a-seg" data-start="46.12" data-end="52.44" title="0:46">calcium channel antagonists, angiotensin converting enzyme or ACE inhibitors, angiotensin 2, </span></li>
+    <li><span class="segment a-seg" data-start="52.44" data-end="59.8" title="0:52">receptor antagonists, nitrates such as glycerol trinitrate and sodium nitroproside, potassium </span></li>
+    <li><span class="segment a-seg" data-start="59.8" data-end="65.6" title="0:59">channel activators such as diazzoxide and minoxidil and hydralazine which is a direct </span></li>
+    <li><span class="segment a-seg" data-start="65.6" data-end="71.88" title="1:05">acting arterial vasodilator. Finally there are anti-hypertensives that act on the kidneys </span></li>
+    <li><span class="segment a-seg" data-start="71.88" data-end="77.16" title="1:11">such as the diuretics and the direct renin inhibitors. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="77.16" onclick="seekTo(77.16)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="77.16" data-end="84.6" title="1:17">What is hypotensive anesthesia and what agents are commonly used? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="84.6" data-end="89.84" title="1:24">Hypotensive anesthesia is defined as deliberately induced hypotension during anesthesia to minimise </span></li>
+    <li><span class="segment a-seg" data-start="89.84" data-end="94.68" title="1:29">blood loss. Hail end to be as the anesthetist credited with introducing and publicising </span></li>
+    <li><span class="segment a-seg" data-start="94.68" data-end="100.76" title="1:34">the technique of hypotensive anesthesia. This technique is often employed during surgery </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="100.76" onclick="seekTo(100.76)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="100.76" data-end="105.28" title="1:40">where any bleeding within the surgical field will restrict vision, such as in middle-air </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="105.28" data-end="112.64" title="1:45">surgery and ENT or neurosurgery. There are many methods employed to induce hypotension. </span></li>
+    <li><span class="segment a-seg" data-start="112.64" data-end="117.56" title="1:52">Patients are usually positioned in a head-up tilt and hypotension may be induced merely </span></li>
+    <li><span class="segment a-seg" data-start="117.56" data-end="122.8" title="1:57">by increasing the concentration of volatile anesthetic agent or by using opiates, especially </span></li>
+    <li><span class="segment a-seg" data-start="122.8" data-end="128.8" title="2:02">the short-acting alfentanyl or remifentanyl. If these simple measures fail, intravenous </span></li>
+    <li><span class="segment a-seg" data-start="128.8" data-end="134.84" title="2:08">agents can be used to induce hypotension. These should be agents with a quick onset and </span></li>
+    <li><span class="segment a-seg" data-start="134.84" data-end="141.48" title="2:14">offset of action. Agents commonly used include esmalol which is a beta blocker, labitalol </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="141.48" onclick="seekTo(141.48)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="141.48" data-end="146.68" title="2:21">which is a combined alpha and beta blocker or the nitrate such as glycerotryonitrate and </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="146.68" data-end="152.84" title="2:26">sodium nitroproside. What defines hypotension depends upon this patient's starting blood </span></li>
+    <li><span class="segment a-seg" data-start="152.84" data-end="157.96" title="2:32">pressure, but systolic blood pressures around 80 could be used in previously normal intensive </span></li>
+    <li><span class="segment a-seg" data-start="157.96" data-end="164.2" title="2:37">patients. This technique must be used with caution in those with vascular insufficiency. </span></li>
+    <li><span class="segment a-seg" data-start="164.2" data-end="168.44" title="2:44">For example, in the elderly, as a drop in systemic pressure could cause cerebral vascular </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="168.44" onclick="seekTo(168.44)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="168.44" data-end="175.88" title="2:48">insufficiency. What do you know about beta blockers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="175.88" data-end="183.8" title="2:55">Minimonic for describing any single drug is cup adorsa to dame, which stands for chemical, </span></li>
+    <li><span class="segment a-seg" data-start="183.8" data-end="193.88" title="3:03">resources and presentation, cup, actions, a, dose, onset, root of administration, side </span></li>
+    <li><span class="segment a-seg" data-start="193.88" data-end="202.08" title="3:13">effects, everything else and toxic effects, dorset, with the dame standing for the pharmacoparameters </span></li>
+    <li><span class="segment a-seg" data-start="202.08" data-end="211.04" title="3:22">of distribution, absorption, metabolism and elimination, cup, a dorset, dame. There are </span></li>
+    <li><span class="segment a-seg" data-start="211.04" data-end="215.24" title="3:31">many such mnemonics around, and it doesn't matter which one you use as long as you have </span></li>
+    <li><span class="segment a-seg" data-start="215.24" data-end="221.68" title="3:35">a system for describing drugs. This mnemonic can be adjusted slightly for groups of drugs. </span></li>
+    <li><span class="segment a-seg" data-start="221.68" data-end="225.96" title="3:41">You will not need to describe the presentation or dose or pharmacokinetics of all drugs in </span></li>
+    <li><span class="segment a-seg" data-start="225.96" data-end="231.52" title="3:45">the class, so miss these out, but add in any important subdivisions or classifications within </span></li>
+    <li><span class="segment a-seg" data-start="231.52" data-end="235.12" title="3:51">the drug group. </span></li>
+    <li><span class="segment a-seg" data-start="235.12" data-end="241.68" title="3:55">Beta blockers have many different uses, including the treatment of angina, hypertension, congestive </span></li>
+    <li><span class="segment a-seg" data-start="241.68" data-end="248.96" title="4:01">cardiac failure, arrhythmias, hyperthyroidism, glaucoma and certain anxiety disorders. They </span></li>
+    <li><span class="segment a-seg" data-start="248.96" data-end="253.8" title="4:08">are also used in migraine prophylaxis and in secondary prevention following myocardial </span></li>
+    <li><span class="segment a-seg" data-start="253.8" data-end="258.6" title="4:13">infarction. Nice guidelines published in 2006 state that </span></li>
+    <li><span class="segment a-seg" data-start="258.6" data-end="263.12" title="4:18">beta blockers should not be used as the first line agents in the treatment of hypertension </span></li>
+    <li><span class="segment a-seg" data-start="263.12" data-end="267.24" title="4:23">and should only be used when several agents are required. </span></li>
+    <li><span class="segment a-seg" data-start="267.24" data-end="271.6" title="4:27">In anesthetic practice, beta blockers can be used to attenuate the hypertensive response </span></li>
+    <li><span class="segment a-seg" data-start="271.6" data-end="278.08" title="4:31">to laryngoscopy and intubation, or in hypotensive anesthesia. They may also be used to treat </span></li>
+    <li><span class="segment a-seg" data-start="278.08" data-end="285.0" title="4:38">perioperative hyperattention or arrhythmias. Beta blockers are antagonists at beta adrenergic </span></li>
+    <li><span class="segment a-seg" data-start="285.0" data-end="291.2" title="4:45">receptors. They can be subdivided into non-selective beta blockers, which affect both beta 1 and </span></li>
+    <li><span class="segment a-seg" data-start="291.2" data-end="296.88" title="4:51">beta 2 receptors, for example, tymalol and sotylol, and selective beta blockers which </span></li>
+    <li><span class="segment a-seg" data-start="296.88" data-end="303.32" title="4:56">affect mainly beta 1 receptors, such as a tenylol and metoprolol. Some beta blockers, </span></li>
+    <li><span class="segment a-seg" data-start="303.32" data-end="309.36" title="5:03">such as pindylol and acibutylol, have intrinsic sympathomimetic activity, and some actors </span></li>
+    <li><span class="segment a-seg" data-start="309.36" data-end="312.78" title="5:09">membrane stabilisers, such as sotylol. </span></li>
+    <li><span class="segment a-seg" data-start="312.78" data-end="319.36" title="5:12">Lebitylol and claveredylol have alpha and beta blocking properties. </span></li>
+    <li><span class="segment a-seg" data-start="319.36" data-end="324.44" title="5:19">Beta blockers cause negative inotropy and negative cronotropy, which reduce myocardial </span></li>
+    <li><span class="segment a-seg" data-start="324.44" data-end="329.64" title="5:24">work and blood pressure. Beta blockers are commonly administered orally, but some can </span></li>
+    <li><span class="segment a-seg" data-start="329.64" data-end="335.56" title="5:29">be administered intravenously, such as a tenylol, lebitylol and esmalol. </span></li>
+    <li><span class="segment a-seg" data-start="335.56" data-end="339.92" title="5:35">There are many side effects reported with beta blockers. In the cardiovascular system, </span></li>
+    <li><span class="segment a-seg" data-start="339.92" data-end="345.16" title="5:39">they produce bradicardia, and the negative inotropic effect may worsen cardiac failure. </span></li>
+    <li><span class="segment a-seg" data-start="345.16" data-end="351.68" title="5:45">They can worsen peripheral vascular disease, and many patients complain of cold extremities. </span></li>
+    <li><span class="segment a-seg" data-start="351.68" data-end="356.28" title="5:51">They cause bronchospasm and should be avoided in asthmatic patients. </span></li>
+    <li><span class="segment a-seg" data-start="356.28" data-end="361.52" title="5:56">Beta blockers, especially those with higher lipid solubility, can cause tiredness, nightmares </span></li>
+    <li><span class="segment a-seg" data-start="361.52" data-end="367.48" title="6:01">and sleep disturbance. In patients with diabetes, beta blockers should be used with caution, </span></li>
+    <li><span class="segment a-seg" data-start="367.48" data-end="372.92" title="6:07">as they can reduce glycogenolysis and insulin release, and they can blunt the hypoglycemic </span></li>
+    <li><span class="segment a-seg" data-start="372.92" data-end="378.12" title="6:12">response. Beta blockers should never be used with calcium antagonists that have negative </span></li>
+    <li><span class="segment a-seg" data-start="378.12" data-end="385.0" title="6:18">inotropic effects, such as verapamil and diltiazem, as this can cause profound hypotension, bradicardia </span></li>
+    <li><span class="segment a-seg" data-start="385.0" data-end="389.12" title="6:25">and conduction defects. </span></li>
+    <li><span class="segment a-seg" data-start="394.56" data-end="402.12" title="6:34">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    <li><span class="segment a-seg" data-start="402.12" data-end="409.16" title="6:42">Such anti-hypertensive are commonly used to treat hypertensive emergencies. </span></li>
+    <li><span class="segment a-seg" data-start="409.16" data-end="414.16" title="6:49">Hypotensive emergencies are usually managed in a high dependency area with continual invasive </span></li>
+    <li><span class="segment a-seg" data-start="414.16" data-end="422.16" title="6:54">monitoring. Short-acting intravenous anti-hypertensives are used, commonly nitroglycerin, sodium nitroproside, </span></li>
+    <li><span class="segment a-seg" data-start="422.16" data-end="429.6" title="7:02">libetolol or hydrolysine. Agents used in the past include ventolamine, beta blockers, diazoxide </span></li>
+    <li><span class="segment a-seg" data-start="429.6" data-end="435.44" title="7:09">and clonidine. Nifedipine and ACE inhibitors are not recommended. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="435.44" onclick="seekTo(435.44)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="435.44" data-end="439.48" title="7:15">Tell me about sodium nitroproside. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="439.48" data-end="446.4" title="7:19">Sodium nitroproside is an inorganic complex. It is used to treat hypertensive emergencies, </span></li>
+    <li><span class="segment a-seg" data-start="446.4" data-end="451.92" title="7:26">for example hypertension associated with a dissecting thoracic aneurysm, and in hypotensive </span></li>
+    <li><span class="segment a-seg" data-start="451.92" data-end="458.24" title="7:31">anesthesia. It is presented as a red-brown powder in a brown-glass ampoule and should </span></li>
+    <li><span class="segment a-seg" data-start="458.24" data-end="462.28" title="7:38">be diluted in 5% dextrose. </span></li>
+    <li><span class="segment a-seg" data-start="462.28" data-end="468.16" title="7:42">Its actions on the cardiovascular system include widespread vaso and venodilatation, resulting </span></li>
+    <li><span class="segment a-seg" data-start="468.16" data-end="473.78" title="7:48">in reduced blood pressure, reduced left ventricular and diastolic pressure, and reduced myocardial </span></li>
+    <li><span class="segment a-seg" data-start="473.78" data-end="481.32" title="7:53">oxygen demand. There is usually a compensatory dachycardia, but cardiac contractility is unaffected. </span></li>
+    <li><span class="segment a-seg" data-start="481.32" data-end="487.44" title="8:01">In the central nervous system, sodium nitroproside causes cerebral vasodilatation, which increases </span></li>
+    <li><span class="segment a-seg" data-start="487.44" data-end="493.4" title="8:07">intracranial pressure. In the respiratory system, hypoxic pulmonary vasoconstriction </span></li>
+    <li><span class="segment a-seg" data-start="493.4" data-end="499.88" title="8:13">is impaired, which can cause a fall in arterial oxygen tension. Finally, sodium nitroproside </span></li>
+    <li><span class="segment a-seg" data-start="499.88" data-end="506.36" title="8:19">causes a reduction in gastrointestinal motility. Sodium nitroproside must be administered </span></li>
+    <li><span class="segment a-seg" data-start="506.36" data-end="513.76" title="8:26">intravenously, and the onset of effects is very rapid, occurring within seconds. </span></li>
+    <li><span class="segment a-seg" data-start="513.76" data-end="519.92" title="8:33">There are several problems with sodium nitroproside. It is unstable in solution, and must be protected </span></li>
+    <li><span class="segment a-seg" data-start="519.92" data-end="525.8" title="8:39">from light, special opaque syringes and giving sets are necessary. The patients will often </span></li>
+    <li><span class="segment a-seg" data-start="525.8" data-end="531.68" title="8:45">demonstrate a compensatory dachycardia, which could lead to a schema-interceptible individuals. </span></li>
+    <li><span class="segment a-seg" data-start="531.68" data-end="536.68" title="8:51">There is often a rebound hypertension on stopping sodium nitroproside, and it can cause </span></li>
+    <li><span class="segment a-seg" data-start="536.68" data-end="541.68" title="8:56">a raise in intracranial pressure and worsen VQ mismatching due to its effect on the central </span></li>
+    <li><span class="segment a-seg" data-start="541.68" data-end="547.84" title="9:01">nervous and respiratory systems. Finally, there is the possibility of cyanide poisoning, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="547.84" onclick="seekTo(547.84)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="547.84" data-end="553.8" title="9:07">which is greatly increased at high-dose infusions. Sodium nitroproside is metabolized to produce </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="553.8" data-end="559.2" title="9:13">cyanide ions, which are normally metabolized in the liver. If the metabolic pathway is </span></li>
+    <li><span class="segment a-seg" data-start="559.2" data-end="567.52" title="9:19">overwhelmed, cyanide ions can accumulate, potentially causing cyanide toxicity. Sodium nitroproside </span></li>
+    <li><span class="segment a-seg" data-start="567.56" data-end="574.04" title="9:27">has a small volume of distribution, 0.2 litres per kilo. It has a very short half-life, </span></li>
+    <li><span class="segment a-seg" data-start="574.04" data-end="580.12" title="9:34">and is eliminated at a rate of 1 microgram per kilo per minute. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="580.12" onclick="seekTo(580.12)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="580.12" data-end="587.76" title="9:40">You mentioned cyanide toxicity. How might this manifest, and how is it treated? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="587.76" data-end="594.16" title="9:47">Cyanide toxicity presents with nonspecific features of dizziness, headache, or confusion. </span></li>
+    <li><span class="segment a-seg" data-start="594.16" data-end="601.08" title="9:54">This may be tachypneic or apneic. Investigations would show a decreased arteriovenous oxygen </span></li>
+    <li><span class="segment a-seg" data-start="601.08" data-end="606.52" title="10:01">difference, and the metabolic acidosis with a raised lactate. </span></li>
+    <li><span class="segment a-seg" data-start="606.52" data-end="613.08" title="10:06">The initial management of cyanide toxicity requires an A, B, C approach. More specific </span></li>
+    <li><span class="segment a-seg" data-start="613.08" data-end="618.88" title="10:13">treatments include collating agents such as dichobalt editate, which combine with cyanide </span></li>
+    <li><span class="segment a-seg" data-start="618.88" data-end="625.6" title="10:18">to form non-harmful inert compounds. Sodium nitrite could be given, which converts hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="625.6" data-end="630.92" title="10:25">to methemoglobin, which then binds with cyanide to form cyan-methemoglobin. </span></li>
+    <li><span class="segment a-seg" data-start="630.92" data-end="637.32" title="10:30">Finally, sodium thio-sulfate can be given, which converts cyanide to thio-sionate, which </span></li>
+    <li><span class="segment a-seg" data-start="637.32" data-end="641.36" title="10:37">is water-soluble, and therefore excreted in the urine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="642.36" onclick="seekTo(642.36)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="642.36" data-end="645.48" title="10:42">What is a diuretic? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="645.48" data-end="651.04" title="10:45">A diuretic is any agent that promotes diuresis, which is the increased rate of urine production </span></li>
+    <li><span class="segment a-seg" data-start="651.04" data-end="653.64" title="10:51">by the kidney. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="653.64" onclick="seekTo(653.64)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="653.64" data-end="660.44" title="10:53">Can you classify diuretics and briefly describe how each class works? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="660.44" data-end="665.36" title="11:00">Diuretics are usually classified by their site of action. I find it easiest to go through </span></li>
+    <li><span class="segment a-seg" data-start="665.36" data-end="671.52" title="11:05">the nephron from Bowman's capsule to collecting duct. That way you shouldn't forget any. </span></li>
+    <li><span class="segment a-seg" data-start="671.52" data-end="678.92" title="11:11">Firstly, there are osmotic diuretics, such as manatol, urea, and glucose. They mainly </span></li>
+    <li><span class="segment a-seg" data-start="678.92" data-end="684.52" title="11:18">act on the proximal convoluted tubule, and are freely filterable, non-reabsorbable osmotic </span></li>
+    <li><span class="segment a-seg" data-start="684.52" data-end="689.24" title="11:24">agents, which reduce the reabsorption of sodium and water. </span></li>
+    <li><span class="segment a-seg" data-start="689.24" data-end="694.28" title="11:29">Carbonic anhydrase inhibitors, such as acetazolomide, inhibit the enzyme carbonic </span></li>
+    <li><span class="segment a-seg" data-start="694.28" data-end="699.24" title="11:34">and hydrates in the lubinal membrane of the proximal tubule, which reduces proximal </span></li>
+    <li><span class="segment a-seg" data-start="699.24" data-end="704.12" title="11:39">bicarbonate reabsorption and causes a weak diuretic effect. </span></li>
+    <li><span class="segment a-seg" data-start="704.12" data-end="709.44" title="11:44">Loop diuretics, such as frouzomide and bumetanide, inhibit the sodium-potassium two chloride </span></li>
+    <li><span class="segment a-seg" data-start="709.44" data-end="714.92" title="11:49">co-transport system in the thick ascending limb of the lupofhenly. </span></li>
+    <li><span class="segment a-seg" data-start="714.92" data-end="720.64" title="11:54">Thiazide diuretics, such as bendrofluemethaside and chlorothiazide, inhibit the sodium chloride </span></li>
+    <li><span class="segment a-seg" data-start="720.72" data-end="725.28" title="12:00">co-transporter in the early distal convoluted tubule. </span></li>
+    <li><span class="segment a-seg" data-start="725.28" data-end="730.36" title="12:05">The potassium-sparing diuretics act on the distal part of the distal convoluted tubule </span></li>
+    <li><span class="segment a-seg" data-start="730.36" data-end="735.4" title="12:10">and the collecting tubules. They are subdivided into spironolactone, which </span></li>
+    <li><span class="segment a-seg" data-start="735.4" data-end="741.16" title="12:15">is an aldosterone antagonist, and drugs such as amyloride and triamterine, which inhibit </span></li>
+    <li><span class="segment a-seg" data-start="741.16" data-end="747.12" title="12:21">the sodium-potassium pump by reducing sodium entry across the lumenal membrane. </span></li>
+    <li><span class="segment a-seg" data-start="747.12" data-end="754.56" title="12:27">Other substances can also cause diuresis. These include aminophylene and the xanthines, </span></li>
+    <li><span class="segment a-seg" data-start="754.56" data-end="761.28" title="12:34">such as caffeine, which reduce sodium excretion, dopamine, which increases renal blood flow </span></li>
+    <li><span class="segment a-seg" data-start="761.28" data-end="768.04" title="12:41">and reduces sodium reabsorption, water and ethanol, which inhibit vasopressin secretion, </span></li>
+    <li><span class="segment a-seg" data-start="768.04" data-end="772.8" title="12:48">and demeclocycline, which blocks the action of vasopressin on the distal convoluted tubule </span></li>
+    <li><span class="segment a-seg" data-start="772.8" data-end="776.12" title="12:52">and collecting ducts. </span></li>
+    <li><span class="segment a-seg" data-start="776.12" data-end="781.64" title="12:56">Use the main indications for using a diuretic. </span></li>
+    <li><span class="segment a-seg" data-start="781.64" data-end="786.6" title="13:01">Diuretics are used in the management of hypertension. Thiazide diuretics are recommended as first </span></li>
+    <li><span class="segment a-seg" data-start="786.6" data-end="792.4" title="13:06">line in elderly patients with newly diagnosed hypertension. They are also used in the acute </span></li>
+    <li><span class="segment a-seg" data-start="792.4" data-end="798.24" title="13:12">and chronic management of congestive cardiac failure. Fruzomide, especially, is used in </span></li>
+    <li><span class="segment a-seg" data-start="798.24" data-end="805.76" title="13:18">acute pulmonary edema. Its fast onset is mainly due to its venodilatation effects. </span></li>
+    <li><span class="segment a-seg" data-start="805.76" data-end="810.08" title="13:25">Diuretics are used in the management of acute and chronic renal failure associated </span></li>
+    <li><span class="segment a-seg" data-start="810.08" data-end="817.52" title="13:30">with fluid overload. Often, this is as a bridging measure prior to dialysis. Diuretics, such </span></li>
+    <li><span class="segment a-seg" data-start="817.52" data-end="823.12" title="13:37">as manatol, can be used to reduce intracranial pressure and have been used to try to prevent </span></li>
+    <li><span class="segment a-seg" data-start="823.12" data-end="829.84" title="13:43">acute renal failure. Spironolactone, in particular, is also used to treat const syndrome and </span></li>
+    <li><span class="segment a-seg" data-start="829.84" data-end="836.08" title="13:49">other societies associated with liver disease. Acetazolamide is used in the treatment of glaucoma, </span></li>
+    <li><span class="segment a-seg" data-start="836.08" data-end="841.92" title="13:56">altitude sickness, and occasionally in the management of metabolic alkalosis. Thiazide </span></li>
+    <li><span class="segment a-seg" data-start="841.92" data-end="847.2" title="14:01">diuretics can be used to prevent the formation of calcium containing renal calculi as they </span></li>
+    <li><span class="segment a-seg" data-start="847.2" data-end="853.84" title="14:07">lower urinary calcium excretion. What are the problems associated with thiazide </span></li>
+    <li><span class="segment a-seg" data-start="853.84" data-end="862.0" title="14:13">diuretics? Thiazide diuretics are a commonly used class of drug, but can cause many electrolyte </span></li>
+    <li><span class="segment a-seg" data-start="862.0" data-end="873.68" title="14:22">disturbances. These include hypokalemia, hyponatremia, hyperurisemia, hypomagnesemia, hypochloremicalkylosis, </span></li>
+    <li><span class="segment a-seg" data-start="874.24" data-end="882.4" title="14:34">hypoglycemia, and hypercholesterolemia. They should therefore be used with caution in patients with </span></li>
+    <li><span class="segment a-seg" data-start="882.48" data-end="889.52" title="14:42">diabetes or gout. Other side effects include exacerbation of renal and hepatic impairment </span></li>
+    <li><span class="segment a-seg" data-start="889.52" data-end="897.2" title="14:49">and impotence. Rarely they can cause rashes or thrombocytopenia. Long-term use of thiazide diuretics </span></li>
+    <li><span class="segment a-seg" data-start="897.2" data-end="902.24" title="14:57">has been linked to increased levels of homocysteine in the blood, which is a risk factor for developing </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="902.24" onclick="seekTo(902.24)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="902.24" data-end="909.28" title="15:02">atherosclerosis. What would you check pre-operatively if a patient is taking diuretics? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="910.16" data-end="915.92" title="15:10">You should check that they are uvelemic and are not dehydrated, especially if they have been </span></li>
+    <li><span class="segment a-seg" data-start="915.92" data-end="922.4" title="15:15">nil by mouth for an extended period of time. Urea and electrolytes are important. </span></li>
+    <li><span class="segment a-seg" data-start="922.4" data-end="928.56" title="15:22">Diuretics in particular can cause hypo or hypercholesterolemia. You would need to assess why they </span></li>
+    <li><span class="segment a-seg" data-start="928.56" data-end="936.0" title="15:28">are taking diuretics and whether this condition, for example, congestive cardiac failure, is optimized </span></li>
+    <li><span class="segment a-seg" data-start="936.0" data-end="938.4" title="15:36">prior to surgery. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

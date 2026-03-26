@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Temperature and its Measurement</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Temperature and its Measurement</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Temperature_and_its_Measurement.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">17 questions &nbsp;|&nbsp; 134 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="6.92" title="0:00">temperature and its measurement. </span><span class="segment" data-start="6.92" data-end="13.2" title="0:06">We recommend that you listen to this podcast in conjunction with the podcast Heat Loss. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="13.2" onclick="seekTo(13.2)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="13.2" data-end="16.2" title="0:13">What is heat? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="16.2" data-end="21.28" title="0:16">Heat is a form of energy which is determined by how active the molecules of a particular </span></li>
+    <li><span class="segment a-seg" data-start="21.28" data-end="23.42" title="0:21">substance are. </span></li>
+    <li><span class="segment a-seg" data-start="23.42" data-end="28.12" title="0:23">Heat can be transferred from a hotter substance to a cooler substance. </span></li>
+    <li><span class="segment a-seg" data-start="28.12" data-end="33.44" title="0:28">If heat energy is added to a substance, not only will the temperature increase but the physical </span></li>
+    <li><span class="segment a-seg" data-start="33.44" data-end="36.02" title="0:33">properties will also change. </span></li>
+    <li><span class="segment a-seg" data-start="36.02" data-end="42.96" title="0:36">For example the resistance may increase or it may expand or change state. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="42.96" onclick="seekTo(42.96)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="42.96" data-end="46.8" title="0:42">What is temperature? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="46.8" data-end="52.24" title="0:46">Temperature is a measure of the average kinetic energy of the individual atoms and molecules </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="52.24" onclick="seekTo(52.24)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="52.24" data-end="54.52" title="0:52">which make up the substance. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="54.52" data-end="62.12" title="0:54">By measuring temperature we are able to quantify the thermal state of the substance. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="62.12" onclick="seekTo(62.12)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="62.12" data-end="66.12" title="1:02">What are the units of temperature? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="66.12" data-end="70.96" title="1:06">The SI unit for temperature measurement is the Kelvin. </span></li>
+    <li><span class="segment a-seg" data-start="70.96" data-end="81.48" title="1:10">One Kelvin is 1 over 273.15 of the thermodynamic temperature of the triple point of water. </span></li>
+    <li><span class="segment a-seg" data-start="81.48" data-end="85.6" title="1:21">In medicine we commonly use degrees Celsius. </span></li>
+    <li><span class="segment a-seg" data-start="85.6" data-end="92.52" title="1:25">Zero degrees Celsius is equal to 273.15 Kelvin. </span></li>
+    <li><span class="segment a-seg" data-start="92.52" data-end="97.16" title="1:32">The intervals on the Kelvin and degrees Celsius scale are the same. </span></li>
+    <li><span class="segment a-seg" data-start="97.16" data-end="107.84" title="1:37">Thus the temperature in Kelvin is equal to the temperature in degrees Celsius plus 273.15. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="107.84" onclick="seekTo(107.84)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="107.84" data-end="111.92" title="1:47">What is the triple point of water? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="111.92" data-end="118.36" title="1:51">The triple point of water is the temperature at which ice, water and water vapour are all </span></li>
+    <li><span class="segment a-seg" data-start="118.36" data-end="121.36" title="1:58">in equilibrium. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="121.36" onclick="seekTo(121.36)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="121.36" data-end="125.16" title="2:01">How can temperature be measured? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="125.16" data-end="128.4" title="2:05">Remember it is important to classify your answer. </span></li>
+    <li><span class="segment a-seg" data-start="128.4" data-end="133.92" title="2:08">Do not just start randomly mentioning different methods of measuring temperature, stop, think </span></li>
+    <li><span class="segment a-seg" data-start="133.92" data-end="137.2" title="2:13">and then classify. </span></li>
+    <li><span class="segment a-seg" data-start="137.2" data-end="144.04" title="2:17">There are three main types of device for measuring temperature, electrical, non-electrical and </span></li>
+    <li><span class="segment a-seg" data-start="144.04" data-end="146.88" title="2:24">infrared. </span></li>
+    <li><span class="segment a-seg" data-start="146.88" data-end="154.04" title="2:26">Non-electrical methods include alcohol and mercury thermometers and dial thermometers. </span></li>
+    <li><span class="segment a-seg" data-start="154.04" data-end="161.08" title="2:34">Electrical techniques are resistance thermometers, thermistors and thermocouples. </span></li>
+    <li><span class="segment a-seg" data-start="161.08" data-end="167.16" title="2:41">Other techniques include tympanic membrane thermometers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="167.16" onclick="seekTo(167.16)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="167.16" data-end="172.52" title="2:47">What are the limitations to mercury thermometers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="172.52" data-end="178.04" title="2:52">Mercury thermometers work because the volume of mercury expands when the temperature rises. </span></li>
+    <li><span class="segment a-seg" data-start="178.04" data-end="184.96" title="2:58">They are calibrated against fixed points like the triple point and the boiling point of water. </span></li>
+    <li><span class="segment a-seg" data-start="184.96" data-end="190.12" title="3:04">There are several problems with mercury thermometers which limit their use in anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="190.12" data-end="195.0" title="3:10">Firstly, they are slow to equilibrate with the temperature and take two to three minutes </span></li>
+    <li><span class="segment a-seg" data-start="195.0" data-end="197.32" title="3:15">for an accurate measurement. </span></li>
+    <li><span class="segment a-seg" data-start="197.32" data-end="202.6" title="3:17">In addition, there are limited sites that can be used for measurement using a mercury thermometer, </span></li>
+    <li><span class="segment a-seg" data-start="202.6" data-end="205.56" title="3:22">especially in anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="205.56" data-end="209.92" title="3:25">Rectal measurements with a mercury thermometer may be especially slow due to the presence </span></li>
+    <li><span class="segment a-seg" data-start="209.92" data-end="212.08" title="3:29">of fecal material. </span></li>
+    <li><span class="segment a-seg" data-start="212.08" data-end="217.08" title="3:32">In neonates, there is a risk of rectal perforation if a mercury thermometer is used to take a </span></li>
+    <li><span class="segment a-seg" data-start="217.08" data-end="219.28" title="3:37">rectal measurement. </span></li>
+    <li><span class="segment a-seg" data-start="219.32" data-end="226.36" title="3:39">The mercury thermometers also carry the risk of breakage, trauma and toxicity. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="236.24" onclick="seekTo(236.24)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="236.24" data-end="241.0" title="3:56">What are the advantages of an alcohol thermometer? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="241.0" data-end="246.68" title="4:01">In modern practice, alcohol thermometers are used instead of mercury thermometers. </span></li>
+    <li><span class="segment a-seg" data-start="246.68" data-end="251.48" title="4:06">This is because they are much cheaper and don't carry the risk of toxicity. </span></li>
+    <li><span class="segment a-seg" data-start="251.48" data-end="257.0" title="4:11">They are also better suited to colder temperatures because mercury, unlike alcohol, solidifies </span></li>
+    <li><span class="segment a-seg" data-start="257.0" data-end="260.24" title="4:17">at minus 39 degrees Celsius. </span></li>
+    <li><span class="segment a-seg" data-start="260.24" data-end="265.96" title="4:20">In contrast, however, alcohol thermometers are not accurate at high temperatures because alcohol </span></li>
+    <li><span class="segment a-seg" data-start="265.96" data-end="271.24" title="4:25">boils at 78.5 degrees Celsius. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="271.24" onclick="seekTo(271.24)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="271.24" data-end="275.32" title="4:31">What are dial thermometers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="275.32" data-end="281.2" title="4:35">Vinyl thermometers may consist of either a bimetallic strip or a board engage. </span></li>
+    <li><span class="segment a-seg" data-start="281.2" data-end="287.04" title="4:41">A bimetallic strip thermometer is a coil comprising of two different metals that have different </span></li>
+    <li><span class="segment a-seg" data-start="287.04" data-end="289.68" title="4:47">coefficients of expansion. </span></li>
+    <li><span class="segment a-seg" data-start="289.68" data-end="295.08" title="4:49">As the temperature rises, the two different metals expand by different amounts, causing </span></li>
+    <li><span class="segment a-seg" data-start="295.08" data-end="300.52" title="4:55">the coil to tighten and the pointer to move across the scale. </span></li>
+    <li><span class="segment a-seg" data-start="300.52" data-end="305.88" title="5:00">A board engage is normally used to measure pressure, but it can also measure temperature </span></li>
+    <li><span class="segment a-seg" data-start="305.88" data-end="312.32" title="5:05">if the gauge is attached to a small sensing element containing mercury or a volatile fluid. </span></li>
+    <li><span class="segment a-seg" data-start="312.32" data-end="317.56" title="5:12">As the temperature increases, the volume of the sensing substance increases, which causes </span></li>
+    <li><span class="segment a-seg" data-start="317.56" data-end="323.32" title="5:17">a small increase in pressure which can be detected by the board engage and measured as degrees </span></li>
+    <li><span class="segment a-seg" data-start="323.32" data-end="326.32" title="5:23">Celsius. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="326.32" onclick="seekTo(326.32)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="326.32" data-end="331.28" title="5:26">Describe the different types of electrical thermometer. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="331.28" data-end="341.36" title="5:31">There are three types of electrical thermometer, resistance thermometers, thermistors and thermocouples. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="341.36" onclick="seekTo(341.36)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="341.36" data-end="347.48" title="5:41">Describe in more detail how a resistance thermometer works. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="347.48" data-end="352.6" title="5:47">Resistance thermometers are based on the principle that when temperature increases, it causes a </span></li>
+    <li><span class="segment a-seg" data-start="352.6" data-end="356.76" title="5:52">linear increase in the electrical resistance of metals. </span></li>
+    <li><span class="segment a-seg" data-start="356.76" data-end="362.44" title="5:56">Consequently, resistance thermometers consist of a platinum wire, a source of electrical </span></li>
+    <li><span class="segment a-seg" data-start="362.44" data-end="366.44" title="6:02">potential and an ammeter to measure the current. </span></li>
+    <li><span class="segment a-seg" data-start="366.44" data-end="371.44" title="6:06">A change in resistance due to a change in temperature is measured by the ammeter and </span></li>
+    <li><span class="segment a-seg" data-start="371.44" data-end="373.88" title="6:11">is then calibrated to show temperature. </span></li>
+    <li><span class="segment a-seg" data-start="373.88" data-end="377.28" title="6:13">The addition of a wheat stone bridge improves their accuracy. </span></li>
+    <li><span class="segment a-seg" data-start="377.64" data-end="383.88" title="6:17">However, resistance thermometers are not used in clinical practice. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="383.88" onclick="seekTo(383.88)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="383.88" data-end="387.72" title="6:23">How do thermistors work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="387.72" data-end="394.4" title="6:27">A thermistor contains a small bead of a semi-conductive material, usually a metal oxide, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="394.4" onclick="seekTo(394.4)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="394.4" data-end="398.24" title="6:34">which is incorporated into a wheat stone bridge circuit. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="398.24" data-end="403.84" title="6:38">In contrast to the resistance thermometer, the resistance of a thermistor falls non-linearly </span></li>
+    <li><span class="segment a-seg" data-start="403.92" data-end="407.92" title="6:43">with an increase in temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="407.92" onclick="seekTo(407.92)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="407.92" data-end="413.28" title="6:47">What are the advantages and disadvantages of a thermistor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="413.28" data-end="418.72" title="6:53">The beads of metal oxide in the thermistor can be made very small, and they are incredibly </span></li>
+    <li><span class="segment a-seg" data-start="418.72" data-end="423.64" title="6:58">very robust, so can be used easily within the theatre setup. </span></li>
+    <li><span class="segment a-seg" data-start="423.64" data-end="430.56" title="7:03">They are used in the tips of pulmonary artery flotation catheters for thermodilutional techniques. </span></li>
+    <li><span class="segment a-seg" data-start="430.56" data-end="435.72" title="7:10">Although the change in resistance is non-linear, they can be manufactured so that over their </span></li>
+    <li><span class="segment a-seg" data-start="435.72" data-end="439.24" title="7:15">working range the response is virtually linear. </span></li>
+    <li><span class="segment a-seg" data-start="439.24" data-end="444.64" title="7:19">A disadvantage with thermistors is that with time the calibration may drift, and it may become </span></li>
+    <li><span class="segment a-seg" data-start="444.64" data-end="446.08" title="7:24">less accurate. </span></li>
+    <li><span class="segment a-seg" data-start="446.08" data-end="451.44" title="7:26">Also, if the thermistor is subjected to severe changes in temperature, for example during </span></li>
+    <li><span class="segment a-seg" data-start="451.44" data-end="456.92" title="7:31">heat sterilization, the calibration may change. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="456.92" onclick="seekTo(456.92)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="456.92" data-end="461.08" title="7:36">How do thermocouples work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="461.08" data-end="466.24" title="7:41">Thermicouples work based on the seabec effect, which states that at the junction between </span></li>
+    <li><span class="segment a-seg" data-start="466.24" data-end="472.16" title="7:46">two dissimilar metals a voltage is produced, and that the voltage is proportional to the </span></li>
+    <li><span class="segment a-seg" data-start="472.16" data-end="473.96" title="7:52">temperature. </span></li>
+    <li><span class="segment a-seg" data-start="473.96" data-end="480.16" title="7:53">This junction is known as a thermocouple, and metals such as copper and constanton a copper </span></li>
+    <li><span class="segment a-seg" data-start="480.16" data-end="483.6" title="8:00">and nickel alloy are used. </span></li>
+    <li><span class="segment a-seg" data-start="483.6" data-end="488.92" title="8:03">Another junction is needed to complete the circuit, and at this junction a temperature-dependent </span></li>
+    <li><span class="segment a-seg" data-start="488.92" data-end="491.44" title="8:08">voltage will also develop. </span></li>
+    <li><span class="segment a-seg" data-start="491.44" data-end="497.32" title="8:11">One of these junctions is kept at a constant temperature as the reference junction, whilst </span></li>
+    <li><span class="segment a-seg" data-start="497.32" data-end="501.88" title="8:17">the other junction acts as a measuring probe. </span></li>
+    <li><span class="segment a-seg" data-start="501.88" data-end="506.4" title="8:21">Thermicouples are stable and accurate to 0.1 degrees celsius. </span></li>
+    <li><span class="segment a-seg" data-start="506.4" data-end="511.92" title="8:26">They can also be manufactured and used in the form of a needle. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="511.92" onclick="seekTo(511.92)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="511.92" data-end="516.64" title="8:31">What do you know about infrared temperature measuring? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="516.64" data-end="520.16" title="8:36">The human body emits infrared radiation. </span></li>
+    <li><span class="segment a-seg" data-start="520.16" data-end="524.96" title="8:40">The intensity and wavelength of this radiation is dependent on the temperature. </span></li>
+    <li><span class="segment a-seg" data-start="524.96" data-end="531.16" title="8:44">A tympanic membrane thermometer uses a tube, which is inserted into the ear, and it directs </span></li>
+    <li><span class="segment a-seg" data-start="531.16" data-end="536.68" title="8:51">the radiation which is emitted from the ear onto a pyoelectric sensor. </span></li>
+    <li><span class="segment a-seg" data-start="536.68" data-end="542.68" title="8:56">The sensor comprises of a polarised substance, normally a ceramic crystalline material, whose </span></li>
+    <li><span class="segment a-seg" data-start="542.68" data-end="546.68" title="9:02">polarity changes with temperature. </span></li>
+    <li><span class="segment a-seg" data-start="546.68" data-end="553.64" title="9:06">The polarity can be detected as an electrical output, which is in turn proportional to temperature. </span></li>
+    <li><span class="segment a-seg" data-start="553.64" data-end="559.52" title="9:13">The response time of a tympanic membrane thermometer is very rapid compared to other thermometers. </span></li>
+    <li><span class="segment a-seg" data-start="559.52" data-end="564.28" title="9:19">Inaccuracies can occur with wax in the ear canal, or if the probe is not directed at </span></li>
+    <li><span class="segment a-seg" data-start="564.28" data-end="569.24" title="9:24">the tympanic membrane, but at the side of the ear canal. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="569.24" onclick="seekTo(569.24)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="569.24" data-end="573.64" title="9:29">Where can core body temperature be measured? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="573.64" data-end="579.2" title="9:33">Sites which allow the measurement of core body temperature include the nasopharynx, the distal </span></li>
+    <li><span class="segment a-seg" data-start="579.2" data-end="586.48" title="9:39">esophagus, the pulmonary artery, the rectum, the bladder, and the tympanic membrane. </span></li>
+    <li><span class="segment a-seg" data-start="586.48" data-end="590.12" title="9:46">There are advantages and disadvantages to all of them. </span></li>
+    <li><span class="segment a-seg" data-start="590.12" data-end="597.24" title="9:50">The best method is via pulmonary artery catheter, but this is clearly too invasive for many patients. </span></li>
+    <li><span class="segment a-seg" data-start="597.24" data-end="602.24" title="9:57">The nasopharynx offers an accurate measurement of core body temperature, provided it is </span></li>
+    <li><span class="segment a-seg" data-start="602.24" data-end="607.48" title="10:02">inserted into the nasopharynx under direct vision, and that gas leaking around the cuff </span></li>
+    <li><span class="segment a-seg" data-start="607.48" data-end="612.28" title="10:07">of the endotracheal tube does not interfere with its reading. </span></li>
+    <li><span class="segment a-seg" data-start="612.28" data-end="616.84" title="10:12">Isophageal measurement is most stable in the lower quarter of the esophagus, where it is </span></li>
+    <li><span class="segment a-seg" data-start="616.88" data-end="622.24" title="10:16">not affected by tracheal gases, and where, due to its position, it accurately records </span></li>
+    <li><span class="segment a-seg" data-start="622.24" data-end="624.56" title="10:22">cardiac temperature. </span></li>
+    <li><span class="segment a-seg" data-start="624.56" data-end="629.8" title="10:24">The tympanic membrane accurately mirrors esophageal temperature, providing there are no draughts </span></li>
+    <li><span class="segment a-seg" data-start="629.8" data-end="633.52" title="10:29">in the external auditory canal. </span></li>
+    <li><span class="segment a-seg" data-start="633.52" data-end="639.56" title="10:33">The bladder temperature is determined mainly by urine flow, and unless there is 270 mils </span></li>
+    <li><span class="segment a-seg" data-start="639.56" data-end="646.64" title="10:39">of urine a day, the bladder temperature will not accurately reflect core body temperature. </span></li>
+    <li><span class="segment a-seg" data-start="646.68" data-end="651.08" title="10:46">The core body temperature is affected by the insulating properties of feces, and blood </span></li>
+    <li><span class="segment a-seg" data-start="651.08" data-end="657.08" title="10:51">returning from the lower limbs, so rectal temperature can be 0.5 to 1 degrees Celsius </span></li>
+    <li><span class="segment a-seg" data-start="657.08" data-end="659.88" title="10:57">higher than elsewhere. </span></li>
+    <li><span class="segment a-seg" data-start="659.88" data-end="663.6" title="10:59">Skin temperature will allow the peripheral to core temperature gradient to be worked </span></li>
+    <li><span class="segment a-seg" data-start="663.6" data-end="670.12" title="11:03">out, and may give a useful index of the adequacy of peripheral perfusion. </span></li>
+    <li><span class="segment a-seg" data-start="670.12" data-end="676.0" title="11:10">So in conclusion, the area is used most commonly in anesthesia for accurate core temperature </span></li>
+    <li><span class="segment a-seg" data-start="676.0" data-end="681.72" title="11:16">measurement include the nasopharynx, the lower esophagus, and the tympanic membrane. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

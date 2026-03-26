@@ -1,0 +1,27 @@
+# Audio and video files (too large for GitHub)
+*.mp3
+*.mkv
+*.wav
+*.m4a
+*.aac
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log

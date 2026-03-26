@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  SI Units</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  SI Units</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_SI_Units.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 120 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="11.32" title="0:00">There are many definitions to be learnt in this topic. I know it's going to be tedious </span><span class="segment" data-start="11.32" data-end="16.6" title="0:11">but there's no option. Listen again and again until the definitions roll off your tongue </span><span class="segment" data-start="16.6" data-end="21.06" title="0:16">with ease. They are frequently asked at the beginning of a question and you will not be </span><span class="segment" data-start="21.06" data-end="26.4" title="0:21">off to a good start if you cannot comfortably remember them. Once this material is covered </span><span class="segment" data-start="26.4" data-end="32.4" title="0:26">there are some examples of the types of question you are most likely to be asked. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="32.4" onclick="seekTo(32.4)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="32.4" data-end="37.4" title="0:32">What are the fundamental SI units? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="37.4" data-end="45.4" title="0:37">A mnemonic to help remember the base units is SMAC with two M's and two K's. </span></li>
+    <li><span class="segment a-seg" data-start="45.4" data-end="54.4" title="0:45">There are seven fundamental or base SI units. S for seconds as the unit of time. M for metres, </span></li>
+    <li><span class="segment a-seg" data-start="54.4" data-end="61.4" title="0:54">the unit of length, M for moles, the unit of amount of substance, A for amperes, the unit </span></li>
+    <li><span class="segment a-seg" data-start="61.4" data-end="69.4" title="1:01">of electrical current, C for candela, the unit of luminous intensity, K for kelvin, the unit </span></li>
+    <li><span class="segment a-seg" data-start="69.4" data-end="76.4" title="1:09">of temperature and finally K for kilograms, the unit of mass. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="76.4" onclick="seekTo(76.4)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="76.4" data-end="81.4" title="1:16">Do you know the origins of the base SI units? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="81.4" data-end="88.4" title="1:21">A second is based on frequency of radiation emitted from cesium-133. A metre is the length </span></li>
+    <li><span class="segment a-seg" data-start="88.4" data-end="95.4" title="1:28">light travels in a vacuum during a specific fraction of a second. The mole is the amount </span></li>
+    <li><span class="segment a-seg" data-start="95.4" data-end="103.4" title="1:35">of substance which contains as many elementary particles as there are atoms in 0.012 kg </span></li>
+    <li><span class="segment a-seg" data-start="103.4" data-end="110.4" title="1:43">of carbon 12. An ampere is the current which produces a force of two times ten to the </span></li>
+    <li><span class="segment a-seg" data-start="110.4" data-end="118.4" title="1:50">minus seven newtons per metre between two conductors, one metre apart in a vacuum. </span></li>
+    <li><span class="segment a-seg" data-start="118.4" data-end="126.4" title="1:58">The candela is the luminous intensity of a perfect black body at a specified high temperature. </span></li>
+    <li><span class="segment a-seg" data-start="126.4" data-end="136.4" title="2:06">The kelvin is the fraction one over 273.16 of the thermodynamic temperature of the triple </span></li>
+    <li><span class="segment a-seg" data-start="136.4" data-end="143.4" title="2:16">point of water. Remember the triple point of water is the point at which water, water </span></li>
+    <li><span class="segment a-seg" data-start="143.4" data-end="151.4" title="2:23">vapour and ice all exist in equilibrium. A kilogram is defined by the international prototype </span></li>
+    <li><span class="segment a-seg" data-start="151.4" data-end="159.4" title="2:31">kilogram held at Cevre near Paris. All units but the kilogram are based on physical properties </span></li>
+    <li><span class="segment a-seg" data-start="160.4" data-end="167.4" title="2:40">of defined systems which are reproducible over time. The kilogram is based on a prototype </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="167.4" onclick="seekTo(167.4)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="167.4" data-end="172.4" title="2:47">which is at risk of changing over time. </span><span class="segment q-seg" data-start="172.4" data-end="177.4" title="2:52">What are the derived SI units? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="177.4" data-end="182.4" title="2:57">Although it is unlikely you will be asked this particular question in a viva, it is useful </span></li>
+    <li><span class="segment a-seg" data-start="182.4" data-end="188.4" title="3:02">to try and learn which are derived SI units and it can be a common MCQ question. The </span></li>
+    <li><span class="segment a-seg" data-start="188.4" data-end="192.4" title="3:08">definitions of any units may be asked. </span></li>
+    <li><span class="segment a-seg" data-start="192.4" data-end="198.4" title="3:12">Derived units are those expressed in terms of multiplication or division of fundamental units. </span></li>
+    <li><span class="segment a-seg" data-start="198.4" data-end="204.4" title="3:18">Some derived units are further combined to give other units. They are easier to consider </span></li>
+    <li><span class="segment a-seg" data-start="204.4" data-end="209.4" title="3:24">as derived electrical units and derived non-electrical units. </span></li>
+    <li><span class="segment a-seg" data-start="209.4" data-end="216.4" title="3:29">There are four derived electrical units. They are the volt, the unit of electrical </span></li>
+    <li><span class="segment a-seg" data-start="216.4" data-end="223.4" title="3:36">potential. One volt is the difference of electrical potential between two points of a conductor </span></li>
+    <li><span class="segment a-seg" data-start="223.4" data-end="228.4" title="3:43">carrying a constant current of one ampere when the power dissipated between these points is </span></li>
+    <li><span class="segment a-seg" data-start="228.4" data-end="231.4" title="3:48">one watt. </span></li>
+    <li><span class="segment a-seg" data-start="231.4" data-end="237.4" title="3:51">OAM is the unit of electrical resistance. If a potential of one volt is applied across a </span></li>
+    <li><span class="segment a-seg" data-start="237.4" data-end="244.4" title="3:57">conductor and produces a current of one ampere, the resistance of this conductor is one OAM. </span></li>
+    <li><span class="segment a-seg" data-start="244.4" data-end="249.4" title="4:04">OAM is the unit of charge or quantity of electricity. </span></li>
+    <li><span class="segment a-seg" data-start="249.4" data-end="256.4" title="4:09">One OAM is the quantity of electricity transported in one second by a current of one ampere. </span></li>
+    <li><span class="segment a-seg" data-start="256.4" data-end="265.4" title="4:16">Farad is the unit of capacitance. A capacitor has one farad of capacitance if a potential </span></li>
+    <li><span class="segment a-seg" data-start="265.4" data-end="273.4" title="4:25">difference of one volt is present across its plates when a charge of one OAM is held by them. </span></li>
+    <li><span class="segment a-seg" data-start="273.4" data-end="280.4" title="4:33">There are seven derived non-electrical units. They are the Hertz, which is a unit of frequency. </span></li>
+    <li><span class="segment a-seg" data-start="280.4" data-end="288.4" title="4:40">One Hertz is a frequency of one cycle per second. Newton is the unit of force. </span></li>
+    <li><span class="segment a-seg" data-start="288.4" data-end="296.4" title="4:48">A force of one Newton will give a mass of one kilogram and acceleration of one meter per second per second. </span></li>
+    <li><span class="segment a-seg" data-start="296.4" data-end="303.4" title="4:56">The Pascal is a unit of pressure. A Pascal is the pressure of one Newton per square meter. </span></li>
+    <li><span class="segment a-seg" data-start="303.4" data-end="311.4" title="5:03">The Joule is a unit of energy or work. A Joule is the energy expended when the point of application </span></li>
+    <li><span class="segment a-seg" data-start="311.4" data-end="318.4" title="5:11">of a force of one Newton moves through one meter in the direction of the force. </span></li>
+    <li><span class="segment a-seg" data-start="318.4" data-end="325.4" title="5:18">Electron volt is another unit of energy used for certain types of electromagnetic radiation. </span></li>
+    <li><span class="segment a-seg" data-start="325.4" data-end="332.4" title="5:25">An electron volt is the energy required to move one electron through a potential difference of one volt in a vacuum </span></li>
+    <li><span class="segment a-seg" data-start="332.4" data-end="339.4" title="5:32">and equals 1.6 times 10 to the minus 19 Joules. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="339.4" onclick="seekTo(339.4)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="339.4" data-end="348.4" title="5:39">What is the unit of power? Power is the rate of energy expenditure, so one watt is one Joule per second. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="348.4" data-end="357.4" title="5:48">Celsius is a unit of temperature. The size of one degree Celsius is identical to one degree Kelvin. </span></li>
+    <li><span class="segment a-seg" data-start="357.4" data-end="367.4" title="5:57">The relationship is one Celsius equals one Kelvin minus 273.15. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="377.4" onclick="seekTo(377.4)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="377.4" data-end="383.4" title="6:17">Which commonly used units are not in the SI system? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="383.4" data-end="390.4" title="6:23">Many different units are used for measuring pressure. Pascal is the derived SI unit. </span></li>
+    <li><span class="segment a-seg" data-start="390.4" data-end="398.4" title="6:30">Millimeters of mercury, centimeters of water and atmospheres or bar are all units of pressure commonly used, </span></li>
+    <li><span class="segment a-seg" data-start="398.4" data-end="404.4" title="6:38">but do not belong to the SI system. They relate to each other as follows. </span></li>
+    <li><span class="segment a-seg" data-start="404.4" data-end="410.4" title="6:44">One kilopascal equals about 7.5 millimeters of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="410.4" data-end="421.4" title="6:50">One centimeter of water equals 98 pascals, or one kilopascal equals 10.2 centimeters of water. </span></li>
+    <li><span class="segment a-seg" data-start="421.4" data-end="429.4" title="7:01">One standard atmosphere is 101.325 kilopascals, which is approximately one bar. </span></li>
+    <li><span class="segment a-seg" data-start="429.4" data-end="435.4" title="7:09">One bar is therefore about 750 millimeters of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="435.4" data-end="439.4" title="7:15">Energy is measured by several units. </span></li>
+    <li><span class="segment a-seg" data-start="439.4" data-end="444.4" title="7:19">Joule, the electron volt, are derived SI units. </span></li>
+    <li><span class="segment a-seg" data-start="444.4" data-end="450.4" title="7:24">The calorie is another unit of energy measurement and is not an SI unit. </span></li>
+    <li><span class="segment a-seg" data-start="450.4" data-end="455.4" title="7:30">A calorie is 4.18 Joules. </span></li>
+    <li><span class="segment a-seg" data-start="455.4" data-end="461.4" title="7:35">Force also has more than one unit. The derived SI unit of force is Newton. </span></li>
+    <li><span class="segment a-seg" data-start="461.4" data-end="466.4" title="7:41">The unit not in the SI system is kilogram weight. </span></li>
+    <li><span class="segment a-seg" data-start="466.4" data-end="473.4" title="7:46">The kilogram weight, or the kilopond, is the force of gravity on the mass of one kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="473.4" data-end="478.4" title="7:53">Gravity gives acceleration of 9.81 meters per second per second, </span></li>
+    <li><span class="segment a-seg" data-start="478.4" data-end="486.4" title="7:58">hence one kilogram weight equals 9.81 newtons. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="486.4" onclick="seekTo(486.4)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="486.4" data-end="493.4" title="8:06">What are the commonly used prefixes to denote multiples of SI units? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="493.4" data-end="499.4" title="8:13">Again, this specific question is unlikely, but a test of this knowledge may come into questions, </span></li>
+    <li><span class="segment a-seg" data-start="499.4" data-end="504.4" title="8:19">so it is just one of those things you must learn. </span></li>
+    <li><span class="segment a-seg" data-start="504.4" data-end="512.4" title="8:24">Starting from small to large, the commoner multiples used are pico, which is 10 to the minus 12. </span></li>
+    <li><span class="segment a-seg" data-start="512.4" data-end="515.4" title="8:32">Nano, which is 10 to the minus 9. </span></li>
+    <li><span class="segment a-seg" data-start="515.4" data-end="519.4" title="8:35">Micro, which is 10 to the minus 6. </span></li>
+    <li><span class="segment a-seg" data-start="519.4" data-end="522.4" title="8:39">Millie, which is 10 to the minus 3. </span></li>
+    <li><span class="segment a-seg" data-start="522.4" data-end="526.4" title="8:42">Kilo, which is 10 to the 3. </span></li>
+    <li><span class="segment a-seg" data-start="526.4" data-end="529.4" title="8:46">Mega, which is 10 to the 6. </span></li>
+    <li><span class="segment a-seg" data-start="529.4" data-end="533.4" title="8:49">And giga, which is 10 to the 9. </span></li>
+    <li><span class="segment a-seg" data-start="533.4" data-end="538.4" title="8:53">Some questions that you are most likely to encounter will now be asked. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="538.4" onclick="seekTo(538.4)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="538.4" data-end="543.4" title="8:58">What is standard temperature and pressure? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="543.4" data-end="552.4" title="9:03">Standard temperature and pressure is 273.15 Kelvin, which is equivalent to nought degrees Celsius, </span></li>
+    <li><span class="segment a-seg" data-start="552.4" data-end="562.4" title="9:12">and 101.325 kilopascals, which is equivalent to one atmosphere, one bar, and about 750 millimeters of mercury. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="562.4" onclick="seekTo(562.4)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="562.4" data-end="574.4" title="9:22">When expressed in SI units, STP is 273.15 K and 101.325 kilopascals. </span><span class="segment q-seg" data-start="574.4" data-end="578.4" title="9:34">What is the definition of a mole? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="578.4" data-end="584.4" title="9:38">A mole is the amount of substance which contains as many elementary particles as there are atoms </span></li>
+    <li><span class="segment a-seg" data-start="584.4" data-end="590.4" title="9:44">in nought 0.012 kilograms of carbon 12. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="590.4" onclick="seekTo(590.4)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="590.4" data-end="594.4" title="9:50">Tell me about Avogadro's hypothesis. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="594.4" data-end="600.4" title="9:54">Avogadro's hypothesis states that equal volumes of gases at the same temperature and pressure </span></li>
+    <li><span class="segment a-seg" data-start="600.4" data-end="603.4" title="10:00">contain equal numbers of molecules. </span></li>
+    <li><span class="segment a-seg" data-start="603.4" data-end="609.4" title="10:03">The molecular weights of the gases may be different, but Avogadro's hypothesis states </span></li>
+    <li><span class="segment a-seg" data-start="609.4" data-end="615.4" title="10:09">the number of molecules will be the same, so although the mass will be different, it is more useful </span></li>
+    <li><span class="segment a-seg" data-start="615.4" data-end="622.4" title="10:15">to express quantity of gas in terms of numbers of molecules, which is the mole. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="622.4" onclick="seekTo(622.4)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="622.4" data-end="626.4" title="10:22">What is Avogadro's number? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="626.4" data-end="632.4" title="10:26">Avogadro's number is the number of particles that are in nought 0.012 kilograms of carbon 12, </span></li>
+    <li><span class="segment a-seg" data-start="632.4" data-end="635.4" title="10:32">and therefore the number of particles in a mole. </span></li>
+    <li><span class="segment a-seg" data-start="635.4" data-end="643.4" title="10:35">This number is 6.022 times 10 to the 23. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="643.4" onclick="seekTo(643.4)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="643.4" data-end="649.4" title="10:43">What is the volume occupied by one mole of gas at STP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="649.4" data-end="655.4" title="10:49">One mole of any gas will occupy the same volume at the same temperature and pressure according </span></li>
+    <li><span class="segment a-seg" data-start="655.4" data-end="657.4" title="10:55">to Avogadro's hypothesis. </span></li>
+    <li><span class="segment a-seg" data-start="657.4" data-end="663.4" title="10:57">This volume is 22.4 liters. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="663.4" onclick="seekTo(663.4)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="663.4" data-end="669.4" title="11:03">What volume of oxygen, molecular weight 32, would you obtain from a full cylinder containing </span><span class="segment q-seg" data-start="669.4" data-end="673.4" title="11:09">a mass of 0.97 kilograms? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="673.4" data-end="681.4" title="11:13">As the molecular weight of oxygen is 32, one mole of oxygen equals 32 grams. </span></li>
+    <li><span class="segment a-seg" data-start="681.4" data-end="691.4" title="11:21">Therefore 32 grams of oxygen would occupy 22.4 liters volume, so 970 grams of oxygen would </span></li>
+    <li><span class="segment a-seg" data-start="691.4" data-end="696.4" title="11:31">occupy 22.4 times 970 divided by 32. </span></li>
+    <li><span class="segment a-seg" data-start="696.4" data-end="705.4" title="11:36">So, at STP the volume of oxygen obtained will be 22.4 times 970 divided by 32, which equals </span></li>
+    <li><span class="segment a-seg" data-start="705.4" data-end="709.4" title="11:45">about 680 liters. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="709.4" onclick="seekTo(709.4)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="709.4" data-end="714.4" title="11:49">What are the units of pressure and how are they related? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="714.4" data-end="716.4" title="11:54">There are several units of pressure. </span></li>
+    <li><span class="segment a-seg" data-start="716.4" data-end="719.4" title="11:56">The derived SI unit is Pascal's. </span></li>
+    <li><span class="segment a-seg" data-start="719.4" data-end="725.4" title="11:59">Also used frequently are the millimeter of mercury, centimeter of water, atmosphere and bar. </span></li>
+    <li><span class="segment a-seg" data-start="725.4" data-end="729.4" title="12:05">A Pascal is the pressure of one Newton per square meter. </span></li>
+    <li><span class="segment a-seg" data-start="729.4" data-end="739.4" title="12:09">A bar is 100 kilopascals and is roughly equivalent to an atmosphere which is precisely 101.325 </span></li>
+    <li><span class="segment a-seg" data-start="739.4" data-end="741.4" title="12:19">kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="741.4" data-end="745.4" title="12:21">One kilopascal is equivalent to 7.5 millimeters of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="745.4" data-end="754.4" title="12:25">So one bar is 750 millimeters of mercury and one atmosphere is roughly 750 millimeters of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="754.4" data-end="759.4" title="12:34">One centimeter of water pressure is 98 Pascal's. </span></li>
+    <li><span class="segment a-seg" data-start="759.4" data-end="764.4" title="12:39">One kilopascal equals 10.2 centimeters of water. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Drug Action and Receptors</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Drug Action and Receptors</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Drug_Action_and_Receptors.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">26 questions &nbsp;|&nbsp; 154 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="4.0" title="0:00">Drug action and receptors. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="4.0" onclick="seekTo(4.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="4.0" data-end="11.0" title="0:04">Tell me about the different ways that drugs can produce their effects. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="15.0" data-end="17.0" title="0:15">Try and keep your answer simple. </span></li>
+    <li><span class="segment a-seg" data-start="17.0" data-end="22.0" title="0:17">Leave the examiners to ask you more details on specific areas if they choose to. </span></li>
+    <li><span class="segment a-seg" data-start="25.0" data-end="29.0" title="0:25">There are three main ways in which drugs produce their effects. </span></li>
+    <li><span class="segment a-seg" data-start="29.0" data-end="34.0" title="0:29">Their actions may be dependent on the physical chemical properties of the drug, </span></li>
+    <li><span class="segment a-seg" data-start="34.0" data-end="37.0" title="0:34">enzyme inhibition or by receptor activation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="42.0" onclick="seekTo(42.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="42.0" data-end="47.0" title="0:42">Can you give examples where the actions of the drug are due to the physio-chemical properties? </span><span class="segment q-seg" data-start="50.0" data-end="55.0" title="0:50">Give examples of drugs that we frequently use in anesthetics or intensive care. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="56.0" data-end="64.0" title="0:56">An example of a drug which produces its effects by altering the plasma osmolarity is manatol. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="64.0" onclick="seekTo(64.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="64.0" data-end="69.0" title="1:04">When given intravenously, manatol will alter the plasma osmolarity, </span><span class="segment q-seg" data-start="69.0" data-end="74.0" title="1:09">which produces an osmotic diuresis by drawing water from the tissues. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="75.0" data-end="81.0" title="1:15">Antacids exert their effects by altering the pH and neutralizing gastric acid. </span></li>
+    <li><span class="segment a-seg" data-start="82.0" data-end="87.0" title="1:22">Activated charcoal has a large surface area to mass ratio, </span></li>
+    <li><span class="segment a-seg" data-start="87.0" data-end="91.0" title="1:27">so is used to absorb ingested poisons and drugs. </span></li>
+    <li><span class="segment a-seg" data-start="91.0" data-end="94.0" title="1:31">Colating agents, such as penicillamine, </span></li>
+    <li><span class="segment a-seg" data-start="94.0" data-end="98.0" title="1:34">are used to reduce the concentration of metallic ions within the body. </span></li>
+    <li><span class="segment a-seg" data-start="98.0" data-end="104.0" title="1:38">Diocobalt edentate is used to chelate cyanide ions and is used in cyanide poisoning. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="105.0" onclick="seekTo(105.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="105.0" data-end="107.0" title="1:45">What is an enzyme? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="108.0" data-end="115.0" title="1:48">An enzyme is a biological protein which catalyzes chemical reactions but remains unchanged itself. </span></li>
+    <li><span class="segment a-seg" data-start="115.0" data-end="121.0" title="1:55">They are often highly specific for a given substrate and are sensitive to pH and temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="124.0" onclick="seekTo(124.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="124.0" data-end="128.0" title="2:04">Can you give examples of drugs which work by interacting with enzymes? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="130.0" data-end="134.0" title="2:10">The majority of drugs which act on enzymes inhibit their action. </span></li>
+    <li><span class="segment a-seg" data-start="135.0" data-end="138.0" title="2:15">Enzyme inhibition produces two effects. </span></li>
+    <li><span class="segment a-seg" data-start="138.0" data-end="145.0" title="2:18">Firstly, the concentration of the substrate which is normally metabolized by the enzyme is increased. </span></li>
+    <li><span class="segment a-seg" data-start="145.0" data-end="149.0" title="2:25">And secondly, the product of the reaction is decreased. </span></li>
+    <li><span class="segment a-seg" data-start="149.0" data-end="156.0" title="2:29">Angiotensin-converting enzyme inhibitors prevent the conversion of angiotensin-1 to angiotensin-2, </span></li>
+    <li><span class="segment a-seg" data-start="156.0" data-end="160.0" title="2:36">and in addition prevent the breakdown of bradykinin. </span></li>
+    <li><span class="segment a-seg" data-start="160.0" data-end="165.0" title="2:40">The therapeutic effects of ACE inhibitors, when used in heart failure and hypertension, </span></li>
+    <li><span class="segment a-seg" data-start="165.0" data-end="168.0" title="2:45">are due to the reduction in angiotensin-2 levels. </span></li>
+    <li><span class="segment a-seg" data-start="169.0" data-end="175.0" title="2:49">However, the common side effect of an intractable cough is due to the raised levels of bradykinin. </span></li>
+    <li><span class="segment a-seg" data-start="176.0" data-end="180.0" title="2:56">Other examples of drugs which work by interacting with enzymes include </span></li>
+    <li><span class="segment a-seg" data-start="180.0" data-end="185.0" title="3:00">nearestigmine which causes reversible inhibition astylcholineasterase </span></li>
+    <li><span class="segment a-seg" data-start="185.0" data-end="188.0" title="3:05">and therefore increases the levels of astylcholine </span></li>
+    <li><span class="segment a-seg" data-start="189.0" data-end="196.0" title="3:09">and nonsteroidal anti-inflammatory drugs which inhibit cyclooxygenase enzymes to produce an anti-inflammatory effect. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="198.0" onclick="seekTo(198.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="198.0" data-end="200.0" title="3:18">What is a ligand? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="201.0" data-end="206.0" title="3:21">A ligand is any substance that is able to bind to a specific site on a receptor. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="208.0" onclick="seekTo(208.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="208.0" data-end="210.0" title="3:28">What is a receptor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="211.0" data-end="217.0" title="3:31">A receptor is a specific protein molecule which is usually located in the cell membrane </span></li>
+    <li><span class="segment a-seg" data-start="217.0" data-end="220.0" title="3:37">and contains a specific ligand binding site. </span></li>
+    <li><span class="segment a-seg" data-start="221.0" data-end="226.0" title="3:41">Binding of an extracellular molecule initiates biochemical events within the cell. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="228.0" onclick="seekTo(228.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="228.0" data-end="231.0" title="3:48">Do all ligands initiate a response when they bind the receptor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="233.0" data-end="237.0" title="3:53">No, not all pharmaceutical ligands are designed to elicit a response. </span></li>
+    <li><span class="segment a-seg" data-start="238.0" data-end="242.0" title="3:58">In addition, some ligands may bind to more than one receptor </span></li>
+    <li><span class="segment a-seg" data-start="242.0" data-end="245.0" title="4:02">and have a different mechanism of action at each receptor. </span></li>
+    <li><span class="segment a-seg" data-start="246.0" data-end="254.0" title="4:06">An example of this is the ionotropic and metabotrophic effects of GABA at GABA A and GABA B receptors. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="255.0" onclick="seekTo(255.0)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="255.0" data-end="258.0" title="4:15">What are the different classes of receptors? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="260.0" data-end="264.0" title="4:20">There are at least three classes of receptors depending on their mechanism of action. </span></li>
+    <li><span class="segment a-seg" data-start="265.0" data-end="268.0" title="4:25">There are receptors which cause altered ion permeability. </span></li>
+    <li><span class="segment a-seg" data-start="269.0" data-end="272.0" title="4:29">Receptors whose actions result from intermediate messenger production </span></li>
+    <li><span class="segment a-seg" data-start="273.0" data-end="276.0" title="4:33">and receptors which regulate gene transcription. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="278.0" onclick="seekTo(278.0)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="278.0" data-end="281.0" title="4:38">Tell me more about receptors which alter ion permeability </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="281.0" data-end="284.0" title="4:41">and give examples of drugs which work in this way. </span></li>
+    <li><span class="segment a-seg" data-start="286.0" data-end="291.0" title="4:46">Given that both acetylcholine and GABA receptors work by altering ion permeability, </span></li>
+    <li><span class="segment a-seg" data-start="291.0" data-end="294.0" title="4:51">it is crucial that you know about it in detail. </span></li>
+    <li><span class="segment a-seg" data-start="296.0" data-end="301.0" title="4:56">Receptors which alter ion permeability tend to be cell membrane spanning complexes </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="302.0" onclick="seekTo(302.0)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="302.0" data-end="305.0" title="5:02">which have the potential to form a channel through the membrane. </span><span class="segment q-seg" data-start="307.0" data-end="310.0" title="5:07">When a ligand binds the receptor, the channel is opened </span><span class="segment q-seg" data-start="310.0" data-end="314.0" title="5:10">which allows the passage of ions down their concentration gradient. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="315.0" data-end="317.0" title="5:15">This occurs at the neuromuscular junction. </span></li>
+    <li><span class="segment a-seg" data-start="319.0" data-end="325.0" title="5:19">Binding of two acetylcholine molecules to the two alpha subunits of the acetylcholine receptor </span></li>
+    <li><span class="segment a-seg" data-start="325.0" data-end="327.0" title="5:25">causes a formation of an ion channel. </span></li>
+    <li><span class="segment a-seg" data-start="328.0" data-end="331.0" title="5:28">There is a rapid increase in the passage of sodium through this channel </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="331.0" onclick="seekTo(331.0)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="331.0" data-end="334.0" title="5:31">which causes membrane depolarization. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="335.0" data-end="339.0" title="5:35">In a similar manner, when benzodiazepines bind to GABA A receptors, </span></li>
+    <li><span class="segment a-seg" data-start="339.0" data-end="344.0" title="5:39">a channel is formed that causes an increase in the passage of chloride ions into the cell. </span></li>
+    <li><span class="segment a-seg" data-start="345.0" data-end="347.0" title="5:45">This leads to hyperpolarization of the neuron. </span></li>
+    <li><span class="segment a-seg" data-start="348.0" data-end="353.0" title="5:48">Note that benzodiazepines do not bind to the same site as the natural ligand GABA </span></li>
+    <li><span class="segment a-seg" data-start="353.0" data-end="356.0" title="5:53">but to the alpha subunit of the receptor. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="358.0" onclick="seekTo(358.0)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="358.0" data-end="361.0" title="5:58">Which intermediate messengers are you aware of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="363.0" data-end="365.0" title="6:03">There are several different intermediate messengers </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="365.0" onclick="seekTo(365.0)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="365.0" data-end="370.0" title="6:05">which are used to bring about an intracellular change from an extracellular stimulus. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="371.0" data-end="376.0" title="6:11">These include the G protein coupled receptor system, tyrosine kinase systems </span></li>
+    <li><span class="segment a-seg" data-start="376.0" data-end="379.0" title="6:16">and the guanal cyclase system. </span></li>
+    <li><span class="segment a-seg" data-start="380.0" data-end="384.0" title="6:20">Beta agonists act via G protein coupled adrena receptors in the heart. </span></li>
+    <li><span class="segment a-seg" data-start="385.0" data-end="389.0" title="6:25">These increase the levels of cyclic AMP and cause positive ionotropy. </span></li>
+    <li><span class="segment a-seg" data-start="390.0" data-end="393.0" title="6:30">Opiates also act at G protein coupled receptors. </span></li>
+    <li><span class="segment a-seg" data-start="394.0" data-end="398.0" title="6:34">Inchilin and growth factor act via tyrosine kinase receptors </span></li>
+    <li><span class="segment a-seg" data-start="398.0" data-end="400.0" title="6:38">to cause their intracellular effects. </span></li>
+    <li><span class="segment a-seg" data-start="401.0" data-end="405.0" title="6:41">Atrial naturoetric peptide and nitric oxide exert their effects </span></li>
+    <li><span class="segment a-seg" data-start="405.0" data-end="410.0" title="6:45">by increasing the levels of the intermediate messenger, cyclic guanal cyclase. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="411.0" onclick="seekTo(411.0)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="411.0" data-end="414.0" title="6:51">What do you know about the G protein coupled receptor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="416.0" data-end="418.0" title="6:56">Listen carefully to this question. </span></li>
+    <li><span class="segment a-seg" data-start="418.0" data-end="424.0" title="6:58">They are asking about the G protein coupled receptor, not about G proteins themselves. </span></li>
+    <li><span class="segment a-seg" data-start="424.0" data-end="426.0" title="7:04">Always answer the question. </span></li>
+    <li><span class="segment a-seg" data-start="426.0" data-end="429.0" title="7:06">You will probably find it helpful to draw a diagram. </span></li>
+    <li><span class="segment a-seg" data-start="430.0" data-end="434.0" title="7:10">G protein coupled receptors are membrane bound proteins </span></li>
+    <li><span class="segment a-seg" data-start="434.0" data-end="438.0" title="7:14">with a serpentine structure that traverse the cell membrane seven times. </span></li>
+    <li><span class="segment a-seg" data-start="439.0" data-end="443.0" title="7:19">The ligand binds to the extracellular side of the receptor </span></li>
+    <li><span class="segment a-seg" data-start="443.0" data-end="448.0" title="7:23">and as a result, activates a G protein on the cytosolic side of the receptor, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="448.0" onclick="seekTo(448.0)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="448.0" data-end="453.0" title="7:28">which activate intermediate messengers to bring about the intracellular change. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="453.0" data-end="457.0" title="7:33">This type of receptor interaction is called metabatrophic. </span></li>
+    <li><span class="segment a-seg" data-start="457.0" data-end="461.0" title="7:37">As well as transmitting the stimulus across the cell membrane, </span></li>
+    <li><span class="segment a-seg" data-start="461.0" data-end="464.0" title="7:41">the G protein system provides amplification. </span></li>
+    <li><span class="segment a-seg" data-start="465.0" data-end="470.0" title="7:45">This is because intracellular messengers may be reused after an initial stimulus, </span></li>
+    <li><span class="segment a-seg" data-start="470.0" data-end="475.0" title="7:50">so that the ligand effect in the reaction may have a continued action. </span></li>
+    <li><span class="segment a-seg" data-start="475.0" data-end="481.0" title="7:55">Consequently, drugs acting at a G protein coupled receptor can be incredibly potent. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="483.0" onclick="seekTo(483.0)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="483.0" data-end="485.0" title="8:03">What are G proteins? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="487.0" data-end="490.0" title="8:07">You will be expected to have a good basic knowledge of how G proteins work. </span></li>
+    <li><span class="segment a-seg" data-start="491.0" data-end="498.0" title="8:11">G proteins are heterotrimeric proteins, which mediate the intracellular changes </span></li>
+    <li><span class="segment a-seg" data-start="498.0" data-end="500.0" title="8:18">from an external stimulus. </span></li>
+    <li><span class="segment a-seg" data-start="500.0" data-end="506.0" title="8:20">G proteins consist of three subunits, alpha, beta, and gamma. </span></li>
+    <li><span class="segment a-seg" data-start="506.0" data-end="511.0" title="8:26">They are called G proteins because the alpha subunit combined both guanolate </span></li>
+    <li><span class="segment a-seg" data-start="511.0" data-end="516.0" title="8:31">diphosphate, GDP, and guanolate triphosphate, GTP. </span></li>
+    <li><span class="segment a-seg" data-start="517.0" data-end="522.0" title="8:37">In the inactive form, the alpha subunit binds GDP. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="522.0" onclick="seekTo(522.0)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="522.0" data-end="526.0" title="8:42">When a ligand binds and activates the G protein coupled receptor, </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="526.0" data-end="530.0" title="8:46">the GDP is exchanged for GTP. </span></li>
+    <li><span class="segment a-seg" data-start="530.0" data-end="535.0" title="8:50">The alpha-GTP subunit then dissociates from the beta-gamma-dimer, </span></li>
+    <li><span class="segment a-seg" data-start="535.0" data-end="541.0" title="8:55">and either activates or inhibits the effector intracellular protein. </span></li>
+    <li><span class="segment a-seg" data-start="542.0" data-end="548.0" title="9:02">This protein is normally cyclic AMP, but is occasionally phospholipase C. </span></li>
+    <li><span class="segment a-seg" data-start="548.0" data-end="553.0" title="9:08">After activating the effector protein, the alpha subunit splits the GTP </span></li>
+    <li><span class="segment a-seg" data-start="553.0" data-end="557.0" title="9:13">to regenerate the inactive alpha-GDP subunit, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="557.0" onclick="seekTo(557.0)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="557.0" data-end="561.0" title="9:17">which in turn will rejoin the beta-gamma subunits </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="561.0" data-end="565.0" title="9:21">to recreate the heterotrimeric protein complex. </span></li>
+    <li><span class="segment a-seg" data-start="570.0" data-end="574.0" title="9:30">and if you copy it to sell it or distribute it on amongst your friends, </span></li>
+    <li><span class="segment a-seg" data-start="574.0" data-end="579.0" title="9:34">you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="579.0" onclick="seekTo(579.0)">
+    <div class="q-label">Q20</div>
+    <div class="q-body"><span class="segment q-seg" data-start="579.0" data-end="584.0" title="9:39">What are the different types of G proteins called? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="584.0" data-end="591.0" title="9:44">There are three main types of G proteins, G-S, G-I, and G-Q proteins. </span></li>
+    <li><span class="segment a-seg" data-start="591.0" data-end="598.0" title="9:51">It is a difference in the alpha subunit, which makes these G proteins different. </span></li>
+    <li><span class="segment a-seg" data-start="598.0" data-end="603.0" title="9:58">G-S proteins have alpha subunits, which stimulate adenyl cyclase, </span></li>
+    <li><span class="segment a-seg" data-start="603.0" data-end="607.0" title="10:03">therefore increasing the amount of cyclic AMP. </span></li>
+    <li><span class="segment a-seg" data-start="607.0" data-end="611.0" title="10:07">The cyclic AMP is then responsible for the biochemical effect, </span></li>
+    <li><span class="segment a-seg" data-start="611.0" data-end="618.0" title="10:11">and may cause protein synthesis, gene activation, or changes in permeability. </span></li>
+    <li><span class="segment a-seg" data-start="618.0" data-end="624.0" title="10:18">In contrast, G-I proteins have alpha subunits, which inhibit adenyl cyclase, </span></li>
+    <li><span class="segment a-seg" data-start="624.0" data-end="628.0" title="10:24">so reduce levels of intracellular cyclic AMP. </span></li>
+    <li><span class="segment a-seg" data-start="628.0" data-end="633.0" title="10:28">G-Q proteins have alpha subunits, which activate phospholipase C. </span></li>
+    <li><span class="segment a-seg" data-start="633.0" data-end="637.0" title="10:33">Phospholipase C controls the breakdown of phosphionocytides </span></li>
+    <li><span class="segment a-seg" data-start="637.0" data-end="644.0" title="10:37">to form ionocytotryphosphate, IP3, and diaysylglycerol, DAG. </span></li>
+    <li><span class="segment a-seg" data-start="644.0" data-end="648.0" title="10:44">IP3 causes calcium release from the endoplasmic reticulum, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="648.0" onclick="seekTo(648.0)">
+    <div class="q-label">Q21</div>
+    <div class="q-body"><span class="segment q-seg" data-start="648.0" data-end="653.0" title="10:48">which then causes membrane hyperpolarization, or enzyme release. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="653.0" data-end="657.0" title="10:53">DAG causes activation of protein kinase C, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="657.0" onclick="seekTo(657.0)">
+    <div class="q-label">Q22</div>
+    <div class="q-body"><span class="segment q-seg" data-start="657.0" data-end="663.0" title="10:57">which results in biochemical effects specific to the nature of the cell. </span><span class="segment q-seg" data-start="663.0" data-end="668.0" title="11:03">Can you give me some examples of G-protein interactions? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="668.0" data-end="673.0" title="11:08">Alpha-1 adrenergic agonists bind to G-Q protein linked receptors, </span></li>
+    <li><span class="segment a-seg" data-start="673.0" data-end="676.0" title="11:13">and therefore activate phospholipase C, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="676.0" onclick="seekTo(676.0)">
+    <div class="q-label">Q23</div>
+    <div class="q-body"><span class="segment q-seg" data-start="676.0" data-end="681.0" title="11:16">which leads to an increased production of ionocytotryphosphate </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="681.0" data-end="684.0" title="11:21">and diaysylglycerol. </span></li>
+    <li><span class="segment a-seg" data-start="684.0" data-end="689.0" title="11:24">Alpha-2 adrenergic agonists and opiates bind to G-I proteins </span></li>
+    <li><span class="segment a-seg" data-start="689.0" data-end="692.0" title="11:29">to reduce the activity of adenyl cyclase, </span></li>
+    <li><span class="segment a-seg" data-start="692.0" data-end="699.0" title="11:32">reducing levels of cyclic AMP and hence neurotransmission. </span></li>
+    <li><span class="segment a-seg" data-start="699.0" data-end="703.0" title="11:39">Beta-1 adrenergic receptors interact with GS proteins </span></li>
+    <li><span class="segment a-seg" data-start="703.0" data-end="706.0" title="11:43">to increase the cellular level of cyclic AMP </span></li>
+    <li><span class="segment a-seg" data-start="706.0" data-end="710.0" title="11:46">and increase cardiac contraction. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="710.0" onclick="seekTo(710.0)">
+    <div class="q-label">Q24</div>
+    <div class="q-body"><span class="segment q-seg" data-start="710.0" data-end="714.0" title="11:50">How do phosphodiesterases work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="714.0" data-end="720.0" title="11:54">Cyclic AMP, formed by G-proteins, is broken down by phosphodiesterases. </span></li>
+    <li><span class="segment a-seg" data-start="720.0" data-end="726.0" title="12:00">Therefore, phosphodiesterase inhibitors prevent the breakdown of cyclic AMP, </span></li>
+    <li><span class="segment a-seg" data-start="726.0" data-end="729.0" title="12:06">and its action is subsequently prolonged. </span></li>
+    <li><span class="segment a-seg" data-start="729.0" data-end="735.0" title="12:09">This is why drugs such as aminophilin and milrenone have ionotropic properties. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="735.0" onclick="seekTo(735.0)">
+    <div class="q-label">Q25</div>
+    <div class="q-body"><span class="segment q-seg" data-start="735.0" data-end="739.0" title="12:15">Tell me about receptors which regulate gene transcription. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="740.0" data-end="747.0" title="12:20">Steroid and thyroid hormones act on receptors which regulate gene transcription. </span></li>
+    <li><span class="segment a-seg" data-start="747.0" data-end="749.0" title="12:27">The receptors are in the cytoplasm. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="749.0" onclick="seekTo(749.0)">
+    <div class="q-label">Q26</div>
+    <div class="q-body"><span class="segment q-seg" data-start="749.0" data-end="752.0" title="12:29">When a steroid binds to the receptor, </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="752.0" data-end="758.0" title="12:32">the receptor steroid complex moves into the nucleus and acts on DNA transcriptase. </span></li>
+    <li><span class="segment a-seg" data-start="758.0" data-end="765.0" title="12:38">The action on the DNA transcriptase is to alter the production of cellular proteins. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

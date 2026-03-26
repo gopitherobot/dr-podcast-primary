@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Cylinders and Gas Supply</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Cylinders and Gas Supply</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Cylinders_and_Gas Supply.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">19 questions &nbsp;|&nbsp; 196 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="7.12" title="0:00">Cylinders and gas supply. </span><span class="segment" data-start="7.12" data-end="11.68" title="0:07">This question may take the form of an Oscar station rather than a Viva question and it </span><span class="segment" data-start="11.68" data-end="16.16" title="0:11">is crucial you have a good level of understanding about the supply of the gases that we rely </span><span class="segment" data-start="16.16" data-end="18.76" title="0:16">on every day. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="18.76" onclick="seekTo(18.76)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="18.76" data-end="23.6" title="0:18">How are medical gases supplied to the anesthetic machine? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="23.6" data-end="27.44" title="0:23">This is not a hard question, this is what you are using all the time. </span></li>
+    <li><span class="segment a-seg" data-start="27.44" data-end="32.76" title="0:27">Concentrate and structure your answer well, remember answer the question, don't start </span></li>
+    <li><span class="segment a-seg" data-start="32.76" data-end="35.48" title="0:32">rambling. </span></li>
+    <li><span class="segment a-seg" data-start="35.48" data-end="40.96" title="0:35">Gases such as oxygen, air and nitrous oxide are supplied from cylinders stored on the </span></li>
+    <li><span class="segment a-seg" data-start="40.96" data-end="47.04" title="0:40">back of the anesthetic machine or from the pipeline gas supply. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="47.04" onclick="seekTo(47.04)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="47.04" data-end="51.36" title="0:47">How can you identify different cylinders? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="51.36" data-end="55.08" title="0:51">This question gives you the opportunity to demonstrate good knowledge of the equipment </span></li>
+    <li><span class="segment a-seg" data-start="55.08" data-end="57.0" title="0:55">you are using every day. </span></li>
+    <li><span class="segment a-seg" data-start="57.0" data-end="61.0" title="0:57">Show them that you know what color cylinders the commonly used gases come in, don't assume </span></li>
+    <li><span class="segment a-seg" data-start="61.0" data-end="64.4" title="1:01">that they'll know you do. </span></li>
+    <li><span class="segment a-seg" data-start="64.4" data-end="67.92" title="1:04">Cylinders are color coded for easy identification. </span></li>
+    <li><span class="segment a-seg" data-start="67.92" data-end="73.76" title="1:07">In the United Kingdom a two part color coding system is used, with the body and the shoulders </span></li>
+    <li><span class="segment a-seg" data-start="73.76" data-end="75.4" title="1:13">different colors. </span></li>
+    <li><span class="segment a-seg" data-start="75.4" data-end="82.0" title="1:15">For example, oxygen cylinders are black with white shoulders, whilst air has a black body </span></li>
+    <li><span class="segment a-seg" data-start="82.0" data-end="88.48" title="1:22">with black and white checkered shoulders, nitrous oxide has both a French blue body </span></li>
+    <li><span class="segment a-seg" data-start="88.48" data-end="91.4" title="1:28">with French blue shoulders. </span></li>
+    <li><span class="segment a-seg" data-start="91.4" data-end="96.72" title="1:31">This is in contrast to enter knocks which has a French blue body with blue and white </span></li>
+    <li><span class="segment a-seg" data-start="96.72" data-end="105.04" title="1:36">checked shoulders, helium is stored in a cylinder with a brown body and shoulders. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="105.04" onclick="seekTo(105.04)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="105.04" data-end="109.68" title="1:45">What information is engraved on the gas cylinder? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="109.68" data-end="113.68" title="1:49">There are five pieces of information engraved on the cylinder, if you know this tell the </span></li>
+    <li><span class="segment a-seg" data-start="113.68" data-end="117.76" title="1:53">examiner as it will demonstrate a good level of knowledge and will give you structure to </span></li>
+    <li><span class="segment a-seg" data-start="117.76" data-end="120.24" title="1:57">your answer. </span></li>
+    <li><span class="segment a-seg" data-start="120.24" data-end="126.52" title="2:00">There are five pieces of information engraved on gas cylinders, firstly each cylinder has </span></li>
+    <li><span class="segment a-seg" data-start="126.52" data-end="130.44" title="2:06">a unique serial number which is engraved onto it. </span></li>
+    <li><span class="segment a-seg" data-start="130.44" data-end="135.64" title="2:10">The chemical formula of the gas is stenciled both on the shoulder of the cylinder and on </span></li>
+    <li><span class="segment a-seg" data-start="135.64" data-end="137.6" title="2:15">the valve block. </span></li>
+    <li><span class="segment a-seg" data-start="137.6" data-end="143.4" title="2:17">The tar weight, which is the weight of the cylinder when empty, is engraved on the cylinder. </span></li>
+    <li><span class="segment a-seg" data-start="143.4" data-end="151.48" title="2:23">Finally the test pressure and dates of tests performed are also engraved on the cylinder. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="151.48" onclick="seekTo(151.48)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="151.48" data-end="156.24" title="2:31">What other information will you find on the cylinder? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="156.24" data-end="161.16" title="2:36">The easiest way to remember this is to imagine the label on the side of a packet of food. </span></li>
+    <li><span class="segment a-seg" data-start="161.16" data-end="167.0" title="2:41">For example a margarine tub and think of all the things it tells you. </span></li>
+    <li><span class="segment a-seg" data-start="167.0" data-end="172.28" title="2:47">The label on the cylinder states the name, chemical symbol, the batch number, hazards </span></li>
+    <li><span class="segment a-seg" data-start="172.28" data-end="181.04" title="2:52">and safety notes, cylinder size code, maximum cylinder pressure, filling date, shelf life </span></li>
+    <li><span class="segment a-seg" data-start="181.04" data-end="187.36" title="3:01">and expiratory date, together with directions for use and storage handling. </span></li>
+    <li><span class="segment a-seg" data-start="187.36" data-end="192.08" title="3:07">There is also a small plastic coloured ring around the cylinder neck which states the </span></li>
+    <li><span class="segment a-seg" data-start="192.08" data-end="196.36" title="3:12">quarter and year when it was last tested. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="196.36" onclick="seekTo(196.36)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="196.36" data-end="202.52" title="3:16">What size cylinders do we commonly use in our anesthetic practice? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="202.52" data-end="207.96" title="3:22">Cinders come in many different sizes, A to J. </span></li>
+    <li><span class="segment a-seg" data-start="207.96" data-end="211.8" title="3:27">Size E cylinders are used on the anesthetic machine. </span></li>
+    <li><span class="segment a-seg" data-start="211.8" data-end="220.32" title="3:31">Size E cylinders will hold 680 litres of oxygen and 1800 litres of nitrous oxide. </span></li>
+    <li><span class="segment a-seg" data-start="220.32" data-end="228.04" title="3:40">As J cylinders, the largest cylinders are normally used in cylinder manifolds. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="228.04" onclick="seekTo(228.04)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="228.04" data-end="234.56" title="3:48">What are the differences between an oxygen and a nitrous oxide cylinder? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="234.56" data-end="242.4" title="3:54">Oxygen is stored as a gas at a pressure of 13,700 kilopascals or 137 bar. </span></li>
+    <li><span class="segment a-seg" data-start="242.4" data-end="247.2" title="4:02">In accordance with Boyle's law, the pressure in an oxygen cylinder is inversely proportional </span></li>
+    <li><span class="segment a-seg" data-start="247.2" data-end="252.44" title="4:07">to the volume of gas, so for a cylinder of fixed volume, a reduction in pressure will </span></li>
+    <li><span class="segment a-seg" data-start="252.44" data-end="255.96" title="4:12">represent a reduction in the contents of the cylinder. </span></li>
+    <li><span class="segment a-seg" data-start="255.96" data-end="262.08" title="4:15">Therefore, if the cylinder is half full, then the pressure exerted by the gas will be half </span></li>
+    <li><span class="segment a-seg" data-start="262.08" data-end="269.76" title="4:22">of the 13,700 kilopascals which is 6,850 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="269.76" data-end="276.56" title="4:29">All cylinders which contain only gas will act in a similar manner to oxygen cylinders. </span></li>
+    <li><span class="segment a-seg" data-start="276.56" data-end="281.84" title="4:36">Nitrous oxide, however, is stored in a liquid phase with its vapour on top of the liquid </span></li>
+    <li><span class="segment a-seg" data-start="281.84" data-end="286.48" title="4:41">exerting a pressure of 4,400 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="286.48" data-end="293.0" title="4:46">This is because the critical temperature of nitrous oxide is 36.5 degrees Celsius, higher </span></li>
+    <li><span class="segment a-seg" data-start="293.0" data-end="295.48" title="4:53">than room temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="295.48" onclick="seekTo(295.48)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="295.48" data-end="300.56" title="4:55">When nitrous oxide is used initially, the vapour is used up first. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="300.56" data-end="305.6" title="5:00">As a consequence of the vapour being used, liquid will vapourise to replace the used </span></li>
+    <li><span class="segment a-seg" data-start="305.6" data-end="312.0" title="5:05">vapour, thus the pressure exerted by the vapour is always the same and the gauge will continue </span></li>
+    <li><span class="segment a-seg" data-start="312.0" data-end="316.2" title="5:12">to read 4,400 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="316.2" data-end="321.04" title="5:16">The pressure in the nitrous oxide cylinder will therefore only drop when all the liquid </span></li>
+    <li><span class="segment a-seg" data-start="321.04" data-end="325.8" title="5:21">has been used up and only vapour remains. </span></li>
+    <li><span class="segment a-seg" data-start="325.8" data-end="331.4" title="5:25">So unlike oxygen cylinders, the pressure in a nitrous oxide cylinder is not an accurate </span></li>
+    <li><span class="segment a-seg" data-start="331.4" data-end="335.2" title="5:31">way of assessing how much nitrous oxide is left. </span></li>
+    <li><span class="segment a-seg" data-start="335.2" data-end="341.24" title="5:35">Instead, the weight of the cylinder should be used. </span></li>
+    <li><span class="segment a-seg" data-start="341.24" data-end="343.56" title="5:41">You mentioned critical temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="343.56" onclick="seekTo(343.56)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="343.56" data-end="347.12" title="5:43">What do you mean by this term? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="347.12" data-end="352.88" title="5:47">The critical temperature is defined as the temperature above which the substance cannot be liquefied, </span></li>
+    <li><span class="segment a-seg" data-start="352.88" data-end="356.44" title="5:52">however much pressure is applied. </span></li>
+    <li><span class="segment a-seg" data-start="356.44" data-end="361.56" title="5:56">Oxygen has a critical temperature of minus 119 degrees Celsius. </span></li>
+    <li><span class="segment a-seg" data-start="361.56" data-end="366.96" title="6:01">So, in an oxygen cylinder at room temperature, no matter how much pressure is applied to </span></li>
+    <li><span class="segment a-seg" data-start="366.96" data-end="373.08" title="6:06">the cylinder, it is impossible to turn the oxygen into its liquid form. </span></li>
+    <li><span class="segment a-seg" data-start="373.08" data-end="379.96" title="6:13">In contrast, the critical temperature of nitrous oxide is 36.5 degrees Celsius, so it is below </span></li>
+    <li><span class="segment a-seg" data-start="380.0" data-end="383.16" title="6:20">its critical temperature at room temperature. </span></li>
+    <li><span class="segment a-seg" data-start="383.16" data-end="389.2" title="6:23">As a result, it exists as both a liquid and a vapour. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="389.2" onclick="seekTo(389.2)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="389.2" data-end="393.12" title="6:29">What is the pseudo-critical temperature? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="393.12" data-end="397.72" title="6:33">The pseudo-critical temperature, rather than the critical temperature, is used for gas </span></li>
+    <li><span class="segment a-seg" data-start="397.72" data-end="400.44" title="6:37">mixtures such as endonox. </span></li>
+    <li><span class="segment a-seg" data-start="400.44" data-end="405.48" title="6:40">The pseudo-critical temperature is the temperature when there is a risk that the gas mixture may </span></li>
+    <li><span class="segment a-seg" data-start="405.48" data-end="408.88" title="6:45">separate out into its constituent gases. </span></li>
+    <li><span class="segment a-seg" data-start="408.88" data-end="414.68" title="6:48">For example, in endonox cylinders, there is a risk of liquefaction and separation if </span></li>
+    <li><span class="segment a-seg" data-start="414.68" data-end="420.76" title="6:54">the temperature in the cylinder falls below minus 5.5 degrees Celsius. </span></li>
+    <li><span class="segment a-seg" data-start="420.76" data-end="426.12" title="7:00">This is called the pointing effect and results in a liquid containing mostly nitrous oxide </span></li>
+    <li><span class="segment a-seg" data-start="426.12" data-end="432.12" title="7:06">with only about 20% oxygen dissolved in it and above it a gas mixture containing a high </span></li>
+    <li><span class="segment a-seg" data-start="432.12" data-end="434.8" title="7:12">concentration of oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="434.8" data-end="439.44" title="7:14">This means that when endonox is used at a constant flow rate at a temperature below </span></li>
+    <li><span class="segment a-seg" data-start="439.44" data-end="446.52" title="7:19">minus 5.5 degrees Celsius, initially a gas with a high concentration of oxygen is supplied. </span></li>
+    <li><span class="segment a-seg" data-start="446.52" data-end="454.12" title="7:26">This is followed by a gas with decreasing oxygen concentration as the liquid nitrous oxide evaporates. </span></li>
+    <li><span class="segment a-seg" data-start="454.12" data-end="459.4" title="7:34">It is possible under these circumstances to deliver a hypoxic gas mixture. </span></li>
+    <li><span class="segment a-seg" data-start="459.4" data-end="466.08" title="7:39">Be warming and mixing the constituents of the cylinder will reverse the separation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="466.08" onclick="seekTo(466.08)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="466.08" data-end="469.48" title="7:46">What is the filling ratio? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="469.48" data-end="474.8" title="7:49">Liquid is much less compressible than gas, so any increase in the ambient temperature could </span></li>
+    <li><span class="segment a-seg" data-start="474.8" data-end="478.76" title="7:54">lead to a dangerous increase in pressure within the cylinder. </span></li>
+    <li><span class="segment a-seg" data-start="478.76" data-end="482.48" title="7:58">To overcome this risk, the cylinders are only partially filled. </span></li>
+    <li><span class="segment a-seg" data-start="482.48" data-end="487.64" title="8:02">The filling ratio is the weight of the liquid in the cylinder divided by the weight of water </span></li>
+    <li><span class="segment a-seg" data-start="487.64" data-end="490.4" title="8:07">required to fill the cylinder. </span></li>
+    <li><span class="segment a-seg" data-start="490.4" data-end="497.0" title="8:10">In the United Kingdom, the filling ratio for nitrous and carbon dioxide is 0.75. </span></li>
+    <li><span class="segment a-seg" data-start="497.0" data-end="505.0" title="8:17">In hotter climates, the filling ratio needs to be lower, often about 0.67. </span></li>
+    <li><span class="segment a-seg" data-start="505.0" data-end="510.32" title="8:25">Remember folks, this material belongs to Dr. Podkast Ltd and if you copy it to sell </span></li>
+    <li><span class="segment a-seg" data-start="510.32" data-end="515.24" title="8:30">it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    <li><span class="segment a-seg" data-start="518.0" data-end="523.56" title="8:38">Sometimes when you use nitrous oxide, you get ice forming on the outside of the cylinder. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="523.56" onclick="seekTo(523.56)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="523.56" data-end="527.04" title="8:43">What is that caused by? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="527.04" data-end="531.76" title="8:47">As the vapor in the nitrous oxide cylinder is used, the vaporization of the liquid nitrous </span></li>
+    <li><span class="segment a-seg" data-start="531.76" data-end="534.08" title="8:51">oxide requires energy. </span></li>
+    <li><span class="segment a-seg" data-start="534.08" data-end="539.28" title="8:54">This energy, called the latent heat of vaporization, is supplied from the remaining liquid nitrous </span></li>
+    <li><span class="segment a-seg" data-start="539.28" data-end="544.44" title="8:59">oxide and consequently the temperature of this liquid will drop. </span></li>
+    <li><span class="segment a-seg" data-start="544.44" data-end="551.12" title="9:04">This drop in temperature can lead to the formation of ice on the outside of the cylinder. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="551.12" onclick="seekTo(551.12)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="551.12" data-end="556.12" title="9:11">What is the pin index system and why is it used? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="556.12" data-end="560.84" title="9:16">The pin index system is a safety system which makes it almost impossible to connect a cylinder </span></li>
+    <li><span class="segment a-seg" data-start="560.84" data-end="563.96" title="9:20">to the wrong yoke on the anesthetic machine. </span></li>
+    <li><span class="segment a-seg" data-start="563.96" data-end="567.48" title="9:23">There are specific pins on the yoke of the anesthetic machine. </span></li>
+    <li><span class="segment a-seg" data-start="567.48" data-end="572.12" title="9:27">These correspond to specific holes on the valve block of the cylinders. </span></li>
+    <li><span class="segment a-seg" data-start="572.12" data-end="579.08" title="9:32">Unless these pins and holes match, the cylinder cannot be fitted to the anesthetic machine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="579.08" onclick="seekTo(579.08)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="579.08" data-end="583.12" title="9:39">What are cylinders made of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="583.12" data-end="588.76" title="9:43">Cylinders are made of thin walled, seamless, molybdenum steel. </span></li>
+    <li><span class="segment a-seg" data-start="588.76" data-end="593.44" title="9:48">Lightweight cylinders can also be made from an aluminium alloy with a fiberglass covering </span></li>
+    <li><span class="segment a-seg" data-start="593.44" data-end="596.16" title="9:53">in epoxy resin matrix. </span></li>
+    <li><span class="segment a-seg" data-start="596.16" data-end="600.96" title="9:56">These are much lighter, tend to be smaller in size and are used to provide oxygen at </span></li>
+    <li><span class="segment a-seg" data-start="600.96" data-end="605.16" title="10:00">home or during transport. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="605.16" onclick="seekTo(605.16)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="605.16" data-end="608.8" title="10:05">How are cylinders tested? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="608.8" data-end="613.8" title="10:08">Cylinders in use are checked and tested by manufacturers at regular intervals of normally </span></li>
+    <li><span class="segment a-seg" data-start="613.8" data-end="615.84" title="10:13">five years. </span></li>
+    <li><span class="segment a-seg" data-start="615.84" data-end="619.52" title="10:15">This will involve several different tests. </span></li>
+    <li><span class="segment a-seg" data-start="619.52" data-end="624.28" title="10:19">Internal endoscopic examination is carried out to look for cracks and defects in the inner </span></li>
+    <li><span class="segment a-seg" data-start="624.28" data-end="625.72" title="10:24">surface. </span></li>
+    <li><span class="segment a-seg" data-start="625.72" data-end="631.04" title="10:25">Each cylinder is then subjected to high pressures much higher than their normal working pressure </span></li>
+    <li><span class="segment a-seg" data-start="631.04" data-end="635.8" title="10:31">of normally around 22,000 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="635.8" data-end="639.92" title="10:35">This pressure is then stenciled on the valve block. </span></li>
+    <li><span class="segment a-seg" data-start="639.92" data-end="646.44" title="10:39">One out of every 100 cylinders undergoes tensile testing where it is cut into strips and it </span></li>
+    <li><span class="segment a-seg" data-start="646.44" data-end="650.12" title="10:46">is stretched to assess the yield point. </span></li>
+    <li><span class="segment a-seg" data-start="650.12" data-end="658.24" title="10:50">Bending, flattening and impact tests are also performed in one in every 100 cylinders. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="658.24" onclick="seekTo(658.24)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="658.24" data-end="663.68" title="10:58">What are the safety features of pipelined gases? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="663.68" data-end="671.08" title="11:03">Pipelined medical gases in vacuum, PMGV is a system where gases are supplied from a central </span></li>
+    <li><span class="segment a-seg" data-start="671.08" data-end="675.96" title="11:11">store at a pressure of normally 400 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="675.96" data-end="681.32" title="11:15">The pipelines are made of special high quality alloyed carbon which prevents the breakdown </span></li>
+    <li><span class="segment a-seg" data-start="681.32" data-end="687.12" title="11:21">of the gases it carries and also has bacteria static properties. </span></li>
+    <li><span class="segment a-seg" data-start="687.12" data-end="691.96" title="11:27">Outlet sockets are found throughout the hospital and the gas supplied is identified by name, </span></li>
+    <li><span class="segment a-seg" data-start="691.96" data-end="695.88" title="11:31">shape and color coding of these sockets. </span></li>
+    <li><span class="segment a-seg" data-start="695.88" data-end="701.6" title="11:35">Color coded hoses connect the outlet socket to the anesthetic machine. </span></li>
+    <li><span class="segment a-seg" data-start="701.6" data-end="708.52" title="11:41">These hoses have a quick connect stroke release Schrader valve with an index in color for </span></li>
+    <li><span class="segment a-seg" data-start="708.52" data-end="710.92" title="11:48">each gas. </span></li>
+    <li><span class="segment a-seg" data-start="710.92" data-end="717.92" title="11:50">A single hose and tug test should be performed to check for misconnection or cross connection. </span></li>
+    <li><span class="segment a-seg" data-start="717.92" data-end="722.56" title="11:57">The hoses should be permanently attached to the anesthetic machine with a non-interchangeable </span></li>
+    <li><span class="segment a-seg" data-start="722.56" data-end="726.04" title="12:02">screw thread. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="726.04" onclick="seekTo(726.04)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="726.04" data-end="730.36" title="12:06">Where are pipeline gases stored? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="730.36" data-end="735.32" title="12:10">Dylin gases come from a cylinder manifold and in the case of oxygen it may be stored </span></li>
+    <li><span class="segment a-seg" data-start="735.32" data-end="743.2" title="12:15">as liquid oxygen in a vacuum insulated evaporator or a VIE. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="743.2" onclick="seekTo(743.2)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="743.2" data-end="748.32" title="12:23">What size cylinders make up the cylinder manifold? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="748.32" data-end="754.2" title="12:28">Size J cylinders are used which can store 6,800 litres of oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="754.2" data-end="759.24" title="12:34">The cylinders are divided into two groups, the primary and secondary group. </span></li>
+    <li><span class="segment a-seg" data-start="759.24" data-end="764.12" title="12:39">All the cylinders in each group are connected to a common pipe through non-return and pressure </span></li>
+    <li><span class="segment a-seg" data-start="764.12" data-end="766.2" title="12:44">reducing valves. </span></li>
+    <li><span class="segment a-seg" data-start="766.2" data-end="772.8" title="12:46">Initially all the cylinders in one group simultaneously empty when the cylinders are nearly empty but </span></li>
+    <li><span class="segment a-seg" data-start="772.8" data-end="778.16" title="12:52">gas supply automatically changes over to the second group of cylinders. </span></li>
+    <li><span class="segment a-seg" data-start="778.16" data-end="783.28" title="12:58">The changeover is triggered by a pressure sensitive device which senses when the pressure in </span></li>
+    <li><span class="segment a-seg" data-start="783.28" data-end="785.56" title="13:03">the cylinders is getting low. </span></li>
+    <li><span class="segment a-seg" data-start="785.56" data-end="791.2" title="13:05">The changeover also activates an electrical signaling system to alert staff to change over </span></li>
+    <li><span class="segment a-seg" data-start="791.2" data-end="795.12" title="13:11">the primary group of cylinders. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="795.12" onclick="seekTo(795.12)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="795.12" data-end="800.24" title="13:15">Describe how a vacuum insulator evaporator works. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="800.24" data-end="805.44" title="13:20">You may find it easy to explain about vacuum insulated evaporators with the use of a diagram. </span></li>
+    <li><span class="segment a-seg" data-start="805.44" data-end="809.92" title="13:25">If you volunteer to draw the diagram make sure you're confident in doing so before you pick </span></li>
+    <li><span class="segment a-seg" data-start="809.92" data-end="811.52" title="13:29">up the pencil. </span></li>
+    <li><span class="segment a-seg" data-start="811.52" data-end="815.76" title="13:31">If you're not confident and they haven't specifically asked for the diagram just describe </span></li>
+    <li><span class="segment a-seg" data-start="815.76" data-end="819.48" title="13:35">the salient features in words. </span></li>
+    <li><span class="segment a-seg" data-start="819.48" data-end="825.2" title="13:39">A vacuum insulated evaporator is the most economical way to store oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="825.2" data-end="831.12" title="13:45">The VIE consists of a thermally insulated double walled steel tank with a layer of pear </span></li>
+    <li><span class="segment a-seg" data-start="831.12" data-end="836.04" title="13:51">light in a vacuum between the two layers acting as insulation. </span></li>
+    <li><span class="segment a-seg" data-start="836.04" data-end="840.36" title="13:56">The inner wall of the tank is stainless steel whilst the outer wall is a pure steel </span></li>
+    <li><span class="segment a-seg" data-start="840.36" data-end="841.92" title="14:00">jacket. </span></li>
+    <li><span class="segment a-seg" data-start="841.92" data-end="847.44" title="14:01">The oxygen is stored in liquid form at temperatures well below its critical temperature between </span></li>
+    <li><span class="segment a-seg" data-start="847.44" data-end="857.24" title="14:07">minus 150 and minus 170 degrees Celsius and a pressure of 5 to 10 atmospheres. </span></li>
+    <li><span class="segment a-seg" data-start="857.24" data-end="862.52" title="14:17">The temperature is maintained by the vacuum shell because as oxygen evaporates it requires </span></li>
+    <li><span class="segment a-seg" data-start="862.52" data-end="868.76" title="14:22">heat, the latent heat of evaporation and this heat is taken from the liquid oxygen </span></li>
+    <li><span class="segment a-seg" data-start="868.76" data-end="872.84" title="14:28">helping to maintain its low temperature. </span></li>
+    <li><span class="segment a-seg" data-start="872.84" data-end="878.32" title="14:32">As oxygen is required it is passed through the main outlet at the top of the VIE. </span></li>
+    <li><span class="segment a-seg" data-start="878.32" data-end="883.84" title="14:38">The cold oxygen gas is warmed by passing through a coil of copper tubing. </span></li>
+    <li><span class="segment a-seg" data-start="883.84" data-end="887.44" title="14:43">An increase in the temperature of the gas causes an increase in the pressure of the </span></li>
+    <li><span class="segment a-seg" data-start="887.44" data-end="893.64" title="14:47">gas so it is essential for the gas to then pass through a pressure regulator to maintain </span></li>
+    <li><span class="segment a-seg" data-start="893.64" data-end="897.28" title="14:53">a pressure of approximately 4 bar. </span></li>
+    <li><span class="segment a-seg" data-start="897.28" data-end="903.32" title="14:57">If less oxygen is used than expected a safety valve opens at 17 bar to release the build </span></li>
+    <li><span class="segment a-seg" data-start="903.32" data-end="904.96" title="15:03">up of pressure. </span></li>
+    <li><span class="segment a-seg" data-start="904.96" data-end="908.92" title="15:04">A control valve opens if there is an increase in oxygen demand. </span></li>
+    <li><span class="segment a-seg" data-start="908.92" data-end="914.04" title="15:08">This allows liquid oxygen to pass through a separate outlet at the bottom of the VIE. </span></li>
+    <li><span class="segment a-seg" data-start="914.04" data-end="920.2" title="15:14">It then passes through a super heater made of uninsulated coils of copper tubing before </span></li>
+    <li><span class="segment a-seg" data-start="920.2" data-end="922.68" title="15:20">joining the pipeline gas supply. </span></li>
+    <li><span class="segment a-seg" data-start="922.68" data-end="929.64" title="15:22">The VIE rests on a weighing balance to measure the mass of liquid oxygen. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="929.64" onclick="seekTo(929.64)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="929.64" data-end="934.24" title="15:29">How can you extract oxygen from air? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="934.24" data-end="940.0" title="15:34">Oxygen concentrators extract oxygen from air by differential absorption. </span></li>
+    <li><span class="segment a-seg" data-start="940.0" data-end="946.28" title="15:40">The current air is filtered and pressurized to 137 bar and is then filtered through zeolite </span></li>
+    <li><span class="segment a-seg" data-start="946.28" data-end="950.84" title="15:46">molecular sieve columns with a very large surface area. </span></li>
+    <li><span class="segment a-seg" data-start="950.84" data-end="957.12" title="15:50">The sieve selectivity retains nitrogen which is then released back into the air. </span></li>
+    <li><span class="segment a-seg" data-start="957.12" data-end="962.8" title="15:57">Concentrators require only electricity and minimal servicing and are a reliable way of </span></li>
+    <li><span class="segment a-seg" data-start="962.8" data-end="965.52" title="16:02">providing a continuous supply of oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="965.52" data-end="973.52" title="16:05">However, the maximum concentration they can produce is 95% due to unwanted gases such as argon. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

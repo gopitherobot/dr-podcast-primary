@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Drugs acting on the GI Tract</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Drugs acting on the GI Tract</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Drugs_acting_on_the_GI_Tract.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">15 questions &nbsp;|&nbsp; 119 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="5.0" title="0:00">Drugs acting on the GI tract </span><span class="segment" data-start="5.0" data-end="10.0" title="0:05">Classified drugs acting on the GI tract </span><span class="segment" data-start="10.0" data-end="17.0" title="0:10">Drugs that act on the GI tract can be broadly classified into four main categories </span><span class="segment" data-start="17.0" data-end="20.0" title="0:17">Drugs that affect gastric acid secretion </span><span class="segment" data-start="20.0" data-end="23.0" title="0:20">Drugs which affect gastric motility </span><span class="segment" data-start="23.0" data-end="28.0" title="0:23">Antacids and drugs that act as mucosal protectors </span><span class="segment" data-start="29.0" data-end="34.0" title="0:29">Drugs that affect gastric acid secretion can be further subclassified </span><span class="segment" data-start="34.0" data-end="37.0" title="0:34">depending on their mechanism of action </span><span class="segment" data-start="37.0" data-end="44.0" title="0:37">such as H2 receptor antagonists, proton pump inhibitors and prostaglandin analogs </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="44.0" onclick="seekTo(44.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="44.0" data-end="48.0" title="0:44">Tell me about antacids </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="48.0" data-end="53.0" title="0:48">Antacids are used to relieve the symptoms of dyspepsia and gastroesophageal reflux </span></li>
+    <li><span class="segment a-seg" data-start="53.0" data-end="57.0" title="0:53">by neutralizing the gastric acidity </span></li>
+    <li><span class="segment a-seg" data-start="57.0" data-end="66.0" title="0:57">There are different types of antacids, magnesium containing antacids, aluminium containing antacids and sodium citrate </span></li>
+    <li><span class="segment a-seg" data-start="66.0" data-end="73.0" title="1:06">Aluminium and magnesium containing antacids are useful because neither of them are absorbed from the gut </span></li>
+    <li><span class="segment a-seg" data-start="73.0" data-end="78.0" title="1:13">and as they are relatively insoluble in water they have a long duration of action </span></li>
+    <li><span class="segment a-seg" data-start="78.0" data-end="83.0" title="1:18">However, aluminium containing antacids can produce constipation </span></li>
+    <li><span class="segment a-seg" data-start="83.0" data-end="88.0" title="1:23">and whilst magnesium containing antacids can cause diarrhea </span></li>
+    <li><span class="segment a-seg" data-start="88.0" data-end="95.0" title="1:28">Sodium citrate has a very short duration of action so must be given less than ten minutes before the start of surgery </span></li>
+    <li><span class="segment a-seg" data-start="95.0" data-end="102.0" title="1:35">It is however commonly used to neutralize gastric acidity prior to emergency cesarean section </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="102.0" onclick="seekTo(102.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="102.0" data-end="105.0" title="1:42">Tell me how gastric acid is produced </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="105.0" data-end="111.0" title="1:45">This question will be much easier to answer if you draw a simple diagram of a parietal cell </span></li>
+    <li><span class="segment a-seg" data-start="111.0" data-end="114.0" title="1:51">marking on the basal lateral and apical membranes </span></li>
+    <li><span class="segment a-seg" data-start="114.0" data-end="120.0" title="1:54">Remember, the basal lateral membrane is the membrane that is in contact with the systemic blood supply </span></li>
+    <li><span class="segment a-seg" data-start="120.0" data-end="125.0" title="2:00">and the apical membrane is the membrane that is in contact with the stomach lumen </span></li>
+    <li><span class="segment a-seg" data-start="125.0" data-end="131.0" title="2:05">You should also include on your diagram muscarinic, histamine and gastrin receptors </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="131.0" onclick="seekTo(131.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="131.0" data-end="134.0" title="2:11">which are also present on the basal lateral membrane </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="134.0" data-end="139.0" title="2:14">Gastric acid is secreted by the parietal cells of the stomach </span></li>
+    <li><span class="segment a-seg" data-start="139.0" data-end="145.0" title="2:19">It is estimated that two litres of acid can be produced by the parietal cells each day </span></li>
+    <li><span class="segment a-seg" data-start="145.0" data-end="156.0" title="2:25">and the hydrogen ion concentration is about 1 million times higher than that in the blood with a pH between 1 and 3.5 </span></li>
+    <li><span class="segment a-seg" data-start="156.0" data-end="162.0" title="2:36">Chondioxide diffuses into the cell from the blood through the basal lateral membrane </span></li>
+    <li><span class="segment a-seg" data-start="162.0" data-end="169.0" title="2:42">The carbon dioxide combines with water under the action of carbonic anhydrase to produce carbonic acid </span></li>
+    <li><span class="segment a-seg" data-start="169.0" data-end="174.0" title="2:49">The carbonic acid then dissociates into bicarbonate and hydrogen ions </span></li>
+    <li><span class="segment a-seg" data-start="174.0" data-end="181.0" title="2:54">At the apical membrane, these intracellular hydrogen ions are exchanged for extracellular potassium ions </span></li>
+    <li><span class="segment a-seg" data-start="181.0" data-end="186.0" title="3:01">in a process that requires energy produced from ATP </span></li>
+    <li><span class="segment a-seg" data-start="186.0" data-end="191.0" title="3:06">This exchange is achieved using a hydrogen-potassium ATPase protein </span></li>
+    <li><span class="segment a-seg" data-start="191.0" data-end="194.0" title="3:11">often called the proton pump </span></li>
+    <li><span class="segment a-seg" data-start="194.0" data-end="200.0" title="3:14">At the basal lateral membrane, the bicarbonate ions are rapidly exchanged for chloride ions </span></li>
+    <li><span class="segment a-seg" data-start="200.0" data-end="205.0" title="3:20">These chloride ions then leak down their concentration gradient into the gastric lumen </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="205.0" onclick="seekTo(205.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="205.0" data-end="210.0" title="3:25">where they combine with the hydrogen ions to produce hydrochloric acid </span><span class="segment q-seg" data-start="210.0" data-end="214.0" title="3:30">What causes gastric acid secretion? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="214.0" data-end="216.0" title="3:34">Try and keep your answer simple </span></li>
+    <li><span class="segment a-seg" data-start="216.0" data-end="221.0" title="3:36">Work through the three different phases of gastric acid secretion in a logical manner </span></li>
+    <li><span class="segment a-seg" data-start="221.0" data-end="229.0" title="3:41">The three main stimulators for gastric acid that you must mention are acetylcholine, histamine and gastrin </span></li>
+    <li><span class="segment a-seg" data-start="229.0" data-end="234.0" title="3:49">There are three different phases of gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="234.0" data-end="239.0" title="3:54">The catholic phase, the gastric phase and the intestinal phase </span></li>
+    <li><span class="segment a-seg" data-start="240.0" data-end="247.0" title="4:00">The catholic phase occurs due to the sight, smell, taste and mastication of food </span></li>
+    <li><span class="segment a-seg" data-start="247.0" data-end="250.0" title="4:07">At this stage, there is no food in the stomach </span></li>
+    <li><span class="segment a-seg" data-start="250.0" data-end="254.0" title="4:10">and the gastric acid secretion is brought about by the vagus nerve </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="254.0" onclick="seekTo(254.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="254.0" data-end="260.0" title="4:14">which releases acetylcholine which acts on the musculic receptors on the basal lateral membrane </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="260.0" data-end="266.0" title="4:20">and through second messenger systems stimulate gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="266.0" data-end="273.0" title="4:26">vagal stimulation also causes the release of gastrin from G cells in the anterum of a stomach </span></li>
+    <li><span class="segment a-seg" data-start="273.0" data-end="279.0" title="4:33">Gastrin is released into the bloodstream and when it reaches the parietal cells </span></li>
+    <li><span class="segment a-seg" data-start="279.0" data-end="282.0" title="4:39">it too stimulates gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="282.0" data-end="290.0" title="4:42">In addition, both vagal activity and gastrin stimulate the release of histamine from mast cells </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="290.0" onclick="seekTo(290.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="290.0" data-end="295.0" title="4:50">which acts on histamine receptors on the basal lateral membrane of the parietal cell </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="295.0" data-end="302.0" title="4:55">and through the use of second messenger system stimulates gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="302.0" data-end="310.0" title="5:02">During the gastric phase, food directly stimulates the parietal cells to secrete acid </span></li>
+    <li><span class="segment a-seg" data-start="310.0" data-end="314.0" title="5:10">Whole proteins do not affect the secretion of gastric acid </span></li>
+    <li><span class="segment a-seg" data-start="314.0" data-end="322.0" title="5:14">It is only their breakdown products such as peptides and amino acids which stimulate gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="323.0" data-end="330.0" title="5:23">In addition, mechanoreceptors in the gastric wall are stretched due to the distention of the stomach when food enters </span></li>
+    <li><span class="segment a-seg" data-start="330.0" data-end="336.0" title="5:30">This stimulates the vagus nerve and again causes the release of acetylcholine </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="336.0" onclick="seekTo(336.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="336.0" data-end="340.0" title="5:36">which in turn stimulates the release of gastrin and histamine </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="340.0" data-end="344.0" title="5:40">Acid is then secreted into the gastric lumen </span></li>
+    <li><span class="segment a-seg" data-start="344.0" data-end="350.0" title="5:44">A low pH in chalumony will inhibit gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="350.0" data-end="357.0" title="5:50">So when there has been no food in the stomach for a long period of time, the parietal cells will stop producing acid </span></li>
+    <li><span class="segment a-seg" data-start="357.0" data-end="367.0" title="5:57">In contrast, when food enters the stomach and as a result, the pH rises, more gastric acid will be produced </span></li>
+    <li><span class="segment a-seg" data-start="367.0" data-end="376.0" title="6:07">In the intestinal phase, the duodenum becomes distended as chime passes from the stomach into the small intestine </span></li>
+    <li><span class="segment a-seg" data-start="376.0" data-end="381.0" title="6:16">This stimulates a number of reflexes that inhibit gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="381.0" data-end="385.0" title="6:21">Several hormones are responsible for these reflexes </span></li>
+    <li><span class="segment a-seg" data-start="385.0" data-end="393.0" title="6:25">Secretin is released in response to fatty acids and a low pH in the duodenum and enters the bloodstream </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="393.0" onclick="seekTo(393.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="393.0" data-end="398.0" title="6:33">When secretin reaches the stomach, it inhibits the release of gastrin </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="398.0" data-end="404.0" title="6:38">The presence of fatty acids in the duodenum also stimulates the release of two polypeptides </span></li>
+    <li><span class="segment a-seg" data-start="404.0" data-end="413.0" title="6:44">called gastric inhibitory peptide and colycystokinin, which both inhibit the release of gastrin and acid </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="413.0" onclick="seekTo(413.0)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="413.0" data-end="419.0" title="6:53">Which drugs do we commonly use to reduce gastric acid secretion? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="419.0" data-end="426.0" title="6:59">Remember to listen to the question, they are specifically asking about drugs which reduce gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="426.0" data-end="432.0" title="7:06">So don't start talking about ant-assids which neutralize gastric acid </span></li>
+    <li><span class="segment a-seg" data-start="432.0" data-end="444.0" title="7:12">We commonly use histamine 2 antagonists such as rhenitidine and proton pump inhibitors such as emeprazole, lansoprazole and pantoprazole </span></li>
+    <li><span class="segment a-seg" data-start="444.0" data-end="454.0" title="7:24">As we've already mentioned, acetylcholine and gastrin indirectly stimulate gastric acid secretion by releasing histamine from adjacent paracrine cells </span></li>
+    <li><span class="segment a-seg" data-start="454.0" data-end="467.0" title="7:34">The histamine binds to histamine 2 receptors on the vasolateral membrane of the packcrine cells and stimulate gastric acid secretion through the use of the second messenger cyclic AMP system </span></li>
+    <li><span class="segment a-seg" data-start="467.0" data-end="480.0" title="7:47">Histamine 2 receptor antagonists prevent histamine from stimulating the release of gastric acid by antagonizing the histamine receptor on the vasolateral membranes of gastric parietal cells </span></li>
+    <li><span class="segment a-seg" data-start="481.0" data-end="491.0" title="8:01">Proton pump inhibitors reversibly block the hydrogen-potassium ATPase pump and therefore block the final common pathway of gastric acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="491.0" data-end="496.0" title="8:11">and can produce complete aclorhydra </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="496.0" onclick="seekTo(496.0)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="496.0" data-end="500.0" title="8:16">What are the unwanted side effects of sametidine? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="500.0" data-end="508.0" title="8:20">Although sametidine is no longer used very often as there are more potent H2 antagonists with less side effects </span></li>
+    <li><span class="segment a-seg" data-start="508.0" data-end="511.0" title="8:28">you will still be expected to know the side effects </span></li>
+    <li><span class="segment a-seg" data-start="511.0" data-end="521.0" title="8:31">Remember when you are discussing side effects of drugs try to go through in a systematic approach starting with the most important side effects </span></li>
+    <li><span class="segment a-seg" data-start="521.0" data-end="534.0" title="8:41">Sametidine inhibits hepatic cytochrome P450 and as a result will slow down the metabolism of many commonly used drugs that rely on this enzyme system for their metabolism </span></li>
+    <li><span class="segment a-seg" data-start="534.0" data-end="551.0" title="8:54">Examples of drugs whose actions may become prolonged when used in conjunction with sametidine include warfarin, phenytoin, lignicane, propranolol, diazepam and aminophilin </span></li>
+    <li><span class="segment a-seg" data-start="551.0" data-end="562.0" title="9:11">Endocrine effects of sametidine include antigenic effects such as gynecomastia, impotence and a reduced sperm count </span></li>
+    <li><span class="segment a-seg" data-start="563.0" data-end="571.0" title="9:23">Sametidine also has effects in the central nervous system such as hallucinations, confusion and seizures </span></li>
+    <li><span class="segment a-seg" data-start="571.0" data-end="577.0" title="9:31">However these effects are normally only seen when levels are really high </span></li>
+    <li><span class="segment a-seg" data-start="577.0" data-end="589.0" title="9:37">If sametidine is infused rapidly intravenously then histamine two receptors in the heart may be blocked causing bradicardia and hypotension </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="589.0" onclick="seekTo(589.0)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="589.0" data-end="594.0" title="9:49">What is the role of prostaglandins and gastric acid secretion? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="594.0" data-end="605.0" title="9:54">Local mediators such as prostaglandin E2 and prostaglandin I2 are released when gastric mucosa is damaged </span></li>
+    <li><span class="segment a-seg" data-start="605.0" data-end="616.0" title="10:05">They stimulate the production of a mucous layer that coats the gastric epithelial cells and protects the cells from further damage or auto digestion </span></li>
+    <li><span class="segment a-seg" data-start="616.0" data-end="626.0" title="10:16">The prostaglandins also stimulate the production of bicarbonate which helps to neutralize the acidity of the gastric lumen </span></li>
+    <li><span class="segment a-seg" data-start="631.0" data-end="639.0" title="10:31">and if you copy it to sell it or distribute it on amongst your friends you'll be breaking the law and could be prosecuted </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="639.0" onclick="seekTo(639.0)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="639.0" data-end="642.0" title="10:39">Do we use any prostaglandin analogs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="642.0" data-end="649.0" title="10:42">Yes, we use misop prostil in the prevention and treatment of nonsteroidal anti-inflammatory induced ulcers </span></li>
+    <li><span class="segment a-seg" data-start="649.0" data-end="660.0" title="10:49">Because misop prostil is a prostaglandin analog it stimulates the secretion of the mucous layer therefore protecting the gastric mucosa </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="660.0" onclick="seekTo(660.0)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="660.0" data-end="666.0" title="11:00">Which other drugs do we use that protect the gastric mucosa? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="666.0" data-end="672.0" title="11:06">We also use a drug called sucral fate that forms a viscous barrier over the stomach lumen </span></li>
+    <li><span class="segment a-seg" data-start="672.0" data-end="680.0" title="11:12">It adheres preferentially to ulcerated regions via ionic binding so it protects against further damage </span></li>
+    <li><span class="segment a-seg" data-start="680.0" data-end="688.0" title="11:20">It is consequently used in the treatment of pectic ulcer disease and for the prevention of stress ulceration in the critically ill </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="688.0" onclick="seekTo(688.0)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="688.0" data-end="692.0" title="11:28">What do you mean by prokinetic drugs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="693.0" data-end="700.0" title="11:33">Prokinetic drugs are drugs which stimulate gastric motility by increasing the contraction of the stomach wall </span></li>
+    <li><span class="segment a-seg" data-start="700.0" data-end="705.0" title="11:40">and enhancing the emptying of the stomach into the small intestine </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="705.0" onclick="seekTo(705.0)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="705.0" data-end="709.0" title="11:45">Why do anesthetists use prokinetic drugs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="709.0" data-end="717.0" title="11:49">Anesthetists use prokinetic drugs to speed up gastric motility and to reduce the risk of gastric aspiration </span></li>
+    <li><span class="segment a-seg" data-start="717.0" data-end="726.0" title="11:57">They are used in patients who are at risk of aspiration due to gastric stasis often as a result of autonomic neuropathy </span></li>
+    <li><span class="segment a-seg" data-start="726.0" data-end="732.0" title="12:06">in patients with diabetes mellitus or in patients who have a hiatus hernia </span></li>
+    <li><span class="segment a-seg" data-start="732.0" data-end="736.0" title="12:12">Metochlopramide is one of the most frequently used prokinetics </span></li>
+    <li><span class="segment a-seg" data-start="736.0" data-end="745.0" title="12:16">It acts as an antagonist of peripheral dopaminergic receptors and selectively stimulated gastric muscarinic receptors </span></li>
+    <li><span class="segment a-seg" data-start="746.0" data-end="753.0" title="12:26">An unwanted side effect of metochlopramide in the young and the elderly are extra pyramidal effects </span></li>
+    <li><span class="segment a-seg" data-start="753.0" data-end="759.0" title="12:33">such as achinesia and the oculogiric crisis </span></li>
+    <li><span class="segment a-seg" data-start="759.0" data-end="766.0" title="12:39">In the intensive care setting the antibiotic erythromycin is also commonly used as a prokinetic </span></li>
+    <li><span class="segment a-seg" data-start="766.0" data-end="770.0" title="12:46">erythromycin is an agonist of the motilin's receptor </span></li>
+    <li><span class="segment a-seg" data-start="770.0" data-end="777.0" title="12:50">Motilin is a powerful prokinetic which acts on the motilin receptor in the gastric mucosa </span></li>
+    <li><span class="segment a-seg" data-start="777.0" data-end="782.0" title="12:57">This acts via a G protein to produce gastric motility </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

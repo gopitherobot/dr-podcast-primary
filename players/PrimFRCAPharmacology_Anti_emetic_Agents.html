@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Anti emetic Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Anti emetic Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Anti_emetic_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">8 questions &nbsp;|&nbsp; 123 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.72" title="0:00">Anti-emetics. Can you explain what happens when someone vomits and how it is controlled? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.72" data-end="17.52" title="0:11">Vomiting is retching followed by the expulsion of gastric contents. The abdominal muscles contract </span></li>
+    <li><span class="segment a-seg" data-start="17.52" data-end="23.16" title="0:17">and relax during retching, followed by sustained contraction of abdominal muscles and coordination </span></li>
+    <li><span class="segment a-seg" data-start="23.16" data-end="29.16" title="0:23">of intercostal muscles and muscles of the pharynx and larynx during expulsion. A large </span></li>
+    <li><span class="segment a-seg" data-start="29.16" data-end="35.84" title="0:29">autonomic involvement causes pallor, salivation, hypotension and sweating. This process is </span></li>
+    <li><span class="segment a-seg" data-start="35.84" data-end="41.32" title="0:35">controlled by efferent neurons in the medulla oblongata in an undefined area known as the </span></li>
+    <li><span class="segment a-seg" data-start="41.32" data-end="48.76" title="0:41">vomiting center. The control of vomiting is easier to describe if you sketch a diagram </span></li>
+    <li><span class="segment a-seg" data-start="48.76" data-end="56.6" title="0:48">of all the relevant areas. Practice doing this as this question is a popular one. The </span></li>
+    <li><span class="segment a-seg" data-start="56.6" data-end="61.52" title="0:56">vomiting center is stimulated to produce this response by a number of different afferents. </span></li>
+    <li><span class="segment a-seg" data-start="61.52" data-end="68.36" title="1:01">These include vagal and sympathetic afferents from the GI tract which can induce vomiting if </span></li>
+    <li><span class="segment a-seg" data-start="68.36" data-end="74.52" title="1:08">the upper GI tract is distended or irritated. These signals are received in the area postremre </span></li>
+    <li><span class="segment a-seg" data-start="74.52" data-end="82.12" title="1:14">and the nucleus tractors solitary in the medulla. Serotonin or 5HT3 receptors are present in the GI </span></li>
+    <li><span class="segment a-seg" data-start="82.2" data-end="88.12" title="1:22">tract and if 5-hydroxytryptamine is released from enterochromaphin cells it interacts with </span></li>
+    <li><span class="segment a-seg" data-start="88.12" data-end="93.44" title="1:28">the 5HT3 receptors which cause stimulation of the vagal afferent nerves and can therefore </span></li>
+    <li><span class="segment a-seg" data-start="93.44" data-end="101.6" title="1:33">induce vomiting. Substance P from gastric mucosa may act indirectly on 5HT3 receptors to produce </span></li>
+    <li><span class="segment a-seg" data-start="101.6" data-end="108.36" title="1:41">the same effect. As well as stimulus from the GI tract central stimulus can result in vomiting. </span></li>
+    <li><span class="segment a-seg" data-start="108.76" data-end="113.8" title="1:48">The chemoreceptor trigger zone plays a large role. It is in the area postremre on the </span></li>
+    <li><span class="segment a-seg" data-start="113.8" data-end="119.8" title="1:53">cordal floor of the fourth ventricle and functionally lies outside the blood brain barrier. There are </span></li>
+    <li><span class="segment a-seg" data-start="119.8" data-end="126.36" title="1:59">high concentrations of 5HT3, dopamine D2 and opioid receptors in this area of the brain. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="127.16" onclick="seekTo(127.16)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="127.16" data-end="132.92" title="2:07">When stimulated the chemoreceptor trigger zone sends messages to the vomiting center initiating </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="133.0" data-end="140.2" title="2:13">vomiting. Motion sickness is another cause of vomiting by a different pathway. It involves </span></li>
+    <li><span class="segment a-seg" data-start="140.2" data-end="147.72" title="2:20">the vestibular nuclei where there are cholinergic and histamine H1 receptors. Again this area when </span></li>
+    <li><span class="segment a-seg" data-start="147.72" data-end="153.96" title="2:27">stimulated sends signals to the vomiting center where the action of vomiting is initiated. Higher </span></li>
+    <li><span class="segment a-seg" data-start="153.96" data-end="158.12" title="2:33">centers such as the limbic system can also have an effect on the vomiting center but the </span></li>
+    <li><span class="segment a-seg" data-start="158.2" data-end="164.52" title="2:38">mechanisms for this are unclear. In summary the vomiting is coordinated by the vomiting center </span></li>
+    <li><span class="segment a-seg" data-start="164.52" data-end="169.96" title="2:44">and there are several different afferent inputs. These are the chemoreceptor trigger zone, </span></li>
+    <li><span class="segment a-seg" data-start="169.96" data-end="174.92" title="2:49">the vestibular system, higher centers and vagal stimuli from the GI tract. </span></li>
+    <li><span class="segment a-seg" data-start="176.92" data-end="181.08" title="2:56">Summarise a different receptors involved in initiating vomiting and their locations. </span></li>
+    <li><span class="segment a-seg" data-start="183.08" data-end="187.64" title="3:03">The receptors involved in the initiation of vomiting are dopamine D2 receptors. </span></li>
+    <li><span class="segment a-seg" data-start="188.12" data-end="195.8" title="3:08">5HT3 receptors, muscarinic astylcholine receptors, histamine H1 receptors and opioid receptors, </span></li>
+    <li><span class="segment a-seg" data-start="196.44" data-end="202.6" title="3:16">nor adrenergic receptors may also play a role. Dopamine receptors are present in the chemoreceptor </span></li>
+    <li><span class="segment a-seg" data-start="202.6" data-end="208.68" title="3:22">trigger zone. 5HT3 receptors are present in the upper GI tract and the chemoreceptor trigger zone. </span></li>
+    <li><span class="segment a-seg" data-start="209.8" data-end="214.6" title="3:29">Muscarinic astylcholine receptors are present in the parasympathetic nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="214.68" data-end="217.72" title="3:34">This initiates vomiting from the distension of the upper GI tract. </span></li>
+    <li><span class="segment a-seg" data-start="218.6" data-end="222.92" title="3:38">Also, astylcholine is important in transmission from the vestibular apparatus. </span></li>
+    <li><span class="segment a-seg" data-start="223.88" data-end="229.16" title="3:43">Histamine receptors are present in the vestibular apparatus. Opioid receptors are present in the </span></li>
+    <li><span class="segment a-seg" data-start="229.16" data-end="235.8" title="3:49">chemoreceptor trigger zone. These receptors are those targeted in the treatment of nausea and vomiting </span></li>
+    <li><span class="segment a-seg" data-start="235.8" data-end="240.44" title="3:55">but it is likely that the actual mechanisms are not this clear cut and the precise </span></li>
+    <li><span class="segment a-seg" data-start="240.44" data-end="242.76" title="4:00">titan nature of all of the receptors is not known. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="244.84" onclick="seekTo(244.84)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="244.84" data-end="246.68" title="4:04">Can you classify anti-emetics? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="248.92" data-end="254.2" title="4:08">Anti-emetics are drugs given to treat nausea and vomiting. They can be classified according to </span></li>
+    <li><span class="segment a-seg" data-start="254.2" data-end="260.84" title="4:14">the receptor types at which they act. There are dopamine antagonists, 5HT3 antagonists, </span></li>
+    <li><span class="segment a-seg" data-start="260.84" data-end="266.04" title="4:20">anti-cholineurgics, anti-histamines and a miscellaneous group with unknown action. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="266.52" onclick="seekTo(266.52)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="266.52" data-end="269.88" title="4:26">Tell me the drugs you know in each group. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="271.88" data-end="277.32" title="4:31">Dopamine antagonists include the phenathiazenes which are mainly used as antipsychotics and have </span></li>
+    <li><span class="segment a-seg" data-start="277.32" data-end="281.96" title="4:37">a minor role in the treatment of nausea and vomiting. They are divided into three groups. </span></li>
+    <li><span class="segment a-seg" data-start="282.52" data-end="289.32" title="4:42">Propilamines such as chlorpromazine, piperadenes such as thyroidazine and piperazenes such as </span></li>
+    <li><span class="segment a-seg" data-start="289.32" data-end="295.88" title="4:49">prochlorparazene. Another group of drugs, the butyrafenones are dopamine antagonists. </span></li>
+    <li><span class="segment a-seg" data-start="295.88" data-end="302.12" title="4:55">This group includes drugs such as droperidol and donperidone. Metaclopromide is also a dopamine </span></li>
+    <li><span class="segment a-seg" data-start="302.12" data-end="309.96" title="5:02">antagonist. 5HT3 receptor antagonists include on dansatron and granisatron. Anti-cholineurgics </span></li>
+    <li><span class="segment a-seg" data-start="309.96" data-end="316.76" title="5:09">include atropine, hyacene and glycopyrolate. Atropine and hyacene cross the blood-bain barrier </span></li>
+    <li><span class="segment a-seg" data-start="316.76" data-end="322.76" title="5:16">and therefore have anti-emetic properties but glycopyrolate doesn't. Anti-histamines used in </span></li>
+    <li><span class="segment a-seg" data-start="322.76" data-end="325.96" title="5:22">the treatment of nausea and vomiting are cyclosene and pro-methazine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="328.6" onclick="seekTo(328.6)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="328.6" data-end="330.2" title="5:28">Tell me more about on dansatron. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="332.36" data-end="337.16" title="5:32">Use a structure you are familiar with to describe any drug. The structure used in this </span></li>
+    <li><span class="segment a-seg" data-start="337.16" data-end="342.68" title="5:37">answer is classify the drug, describe its presentation, the roots of administration and dose, </span></li>
+    <li><span class="segment a-seg" data-start="343.32" data-end="350.36" title="5:43">and then moving on to its uses, mechanism of action, side effects, interactions and finally kinetics. </span></li>
+    <li><span class="segment a-seg" data-start="352.68" data-end="357.96" title="5:52">On dansatron is a synthetic carbazole. It is presented as a clear colourless solution </span></li>
+    <li><span class="segment a-seg" data-start="357.96" data-end="364.12" title="5:57">for injection and can be administered orally, intramuscularly or intravenously at a dose of </span></li>
+    <li><span class="segment a-seg" data-start="364.12" data-end="369.56" title="6:04">four to eight milligrams. It is used in the management and prevention of nausea and vomiting, </span></li>
+    <li><span class="segment a-seg" data-start="369.64" data-end="372.84" title="6:09">particularly when induced by chemotherapy or radiotherapy. </span></li>
+    <li><span class="segment a-seg" data-start="373.64" data-end="378.84" title="6:13">It is a selective 5-HT3 receptor antagonist, acting centrally and peripherally. </span></li>
+    <li><span class="segment a-seg" data-start="379.56" data-end="384.68" title="6:19">It blocks the activation of vagal afferents from the GI tract, which appear to be stimulated by </span></li>
+    <li><span class="segment a-seg" data-start="384.68" data-end="390.92" title="6:24">5-HT3 receptor activation, occurring when 5-hydroxytriptophan is released in response to </span></li>
+    <li><span class="segment a-seg" data-start="390.92" data-end="397.32" title="6:30">imetogenic stimuli. On dansatron is a well tolerated drug and its main side effects are headache, </span></li>
+    <li><span class="segment a-seg" data-start="397.32" data-end="404.44" title="6:37">flushing, bradicardia and constipation. Anaphylaxis has been reported. It is rapidly absorbed and </span></li>
+    <li><span class="segment a-seg" data-start="404.44" data-end="412.76" title="6:44">has bioavailability of 60%. It is 76% protein-bound. It is extensively metabolised in the liver by </span></li>
+    <li><span class="segment a-seg" data-start="412.76" data-end="419.48" title="6:52">hydroxylation and glucuronide conjugation to inactive metabolites. It has a half-life of three hours </span></li>
+    <li><span class="segment a-seg" data-start="419.48" data-end="425.56" title="6:59">and its dose should be reduced in hepatic impairment. Tell me more about cyclosene. </span></li>
+    <li><span class="segment a-seg" data-start="427.72" data-end="434.04" title="7:07">Cyclosene is a piperazine derivative. It is presented as a clear colourless solution for injection </span></li>
+    <li><span class="segment a-seg" data-start="434.04" data-end="439.48" title="7:14">or tablets for oral administration. It is given in doses of 50 milligrams to an adult </span></li>
+    <li><span class="segment a-seg" data-start="439.48" data-end="444.92" title="7:19">and 1 milligrams per kilogram for children. Cyclosene is used in the treatment of nausea </span></li>
+    <li><span class="segment a-seg" data-start="444.92" data-end="450.28" title="7:24">and vomiting, particularly due to general anaesthetic or opioid drugs, motion sickness or </span></li>
+    <li><span class="segment a-seg" data-start="450.36" data-end="456.2" title="7:30">many-air's disease. It is a histamine 1 receptor antagonist and also has some anti-muscarinic </span></li>
+    <li><span class="segment a-seg" data-start="456.2" data-end="462.52" title="7:36">actions which may contribute to its anti-imetic effects. The side effects of cyclosene are related </span></li>
+    <li><span class="segment a-seg" data-start="462.52" data-end="469.8" title="7:42">to its anti-muscarinic effects. They include atachycardia, drowsiness, dry mouth, blurred vision and </span></li>
+    <li><span class="segment a-seg" data-start="469.8" data-end="475.88" title="7:49">increased lower esophageal sphincter tone. It is well absorbed orally and has a high oral </span></li>
+    <li><span class="segment a-seg" data-start="475.88" data-end="481.88" title="7:55">bioavailability of 80%. It is metabolised in the liver to nor cyclosene. The elimination </span></li>
+    <li><span class="segment a-seg" data-start="481.88" data-end="490.28" title="8:01">half-life is around 10 hours. Remember folks, this material belongs to Dr. Podkast Ltd and if you </span></li>
+    <li><span class="segment a-seg" data-start="490.28" data-end="495.48" title="8:10">copy it to sell it or distribute it on amongst your friends you'll be breaking the law and could </span></li>
+    <li><span class="segment a-seg" data-start="495.48" data-end="505.72" title="8:15">be prosecuted. Tell me more about metaclopromide. Metaclopromide is a benzamide. It is presented </span></li>
+    <li><span class="segment a-seg" data-start="505.8" data-end="512.84" title="8:25">as tablets, a syrup or as a solution for injection and may be administered orally, intravenously or </span></li>
+    <li><span class="segment a-seg" data-start="512.84" data-end="518.84" title="8:32">intramusculi at a dose of 10 milligrams at hourly. It is an anti-imetic used in the treatment of </span></li>
+    <li><span class="segment a-seg" data-start="518.84" data-end="524.04" title="8:38">nausea and vomiting due to a variety of causes, including general anaesthetics, nopiates. </span></li>
+    <li><span class="segment a-seg" data-start="524.04" data-end="528.68" title="8:44">It is also a prokinetic and is used in the treatment of digestive disorders such as </span></li>
+    <li><span class="segment a-seg" data-start="528.68" data-end="535.24" title="8:48">hyetas hernia and reflux esophagitis. Both of its actions as anti-imetic and prokinetic are </span></li>
+    <li><span class="segment a-seg" data-start="535.24" data-end="541.64" title="8:55">useful in the treatment of migraine. Metaclopromide acts as an anti-imetic by blocking dopamine </span></li>
+    <li><span class="segment a-seg" data-start="541.64" data-end="547.56" title="9:01">receptors centrally at the chemoreceptor trigger zone. Its prokinetic actions are mediated by </span></li>
+    <li><span class="segment a-seg" data-start="547.56" data-end="554.52" title="9:07">antagonism of peripheral dopaminergic receptors, augmentation of peripheral colonergic responses </span></li>
+    <li><span class="segment a-seg" data-start="554.52" data-end="560.6" title="9:14">and a direct action increasing smooth muscle tone. It also blocks 5-HT3 receptors. </span></li>
+    <li><span class="segment a-seg" data-start="560.76" data-end="567.16" title="9:20">The side effects include extra pyramidal effects, including dystonic reactions and </span></li>
+    <li><span class="segment a-seg" data-start="567.16" data-end="572.68" title="9:27">neuroelectric malignant syndrome. Cardiovascular side effects, including hypotension, </span></li>
+    <li><span class="segment a-seg" data-start="572.68" data-end="579.88" title="9:32">antacute or bradycardias, may occur. Prolactin levels increase. Metaclopromide is well absorbed </span></li>
+    <li><span class="segment a-seg" data-start="579.88" data-end="586.36" title="9:39">but has variable first-pass metabolism, between 30 to 90%. It is metabolised in the liver and </span></li>
+    <li><span class="segment a-seg" data-start="586.44" data-end="593.24" title="9:46">excreted mainly in the urine. What's the feature of the neuroelectric malignant syndrome and how did </span></li>
+    <li><span class="segment a-seg" data-start="593.24" data-end="600.28" title="9:53">you treat it? The neuroelectric malignant syndrome is characterized by hyperthermia, </span></li>
+    <li><span class="segment a-seg" data-start="600.28" data-end="606.12" title="10:00">fluctuating conscious level, muscle rigidity and autonomic dysfunction, causing pallor, </span></li>
+    <li><span class="segment a-seg" data-start="606.12" data-end="613.4" title="10:06">tachycardia, sweating, labar blood pressure and urinary incontinence. It is a potentially fatal </span></li>
+    <li><span class="segment a-seg" data-start="613.48" data-end="618.92" title="10:13">side effect of antipsychotic drugs and metaclopromide. There is no proven effective treatment, </span></li>
+    <li><span class="segment a-seg" data-start="618.92" data-end="624.44" title="10:18">so the drug must be discontinued, but cooling is appropriate and bromachryptine and dantraline </span></li>
+    <li><span class="segment a-seg" data-start="624.44" data-end="631.08" title="10:24">have been used. What other drugs can be used anti-emetics but don't fall into any of the </span></li>
+    <li><span class="segment a-seg" data-start="631.08" data-end="637.64" title="10:31">categories we've discussed? Other drugs found to have anti-emetic properties include steroids. </span></li>
+    <li><span class="segment a-seg" data-start="638.44" data-end="643.0" title="10:38">Thexamethasone has been used as an anti-emetic and chemotherapy but is currently used in </span></li>
+    <li><span class="segment a-seg" data-start="643.08" data-end="647.64" title="10:43">anesthesia to prevent nausea and vomiting. Its mechanism of action is not clear. </span></li>
+    <li><span class="segment a-seg" data-start="648.76" data-end="653.88" title="10:48">Canabenoids have some anti-emetic activity and anabolone has been used as an anti-emetic </span></li>
+    <li><span class="segment a-seg" data-start="653.88" data-end="660.76" title="10:53">for chemotherapy. The intravenous induction agent, Properfoal, also has anti-emetic properties </span></li>
+    <li><span class="segment a-seg" data-start="660.76" data-end="663.8" title="11:00">and has been used in low doses to treat nausea and vomiting. </span></li>
+    <li><span class="segment a-seg" data-start="664.68" data-end="668.52" title="11:04">Benzo diazepines have also been used in cancer chemotherapy as anti-emetics, </span></li>
+    <li><span class="segment a-seg" data-start="669.08" data-end="671.72" title="11:09">but their mode of action as anti-emetics is not clear. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="673.64" onclick="seekTo(673.64)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="673.64" data-end="677.48" title="11:13">Which anti-emetics can be used safely in Parkinson's disease? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="679.48" data-end="683.32" title="11:19">Parkinson's disease is caused by the loss of dopaminergic neurons, </span></li>
+    <li><span class="segment a-seg" data-start="683.32" data-end="687.88" title="11:23">so any drugs that reduced dopamine levels or blocked dopamine receptors were worse in the </span></li>
+    <li><span class="segment a-seg" data-start="687.88" data-end="694.12" title="11:27">condition. Therefore, dopamine antagonists should be avoided. For example, metaclopromide, </span></li>
+    <li><span class="segment a-seg" data-start="694.12" data-end="701.24" title="11:34">droperidol and prochloroparazine should not be used. Anticholinergic drugs that act centrally, </span></li>
+    <li><span class="segment a-seg" data-start="701.24" data-end="707.16" title="11:41">atropine and hyacine, should also be avoided as they can precipitate central anticholinergic </span></li>
+    <li><span class="segment a-seg" data-start="707.16" data-end="713.0" title="11:47">syndrome. Donperidone can be used safely, as although it is a dopamine antagonist, </span></li>
+    <li><span class="segment a-seg" data-start="713.0" data-end="719.72" title="11:53">it does not cross the blood-brain barrier. Five HT3 receptor antagonists and histamine </span></li>
+    <li><span class="segment a-seg" data-start="719.72" data-end="723.24" title="11:59">one receptor antagonists can be safely used as anti-emetics. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="725.24" onclick="seekTo(725.24)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="725.24" data-end="729.32" title="12:05">Have you heard about NK1 receptors and their role in nausea and vomiting? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="731.48" data-end="737.48" title="12:11">Neurokinine one receptors can be found in the GI tract. They are activated by substance P, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="737.48" onclick="seekTo(737.48)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="737.48" data-end="742.44" title="12:17">which is released from gastric mucosa if it becomes damaged. It is thought that they may act </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="742.44" data-end="748.12" title="12:22">in association with five HT3 receptors to trigger vagal afferents and induce formatting. </span></li>
+    <li><span class="segment a-seg" data-start="748.12" data-end="754.28" title="12:28">The NK1 receptor is a potential target for anti-emetic therapy, which is currently being investigated. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

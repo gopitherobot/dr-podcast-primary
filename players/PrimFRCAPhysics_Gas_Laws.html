@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Gas Laws</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Gas Laws</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Gas_Laws.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">21 questions &nbsp;|&nbsp; 140 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="6.32" title="0:00">Gas laws. </span><span class="segment" data-start="6.32" data-end="10.48" title="0:06">You will be expected to be able to competently discuss the gas laws. </span><span class="segment" data-start="10.48" data-end="14.48" title="0:10">They are very straightforward, but are the sort of thing that you can get confused about </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="14.48" onclick="seekTo(14.48)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="14.48" data-end="17.68" title="0:14">when you're put under pressure, pardon the pun. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="17.68" data-end="22.28" title="0:17">Make sure you read them through the night before your exam. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="22.28" onclick="seekTo(22.28)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="22.28" data-end="28.24" title="0:22">What are the differences between a solid, a liquid and a gas? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="28.24" data-end="32.12" title="0:28">You may not have been expecting a question like this, and you may have to return to your </span></li>
+    <li><span class="segment a-seg" data-start="32.12" data-end="33.52" title="0:32">A-level chemistry. </span></li>
+    <li><span class="segment a-seg" data-start="33.52" data-end="38.12" title="0:33">Do not try to make your answer too complicated, they just want a simple answer. </span></li>
+    <li><span class="segment a-seg" data-start="38.12" data-end="43.36" title="0:38">If you can, draw a diagram to accompany your answer. </span></li>
+    <li><span class="segment a-seg" data-start="43.36" data-end="50.36" title="0:43">All substances are composed of atoms or compounds of atoms called molecules. </span></li>
+    <li><span class="segment a-seg" data-start="50.36" data-end="55.64" title="0:50">In solids, the atoms or molecules are arranged in a tight lattice. </span></li>
+    <li><span class="segment a-seg" data-start="55.64" data-end="60.16" title="0:55">There are strong forces between all the molecules in the lattice. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="60.16" onclick="seekTo(60.16)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="60.16" data-end="66.36" title="1:00">What is interesting, and you may not necessarily expect, is that all the molecules are continuously </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="66.36" data-end="71.6" title="1:06">in motion, oscillating about a mean position. </span></li>
+    <li><span class="segment a-seg" data-start="71.6" data-end="76.84" title="1:11">In a liquid, the molecules have much more energy than in a solid, and the molecules are free </span></li>
+    <li><span class="segment a-seg" data-start="76.84" data-end="79.44" title="1:16">to move throughout the liquid. </span></li>
+    <li><span class="segment a-seg" data-start="79.44" data-end="84.36" title="1:19">There are still forces between the molecules, however these forces are much weaker than in </span></li>
+    <li><span class="segment a-seg" data-start="84.36" data-end="86.24" title="1:24">a solid. </span></li>
+    <li><span class="segment a-seg" data-start="86.24" data-end="93.2" title="1:26">These forces of attraction are called van der Waal forces. </span></li>
+    <li><span class="segment a-seg" data-start="93.2" data-end="98.54" title="1:33">If heat is added to a liquid, the molecules gain more kinetic energy. </span></li>
+    <li><span class="segment a-seg" data-start="98.54" data-end="103.86" title="1:38">As more heat is added, enough energy is gained so that the molecules can escape the van der </span></li>
+    <li><span class="segment a-seg" data-start="103.86" data-end="105.8" title="1:43">Waal forces. </span></li>
+    <li><span class="segment a-seg" data-start="105.8" data-end="113.16" title="1:45">This creates a gas or vapor, where the molecules are free to move individually. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="113.16" onclick="seekTo(113.16)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="113.16" data-end="116.8" title="1:53">What is Boil's law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="116.8" data-end="123.28" title="1:56">This perfect gas law, like all the others, needs to just roll off your tongue. </span></li>
+    <li><span class="segment a-seg" data-start="123.28" data-end="126.76" title="2:03">Boil's law is the first perfect gas law. </span></li>
+    <li><span class="segment a-seg" data-start="126.76" data-end="133.46" title="2:06">It states that at a constant temperature, the volume of a fixed mass of gas is inversely </span></li>
+    <li><span class="segment a-seg" data-start="133.46" data-end="136.2" title="2:13">proportional to its pressure. </span></li>
+    <li><span class="segment a-seg" data-start="136.2" data-end="145.68" title="2:16">Therefore, at a constant temperature, V is proportional to 1 over P. This can be rearranged </span></li>
+    <li><span class="segment a-seg" data-start="145.68" data-end="152.96" title="2:25">so that the volume multiplied by pressure is equal to a constant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="152.96" onclick="seekTo(152.96)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="152.96" data-end="158.24" title="2:32">Can you tell me a clinical application of Boil's law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="158.24" data-end="163.72" title="2:38">Knowledge of Boil's law allows us to calculate the amount of oxygen available from an oxygen </span></li>
+    <li><span class="segment a-seg" data-start="163.72" data-end="164.72" title="2:43">cylinder. </span></li>
+    <li><span class="segment a-seg" data-start="165.08" data-end="170.04" title="2:45">Boil's law states that PV is equal to a constant. </span></li>
+    <li><span class="segment a-seg" data-start="170.04" data-end="180.44" title="2:50">So it follows that P1 multiplied by V1 is equal to P2 multiplied by V2. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="180.44" onclick="seekTo(180.44)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="180.44" data-end="190.04" title="3:00">When full, a size E oxygen cylinder has a pressure of 13,700 kilopascals and an internal volume </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="190.04" data-end="192.48" title="3:10">of 10 litres. </span></li>
+    <li><span class="segment a-seg" data-start="192.48" data-end="200.08" title="3:12">This pressure is gauge pressure, so the atmospheric pressure of 101 kilopascals must be included </span></li>
+    <li><span class="segment a-seg" data-start="200.08" data-end="203.0" title="3:20">to make the absolute pressure. </span></li>
+    <li><span class="segment a-seg" data-start="203.0" data-end="209.56" title="3:23">Remember, absolute pressure equals gauge pressure plus atmospheric pressure. </span></li>
+    <li><span class="segment a-seg" data-start="209.56" data-end="219.4" title="3:29">So P1 equals 13,801 kilopascals, whilst V1 equals 10 litres. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="219.4" onclick="seekTo(219.4)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="219.4" data-end="225.64" title="3:39">When the oxygen is released from the cylinder, it is released at atmospheric pressure 101 </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="225.64" data-end="227.2" title="3:45">kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="227.2" data-end="229.36" title="3:47">This is P2. </span></li>
+    <li><span class="segment a-seg" data-start="229.36" data-end="236.48" title="3:49">By rearranging the formula, we are able to work out the only variable we don't know, V2. </span></li>
+    <li><span class="segment a-seg" data-start="236.48" data-end="243.8" title="3:56">Therefore, at atmospheric pressure, the volume of oxygen available from a full size E oxygen </span></li>
+    <li><span class="segment a-seg" data-start="243.88" data-end="250.16" title="4:03">cylinder is 1,380 litres. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="250.16" onclick="seekTo(250.16)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="250.16" data-end="253.68" title="4:10">What is Charles' law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="253.68" data-end="257.84" title="4:13">Charles' law is the second perfect gas law. </span></li>
+    <li><span class="segment a-seg" data-start="257.84" data-end="266.48" title="4:17">It states that at a constant pressure, the volume of a gas is proportional to the absolute temperature. </span></li>
+    <li><span class="segment a-seg" data-start="266.48" data-end="277.08" title="4:26">So V is proportional to T. Put a different way, V over T is equal to a constant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="277.08" onclick="seekTo(277.08)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="277.08" data-end="281.24" title="4:37">What is the universal gas law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="281.24" data-end="287.28" title="4:41">Boils in Charles' law can be combined together to form the universal gas law. </span></li>
+    <li><span class="segment a-seg" data-start="287.28" data-end="294.52" title="4:47">The universal gas law states that pressure, multiplied by volume, is equal to the number </span></li>
+    <li><span class="segment a-seg" data-start="294.52" data-end="302.8" title="4:54">of moles of a gas, multiplied by the universal gas constant, multiplied by the temperature, </span></li>
+    <li><span class="segment a-seg" data-start="302.8" data-end="312.44" title="5:02">or PV equals NRT, where N is the number of moles of a gas, and R is the universal gas </span></li>
+    <li><span class="segment a-seg" data-start="312.44" data-end="315.68" title="5:12">constant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="315.68" onclick="seekTo(315.68)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="315.68" data-end="320.2" title="5:15">What is the third perfect gas law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="320.2" data-end="325.92" title="5:20">The third perfect gas law is sometimes called Gay-Lusac's law. </span></li>
+    <li><span class="segment a-seg" data-start="325.92" data-end="332.64" title="5:25">This law states that at a constant volume, the absolute pressure of a given gas is directly </span></li>
+    <li><span class="segment a-seg" data-start="332.64" data-end="341.88" title="5:32">proportional to the absolute temperature, thus P is proportional to T, or P over T is equal </span></li>
+    <li><span class="segment a-seg" data-start="341.88" data-end="345.2" title="5:41">to a constant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="345.2" onclick="seekTo(345.2)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="345.2" data-end="350.96" title="5:45">What is the clinical application of the third perfect gas law? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="350.96" data-end="357.04" title="5:50">A hydrogen thermometer relies on the third gas law for temperature measurement. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="357.04" onclick="seekTo(357.04)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="357.04" data-end="362.84" title="5:57">When a constant volume of hydrogen is heated, it results in a rising pressure. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="362.84" data-end="368.36" title="6:02">This pressure change can be accurately recorded, and it gives a measure of the absolute temperature </span></li>
+    <li><span class="segment a-seg" data-start="368.36" data-end="371.56" title="6:08">increase. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="371.56" onclick="seekTo(371.56)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="371.56" data-end="376.2" title="6:11">What is definition of critical temperature? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="376.2" data-end="382.8" title="6:16">The critical temperature is the temperature above which a gas cannot be liquefied regardless </span></li>
+    <li><span class="segment a-seg" data-start="382.8" data-end="387.04" title="6:22">of how much pressure is applied. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="387.04" onclick="seekTo(387.04)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="387.04" data-end="391.08" title="6:27">What is the critical pressure? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="391.08" data-end="398.0" title="6:31">It is the pressure needed to liquefy the gas at its critical temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="398.0" onclick="seekTo(398.0)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="398.0" data-end="402.24" title="6:38">What is the difference between a gas and a vapor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="402.24" data-end="407.56" title="6:42">A gas is above its critical temperature, whilst the vapor is a substance in its gaseous </span></li>
+    <li><span class="segment a-seg" data-start="407.56" data-end="412.36" title="6:47">form at a temperature under its critical temperature. </span></li>
+    <li><span class="segment a-seg" data-start="412.36" data-end="418.68" title="6:52">This means a gas cannot be liquefied, despite how much pressure is applied, whereas a vapor </span></li>
+    <li><span class="segment a-seg" data-start="418.68" data-end="423.24" title="6:58">can be liquefied with increased pressure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="423.24" onclick="seekTo(423.24)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="423.24" data-end="427.96" title="7:03">What is Dalton's law of partial pressures? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="427.96" data-end="433.48" title="7:07">Dalton's law of partial pressures states that in a mixture of gases, the pressure each gas </span></li>
+    <li><span class="segment a-seg" data-start="433.48" data-end="439.04" title="7:13">exerts is the same as it would exert if it alone occupied the same volume. </span></li>
+    <li><span class="segment a-seg" data-start="439.04" data-end="450.48" title="7:19">For example, a cylinder filled with air is composed of 20.93% oxygen and 79.07% nitrogen. </span></li>
+    <li><span class="segment a-seg" data-start="450.48" data-end="456.2" title="7:30">The full cylinder of air has an ambient pressure of 100 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="456.2" data-end="463.04" title="7:36">According to Dalton's law, it is clear that the oxygen exerts 20.93 kilopascals, whilst </span></li>
+    <li><span class="segment a-seg" data-start="463.04" data-end="469.24" title="7:43">the nitrogen exerts 79.07 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="469.24" data-end="476.36" title="7:49">Dalton's law is also relevant for the partial pressures of the different gases in the alveoli. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="486.0" onclick="seekTo(486.0)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="486.0" data-end="489.28" title="8:06">What is Henry's law? </span><span class="segment q-seg" data-start="489.28" data-end="494.16" title="8:09">When a liquid is placed in a closed container, an equilibrium will be established between </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="494.16" data-end="498.08" title="8:14">the vapor of the liquid and the liquid itself. </span></li>
+    <li><span class="segment a-seg" data-start="498.08" data-end="503.08" title="8:18">In addition, there is normally another gas present above the surface of the liquid, often </span></li>
+    <li><span class="segment a-seg" data-start="503.08" data-end="504.52" title="8:23">nitrogen. </span></li>
+    <li><span class="segment a-seg" data-start="504.56" data-end="510.04" title="8:24">Again, with time, an equilibrium will form between molecules of nitrogen dissolved within </span></li>
+    <li><span class="segment a-seg" data-start="510.04" data-end="512.72" title="8:30">the liquid and as a gas. </span></li>
+    <li><span class="segment a-seg" data-start="512.72" data-end="518.08" title="8:32">Henry's law states that at a particular temperature, the amount of gas dissolved in </span></li>
+    <li><span class="segment a-seg" data-start="518.08" data-end="525.8" title="8:38">a liquid is proportional to the partial pressure of the gas in equilibrium with the liquid. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="525.8" onclick="seekTo(525.8)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="525.8" data-end="529.8" title="8:45">When is Henry's law important? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="529.8" data-end="534.88" title="8:49">Henry's law is important when considering hyperbaric oxygen therapy. </span></li>
+    <li><span class="segment a-seg" data-start="534.88" data-end="541.6" title="8:54">According to Henry's law, the amount of molecules of gas, in this case oxygen, that will dissolve </span></li>
+    <li><span class="segment a-seg" data-start="541.6" data-end="547.84" title="9:01">in the solvent, in this example, the plasma, is directly proportional to the partial pressure </span></li>
+    <li><span class="segment a-seg" data-start="547.84" data-end="551.72" title="9:07">of the gas at the surface of the liquid. </span></li>
+    <li><span class="segment a-seg" data-start="551.72" data-end="557.24" title="9:11">At atmospheric pressure and breathing air, the amount of dissolved oxygen carried by the </span></li>
+    <li><span class="segment a-seg" data-start="557.24" data-end="560.84" title="9:17">blood is very low and normally insignificant. </span></li>
+    <li><span class="segment a-seg" data-start="560.84" data-end="566.88" title="9:20">However, if the patient is exposed to three atmospheres of pressure, the amount of oxygen </span></li>
+    <li><span class="segment a-seg" data-start="566.88" data-end="572.2" title="9:26">dissolved in the blood increases dramatically, according to Henry's law. </span></li>
+    <li><span class="segment a-seg" data-start="572.2" data-end="576.04" title="9:32">Henry's law is also important for divers. </span></li>
+    <li><span class="segment a-seg" data-start="576.04" data-end="582.32" title="9:36">Recreational divers use compressed air mixtures, which they breathe at hyperbaric pressures. </span></li>
+    <li><span class="segment a-seg" data-start="582.32" data-end="588.32" title="9:42">Because every 10 meters they descend, the pressure increases by one atmosphere. </span></li>
+    <li><span class="segment a-seg" data-start="588.32" data-end="593.72" title="9:48">Breathing these gases under pressure causes the tissues to become saturated with nitrogen. </span></li>
+    <li><span class="segment a-seg" data-start="593.72" data-end="599.68" title="9:53">Then, if the diver ascends too quickly, the partial pressure of the nitrogen in the tissues </span></li>
+    <li><span class="segment a-seg" data-start="599.68" data-end="605.28" title="9:59">will exceed the ambient pressure, so the nitrogen will come out of solution of small bubbles </span></li>
+    <li><span class="segment a-seg" data-start="605.28" data-end="610.88" title="10:05">into the joints in circulation, causing a condition called decompression sickness or the </span></li>
+    <li><span class="segment a-seg" data-start="610.88" data-end="613.32" title="10:10">bend. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="613.32" onclick="seekTo(613.32)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="613.32" data-end="618.0" title="10:13">What is Avogadro's constant? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="618.0" data-end="624.96" title="10:18">Avogadro's constant states that equal molar volumes of all gases under standard temperature </span></li>
+    <li><span class="segment a-seg" data-start="624.96" data-end="628.76" title="10:24">and pressure will occupy the same volume. </span></li>
+    <li><span class="segment a-seg" data-start="628.76" data-end="635.32" title="10:28">However, because the molecular weights of different gases varies, the actual mass of the different </span></li>
+    <li><span class="segment a-seg" data-start="635.32" data-end="637.72" title="10:35">gases is different. </span></li>
+    <li><span class="segment a-seg" data-start="637.72" data-end="643.18" title="10:37">So it is more convenient to express the quantity of the gas in the number of molecules. </span></li>
+    <li><span class="segment a-seg" data-start="643.18" data-end="645.96" title="10:43">This is called the mole. </span></li>
+    <li><span class="segment a-seg" data-start="645.96" data-end="651.56" title="10:45">A mole is the quantity of a substance that contains the same number of molecules as there </span></li>
+    <li><span class="segment a-seg" data-start="651.56" data-end="658.16" title="10:51">are atoms in 0.012 grams of carbon 12. </span></li>
+    <li><span class="segment a-seg" data-start="658.16" data-end="667.6" title="10:58">This number is 6.02 times 10 to the 23 molecules, and is known as Avogadro's number. </span></li>
+    <li><span class="segment a-seg" data-start="667.6" data-end="675.28" title="11:07">So one mole of any gas at standard temperature and pressure will contain 6.02 times 10 to </span></li>
+    <li><span class="segment a-seg" data-start="675.28" data-end="682.32" title="11:15">the 23 molecules, and will occupy 22.4 litres. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="682.32" onclick="seekTo(682.32)">
+    <div class="q-label">Q20</div>
+    <div class="q-body"><span class="segment q-seg" data-start="682.32" data-end="687.48" title="11:22">How many molecules are there and 32 grams of oxygen? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="687.48" data-end="693.12" title="11:27">The molecular weight of oxygen is 32.32 grams. </span></li>
+    <li><span class="segment a-seg" data-start="693.12" data-end="700.28" title="11:33">So according to Avogadro's constant, this will contain one mole, or 6.02 times 10 to </span></li>
+    <li><span class="segment a-seg" data-start="700.28" data-end="703.96" title="11:40">the 23 molecules. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="703.96" onclick="seekTo(703.96)">
+    <div class="q-label">Q21</div>
+    <div class="q-body"><span class="segment q-seg" data-start="703.96" data-end="709.96" title="11:43">When is Avogadro's hypothesis used in anesthetic practice? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="709.96" data-end="714.6" title="11:49">Avogadro's law is used to calibrate an anesthetic vaporiser. </span></li>
+    <li><span class="segment a-seg" data-start="714.6" data-end="721.68" title="11:54">On a very basic level, imagine you have a vaporiser containing 20ml of cevafluorane, with a steady </span></li>
+    <li><span class="segment a-seg" data-start="721.68" data-end="727.6" title="12:01">stream of oxygen flowing into the vaporiser, completely vaporising the cevafluorane into </span></li>
+    <li><span class="segment a-seg" data-start="727.6" data-end="732.44" title="12:07">224 litres of oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="732.44" data-end="739.88" title="12:12">The density of cevafluorane is 1 gram per mil, and the molecular weight is 200. </span></li>
+    <li><span class="segment a-seg" data-start="739.88" data-end="746.72" title="12:19">So one mole of cevafluorane is 200 grams, and according to Avogadro's hypothesis, will </span></li>
+    <li><span class="segment a-seg" data-start="746.72" data-end="750.28" title="12:26">occupy 22.4 litres. </span></li>
+    <li><span class="segment a-seg" data-start="750.28" data-end="756.92" title="12:30">We only have 20 ml of cevafluorane, which is equivalent to 1 tenth of a mole of cevafluorane. </span></li>
+    <li><span class="segment a-seg" data-start="756.92" data-end="764.68" title="12:36">So we'll occupy 1 tenth of 22.4 litres, which is 2.24 litres. </span></li>
+    <li><span class="segment a-seg" data-start="764.68" data-end="772.16" title="12:44">This 2.24 litres of cevafluorane is vaporised into 224 litres of oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="772.16" data-end="781.04" title="12:52">So the concentration of cevafluorane will be 2.24 divided by 224, which is 1 per cent. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

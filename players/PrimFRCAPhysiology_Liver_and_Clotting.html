@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Liver and Clotting</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Liver and Clotting</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Liver_and_Clotting.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 213 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="8.32" title="0:00">The Liver and Clotting </span><span class="segment" data-start="8.32" data-end="12.52" title="0:08">This podcast accompanies the podcast called Anticoagulants. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="12.52" onclick="seekTo(12.52)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="12.52" data-end="18.16" title="0:12">What are the functions of the liver? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="18.16" data-end="20.36" title="0:18">Remember to classify your answer. </span></li>
+    <li><span class="segment a-seg" data-start="20.36" data-end="23.56" title="0:20">This will make answering the question significantly easier. </span></li>
+    <li><span class="segment a-seg" data-start="23.56" data-end="28.32" title="0:23">We only briefly mention drug metabolism in this podcast as it is covered in significantly </span></li>
+    <li><span class="segment a-seg" data-start="28.32" data-end="34.16" title="0:28">more detail in our pharmacokinetics one podcast. </span></li>
+    <li><span class="segment a-seg" data-start="34.16" data-end="41.04" title="0:34">The function of the liver can be divided into three broad categories, the metabolic, the synthetic </span></li>
+    <li><span class="segment a-seg" data-start="41.04" data-end="43.8" title="0:41">and the exochrine function. </span></li>
+    <li><span class="segment a-seg" data-start="43.8" data-end="48.56" title="0:43">The liver is responsible for the metabolism of a vast number of substances which are produced </span></li>
+    <li><span class="segment a-seg" data-start="48.56" data-end="53.36" title="0:48">by the digestion and absorption of food from the intestine. </span></li>
+    <li><span class="segment a-seg" data-start="53.36" data-end="59.96" title="0:53">Examples of substances metabolized by the liver include carbohydrates, proteins, lipoproteins </span></li>
+    <li><span class="segment a-seg" data-start="59.96" data-end="62.28" title="0:59">and fatty acids. </span></li>
+    <li><span class="segment a-seg" data-start="62.28" data-end="69.2" title="1:02">The liver is also important for drug and toxin metabolism, which occurs in two phases. </span></li>
+    <li><span class="segment a-seg" data-start="69.2" data-end="75.28" title="1:09">The liver synthesizes a number of different proteins, such as lipoproteins and glycoproteins, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="75.28" onclick="seekTo(75.28)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="75.28" data-end="78.52" title="1:15">which have important transport functions. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="78.52" data-end="86.8" title="1:18">Alpha 1 anti-tripsine, anti-thrombin 3, C-reactive protein and albumin are also proteins produced </span></li>
+    <li><span class="segment a-seg" data-start="86.8" data-end="88.6" title="1:26">by the liver. </span></li>
+    <li><span class="segment a-seg" data-start="88.6" data-end="94.52" title="1:28">The plasma albumin correlates well with the synthetic activity of the liver, however because the </span></li>
+    <li><span class="segment a-seg" data-start="94.52" data-end="102.44" title="1:34">half-life of albumin is about 20 days, it is a poor marker of acute liver damage. </span></li>
+    <li><span class="segment a-seg" data-start="102.44" data-end="106.24" title="1:42">Clotting factors are also synthesized in the liver. </span></li>
+    <li><span class="segment a-seg" data-start="106.24" data-end="113.76" title="1:46">Urea is synthesized by the liver from ammonia, the toxic end product of amino acid degradation. </span></li>
+    <li><span class="segment a-seg" data-start="113.76" data-end="118.4" title="1:53">One of the exochrine functions of the liver is the production of bile salts and other </span></li>
+    <li><span class="segment a-seg" data-start="118.4" data-end="124.32" title="1:58">alkaline fluids which are used for the digestion and absorption of fats and for the neutralization </span></li>
+    <li><span class="segment a-seg" data-start="124.32" data-end="128.08" title="2:04">of gastric acid in the intestines. </span></li>
+    <li><span class="segment a-seg" data-start="128.08" data-end="135.44" title="2:08">Another exochrine function is the secretion of bilirubin and other waste products. </span></li>
+    <li><span class="segment a-seg" data-start="135.44" data-end="139.96" title="2:15">Add the blood supply to the liver. </span></li>
+    <li><span class="segment a-seg" data-start="139.96" data-end="144.52" title="2:19">The blood supply to the liver is unique, as it is derived from the hepatic artery and the </span></li>
+    <li><span class="segment a-seg" data-start="144.52" data-end="147.16" title="2:24">hepatic portal vein. </span></li>
+    <li><span class="segment a-seg" data-start="147.16" data-end="153.36" title="2:27">The liver receives 25% of the cardiac output, which equates to approximately 1.5 liters </span></li>
+    <li><span class="segment a-seg" data-start="153.36" data-end="155.32" title="2:33">per minute. </span></li>
+    <li><span class="segment a-seg" data-start="155.32" data-end="161.4" title="2:35">One third of the liver blood supply, 500ml a minute, is supplied by the hepatic artery, </span></li>
+    <li><span class="segment a-seg" data-start="161.4" data-end="167.16" title="2:41">plus the remaining two thirds is supplied by the hepatic portal vein. </span></li>
+    <li><span class="segment a-seg" data-start="167.16" data-end="174.76" title="2:47">Blood traveling in the hepatic artery is approximately 98% saturated with oxygen, as you would expect </span></li>
+    <li><span class="segment a-seg" data-start="174.76" data-end="176.56" title="2:54">in most arteries. </span></li>
+    <li><span class="segment a-seg" data-start="176.56" data-end="183.44" title="2:56">However, the hepatic portal vein drains blood from the large and small intestines, spleen, </span></li>
+    <li><span class="segment a-seg" data-start="183.44" data-end="186.0" title="3:03">stomach, pancreas and gallbladder. </span></li>
+    <li><span class="segment a-seg" data-start="186.0" data-end="190.72" title="3:06">Therefore, the oxygen saturation of blood entering the liver from the hepatic portal vein </span></li>
+    <li><span class="segment a-seg" data-start="190.72" data-end="195.76" title="3:10">is significantly lower than normal arterial supply. </span></li>
+    <li><span class="segment a-seg" data-start="195.76" data-end="203.4" title="3:15">In the fasting state, the oxygen saturation in the portal vein is approximately 85%. </span></li>
+    <li><span class="segment a-seg" data-start="203.4" data-end="210.68" title="3:23">But this decreases further with gut activity and can be as low as 70%. </span></li>
+    <li><span class="segment a-seg" data-start="210.68" data-end="216.56" title="3:30">Branches of the hepatic artery and the hepatic portal vein travel together with a bile-canact </span></li>
+    <li><span class="segment a-seg" data-start="216.56" data-end="220.64" title="3:36">liculus, forming what is called the hepatic triad. </span></li>
+    <li><span class="segment a-seg" data-start="220.64" data-end="226.64" title="3:40">Eventually, the two vessels in the hepatic triad, the venial and the arterial, will join </span></li>
+    <li><span class="segment a-seg" data-start="226.64" data-end="230.12" title="3:46">together to produce sinusoids. </span></li>
+    <li><span class="segment a-seg" data-start="230.12" data-end="236.4" title="3:50">These sinusoids create a specialized capillary system which optimizes exchange within the </span></li>
+    <li><span class="segment a-seg" data-start="236.4" data-end="239.16" title="3:56">hepatocytes. </span></li>
+    <li><span class="segment a-seg" data-start="239.16" data-end="243.64" title="3:59">Venus blood from the liver returns to the inferior vena cava through the right and left </span></li>
+    <li><span class="segment a-seg" data-start="243.64" data-end="245.64" title="4:03">hepatic veins. </span></li>
+    <li><span class="segment a-seg" data-start="245.64" data-end="252.28" title="4:05">A separate set of veins drain the chordate lobe of the liver. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="252.28" onclick="seekTo(252.28)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="252.28" data-end="257.08" title="4:12">How is liver blood flow regulated? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="257.08" data-end="261.52" title="4:17">Try to classify the different mechanisms which regulate liver blood flow before describing </span></li>
+    <li><span class="segment a-seg" data-start="261.52" data-end="265.52" title="4:21">each individually. </span></li>
+    <li><span class="segment a-seg" data-start="265.52" data-end="270.56" title="4:25">Liver blood flow is regulated by intrinsic and extrinsic mechanisms. </span></li>
+    <li><span class="segment a-seg" data-start="270.56" data-end="275.84" title="4:30">An intrinsic mechanism for regulation of liver blood flow is auto-regulation in the hepatic </span></li>
+    <li><span class="segment a-seg" data-start="275.84" data-end="277.64" title="4:35">artery. </span></li>
+    <li><span class="segment a-seg" data-start="277.64" data-end="283.32" title="4:37">If the hepatic artery pressure drops, then the flow is maintained by a decrease in hepatic </span></li>
+    <li><span class="segment a-seg" data-start="283.32" data-end="285.8" title="4:43">arterial resistance. </span></li>
+    <li><span class="segment a-seg" data-start="285.8" data-end="295.36" title="4:45">The portal vein has no auto-regulation and as a result, flow is proportional to pressure. </span></li>
+    <li><span class="segment a-seg" data-start="295.36" data-end="300.28" title="4:55">Another intrinsic mechanism which controls liver blood flow depends on the hepatic artery and </span></li>
+    <li><span class="segment a-seg" data-start="300.28" data-end="305.6" title="5:00">hepatic portal vein semi-reciprocal interrelationship. </span></li>
+    <li><span class="segment a-seg" data-start="305.6" data-end="310.2" title="5:05">This describes how, if there is a reduction in blood flow in the portal vein, there is </span></li>
+    <li><span class="segment a-seg" data-start="310.2" data-end="316.36" title="5:10">a compensatory decrease in resistance in the hepatic artery so that arterial blood flow </span></li>
+    <li><span class="segment a-seg" data-start="316.36" data-end="319.4" title="5:16">to the liver increases. </span></li>
+    <li><span class="segment a-seg" data-start="319.4" data-end="323.88" title="5:19">It is only a semi-reciprocal relationship because if there is a reduction in blood flow </span></li>
+    <li><span class="segment a-seg" data-start="323.88" data-end="329.72" title="5:23">in the hepatic artery, the portal vein is unable to auto-regulate so there is little change </span></li>
+    <li><span class="segment a-seg" data-start="329.72" data-end="332.36" title="5:29">in portal blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="332.36" data-end="338.8" title="5:32">This relationship is also sometimes known as the hepatic arterial buffer response. </span></li>
+    <li><span class="segment a-seg" data-start="338.8" data-end="346.56" title="5:38">A denosine is thought to be responsible for the arterial buffer response. </span></li>
+    <li><span class="segment a-seg" data-start="346.56" data-end="351.68" title="5:46">There are many blood-borne factors which can extrinsically affect liver blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="351.68" data-end="358.24" title="5:51">The hepatic artery contains alpha and beta adrenoceptors alongside dopamine receptors </span></li>
+    <li><span class="segment a-seg" data-start="358.24" data-end="364.72" title="5:58">whilst the portal vein has only alpha adrenoceptors and dopaminergic receptors. </span></li>
+    <li><span class="segment a-seg" data-start="364.72" data-end="369.92" title="6:04">This means that adrenaline will initially cause vasoconstriction due to alpha adrenoceptor </span></li>
+    <li><span class="segment a-seg" data-start="369.92" data-end="376.48" title="6:09">effects followed by vasodilation due to beta adrenoceptor effects. </span></li>
+    <li><span class="segment a-seg" data-start="376.48" data-end="382.44" title="6:16">In the portal vein however, adrenaline will only have vasodilatory actions because it </span></li>
+    <li><span class="segment a-seg" data-start="382.44" data-end="386.04" title="6:22">only has beta adrenoceptors. </span></li>
+    <li><span class="segment a-seg" data-start="386.04" data-end="393.52" title="6:26">With physiological concentrations, dopamine has minimum effects on the hepatic vasculature. </span></li>
+    <li><span class="segment a-seg" data-start="393.52" data-end="400.36" title="6:33">Glucogon causes vasodilation of the hepatic artery and portal vein and therefore increases </span></li>
+    <li><span class="segment a-seg" data-start="400.36" data-end="402.6" title="6:40">hepatic blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="402.6" data-end="410.08" title="6:42">In contrast, vasopressin constricts the hepatic vasculature and thus decreases hepatic blood </span></li>
+    <li><span class="segment a-seg" data-start="410.08" data-end="413.24" title="6:50">flow. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="413.24" onclick="seekTo(413.24)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="413.24" data-end="418.24" title="6:53">How does hepatic blood flow alter during respiration? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="418.24" data-end="423.24" title="6:58">This is important to an anaesthetist so make sure you understand how hepatic blood flow alters </span></li>
+    <li><span class="segment a-seg" data-start="423.24" data-end="427.96" title="7:03">drawing the respiratory cycle. </span></li>
+    <li><span class="segment a-seg" data-start="427.96" data-end="435.0" title="7:07">During normal, spontaneous breathing, hepatic venous outflow is reduced during inspiration </span></li>
+    <li><span class="segment a-seg" data-start="435.0" data-end="438.68" title="7:15">but increased during expiration. </span></li>
+    <li><span class="segment a-seg" data-start="438.68" data-end="443.48" title="7:18">In positive pressure ventilation, there is a decrease in hepatic blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="443.48" data-end="448.48" title="7:23">This is thought to be as a result of reduced cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="448.48" data-end="453.6" title="7:28">Partial pressure of calm dioxide also influences hepatic blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="453.6" data-end="459.0" title="7:33">Hypocapnea causes a reduction in hepatic blood flow due to a reduction in portal vein blood </span></li>
+    <li><span class="segment a-seg" data-start="459.0" data-end="465.16" title="7:39">flow rather than hepatic arterial blood flow as a result of increasing resistance in the </span></li>
+    <li><span class="segment a-seg" data-start="465.16" data-end="467.16" title="7:45">portal system. </span></li>
+    <li><span class="segment a-seg" data-start="467.16" data-end="472.32" title="7:47">The reverse occurs in hypocapnea. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="472.32" onclick="seekTo(472.32)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="472.32" data-end="476.68" title="7:52">What is the functional unit of the liver? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="476.68" data-end="484.2" title="7:56">It is a good idea to draw a simple diagram of a lobule as you describe it to the examiner. </span></li>
+    <li><span class="segment a-seg" data-start="484.2" data-end="486.76" title="8:04">The liver has four different lobes. </span></li>
+    <li><span class="segment a-seg" data-start="486.76" data-end="493.28" title="8:06">Each lobe is made up of tens of thousands of hexagonal lobules which are only 1 to 2 millimeters </span></li>
+    <li><span class="segment a-seg" data-start="493.28" data-end="495.2" title="8:13">in diameter. </span></li>
+    <li><span class="segment a-seg" data-start="495.2" data-end="499.0" title="8:15">These lobules are the functional unit of the liver. </span></li>
+    <li><span class="segment a-seg" data-start="499.0" data-end="504.8" title="8:19">Each lobule has a central vein which will eventually become part of the hepatic vein. </span></li>
+    <li><span class="segment a-seg" data-start="504.8" data-end="511.2" title="8:24">Radiating out from this central vein are many single columns of hepatocytes. </span></li>
+    <li><span class="segment a-seg" data-start="511.2" data-end="518.48" title="8:31">Between the hepatocytes are small cannelliculae which eventually drain into bile ducts. </span></li>
+    <li><span class="segment a-seg" data-start="518.48" data-end="525.12" title="8:38">At the six corners of the lobule lie a hepatic triad consisting of branches from the hepatic </span></li>
+    <li><span class="segment a-seg" data-start="525.12" data-end="531.84" title="8:45">artery, hepatic portal vein and the bile duct. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="531.84" onclick="seekTo(531.84)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="531.84" data-end="535.8" title="8:51">Tell me about bile. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="535.8" data-end="540.52" title="8:55">The hepaticites secrete a fluid known as hepatic bile. </span></li>
+    <li><span class="segment a-seg" data-start="540.52" data-end="549.16" title="9:00">It is isotonic and contains bile salts, bile pigments, cholesterol, lecithin and mucus. </span></li>
+    <li><span class="segment a-seg" data-start="549.16" data-end="554.52" title="9:09">As this fluid passes along the bile duct it is modified and bicarbonate and water are </span></li>
+    <li><span class="segment a-seg" data-start="554.52" data-end="556.36" title="9:14">added to it. </span></li>
+    <li><span class="segment a-seg" data-start="556.36" data-end="562.4" title="9:16">The liver can produce between 500 to 1000 mils of bile per day. </span></li>
+    <li><span class="segment a-seg" data-start="562.4" data-end="567.88" title="9:22">The bile will pass through the bile duct into either the right or left hepatic duct and </span></li>
+    <li><span class="segment a-seg" data-start="567.88" data-end="574.64" title="9:27">then into the common bile duct where it is either stored in the gall platter or passes </span></li>
+    <li><span class="segment a-seg" data-start="574.64" data-end="576.48" title="9:34">into the duodenum. </span></li>
+    <li><span class="segment a-seg" data-start="576.48" data-end="580.44" title="9:36">Let's move on to clotting. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="580.44" onclick="seekTo(580.44)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="580.44" data-end="586.08" title="9:40">If you cut yourself how does your body act to stop it bleeding? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="586.08" data-end="590.64" title="9:46">It is important that you describe the process in a simple and logical manner. </span></li>
+    <li><span class="segment a-seg" data-start="590.64" data-end="594.76" title="9:50">It is a complicated topic and discussing it in a logical format will help you structure </span></li>
+    <li><span class="segment a-seg" data-start="594.76" data-end="598.56" title="9:54">your answer. </span></li>
+    <li><span class="segment a-seg" data-start="598.56" data-end="603.92" title="9:58">It is important for the body to try and stop bleeding as soon as it can and it does this </span></li>
+    <li><span class="segment a-seg" data-start="603.92" data-end="607.12" title="10:03">using a process called hemostasis. </span></li>
+    <li><span class="segment a-seg" data-start="607.12" data-end="611.84" title="10:07">Image to a blood vessel exposes collagen fibres within the vessel wall. </span></li>
+    <li><span class="segment a-seg" data-start="611.84" data-end="617.16" title="10:11">This attracts platelets which adhere to the exposed collagen fibres. </span></li>
+    <li><span class="segment a-seg" data-start="617.16" data-end="623.84" title="10:17">This activates the platelets which then release a number of substances such as 5-hydroxytryptamine </span></li>
+    <li><span class="segment a-seg" data-start="623.84" data-end="633.76" title="10:23">or 5HT, thromboxin A2, adenosine diphosphate ADP and platelet activating factor. </span></li>
+    <li><span class="segment a-seg" data-start="633.76" data-end="639.36" title="10:33">With HT and thromboxin A2 both mediate vasoconstriction. </span></li>
+    <li><span class="segment a-seg" data-start="639.36" data-end="644.04" title="10:39">This not only helps to limit blood loss but also help prevents the clot from being washed </span></li>
+    <li><span class="segment a-seg" data-start="644.04" data-end="645.8" title="10:44">away. </span></li>
+    <li><span class="segment a-seg" data-start="645.8" data-end="652.32" title="10:45">Thromboxin A2 ADP and platelet activating factor attract more platelets to the injury site in </span></li>
+    <li><span class="segment a-seg" data-start="652.32" data-end="655.44" title="10:52">a process called aggregation. </span></li>
+    <li><span class="segment a-seg" data-start="655.44" data-end="659.08" title="10:55">This helps to form a soft plug in the injured vessel. </span></li>
+    <li><span class="segment a-seg" data-start="659.08" data-end="665.32" title="10:59">In order to strengthen this plug, fibrin, an insoluble filamentous protein, is integrated </span></li>
+    <li><span class="segment a-seg" data-start="665.32" data-end="671.76" title="11:05">amongst the platelets producing a firm and stable hemostatic plug. </span></li>
+    <li><span class="segment a-seg" data-start="671.76" data-end="676.4" title="11:11">Fibrin is converted from soluble plasma fibrinogen by thrombin. </span></li>
+    <li><span class="segment a-seg" data-start="676.4" data-end="681.2" title="11:16">This is the final stage of the clotting cascade. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="691.12" onclick="seekTo(691.12)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="691.12" data-end="695.6" title="11:31">Tell me more about the clotting cascade. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="695.6" data-end="700.2" title="11:35">The examiners are unlikely to ask you to write down the whole clotting cascade but you will </span></li>
+    <li><span class="segment a-seg" data-start="700.2" data-end="705.12" title="11:40">need to demonstrate a good understanding about the basic factors involved in the intrinsic, </span></li>
+    <li><span class="segment a-seg" data-start="705.12" data-end="708.44" title="11:45">the extrinsic and the final common pathway. </span></li>
+    <li><span class="segment a-seg" data-start="708.44" data-end="713.16" title="11:48">If possible it would be advisable to draw a very simple diagram as you discuss the clotting </span></li>
+    <li><span class="segment a-seg" data-start="713.24" data-end="717.48" title="11:53">cascade. </span></li>
+    <li><span class="segment a-seg" data-start="717.48" data-end="723.32" title="11:57">Classically the clotting cascade is considered to consist of two distinct pathways, the intrinsic </span></li>
+    <li><span class="segment a-seg" data-start="723.32" data-end="726.48" title="12:03">pathway and the extrinsic pathway. </span></li>
+    <li><span class="segment a-seg" data-start="726.48" data-end="731.84" title="12:06">These pathways are then thought to initiate the final common pathway resulting in the production </span></li>
+    <li><span class="segment a-seg" data-start="731.84" data-end="734.32" title="12:11">of fibrin. </span></li>
+    <li><span class="segment a-seg" data-start="734.32" data-end="741.84" title="12:14">Clotting factors exist in the blood in an inactive form and become activated during coagulation. </span></li>
+    <li><span class="segment a-seg" data-start="741.88" data-end="747.48" title="12:21">The intrinsic and the extrinsic pathway consist of a cascade of activation of these clotting </span></li>
+    <li><span class="segment a-seg" data-start="747.48" data-end="749.44" title="12:27">factors. </span></li>
+    <li><span class="segment a-seg" data-start="749.44" data-end="756.04" title="12:29">Each stage the cascade also leads to an amplification which more clotting factors produce with each </span></li>
+    <li><span class="segment a-seg" data-start="756.04" data-end="758.04" title="12:36">subsequent step. </span></li>
+    <li><span class="segment a-seg" data-start="758.04" data-end="764.4" title="12:38">The intrinsic pathway is activated by negatively charged surfaces such as collagen which is exposed </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="764.4" onclick="seekTo(764.4)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="764.4" data-end="767.8" title="12:44">when a blood vessel is damaged. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="767.8" data-end="774.36" title="12:47">The 12 interacts with the negatively charged surfaces on the collagen and activated factor </span></li>
+    <li><span class="segment a-seg" data-start="774.36" data-end="778.56" title="12:54">12a is produced. </span></li>
+    <li><span class="segment a-seg" data-start="778.56" data-end="786.88" title="12:58">Factor 12a activates precalurane which helps to produce more factor 12a. </span></li>
+    <li><span class="segment a-seg" data-start="786.88" data-end="792.88" title="13:06">The activation of factor 12 then leads to the sequential activation of factor 11 and </span></li>
+    <li><span class="segment a-seg" data-start="792.96" data-end="801.4" title="13:12">factor 9 and culminates in the activation of factor 10 by factor 9 with the help of factor </span></li>
+    <li><span class="segment a-seg" data-start="801.4" data-end="806.24" title="13:21">8 which is a cofactor. </span></li>
+    <li><span class="segment a-seg" data-start="806.24" data-end="811.52" title="13:26">The extrinsic pathway is so called because in order to activate this pathway a substance </span></li>
+    <li><span class="segment a-seg" data-start="811.52" data-end="817.32" title="13:31">known as tissue factor or thromboplastin which is not normally presenting in the vascular </span></li>
+    <li><span class="segment a-seg" data-start="817.32" data-end="820.4" title="13:37">system is required. </span></li>
+    <li><span class="segment a-seg" data-start="820.4" data-end="826.24" title="13:40">Thromboplastin is a lipoprotein which is found in high concentrations in the brain, lung </span></li>
+    <li><span class="segment a-seg" data-start="826.24" data-end="828.12" title="13:46">and placenta. </span></li>
+    <li><span class="segment a-seg" data-start="828.12" data-end="835.56" title="13:48">It is also expressed in monocytes and epithelial cells but only when activated by damaged cells. </span></li>
+    <li><span class="segment a-seg" data-start="835.56" data-end="843.92" title="13:55">Thromboplastin is a cofactor for the activation of factor 7 to factor 7a which then activates </span></li>
+    <li><span class="segment a-seg" data-start="843.92" data-end="845.92" title="14:03">factor 10. </span></li>
+    <li><span class="segment a-seg" data-start="846.0" data-end="854.56" title="14:06">Therefore both the intrinsic and extrinsic pathway lead to the activation of factor 10. </span></li>
+    <li><span class="segment a-seg" data-start="854.56" data-end="863.52" title="14:14">In the final common pathway activated factor 10a with the cofactor 5 converts prothrombin </span></li>
+    <li><span class="segment a-seg" data-start="863.52" data-end="865.8" title="14:23">into thrombin. </span></li>
+    <li><span class="segment a-seg" data-start="865.8" data-end="871.48" title="14:25">As we mentioned earlier thrombin then converts fibrinogen into fibrin monomers. </span></li>
+    <li><span class="segment a-seg" data-start="871.48" data-end="879.16" title="14:31">In order to form a stable clot the fibrin strands must be cross linked by factor 8 alpha. </span></li>
+    <li><span class="segment a-seg" data-start="879.16" data-end="888.32" title="14:39">Factor 8 is activated by thrombin as is factor 5 and factor 8 and other cofactors. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="888.32" onclick="seekTo(888.32)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="888.32" data-end="894.92" title="14:48">How do we test the intrinsic, the extrinsic and the common pathway? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="894.92" data-end="900.84" title="14:54">Think of the tests we use regularly to test the patient's clotting. </span></li>
+    <li><span class="segment a-seg" data-start="900.84" data-end="906.4" title="15:00">The intrinsic pathway is tested by measuring the activated partial thromboblastin time or </span></li>
+    <li><span class="segment a-seg" data-start="906.4" data-end="908.8" title="15:06">APTT. </span></li>
+    <li><span class="segment a-seg" data-start="908.8" data-end="914.44" title="15:08">Heprin therapy, disseminated intravascular coagulation and liver disease can affect the </span></li>
+    <li><span class="segment a-seg" data-start="914.44" data-end="918.52" title="15:14">intrinsic pathway and hence the APTT. </span></li>
+    <li><span class="segment a-seg" data-start="918.52" data-end="922.6" title="15:18">The extrinsic pathway is tested by measuring the prothrombin time. </span></li>
+    <li><span class="segment a-seg" data-start="922.6" data-end="927.96" title="15:22">However, the standardised way of testing the integrity of the extrinsic pathway is by using </span></li>
+    <li><span class="segment a-seg" data-start="928.04" data-end="931.88" title="15:28">the international normalised ratio. </span></li>
+    <li><span class="segment a-seg" data-start="931.88" data-end="938.72" title="15:31">The extrinsic pathway is affected in warfarin administration, vitamin deficiency, disseminated </span></li>
+    <li><span class="segment a-seg" data-start="938.72" data-end="943.08" title="15:38">intravascular coagulation and in liver disease. </span></li>
+    <li><span class="segment a-seg" data-start="943.08" data-end="950.76" title="15:43">The final common pathway is assessed by measuring the thrombin time. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="950.76" onclick="seekTo(950.76)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="950.76" data-end="955.36" title="15:50">How is coagulation controlled? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="955.36" data-end="960.2" title="15:55">In order to prevent uncontrolled coagulation, there are powerful inhibitors of coagulation </span></li>
+    <li><span class="segment a-seg" data-start="960.2" data-end="962.16" title="16:00">in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="962.16" data-end="967.72" title="16:02">These factors ensure that the hemostatic response is confined to the vicinity of the vascular </span></li>
+    <li><span class="segment a-seg" data-start="967.72" data-end="970.24" title="16:07">injury and platelet plug. </span></li>
+    <li><span class="segment a-seg" data-start="970.24" data-end="976.64" title="16:10">These inhibitors can be classified as serine protease inhibitors such as antithrombin 3 </span></li>
+    <li><span class="segment a-seg" data-start="976.64" data-end="983.96" title="16:16">and the coagulation cofactor inhibitors such as protein C and S. </span></li>
+    <li><span class="segment a-seg" data-start="983.96" data-end="992.48" title="16:23">Prothrombin 3 forms complexes with the serine protease factors, 9A, 10A, 11A and 12A and </span></li>
+    <li><span class="segment a-seg" data-start="992.48" data-end="994.76" title="16:32">inactivates them. </span></li>
+    <li><span class="segment a-seg" data-start="994.76" data-end="999.68" title="16:34">This complex is then rapidly removed by the liver. </span></li>
+    <li><span class="segment a-seg" data-start="999.68" data-end="1008.4" title="16:39">Protein C and S are vitamin K dependent factors which regulate the cofactors 5A and 8A. </span></li>
+    <li><span class="segment a-seg" data-start="1008.4" data-end="1018.4" title="16:48">Protein C destroys factors 5 and 8 whilst protein S enhances protein C. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1018.4" onclick="seekTo(1018.4)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1018.4" data-end="1022.56" title="16:58">What is fibrinolysis? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1022.56" data-end="1029.76" title="17:02">Fibrinolysis is a process where fibrin and fibrinogen are inactivated and cleared by plasmin. </span></li>
+    <li><span class="segment a-seg" data-start="1029.76" data-end="1036.04" title="17:09">Plasmin is converted from plasminogen which is readily found in blood and tissue fluid. </span></li>
+    <li><span class="segment a-seg" data-start="1036.12" data-end="1042.16" title="17:16">Plasmin and tissue type plasminogen activator TPA are required for the conversion of plasmin </span></li>
+    <li><span class="segment a-seg" data-start="1042.16" data-end="1045.08" title="17:22">from plasminogen. </span></li>
+    <li><span class="segment a-seg" data-start="1045.08" data-end="1051.64" title="17:25">Plasmin breaks fibrin and fibrinogen down into fibrin degradation products which can be measured </span></li>
+    <li><span class="segment a-seg" data-start="1051.64" data-end="1054.2" title="17:31">to assess fibrinolysis. </span></li>
+    <li><span class="segment a-seg" data-start="1054.2" data-end="1059.24" title="17:34">However, because fibrin degradation products are also produced from the breakdown products </span></li>
+    <li><span class="segment a-seg" data-start="1059.24" data-end="1066.0" title="17:39">of fibrinogen, its presence does not definitely indicate that fibrin has been activated. </span></li>
+    <li><span class="segment a-seg" data-start="1066.0" data-end="1072.2" title="17:46">A more accurate measure of fibrinolysis is the presence of D-dymers which are produced </span></li>
+    <li><span class="segment a-seg" data-start="1072.2" data-end="1078.24" title="17:52">only by the digestion of cross-linked fibrin. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1078.24" onclick="seekTo(1078.24)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1078.24" data-end="1083.68" title="17:58">What factors inhibit an enhanced fibrinolysis? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1083.68" data-end="1088.04" title="18:03">This may initially seem like a daunting question but think carefully about the drugs we use </span></li>
+    <li><span class="segment a-seg" data-start="1088.04" data-end="1092.84" title="18:08">clinically to prevent someone clotting or to break down a clot and you'll probably surprise </span></li>
+    <li><span class="segment a-seg" data-start="1092.92" data-end="1097.6" title="18:12">yourself by managing to produce an answer. </span></li>
+    <li><span class="segment a-seg" data-start="1097.6" data-end="1108.04" title="18:17">Streptokinase and urokinase activate tissue type plasminogen and therefore enhance fibrinolysis. </span></li>
+    <li><span class="segment a-seg" data-start="1108.04" data-end="1114.92" title="18:28">A protonin and tranexamic acid are known to inhibit the action of plasmin and as a result </span></li>
+    <li><span class="segment a-seg" data-start="1114.92" data-end="1116.96" title="18:34">inhibit fibrinolysis. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

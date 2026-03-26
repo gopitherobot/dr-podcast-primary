@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Measurement of Anaesthetic Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Measurement of Anaesthetic Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Measurement_of_Anaesthetic_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">9 questions &nbsp;|&nbsp; 116 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="9.04" title="0:00">Measurement of anesthetic agents What different methods can be used to measure </span><span class="segment" data-start="9.04" data-end="13.82" title="0:09">the concentration of anesthetic gases and vapours? And which of these are most common </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="13.82" onclick="seekTo(13.82)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="13.82" data-end="17.32" title="0:13">in your practice? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="17.32" data-end="22.24" title="0:17">This is asking for a list without lengthy explanations. You should be aware of the different </span></li>
+    <li><span class="segment a-seg" data-start="22.24" data-end="28.56" title="0:22">gas analyzers used on common anesthetic machines and be able to list the rarer mainly research-based </span></li>
+    <li><span class="segment a-seg" data-start="28.56" data-end="31.32" title="0:28">analyzers. </span></li>
+    <li><span class="segment a-seg" data-start="31.32" data-end="37.72" title="0:31">In practice, oxygen is usually measured using a clark or polar graphic electrode, a fuel </span></li>
+    <li><span class="segment a-seg" data-start="37.72" data-end="46.12" title="0:37">cell or a paramagnetic analyzer. Carbon dioxide, nitrous oxide and volatile anesthetic agents </span></li>
+    <li><span class="segment a-seg" data-start="46.12" data-end="53.68" title="0:46">are most commonly measured using infrared absorption spectroscopy. Less common methods include </span></li>
+    <li><span class="segment a-seg" data-start="53.68" data-end="60.52" title="0:53">using an ultraviolet light analyzer to measure halothane, analyzers containing quartz crystals </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="60.52" onclick="seekTo(60.52)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="60.52" data-end="70.4" title="1:00">which use the piezoelectric effect, analyzers utilizing ramen spectrometry and the mass spectrometer. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="70.4" data-end="76.8" title="1:10">Analyzers used mainly in research include gas chromatography and analyzers using photoacoustic </span></li>
+    <li><span class="segment a-seg" data-start="76.8" data-end="83.64" title="1:16">spectroscopy, refractometers, the velocity of ultrasound through gas mixtures and catharsis </span></li>
+    <li><span class="segment a-seg" data-start="83.64" data-end="89.12" title="1:23">spectrometers which measure thermal conductivity. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="89.12" onclick="seekTo(89.12)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="89.12" data-end="94.24" title="1:29">How do infrared analyzers measure different gases? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="94.24" data-end="99.64" title="1:34">This will be covered in more detail in the capnography podcast. Draw a simple diagram of </span></li>
+    <li><span class="segment a-seg" data-start="99.64" data-end="104.52" title="1:39">an infrared analyzer to illustrate your point. </span></li>
+    <li><span class="segment a-seg" data-start="104.52" data-end="110.72" title="1:44">Infrared light is absorbed by molecules with two or more different atoms, so can be used </span></li>
+    <li><span class="segment a-seg" data-start="110.72" data-end="117.52" title="1:50">to measure carbon dioxide, nitrous oxide and volatile anesthetic agents but not oxygen </span></li>
+    <li><span class="segment a-seg" data-start="117.52" data-end="124.52" title="1:57">or nitrogen. It works on the principle that different molecules absorb infrared light at </span></li>
+    <li><span class="segment a-seg" data-start="124.52" data-end="129.72" title="2:04">characteristic absorption spectra across a given bandwidth. </span></li>
+    <li><span class="segment a-seg" data-start="129.72" data-end="137.72" title="2:09">For example, these gases show absorption peaks at 3.3 micrometres for the volatile agents, </span></li>
+    <li><span class="segment a-seg" data-start="137.72" data-end="146.84" title="2:17">3.9 micrometres for nitrous oxide and 4.3 micrometres for carbon dioxide. </span></li>
+    <li><span class="segment a-seg" data-start="146.84" data-end="152.0" title="2:26">Absorption is proportional to the concentration of gas present, so the partial pressure of </span></li>
+    <li><span class="segment a-seg" data-start="152.0" data-end="159.0" title="2:32">a gas can be determined by measuring the fraction of radiation absorbed by a gas mixture. </span></li>
+    <li><span class="segment a-seg" data-start="159.0" data-end="165.88" title="2:39">An analyzer measuring a single gas consists of an infrared light source, a filter which </span></li>
+    <li><span class="segment a-seg" data-start="165.88" data-end="172.32" title="2:45">only allows infrared radiation through at the peak absorption wavelength of that gas, </span></li>
+    <li><span class="segment a-seg" data-start="172.32" data-end="179.16" title="2:52">a sample chamber, a detector and a means of displaying the results. </span></li>
+    <li><span class="segment a-seg" data-start="179.16" data-end="184.12" title="2:59">Multiple different gases can be measured in the same sample chamber using a filter that </span></li>
+    <li><span class="segment a-seg" data-start="184.12" data-end="193.0" title="3:04">is made up of several different rotating windows, allowing light through of different wavelengths. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="193.0" onclick="seekTo(193.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="193.0" data-end="197.96" title="3:13">Do you know of any problems with infrared analyzers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="197.96" data-end="203.32" title="3:17">Always try to classify your answer. Give the examiner a list of problems and then explain </span></li>
+    <li><span class="segment a-seg" data-start="203.32" data-end="208.16" title="3:23">them in more detail. That way hopefully you won't forget anything and the examiner can </span></li>
+    <li><span class="segment a-seg" data-start="208.16" data-end="212.84" title="3:28">stop you if you go into too much detail. </span></li>
+    <li><span class="segment a-seg" data-start="212.84" data-end="219.88" title="3:32">Problems with infrared analyzers include collision broadening, changes in output from the infrared </span></li>
+    <li><span class="segment a-seg" data-start="219.88" data-end="227.84" title="3:39">source or changes in accuracy of the detectors and interference from other gases. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="227.84" onclick="seekTo(227.84)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="227.84" data-end="233.4" title="3:47">When different gas molecules collide, their energy levels can alter slightly which affects </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="233.4" data-end="238.84" title="3:53">the amount of infrared light absorbed at the characteristic wavelength. This is called </span></li>
+    <li><span class="segment a-seg" data-start="238.84" data-end="246.0" title="3:58">the collision broadening effect. Therefore, adding nitrous oxide to carbon dioxide can </span></li>
+    <li><span class="segment a-seg" data-start="246.08" data-end="253.52" title="4:06">alter its absorption pattern. This is compensated for in newer machines. </span></li>
+    <li><span class="segment a-seg" data-start="253.52" data-end="259.48" title="4:13">Most analyzers have a reference chamber which does not contain the gas being measured. This </span></li>
+    <li><span class="segment a-seg" data-start="259.48" data-end="266.16" title="4:19">improves accuracy as any change in output from the detector reflects a change in concentration </span></li>
+    <li><span class="segment a-seg" data-start="266.16" data-end="271.92" title="4:26">of the gas being measured rather than a change in output from the infrared source or a change </span></li>
+    <li><span class="segment a-seg" data-start="272.0" data-end="279.04" title="4:32">in accuracy of the detector. These are known as double beam analyzers. </span></li>
+    <li><span class="segment a-seg" data-start="279.04" data-end="285.36" title="4:39">Water vapor interferes with the infrared analyzer so gas samples must either be dried prior </span></li>
+    <li><span class="segment a-seg" data-start="285.36" data-end="292.56" title="4:45">to being analyzed or a wave band chosen which is well away from the water absorption maxima. </span></li>
+    <li><span class="segment a-seg" data-start="292.56" data-end="298.2" title="4:52">Likewise alcohol can interfere with the analyzers as it has a similar absorption spectrum to </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="298.2" onclick="seekTo(298.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="298.2" data-end="305.96" title="4:58">the volatile agents. How does a mass spectrometer work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="305.96" data-end="310.36" title="5:05">It may be easier to illustrate your answer by drawing simple diagrams to illustrate the </span></li>
+    <li><span class="segment a-seg" data-start="310.36" data-end="317.88" title="5:10">two different types of mass spectrometer. The mass spectrometer is capable of separating </span></li>
+    <li><span class="segment a-seg" data-start="317.88" data-end="325.0" title="5:17">and measuring many different gases including water vapor. It is versatile and has a fast </span></li>
+    <li><span class="segment a-seg" data-start="325.0" data-end="333.08" title="5:25">response time of less than 100 milliseconds but it is bulky and very expensive. </span></li>
+    <li><span class="segment a-seg" data-start="333.08" data-end="339.28" title="5:33">A sample of gas is drawn through a tube into a sample chamber where a few molecules of </span></li>
+    <li><span class="segment a-seg" data-start="339.28" data-end="345.0" title="5:39">this gas mixture are allowed to leak out into an ionization chamber. </span></li>
+    <li><span class="segment a-seg" data-start="345.0" data-end="350.72" title="5:45">In the ionization chamber the gas molecules are bombarded by a beam of electrons passing </span></li>
+    <li><span class="segment a-seg" data-start="350.72" data-end="358.48" title="5:50">from a cathode to an anode. This causes some of the gas molecules to become charged. </span></li>
+    <li><span class="segment a-seg" data-start="358.48" data-end="364.52" title="5:58">These charged particles are then accelerated by a negatively charged plate before being </span></li>
+    <li><span class="segment a-seg" data-start="364.52" data-end="371.28" title="6:04">separated out and detected by one of two methods. </span></li>
+    <li><span class="segment a-seg" data-start="371.28" data-end="377.2" title="6:11">In the magnetic sector method the ions are deflected into an arc by a strong magnetic </span></li>
+    <li><span class="segment a-seg" data-start="377.28" data-end="383.84" title="6:17">field which separates them into different particle streams according to mass. The lighter </span></li>
+    <li><span class="segment a-seg" data-start="383.84" data-end="391.52" title="6:23">ions are deflected most and the heaviest ions are deflected least. These particle streams </span></li>
+    <li><span class="segment a-seg" data-start="391.52" data-end="397.52" title="6:31">are then measured by a series of up to six different detector plates. The second method </span></li>
+    <li><span class="segment a-seg" data-start="397.52" data-end="404.48" title="6:37">is called the quadrupole method and uses four electrically charged rods. The electrical </span></li>
+    <li><span class="segment a-seg" data-start="404.48" data-end="410.96" title="6:44">potential on the rods is altered so only ions of a specific mass are able to travel through </span></li>
+    <li><span class="segment a-seg" data-start="410.96" data-end="416.6" title="6:50">the rods to a detector placed at the end whereas ions of different masses are removed </span></li>
+    <li><span class="segment a-seg" data-start="416.6" data-end="424.28" title="6:56">from the stream. This method only uses one detector but by altering the electrical potential </span></li>
+    <li><span class="segment a-seg" data-start="424.28" data-end="430.92" title="7:04">of the rods ion streams of different masses can be analysed sequentially. </span></li>
+    <li><span class="segment a-seg" data-start="430.92" data-end="437.44" title="7:10">The mass spectrometer identifies compounds by their mass numbers but many molecules fragment </span></li>
+    <li><span class="segment a-seg" data-start="437.44" data-end="442.08" title="7:17">in a predictable way during the ionisation process. </span></li>
+    <li><span class="segment a-seg" data-start="442.08" data-end="448.8" title="7:22">This is how a mass spectrometer can differentiate between nitrous oxide and carbon dioxide which </span></li>
+    <li><span class="segment a-seg" data-start="448.8" data-end="456.44" title="7:28">both have a mass number of 44. For example nitrous oxide is known to fragment into nitric </span></li>
+    <li><span class="segment a-seg" data-start="456.52" data-end="462.12" title="7:36">oxide so the mass spectrometer can be set to measure the concentration of nitric oxide </span></li>
+    <li><span class="segment a-seg" data-start="462.12" data-end="468.96" title="7:42">instead which has a mass number of 30. Another problem with mass spectrometry is that the </span></li>
+    <li><span class="segment a-seg" data-start="468.96" data-end="474.32" title="7:48">bombardment processed by electrons can result in molecule species becoming ionised with </span></li>
+    <li><span class="segment a-seg" data-start="474.32" data-end="482.32" title="7:54">a double positive charge rather than a single positive so that they can be misidentified. </span></li>
+    <li><span class="segment a-seg" data-start="482.32" data-end="487.36" title="8:02">Remember folks this material belongs to Dr podcast limited and if you copy it to sell </span></li>
+    <li><span class="segment a-seg" data-start="487.36" data-end="494.36" title="8:07">it or distribute it on amongst your friends you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="494.36" onclick="seekTo(494.36)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="494.36" data-end="499.36" title="8:14">What is the principle of gas chromatography? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="499.36" data-end="506.08" title="8:19">Chromatography is the term used for a procedure that separates a mixture into its components </span></li>
+    <li><span class="segment a-seg" data-start="506.08" data-end="514.88" title="8:26">by passing it through a column. In gas chromatography there is a stationary phase and a mobile phase. </span></li>
+    <li><span class="segment a-seg" data-start="514.88" data-end="522.96" title="8:34">The mobile phase consists of an inert carrier gas such as nitrogen or helium. The stationary </span></li>
+    <li><span class="segment a-seg" data-start="522.96" data-end="529.52" title="8:42">phase is packed into the chromatographic column and consists of very small particles coated </span></li>
+    <li><span class="segment a-seg" data-start="529.52" data-end="536.8" title="8:49">with liquid such as polyethylene glycol. The gas mixture to be analysed is injected into </span></li>
+    <li><span class="segment a-seg" data-start="536.8" data-end="543.16" title="8:56">the carrier gas. As the mixture passes through the column its component gases are slowed </span></li>
+    <li><span class="segment a-seg" data-start="543.16" data-end="549.12" title="9:03">down by different degrees depending on their solubility in the stationary phase liquid </span></li>
+    <li><span class="segment a-seg" data-start="549.12" data-end="554.8" title="9:09">and therefore appear separated out at the end of the column. At the outlet of the column </span></li>
+    <li><span class="segment a-seg" data-start="554.8" data-end="560.8" title="9:14">a detector which is connected to a recorder monitors the appearance of the sample components </span></li>
+    <li><span class="segment a-seg" data-start="560.8" data-end="567.52" title="9:20">as a series of peaks on a graph. The concentration of gas components is given by the height of </span></li>
+    <li><span class="segment a-seg" data-start="567.52" data-end="573.88" title="9:27">the peaks and to the component gases themselves are identified by comparison of the time-lags </span></li>
+    <li><span class="segment a-seg" data-start="573.88" data-end="579.0" title="9:33">of the different peaks with those for known gas samples. </span></li>
+    <li><span class="segment a-seg" data-start="579.0" data-end="585.08" title="9:39">There are several different types of detector including flame ionisation detectors which </span></li>
+    <li><span class="segment a-seg" data-start="585.08" data-end="591.44" title="9:45">are better for measuring organic gases, thermal conductivity detectors which are better for </span></li>
+    <li><span class="segment a-seg" data-start="591.44" data-end="598.64" title="9:51">inorganic gases and electron capture detectors which are more sensitive for halogenated compounds </span></li>
+    <li><span class="segment a-seg" data-start="598.64" data-end="607.12" title="9:58">such as the volatile anesthetic agents. Gas chromatography is very accurate and very sensitive </span></li>
+    <li><span class="segment a-seg" data-start="607.12" data-end="613.88" title="10:07">but is expensive and requires some prior knowledge of the types of gases in the mixture. Continuous </span></li>
+    <li><span class="segment a-seg" data-start="613.88" data-end="621.32" title="10:13">analysis is impossible, it is usually only used for research purposes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="621.32" onclick="seekTo(621.32)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="621.32" data-end="628.24" title="10:21">What is the piezoelectric effect and how is it used to measure volatile anesthetic agents? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="628.24" data-end="635.44" title="10:28">Gas analysers use the piezoelectric effect of quartz crystals. When an electric potential </span></li>
+    <li><span class="segment a-seg" data-start="635.44" data-end="642.24" title="10:35">is applied across a quartz crystal it contracts slightly, this is known as the piezoelectric </span></li>
+    <li><span class="segment a-seg" data-start="642.24" data-end="649.6" title="10:42">effect. Quartz crystals can therefore be made to oscillate at their resonant frequency when </span></li>
+    <li><span class="segment a-seg" data-start="649.6" data-end="655.76" title="10:49">placed in an alternating electric field. If a thin coating of oil is used to coat the </span></li>
+    <li><span class="segment a-seg" data-start="655.76" data-end="662.72" title="10:55">crystals, volatile agents can dissolve in this oil. This will alter the resonant frequency </span></li>
+    <li><span class="segment a-seg" data-start="662.76" data-end="669.44" title="11:02">of the crystal. The amount of volatile agent dissolved will be proportional to its partial </span></li>
+    <li><span class="segment a-seg" data-start="669.44" data-end="676.08" title="11:09">pressure in the gas mixture. Therefore the change in resonant frequency can be measured electronically </span></li>
+    <li><span class="segment a-seg" data-start="676.08" data-end="682.8" title="11:16">and displayed as a volatile concentration. These analysers cannot measure carbon dioxide </span></li>
+    <li><span class="segment a-seg" data-start="682.8" data-end="690.52" title="11:22">or nitrous oxide and cannot distinguish between the different volatile agents. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="690.52" onclick="seekTo(690.52)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="690.52" data-end="695.04" title="11:30">What is the principle of Rayman spectrometry? </span><span class="segment q-seg" data-start="695.04" data-end="700.84" title="11:35">When a photon of light hits a gas molecule, a very small fraction of some of its energy </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="700.84" data-end="708.12" title="11:40">is absorbed by the molecule and it is re-emitted at a different wavelength. This partial transfer </span></li>
+    <li><span class="segment a-seg" data-start="708.12" data-end="717.28" title="11:48">of energy is known as the Raman effect, discovered by Raman an Indian physicist in 1928. The </span></li>
+    <li><span class="segment a-seg" data-start="717.32" data-end="723.0" title="11:57">absorption of radiation of a particular wavelength is determined by the bonds between </span></li>
+    <li><span class="segment a-seg" data-start="723.0" data-end="729.0" title="12:03">atoms in the gas molecule, enabling different gases to be detected. </span></li>
+    <li><span class="segment a-seg" data-start="729.0" data-end="735.64" title="12:09">In practice, an intense source of light, usually an argon laser, is used to irradiate </span></li>
+    <li><span class="segment a-seg" data-start="735.64" data-end="744.32" title="12:15">oxygen, nitrogen, water, nitrous oxide, carbon dioxide, volatile agents and anything else </span></li>
+    <li><span class="segment a-seg" data-start="744.36" data-end="749.72" title="12:24">that might be around. The new wavelengths given off are then passed through a set of </span></li>
+    <li><span class="segment a-seg" data-start="749.72" data-end="756.72" title="12:29">filters specific to each gas being tested to identify the concentrations of each agent. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

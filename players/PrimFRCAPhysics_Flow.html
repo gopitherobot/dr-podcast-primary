@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Flow</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Flow</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Flow.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">10 questions &nbsp;|&nbsp; 154 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="11.44" title="0:00">Flow. Define Flow. Flow is a very important topic and will </span><span class="segment" data-start="11.44" data-end="16.64" title="0:11">come up either in an Oscar or a Viva or maybe even both. Have a definition that you know </span><span class="segment" data-start="16.64" data-end="22.76" title="0:16">so well that it just rolls off your tongue without you even having to think about it. </span><span class="segment" data-start="22.76" data-end="29.6" title="0:22">Flow is the quantity of fluid passing a point in unit time. Fluid can be either gas or liquid </span><span class="segment" data-start="29.6" data-end="38.36" title="0:29">the units normally used in medicine is liters per minute. Discuss laminar and turbulent </span><span class="segment" data-start="38.36" data-end="46.32" title="0:38">flow profiles. Draw a diagram for each. If you get stuck just remember a calm </span><span class="segment" data-start="46.32" data-end="51.52" title="0:46">river for laminar flow. The fastest flow is in the middle with the slowest flow </span><span class="segment" data-start="51.52" data-end="57.32" title="0:51">next to the banks and a set of rapids for turbulent flow. The diagrams are easy. </span><span class="segment" data-start="57.72" data-end="63.56" title="0:57">First draw two tubes. These need only be parallel lines. Your laminar flow diagram will </span><span class="segment" data-start="63.56" data-end="68.08" title="1:03">consist of a number of parallel lines with the longest in the middle of representing the </span><span class="segment" data-start="68.08" data-end="73.8" title="1:08">fastest flow and the shortest at the edge representing the slowest flow. The arrows </span><span class="segment" data-start="73.8" data-end="79.48" title="1:13">form a bullet shape at their tips. The turbulent flow profile consists of lots </span><span class="segment" data-start="79.48" data-end="87.28" title="1:19">of little curly arrows going in all directions. In laminar flow fluid moves smoothly with </span><span class="segment" data-start="87.36" data-end="94.52" title="1:27">molecules moving in parallel. It is usually present in smooth tubes at low flow rates. </span><span class="segment" data-start="94.52" data-end="100.36" title="1:34">The fluid can be thought of as moving in concentric rings whereby the fluid in the centre of the </span><span class="segment" data-start="100.36" data-end="107.12" title="1:40">tube moves twice as fast as the fluid at the sides. This is due to the frictional forces </span><span class="segment" data-start="107.12" data-end="112.96" title="1:47">between the sides of the tube and the fluid molecules slowing down the fluid closest </span><span class="segment" data-start="113.04" data-end="120.04" title="1:53">to the edge. Turbulent flow is disordered and molecules swirl in eddies and vortices. Turbulent </span><span class="segment" data-start="121.8" data-end="128.88" title="2:01">flow is most likely in irregular or wide tubes with corners at a constriction or narrowing </span><span class="segment" data-start="128.88" data-end="135.44" title="2:08">or with fast flow rates. Turbulent flow is less efficient and conversion from laminar </span><span class="segment" data-start="135.44" data-end="141.44" title="2:15">to turbulent flow in a tube will reduce the flow for a given pressure drop. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="142.32" onclick="seekTo(142.32)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="142.32" data-end="148.72" title="2:22">Discuss the Hagen-Possil equation. Why is it clinically relevant? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="148.72" data-end="155.72" title="2:28">You must know this equation so write it down repeatedly until it is stuck in your head. </span></li>
+    <li><span class="segment a-seg" data-start="155.72" data-end="162.16" title="2:35">Laminar flow in Newtonian fluids which have a constant viscosity in a tube is governed </span></li>
+    <li><span class="segment a-seg" data-start="162.16" data-end="170.68" title="2:42">by the Hagen-Possil equation. This state that flow equals the change in pressure times pi </span></li>
+    <li><span class="segment a-seg" data-start="171.0" data-end="177.76" title="2:51">the radius to the power of 4 divided by 8 times the viscosity times the length of the </span></li>
+    <li><span class="segment a-seg" data-start="177.76" data-end="184.8" title="2:57">tube. Therefore flow is directly proportional to the change in pressure along the tube </span></li>
+    <li><span class="segment a-seg" data-start="184.8" data-end="190.36" title="3:04">and inversely proportional to the length of the tube and the viscosity. Which is why </span></li>
+    <li><span class="segment a-seg" data-start="190.36" data-end="197.0" title="3:10">if we wish to infuse intravenous fluids rapidly we put a compression bag onto the bag of fluid </span></li>
+    <li><span class="segment a-seg" data-start="197.04" data-end="201.32" title="3:17">and increase the height of the fluid above the patient which increases the pressure </span></li>
+    <li><span class="segment a-seg" data-start="201.32" data-end="208.16" title="3:21">difference and we shorten the length of the tubing. Likewise it is easier to infuse normal </span></li>
+    <li><span class="segment a-seg" data-start="208.16" data-end="214.84" title="3:28">saline than blood as the former is less viscous. However the factor making the greatest difference </span></li>
+    <li><span class="segment a-seg" data-start="214.84" data-end="221.12" title="3:34">in flow rates is the radius of the tube as flow is directly proportional to the fourth </span></li>
+    <li><span class="segment a-seg" data-start="221.12" data-end="229.2" title="3:41">power of the radius. Doubling the radius will increase the flow rate by 16 times. Therefore </span></li>
+    <li><span class="segment a-seg" data-start="229.2" data-end="235.2" title="3:49">the most important factor if you want to infuse fluid quickly is a wide bore intravenous </span></li>
+    <li><span class="segment a-seg" data-start="235.2" data-end="241.68" title="3:55">cannula. This is also important in the airways. Secretions partially blocking an endotracheal </span></li>
+    <li><span class="segment a-seg" data-start="241.68" data-end="246.52" title="4:01">tube in a neonate will have a far greater effect on airflow to the lungs than it would </span></li>
+    <li><span class="segment a-seg" data-start="246.52" data-end="253.16" title="4:06">in the adult patient as the reduction of radius is much more marked. </span></li>
+    <li><span class="segment a-seg" data-start="266.12" data-end="272.16" title="4:26">are the different flow rates possible through different cannuli? It is important to talk </span></li>
+    <li><span class="segment a-seg" data-start="272.16" data-end="277.16" title="4:32">about different gauge cannula here rather than just their colours as these can vary depending </span></li>
+    <li><span class="segment a-seg" data-start="277.16" data-end="283.76" title="4:37">on the manufacturer. You have to just learn the numbers parrot fashion I am afraid. </span></li>
+    <li><span class="segment a-seg" data-start="283.76" data-end="289.16" title="4:43">Gauge is an abbreviation for standard wire gauge and refers to the cross sectional area </span></li>
+    <li><span class="segment a-seg" data-start="289.16" data-end="295.68" title="4:49">of the cannula. The higher the number the smaller the cannula diameter. The flow through </span></li>
+    <li><span class="segment a-seg" data-start="295.68" data-end="302.72" title="4:55">a 22 gauge cannula is 20 to 40 mils per minute. The flow through a 20 gauge cannula </span></li>
+    <li><span class="segment a-seg" data-start="302.72" data-end="310.68" title="5:02">is 40 to 80 mils per minute. The flow through an 18 gauge cannula is 75 to 120 mils per </span></li>
+    <li><span class="segment a-seg" data-start="310.68" data-end="318.88" title="5:10">minute. The flow through a 16 gauge cannula is 130 to 220 mils a minute and the flow through </span></li>
+    <li><span class="segment a-seg" data-start="318.88" data-end="330.32" title="5:18">a 14 gauge cannula is 250 to 330 mils per minute. What is Reynolds number? Reynolds number is </span></li>
+    <li><span class="segment a-seg" data-start="330.32" data-end="336.12" title="5:30">a dimensionless number which predicts whether flow will be laminar or turbulent within a particular </span></li>
+    <li><span class="segment a-seg" data-start="336.12" data-end="342.7" title="5:36">tube. The formula to calculate Reynolds number is the linear velocity of the fluid times </span></li>
+    <li><span class="segment a-seg" data-start="342.7" data-end="349.38" title="5:42">the density times the diameter divided by the viscosity. A Reynolds number of less than </span></li>
+    <li><span class="segment a-seg" data-start="349.38" data-end="356.66" title="5:49">2000 predicts laminar flow whereas a number greater than 4000 confidently predicts turbulent </span></li>
+    <li><span class="segment a-seg" data-start="356.66" data-end="363.78" title="5:56">flow. Between 2000 and 4000 flow is usually turbulent but there is still a chance it could </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="363.78" onclick="seekTo(363.78)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="363.78" data-end="372.38" title="6:03">be laminar. How can you decrease the work of breathing using flow? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="372.42" data-end="377.9" title="6:12">The current flow is much more inefficient than laminar flow. Air flow in the upper airways </span></li>
+    <li><span class="segment a-seg" data-start="377.9" data-end="384.34" title="6:17">is classically turbulent therefore to decrease the work of breathing the aim would be to reduce </span></li>
+    <li><span class="segment a-seg" data-start="384.34" data-end="389.46" title="6:24">Reynolds number within the airway. An example of how this is done clinically is in the use </span></li>
+    <li><span class="segment a-seg" data-start="389.46" data-end="398.1" title="6:29">of heliox in cases of upper airway obstruction. Heliox is a mixture of 30% oxygen in 70% helium </span></li>
+    <li><span class="segment a-seg" data-start="398.1" data-end="407.1" title="6:38">and is 5 times less dense than 30% oxygen in 70% nitrogen. It therefore improves flow. </span></li>
+    <li><span class="segment a-seg" data-start="407.1" data-end="411.5" title="6:47">As the viscosities of the two gas mixtures are similar it would not make any difference </span></li>
+    <li><span class="segment a-seg" data-start="411.5" data-end="417.94" title="6:51">if the flow were laminar. The most important factor in laminar flow is radius. Therefore </span></li>
+    <li><span class="segment a-seg" data-start="417.94" data-end="424.38" title="6:57">clinically always use the biggest endotracheal tube that will fit without causing mucosal damage </span></li>
+    <li><span class="segment a-seg" data-start="424.38" data-end="429.66" title="7:04">as this will decrease the work of breathing spontaneously through a tube. This is most </span></li>
+    <li><span class="segment a-seg" data-start="429.66" data-end="434.82" title="7:09">important in neonates and infants although it would be rare to let this age group breathe </span></li>
+    <li><span class="segment a-seg" data-start="434.82" data-end="440.02" title="7:14">spontaneously through a tube for any length of time. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="440.02" onclick="seekTo(440.02)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="440.02" data-end="445.98" title="7:20">What is the Bernoulli principle? It is important not to get too mixed up between </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="445.98" data-end="451.18" title="7:25">the different terms. Bernoulli's principle states that an increase in the speed of the fluid </span></li>
+    <li><span class="segment a-seg" data-start="451.18" data-end="456.58" title="7:31">occurs simultaneously with a decrease in pressure or a decrease in the fluid's hydraulic </span></li>
+    <li><span class="segment a-seg" data-start="456.58" data-end="462.9" title="7:36">potential energy. The Venturi effect is the drop in fluid pressure that results when an </span></li>
+    <li><span class="segment a-seg" data-start="462.9" data-end="470.3" title="7:42">incompressible fluid flows through a constricted section of pipe. A Venturi pipe or just a </span></li>
+    <li><span class="segment a-seg" data-start="470.3" data-end="476.9" title="7:50">Venturi is a tube which decreases in cross sectional area and then increases again that </span></li>
+    <li><span class="segment a-seg" data-start="476.9" data-end="482.7" title="7:56">it is, it gets narrower and then wider. So Venturi demonstrated Bernoulli's principle </span></li>
+    <li><span class="segment a-seg" data-start="482.7" data-end="486.26" title="8:02">with a narrow tube. </span></li>
+    <li><span class="segment a-seg" data-start="486.26" data-end="492.42" title="8:06">Bernoulli's principle states that an increase in the velocity of a fluid must occur simultaneously </span></li>
+    <li><span class="segment a-seg" data-start="492.42" data-end="498.22" title="8:12">with a decrease in pressure difference. The Bernoulli effect is demonstrated when fluid </span></li>
+    <li><span class="segment a-seg" data-start="498.22" data-end="505.62" title="8:18">flows through a constriction in a tube or over an aerofoil surface. The first law of thermodynamics </span></li>
+    <li><span class="segment a-seg" data-start="505.62" data-end="511.74" title="8:25">states that in any process the total energy of the universe remains the same. </span></li>
+    <li><span class="segment a-seg" data-start="511.74" data-end="517.38" title="8:31">Fluid flowing down a tube displays two different types of energy. The kinetic energy of the </span></li>
+    <li><span class="segment a-seg" data-start="517.38" data-end="522.82" title="8:37">fluid as demonstrated by how quickly it is flowing and the potential energy of the pressure </span></li>
+    <li><span class="segment a-seg" data-start="522.82" data-end="529.54" title="8:42">drop across the tube. At any narrowing in a tube fluid velocity will increase therefore </span></li>
+    <li><span class="segment a-seg" data-start="529.54" data-end="535.02" title="8:49">the fluid's kinetic energy increases. To compensate and keep the total energy the </span></li>
+    <li><span class="segment a-seg" data-start="535.02" data-end="542.46" title="8:55">same the potential energy must therefore decrease, manifesting as a pressure drop. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="542.46" onclick="seekTo(542.46)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="542.46" data-end="548.02" title="9:02">What is the Venturi principle and when is it used clinically? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="548.02" data-end="553.94" title="9:08">A Venturi utilises the Bernoulli effect by having a constriction in which the tube gradually </span></li>
+    <li><span class="segment a-seg" data-start="554.02" data-end="560.22" title="9:14">decreases in cross sectional area then increases again. The pressure drop created can be used </span></li>
+    <li><span class="segment a-seg" data-start="560.22" data-end="566.54" title="9:20">to entrain another fluid into the tube. This is used in fixed performance oxygen masks which </span></li>
+    <li><span class="segment a-seg" data-start="566.54" data-end="573.54" title="9:26">are called Venturi masks. Oxygen is passed through a narrow orifice creating a jet. The </span></li>
+    <li><span class="segment a-seg" data-start="573.54" data-end="578.74" title="9:33">pressure drop entrains a constant proportion of air through holes in the side of the mask </span></li>
+    <li><span class="segment a-seg" data-start="578.74" data-end="584.98" title="9:38">delivering a fixed oxygen concentration. Different masks have different sized holes </span></li>
+    <li><span class="segment a-seg" data-start="584.98" data-end="591.98" title="9:44">and require a different oxygen flow. For example the 24% oxygen mask requires a flow </span></li>
+    <li><span class="segment a-seg" data-start="591.98" data-end="597.5" title="9:51">rate of 2 litres per minute. The different masks then deliver a fixed fractional inspired </span></li>
+    <li><span class="segment a-seg" data-start="597.5" data-end="605.58" title="9:57">oxygen concentration of 24 to 60% oxygen which is independent of the patient's minute volume. </span></li>
+    <li><span class="segment a-seg" data-start="605.58" data-end="611.7" title="10:05">This is very useful for example in COPD patient. The Venturi principle can also be used in </span></li>
+    <li><span class="segment a-seg" data-start="611.7" data-end="621.18" title="10:11">the sanders injector, in scavenging equipment to humidify gases and to entrain liquid in nebulisers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="621.18" onclick="seekTo(621.18)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="621.18" data-end="627.26" title="10:21">What is jet entrainment and what is meant by the entrainment ratio? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="627.26" data-end="633.54" title="10:27">Jet entrainment occurs when a high speed jet of gas for example oxygen pulls air along </span></li>
+    <li><span class="segment a-seg" data-start="633.54" data-end="640.14" title="10:33">with it due to the frictional forces created by the fast moving oxygen molecules. In essence </span></li>
+    <li><span class="segment a-seg" data-start="640.14" data-end="645.82" title="10:40">the injected gas drags the surrounding air with it. This is the main principle behind </span></li>
+    <li><span class="segment a-seg" data-start="645.82" data-end="652.5" title="10:45">the sanders injector. The total entrained flow is due to both the Bernoulli effect and jet </span></li>
+    <li><span class="segment a-seg" data-start="652.5" data-end="658.74" title="10:52">entrainment and the entrainment ratio is defined as the ratio of entrained flow to driving </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="658.74" onclick="seekTo(658.74)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="658.74" data-end="666.18" title="10:58">air. What is the coander effect and what is its clinical relevance? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="666.18" data-end="670.82" title="11:06">If this sounds a little far fetched just run a tap and bring the curved surface of a spoon </span></li>
+    <li><span class="segment a-seg" data-start="670.82" data-end="676.1" title="11:10">slowly towards it. The water will bend towards and around the spoon deflecting from its original </span></li>
+    <li><span class="segment a-seg" data-start="676.1" data-end="684.34" title="11:16">path. The coander effect describes the fact that any fluid coming into contact with a curved </span></li>
+    <li><span class="segment a-seg" data-start="684.34" data-end="689.7" title="11:24">surface will cling to this surface rather than follow a straight line in its original </span></li>
+    <li><span class="segment a-seg" data-start="689.7" data-end="696.22" title="11:29">direction of flow. This is due to the solid stationary curved surface creating friction </span></li>
+    <li><span class="segment a-seg" data-start="696.22" data-end="702.1" title="11:36">between itself and the fluid and therefore has a drag effect on the layer of fluid closest </span></li>
+    <li><span class="segment a-seg" data-start="702.1" data-end="708.54" title="11:42">to the solid surface which in turn has a drag effect on the next layer of fluid and so on </span></li>
+    <li><span class="segment a-seg" data-start="708.54" data-end="712.5" title="11:48">pulling the layers into the line of the curved surface. </span></li>
+    <li><span class="segment a-seg" data-start="712.5" data-end="718.14" title="11:52">The coander effect is also seen with gases. When the flow of gas reaches a narrow part </span></li>
+    <li><span class="segment a-seg" data-start="718.14" data-end="724.54" title="11:58">of a tube the low pressure created causes the gas to stick to one side of the tube. If </span></li>
+    <li><span class="segment a-seg" data-start="724.54" data-end="730.98" title="12:04">the tube divides into two via a y connector the gas will flow down one limb of the y only. </span></li>
+    <li><span class="segment a-seg" data-start="730.98" data-end="737.34" title="12:10">It is therefore due to a combination of the venturi effect and surface tension. </span></li>
+    <li><span class="segment a-seg" data-start="737.34" data-end="741.82" title="12:17">The coander effect is said to explain the mild distribution of air in the pulmonary tree </span></li>
+    <li><span class="segment a-seg" data-start="741.82" data-end="746.78" title="12:21">after a constricted portion of bronchiol as the flow will stream along one fork of the </span></li>
+    <li><span class="segment a-seg" data-start="746.78" data-end="753.3" title="12:26">division leading to unequal distribution of gas flow. It has also been implicated in myocardial </span></li>
+    <li><span class="segment a-seg" data-start="753.3" data-end="758.98" title="12:33">infarction where narrowed coronary arteries proximal to a bifurcation cause blood to flow </span></li>
+    <li><span class="segment a-seg" data-start="758.98" data-end="763.86" title="12:38">down one limb of the bifurcation causing the cardiac muscle supplied by the other limb to </span></li>
+    <li><span class="segment a-seg" data-start="763.86" data-end="770.22" title="12:43">infect even though there was never a complete occlusion of the limb. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="770.22" onclick="seekTo(770.22)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="770.22" data-end="775.14" title="12:50">Where is the coander effect used in ventilators? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="775.14" data-end="780.1" title="12:55">A simple diagram will make this a lot clearer. </span></li>
+    <li><span class="segment a-seg" data-start="780.1" data-end="786.14" title="13:00">The coander effect can be used to make a valve mechanism with no moving parts if two tubes connected </span></li>
+    <li><span class="segment a-seg" data-start="786.14" data-end="792.74" title="13:06">to a separate fluid supply are inserted at right angles before a y junction in a tube. Fluid </span></li>
+    <li><span class="segment a-seg" data-start="792.78" data-end="797.86" title="13:12">will naturally flow down one limb of the y due to the coander effect but can then be </span></li>
+    <li><span class="segment a-seg" data-start="797.86" data-end="802.82" title="13:17">forced to flow down the other arm of the y diversion by being pushed to this side by </span></li>
+    <li><span class="segment a-seg" data-start="802.82" data-end="806.66" title="13:22">a flow of gas down one of the extra right angle tubes. </span></li>
+    <li><span class="segment a-seg" data-start="806.66" data-end="810.66" title="13:26">Once the direction of flow is altered the fluid will remain travelling down this limb </span></li>
+    <li><span class="segment a-seg" data-start="810.66" data-end="814.62" title="13:30">of the tube again due to the coander effect. </span></li>
+    <li><span class="segment a-seg" data-start="814.62" data-end="820.1" title="13:34">Devices of this kind are known as fluid logic and can be introduced into ventilators to </span></li>
+    <li><span class="segment a-seg" data-start="820.18" data-end="824.22" title="13:40">reduce the number of moving parts and valves needed. </span></li>
+    <li><span class="segment a-seg" data-start="824.22" data-end="831.22" title="13:44">An example of a ventilator using fluid logic is the Penlon Nuffield Ventilator. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="831.22" onclick="seekTo(831.22)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="831.22" data-end="835.7" title="13:51">Tell me about rotometers. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="835.7" data-end="841.66" title="13:55">Rotometers are a fixed pressure variable orifice flow meter. A bobbin or ball is supported in </span></li>
+    <li><span class="segment a-seg" data-start="841.66" data-end="847.38" title="14:01">a tapered glass or plastic tube by the gas flow being measured. An equilibrium is reached </span></li>
+    <li><span class="segment a-seg" data-start="847.46" data-end="852.42" title="14:07">at each different flow rate where the force of gas pushing up on the bobbin is matched </span></li>
+    <li><span class="segment a-seg" data-start="852.42" data-end="858.42" title="14:12">by the weight of the bobbin. A gap exists between the bobbin and the tube wall. At low </span></li>
+    <li><span class="segment a-seg" data-start="858.42" data-end="865.18" title="14:18">flows the gap is small, the tube walls are essentially parallel and the gas flow is laminar. </span></li>
+    <li><span class="segment a-seg" data-start="865.18" data-end="871.98" title="14:25">As flow is laminar it depends upon viscosity. At higher gas flows the tube is much larger </span></li>
+    <li><span class="segment a-seg" data-start="871.98" data-end="878.34" title="14:31">however flow is turbulent and depends upon density. When calibrating the tube it is therefore </span></li>
+    <li><span class="segment a-seg" data-start="878.34" data-end="884.22" title="14:38">important to know about the viscosity and the density of the gases whose flow is being measured. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="884.22" onclick="seekTo(884.22)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="884.22" data-end="891.14" title="14:44">Are there any safety features you know of used in rotometers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="891.14" data-end="896.06" title="14:51">Although positioned furthest from the common gas outlet, the oxygen is the last gas to be </span></li>
+    <li><span class="segment a-seg" data-start="896.06" data-end="900.82" title="14:56">added to the fresh gas mixture. This is to avoid a hypoxic mixture being delivered to the </span></li>
+    <li><span class="segment a-seg" data-start="900.86" data-end="907.38" title="15:00">patient in the event of a cracked rotameter. Similarly the oxygen and nitrous oxide rotameter </span></li>
+    <li><span class="segment a-seg" data-start="907.38" data-end="912.98" title="15:07">knobs are linked so that nitrous oxide cannot be delivered to the patient without a safe </span></li>
+    <li><span class="segment a-seg" data-start="912.98" data-end="918.06" title="15:12">concentration of oxygen also being delivered. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="918.06" onclick="seekTo(918.06)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="918.06" data-end="923.3" title="15:18">What can make rotor meeting readings inaccurate? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="923.3" data-end="928.26" title="15:23">Electrostatic charges can build up on the bobbin, especially at low flows which could result </span></li>
+    <li><span class="segment a-seg" data-start="928.26" data-end="933.54" title="15:28">in the bobbin sticking and giving an inaccurate reading. The bobbin therefore has small slits </span></li>
+    <li><span class="segment a-seg" data-start="933.54" data-end="940.54" title="15:33">cut diagonally so it rotates in the gas flow to indicate free movement. Likewise the inside </span></li>
+    <li><span class="segment a-seg" data-start="940.54" data-end="946.02" title="15:40">of the tubes are coated with a clear conductive coating or have a conductive strip to conduct </span></li>
+    <li><span class="segment a-seg" data-start="946.02" data-end="950.42" title="15:46">away any electrostatic forces that build up. </span></li>
+    <li><span class="segment a-seg" data-start="950.42" data-end="957.22" title="15:50">Rotameters are gas specific, they cannot be used for different gases unless they are recalibrated. </span></li>
+    <li><span class="segment a-seg" data-start="957.22" data-end="962.1" title="15:57">The tubing must be vertical and flow rate should be read from the top of bobbins under </span></li>
+    <li><span class="segment a-seg" data-start="962.1" data-end="963.34" title="16:02">the centre of balls. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

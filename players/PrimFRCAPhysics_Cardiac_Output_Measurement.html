@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Cardiac Output Measurement</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Cardiac Output Measurement</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Cardiac_Output_Measurement.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">12 questions &nbsp;|&nbsp; 150 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="6.84" title="0:00">Cardiac output measurement. </span><span class="segment" data-start="6.84" data-end="11.12" title="0:06">For more detailed information on ultrasound and dopplers, please listen to our podcast </span><span class="segment" data-start="11.12" data-end="14.04" title="0:11">called Ultrasound. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="14.04" onclick="seekTo(14.04)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="14.04" data-end="18.64" title="0:14">What do you understand by the term cardiac output? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="18.64" data-end="23.08" title="0:18">The cardiac output is the amount of blood that the left ventricle pumps around the body </span></li>
+    <li><span class="segment a-seg" data-start="23.08" data-end="25.04" title="0:23">per minute. </span></li>
+    <li><span class="segment a-seg" data-start="25.04" data-end="30.08" title="0:25">It is equal to the product of the stroke volume and the heart rate. </span></li>
+    <li><span class="segment a-seg" data-start="30.08" data-end="35.88" title="0:30">With a normal heart rate between 70 and 80 beats per minute and an average stroke volume </span></li>
+    <li><span class="segment a-seg" data-start="35.88" data-end="42.96" title="0:35">of around 70 to 80 mils, the normal cardiac output of a 70 kilogram person is between 5 </span></li>
+    <li><span class="segment a-seg" data-start="42.96" data-end="47.16" title="0:42">and 6 liters per minute at rest. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="47.16" onclick="seekTo(47.16)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="47.16" data-end="50.76" title="0:47">How can we measure cardiac output? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="50.76" data-end="53.72" title="0:50">Remember, always classify your answer. </span></li>
+    <li><span class="segment a-seg" data-start="53.72" data-end="57.96" title="0:53">It is less important how you classify it, just make sure that you do. </span></li>
+    <li><span class="segment a-seg" data-start="57.96" data-end="64.22" title="0:57">In this case, it would be reasonable to classify it into direct or non-direct or invasive versus </span></li>
+    <li><span class="segment a-seg" data-start="64.22" data-end="67.24" title="1:04">non-invasive. </span></li>
+    <li><span class="segment a-seg" data-start="67.24" data-end="73.32" title="1:07">Cardiac output can be measured using invasive techniques, semi-invasive techniques or non-invasive </span></li>
+    <li><span class="segment a-seg" data-start="73.32" data-end="75.68" title="1:13">techniques. </span></li>
+    <li><span class="segment a-seg" data-start="75.68" data-end="82.68" title="1:15">Cardiac techniques include the use of thermodilution or diodilution to ascertain the cardiac output </span></li>
+    <li><span class="segment a-seg" data-start="82.68" data-end="85.4" title="1:22">using the FIC principle. </span></li>
+    <li><span class="segment a-seg" data-start="85.4" data-end="93.96" title="1:25">Alternatively, a picot can be used as an invasive technique to determine the cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="93.96" data-end="104.08" title="1:33">Picot is an abbreviation for pulsed induced contour cardiac output that's pulsed induced </span></li>
+    <li><span class="segment a-seg" data-start="104.08" data-end="108.4" title="1:44">contour cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="108.4" data-end="113.56" title="1:48">A semi-invasive technique for cardiac output measurement is the use of a trans esophageal </span></li>
+    <li><span class="segment a-seg" data-start="113.56" data-end="116.56" title="1:53">doppler. </span></li>
+    <li><span class="segment a-seg" data-start="116.56" data-end="123.24" title="1:56">Non-invasive techniques for cardiac output measurement include trans-theracic doppler, magnetic resonance </span></li>
+    <li><span class="segment a-seg" data-start="123.24" data-end="127.68" title="2:03">imaging and thoracic impedance. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="127.68" onclick="seekTo(127.68)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="127.68" data-end="134.36" title="2:07">You've mentioned doppler techniques several times, could you explain this in more detail? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="134.36" data-end="140.24" title="2:14">The doppler effect describes the change in frequency of sound if either the transmitter </span></li>
+    <li><span class="segment a-seg" data-start="140.24" data-end="143.44" title="2:20">or the receiver is moving. </span></li>
+    <li><span class="segment a-seg" data-start="143.44" data-end="149.08" title="2:23">An example of this is the change in pitch of sound emitted from a rapidly moving truck </span></li>
+    <li><span class="segment a-seg" data-start="149.08" data-end="151.84" title="2:29">as it passes the observer. </span></li>
+    <li><span class="segment a-seg" data-start="151.84" data-end="157.88" title="2:31">A change in pitch represents a change in frequency of the sound waves. </span></li>
+    <li><span class="segment a-seg" data-start="157.88" data-end="165.16" title="2:37">Ultrasound is very high frequency sound wave which exceeds the threshold of human hearing. </span></li>
+    <li><span class="segment a-seg" data-start="165.16" data-end="171.88" title="2:45">Although we can't hear it, the doppler effect occurs with ultrasound too. </span></li>
+    <li><span class="segment a-seg" data-start="171.88" data-end="176.84" title="2:51">The doppler effect is utilized in doppler ultrasonography. </span></li>
+    <li><span class="segment a-seg" data-start="176.84" data-end="182.36" title="2:56">One waves from a vibrating crystal are directed at an archery and the reflected waves sensed </span></li>
+    <li><span class="segment a-seg" data-start="182.36" data-end="184.52" title="3:02">by another crystal. </span></li>
+    <li><span class="segment a-seg" data-start="184.52" data-end="188.88" title="3:04">The waves are reflected back by the moving red blood cells. </span></li>
+    <li><span class="segment a-seg" data-start="188.88" data-end="194.88" title="3:08">The frequency of these reflected waves increases by an amount that is proportional to the velocity </span></li>
+    <li><span class="segment a-seg" data-start="194.88" data-end="198.72" title="3:14">of flow towards the receiving crystal. </span></li>
+    <li><span class="segment a-seg" data-start="198.72" data-end="204.68" title="3:18">It is difficult to calibrate the doppler ultrasound apparatus to provide quantitative measurements </span></li>
+    <li><span class="segment a-seg" data-start="204.68" data-end="211.84" title="3:24">of blood flow because estimates of the vessel caliber may not be accurate or the flow throughout </span></li>
+    <li><span class="segment a-seg" data-start="211.84" data-end="215.0" title="3:31">the vessel may not be uniform. </span></li>
+    <li><span class="segment a-seg" data-start="215.0" data-end="221.08" title="3:35">However, the technique can be used to assess adequate blood flow through a vessel and provide </span></li>
+    <li><span class="segment a-seg" data-start="221.08" data-end="224.48" title="3:41">an estimate of cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="224.48" data-end="230.28" title="3:44">In cardiac output measurement using doppler ultrasound, the aortic arch cross-sectional </span></li>
+    <li><span class="segment a-seg" data-start="230.28" data-end="236.32" title="3:50">area is estimated by knowledge of the patient's height and weight. </span></li>
+    <li><span class="segment a-seg" data-start="236.32" data-end="242.64" title="3:56">The stroke volume is then estimated by integration of the velocity of the red blood cells and </span></li>
+    <li><span class="segment a-seg" data-start="242.64" data-end="246.08" title="4:02">the cross-sectional area of the aorta. </span></li>
+    <li><span class="segment a-seg" data-start="246.08" data-end="254.68" title="4:06">Cardic output is then calculated by multiplying the stroke volume by the heart rate. </span></li>
+    <li><span class="segment a-seg" data-start="254.68" data-end="261.4" title="4:14">Other ultrasound transducers can be incorporated into transtheracic probes, esophageal probes </span></li>
+    <li><span class="segment a-seg" data-start="261.4" data-end="265.56" title="4:21">and in pulmonary artery catheters. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="265.56" onclick="seekTo(265.56)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="265.56" data-end="271.8" title="4:25">What are the advantages and disadvantages of esophageal doppler techniques? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="271.8" data-end="276.52" title="4:31">An advantage of esophageal doppler is that it allows an estimate of cardiac output to </span></li>
+    <li><span class="segment a-seg" data-start="276.52" data-end="281.8" title="4:36">be made quickly and using only a minimally invasive technique. </span></li>
+    <li><span class="segment a-seg" data-start="281.8" data-end="286.88" title="4:41">It also allows the response to therapeutic techniques such as a fluid challenge to be </span></li>
+    <li><span class="segment a-seg" data-start="286.88" data-end="289.64" title="4:46">rapidly assessed. </span></li>
+    <li><span class="segment a-seg" data-start="289.64" data-end="297.64" title="4:49">The esophagus is in close anatomical proximity to the aorta at the level of T5 to T6 so there's </span></li>
+    <li><span class="segment a-seg" data-start="297.64" data-end="303.2" title="4:57">little interference from bone, soft tissue or from air in the lungs. </span></li>
+    <li><span class="segment a-seg" data-start="303.2" data-end="308.92" title="5:03">In addition, the smooth muscle tone of the esophagus helps to hold the probe in position </span></li>
+    <li><span class="segment a-seg" data-start="308.92" data-end="312.08" title="5:08">for repeated measurements. </span></li>
+    <li><span class="segment a-seg" data-start="312.08" data-end="317.36" title="5:12">A problem with the use of an esophageal doppler probe is that it can only be used in an adequately </span></li>
+    <li><span class="segment a-seg" data-start="317.36" data-end="324.08" title="5:17">sedated, probably intubated patient due to the discomfort of passing the probe and maintaining </span></li>
+    <li><span class="segment a-seg" data-start="324.08" data-end="326.24" title="5:24">it in position. </span></li>
+    <li><span class="segment a-seg" data-start="326.24" data-end="335.92" title="5:26">Also, it must not be used in patients with pharyngeal esophageal pathology such as esophageal varices. </span></li>
+    <li><span class="segment a-seg" data-start="335.92" data-end="340.92" title="5:35">Another problem with its use for repeated readings is that it is difficult to hold in </span></li>
+    <li><span class="segment a-seg" data-start="340.92" data-end="347.84" title="5:40">the correct position for long periods of time and will need to be frequently repositioned. </span></li>
+    <li><span class="segment a-seg" data-start="347.84" data-end="350.24" title="5:47">You mentioned the thick principle. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="350.24" onclick="seekTo(350.24)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="350.24" data-end="353.2" title="5:50">What do you mean by this? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="353.2" data-end="358.32" title="5:53">The thick principle states that the uptake of the excretion of a substance by an organ or </span></li>
+    <li><span class="segment a-seg" data-start="358.32" data-end="364.6" title="5:58">tissue must be equal to the difference between the amount of substance entering and the amount </span></li>
+    <li><span class="segment a-seg" data-start="364.6" data-end="367.48" title="6:04">of substance leaving the organ. </span></li>
+    <li><span class="segment a-seg" data-start="367.48" data-end="372.2" title="6:07">The amount of the substance entering the organ is equal to the product of the arterial blood </span></li>
+    <li><span class="segment a-seg" data-start="372.2" data-end="377.96" title="6:12">flow and the arterial concentration, whilst the amount leaving the organ is equal to the </span></li>
+    <li><span class="segment a-seg" data-start="377.96" data-end="382.44" title="6:17">venous blood flow multiplied by the venous concentration. </span></li>
+    <li><span class="segment a-seg" data-start="382.44" data-end="387.84" title="6:22">If this formula is rearranged, it can be seen that the blood flow to the organ is equal </span></li>
+    <li><span class="segment a-seg" data-start="387.84" data-end="395.44" title="6:27">to the rate of uptake or excretion of the substance divided by the arterial venous concentration </span></li>
+    <li><span class="segment a-seg" data-start="395.44" data-end="398.44" title="6:35">difference. </span></li>
+    <li><span class="segment a-seg" data-start="398.44" data-end="403.72" title="6:38">This can be applied to oxygen content of the blood to determine the cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="403.72" data-end="408.84" title="6:43">The cardiac output equals pulmonary blood flow and we know that the lungs add oxygen to </span></li>
+    <li><span class="segment a-seg" data-start="408.84" data-end="409.84" title="6:48">the blood. </span></li>
+    <li><span class="segment a-seg" data-start="409.84" data-end="416.64" title="6:49">So, firstly, the steady state oxygen content of the arterial and venous blood is measured. </span></li>
+    <li><span class="segment a-seg" data-start="416.64" data-end="421.56" title="6:56">This allows the arterial venous concentration difference to be determined. </span></li>
+    <li><span class="segment a-seg" data-start="421.56" data-end="427.36" title="7:01">Next, the oxygen uptake in the lungs over one minute is measured. </span></li>
+    <li><span class="segment a-seg" data-start="427.36" data-end="433.4" title="7:07">Using the thick principle, oxygen uptake divided by the arterial venous oxygen difference is </span></li>
+    <li><span class="segment a-seg" data-start="433.4" data-end="440.24" title="7:13">equal to the pulmonary blood flow, which in turn is equal to the cardiac output. </span></li>
+    <li><span class="segment a-seg" data-start="440.24" data-end="446.08" title="7:20">It is important to note that the thick principle can only be used when the arterial supply represents </span></li>
+    <li><span class="segment a-seg" data-start="446.08" data-end="450.48" title="7:26">the only source of the substance that is taken up. </span></li>
+    <li><span class="segment a-seg" data-start="450.48" data-end="455.8" title="7:30">The thick principle underlies the thermal and di-dilution techniques that are also used </span></li>
+    <li><span class="segment a-seg" data-start="455.8" data-end="459.24" title="7:35">to measure cardiac output. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="468.96" onclick="seekTo(468.96)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="468.96" data-end="473.64" title="7:48">How would you measure oxygen taken up by the lungs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="473.64" data-end="479.52" title="7:53">The patient is asked to breathe through a spirometer filled with 100% oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="479.52" data-end="486.48" title="7:59">Included in the circuit is a calm dioxide absorber, so all exhaled calm dioxide is removed. </span></li>
+    <li><span class="segment a-seg" data-start="486.48" data-end="491.08" title="8:06">After one minute, the amount of oxygen taken up by the lungs can be ascertained from the </span></li>
+    <li><span class="segment a-seg" data-start="491.08" data-end="496.52" title="8:11">final concentration of oxygen in the spirometer. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="496.52" onclick="seekTo(496.52)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="496.52" data-end="501.56" title="8:16">How would you measure arterial and venous oxygen content? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="501.56" data-end="506.88" title="8:21">A peripheral arterial blood sample is thought to be accurate enough to estimate the oxygen </span></li>
+    <li><span class="segment a-seg" data-start="506.88" data-end="510.36" title="8:26">content of the pulmonary veins. </span></li>
+    <li><span class="segment a-seg" data-start="510.36" data-end="516.28" title="8:30">In order to measure the venous oxygen content, a pulmonary artery catheter must be inserted </span></li>
+    <li><span class="segment a-seg" data-start="516.28" data-end="520.68" title="8:36">and a mixed venous sample taken from it. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="520.68" onclick="seekTo(520.68)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="520.68" data-end="527.08" title="8:40">Tell me about the thermodilution techniques used to measure cardiac output. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="527.08" data-end="531.88" title="8:47">The thermodilution is a commonly used method in clinical use to measure cardiac output at </span></li>
+    <li><span class="segment a-seg" data-start="531.88" data-end="533.48" title="8:51">the bedside. </span></li>
+    <li><span class="segment a-seg" data-start="533.48" data-end="538.96" title="8:53">A pulmonary artery catheter is inserted via the internal jugular or subclavian vein. </span></li>
+    <li><span class="segment a-seg" data-start="538.96" data-end="544.92" title="8:58">The pulmonary artery catheter is floated through the right atrium and ventricle and as the name </span></li>
+    <li><span class="segment a-seg" data-start="544.92" data-end="549.0" title="9:04">suggests the N sits in the pulmonary artery. </span></li>
+    <li><span class="segment a-seg" data-start="549.0" data-end="552.08" title="9:09">Pulmonary artery catheters have several different lumens. </span></li>
+    <li><span class="segment a-seg" data-start="552.08" data-end="557.36" title="9:12">The most proximal is positioned 30 centimetres from the tip of the catheter and opens into </span></li>
+    <li><span class="segment a-seg" data-start="557.36" data-end="559.72" title="9:17">the right atrium. </span></li>
+    <li><span class="segment a-seg" data-start="559.72" data-end="566.72" title="9:19">A thermostore is located 3.7 centimetres from the end of the pulmonary artery catheter and </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="566.72" onclick="seekTo(566.72)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="566.72" data-end="571.28" title="9:26">when in position it sits in the pulmonary artery. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="571.28" data-end="578.12" title="9:31">Using the thermodilution technique of cardiac measurement, cold saline is injected through </span></li>
+    <li><span class="segment a-seg" data-start="578.12" data-end="582.28" title="9:38">the proximal lumen into the right atrium. </span></li>
+    <li><span class="segment a-seg" data-start="582.28" data-end="587.84" title="9:42">The thermistor in the pulmonary artery then measures the change in blood temperature. </span></li>
+    <li><span class="segment a-seg" data-start="587.84" data-end="593.16" title="9:47">The recorded temperatures allow the generation of a temperature to time curve. </span></li>
+    <li><span class="segment a-seg" data-start="593.16" data-end="598.56" title="9:53">A computer connected to the pulmonary artery catheter then calculates the cardiac output </span></li>
+    <li><span class="segment a-seg" data-start="598.56" data-end="605.88" title="9:58">using the steward Hamilton equation which is a variation on the FIC equation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="605.88" onclick="seekTo(605.88)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="605.88" data-end="611.52" title="10:05">How does this technique differ from di-dilutional techniques? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="611.52" data-end="617.92" title="10:11">Using di-dilutional techniques a known amount of indocyanin green is injected into a central </span></li>
+    <li><span class="segment a-seg" data-start="617.92" data-end="625.16" title="10:17">vein while blood is continuously sampled from a peripheral artery cannula. </span></li>
+    <li><span class="segment a-seg" data-start="625.16" data-end="630.48" title="10:25">Indocyanin green is used because it is non-toxic and has a short half-life. </span></li>
+    <li><span class="segment a-seg" data-start="630.48" data-end="636.48" title="10:30">The change in di concentration measured by the samples taken from the arterial cannula </span></li>
+    <li><span class="segment a-seg" data-start="636.48" data-end="641.36" title="10:36">allows a concentration against time curve to be produced. </span></li>
+    <li><span class="segment a-seg" data-start="641.36" data-end="647.0" title="10:41">If the cardiac output is high the di is washed out quicker and in contrast if the cardiac </span></li>
+    <li><span class="segment a-seg" data-start="647.0" data-end="651.12" title="10:47">output is low the di is washed out more slowly. </span></li>
+    <li><span class="segment a-seg" data-start="651.12" data-end="660.0" title="10:51">Unfortunately the di recirculates and produces a second peak in the di concentration time curve. </span></li>
+    <li><span class="segment a-seg" data-start="660.0" data-end="666.84" title="11:00">To overcome this semi-logarithmic paper is used where the vertical axis is logarithmic </span></li>
+    <li><span class="segment a-seg" data-start="666.84" data-end="669.72" title="11:06">and the horizontal axis is linear. </span></li>
+    <li><span class="segment a-seg" data-start="669.72" data-end="675.36" title="11:09">This produces a curve where the initial down stroke is a straight line. </span></li>
+    <li><span class="segment a-seg" data-start="675.36" data-end="682.32" title="11:15">If this straight line is continued down to join the x-axis an enclosed area is formed. </span></li>
+    <li><span class="segment a-seg" data-start="682.32" data-end="688.8" title="11:22">The cardiac output can be determined by the dose of di injected divided by this enclosed </span></li>
+    <li><span class="segment a-seg" data-start="688.8" data-end="689.8" title="11:28">area. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="689.8" onclick="seekTo(689.8)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="689.8" data-end="697.36" title="11:29">How does a pico differ from the thermodilutional techniques you have described? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="697.36" data-end="703.0" title="11:37">A pico avoids the risks associated with the insertion of a pulmonary artery catheter and </span></li>
+    <li><span class="segment a-seg" data-start="703.0" data-end="708.64" title="11:43">instead uses a standard central line with a thermistor at its tip and a special arterial </span></li>
+    <li><span class="segment a-seg" data-start="708.64" data-end="714.04" title="11:48">catheter which is placed in the brachial or the femoral artery and has a thermodilution </span></li>
+    <li><span class="segment a-seg" data-start="714.04" data-end="717.04" title="11:54">sensor incorporated within it. </span></li>
+    <li><span class="segment a-seg" data-start="717.04" data-end="721.76" title="11:57">It produces curves which are much flatter and longer than in a traditional pulmonary artery </span></li>
+    <li><span class="segment a-seg" data-start="721.76" data-end="728.12" title="12:01">thermodilution technique but has the advantage in that it is not affected by the respiratory </span></li>
+    <li><span class="segment a-seg" data-start="728.12" data-end="730.88" title="12:08">cycle. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="730.88" onclick="seekTo(730.88)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="730.88" data-end="735.8" title="12:10">How does thoracic impedance measure cardiac output? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="735.8" data-end="740.96" title="12:15">In this technique two different electrodes are placed on the neck and lower thorax. </span></li>
+    <li><span class="segment a-seg" data-start="740.96" data-end="748.52" title="12:20">A low amplitude and high frequency alternating current is introduced between the two electrodes. </span></li>
+    <li><span class="segment a-seg" data-start="748.52" data-end="752.84" title="12:28">The electrical impedance between these two electrodes can be measured. </span></li>
+    <li><span class="segment a-seg" data-start="752.84" data-end="759.84" title="12:32">The electrical impedance represents the thoracic impedance, factors which affect thoracic impedance </span></li>
+    <li><span class="segment a-seg" data-start="759.84" data-end="764.2" title="12:39">are ventilation and paltaltar blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="764.2" data-end="769.16" title="12:44">By only taking into consideration the paltalt changes in the thoracic impedance the stroke </span></li>
+    <li><span class="segment a-seg" data-start="769.16" data-end="772.3" title="12:49">volume may be calculated. </span></li>
+    <li><span class="segment a-seg" data-start="772.3" data-end="777.68" title="12:52">This leads to measurement of the cardiac output by multiplying the stroke volume by the heart </span></li>
+    <li><span class="segment a-seg" data-start="777.68" data-end="778.16" title="12:57">rate. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

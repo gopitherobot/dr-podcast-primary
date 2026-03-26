@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Oxyhaemoglobin Dissociation Curve</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Oxyhaemoglobin Dissociation Curve</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Oxyhaemoglobin_Dissociation_Curve.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">14 questions &nbsp;|&nbsp; 132 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="10.38" title="0:00">Oxy-hemoglobin dissociation curve Understanding of oxygen delivery and consumption </span><span class="segment" data-start="10.38" data-end="16.4" title="0:10">is an integral part of anesthesia. Therefore, this is a pass-fail question. Examiners will </span><span class="segment" data-start="16.4" data-end="22.04" title="0:16">expect you to know this topic very well, so make sure that you do. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="22.04" onclick="seekTo(22.04)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="22.04" data-end="25.52" title="0:22">How is oxygen transporting the body? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="25.52" data-end="33.98" title="0:25">99% of oxygen is transported by binding to hemoglobin, and 1% is dissolved in solution. </span></li>
+    <li><span class="segment a-seg" data-start="33.98" data-end="44.24" title="0:33">The oxygen content of blood is about 200 ml per litre for arterial blood at 97% saturation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="44.24" onclick="seekTo(44.24)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="44.24" data-end="49.6" title="0:44">What equation is used to calculate the oxygen content of blood? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="49.6" data-end="53.8" title="0:49">This is a crucial equation which you must know well. Practice writing it out as you </span></li>
+    <li><span class="segment a-seg" data-start="53.8" data-end="56.9" title="0:53">talk about it. </span></li>
+    <li><span class="segment a-seg" data-start="56.9" data-end="63.02" title="0:56">This is the oxygen flux equation. It states that the oxygen content of blood is the sum </span></li>
+    <li><span class="segment a-seg" data-start="63.02" data-end="69.78" title="1:03">of the partial pressure of oxygen in the blood multiplied by 0.03 added to the hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="69.78" data-end="80.22" title="1:09">concentration multiplied by percentage saturation multiplied by 1.34 which is Houghner's constant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="80.22" onclick="seekTo(80.22)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="80.22" data-end="84.98" title="1:20">What is the hemoglobin molecule composed of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="84.98" data-end="90.22" title="1:24">Hemoglobin is composed of a globin molecule with a hematy. The globin molecule is made </span></li>
+    <li><span class="segment a-seg" data-start="90.22" data-end="98.56" title="1:30">up of four polypeptide subunits in pairs. The hematy contains iron in the ferrous state </span></li>
+    <li><span class="segment a-seg" data-start="98.56" data-end="107.54" title="1:38">and a protoporphyrin ring. One hematy containing one iron atom is conjugated to each polypeptide, </span></li>
+    <li><span class="segment a-seg" data-start="107.54" data-end="114.12" title="1:47">and each hematy can bind one molecule of oxygen. Thus, a molecule of hemoglobin can </span></li>
+    <li><span class="segment a-seg" data-start="114.12" data-end="118.26" title="1:54">bind four molecules of oxygen. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="118.26" onclick="seekTo(118.26)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="118.26" data-end="123.14" title="1:58">What different types of hemoglobin molecules do you know of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="123.14" data-end="130.12" title="2:03">The structure of the globin chains can vary. In HBA, or adult hemoglobin, the globin portion </span></li>
+    <li><span class="segment a-seg" data-start="130.12" data-end="134.44" title="2:10">consists of two alpha and two beta chains. </span></li>
+    <li><span class="segment a-seg" data-start="134.44" data-end="145.04" title="2:14">Fetal hemoglobin, or HBF, contains two alpha and two gamma chains. HBA2 is present in 2-3% </span></li>
+    <li><span class="segment a-seg" data-start="145.04" data-end="153.2" title="2:25">of the population and contains two alpha and two delta chains. In health, HBF is replaced </span></li>
+    <li><span class="segment a-seg" data-start="153.2" data-end="158.04" title="2:33">by a HBA within six months of birth. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="158.04" onclick="seekTo(158.04)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="158.04" data-end="162.8" title="2:38">What disorders of hemoglobin synthesis can occur? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="162.8" data-end="168.14" title="2:42">There can be reduced production of normal globin chains, such as thalassemia, and there </span></li>
+    <li><span class="segment a-seg" data-start="168.14" data-end="175.2" title="2:48">can be production of abnormal globin chains, such as happens in sickle salinemia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="175.2" onclick="seekTo(175.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="175.2" data-end="180.76" title="2:55">Tell me more about thalassemia and sickle salinemia. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="180.76" data-end="186.96" title="3:00">Thalassemia results from reduced synthesis of alpha or beta chains. In thalassemia major, </span></li>
+    <li><span class="segment a-seg" data-start="186.96" data-end="192.8" title="3:06">the patient is home as I-goat and there is no production of HBA. This results in severe </span></li>
+    <li><span class="segment a-seg" data-start="192.8" data-end="199.28" title="3:12">anemia and is usually fatal before adulthood. In thalassemia minor, there is usually only </span></li>
+    <li><span class="segment a-seg" data-start="199.28" data-end="206.32" title="3:19">mild anemia as the patient is heterozygous and can produce some HBA. Sickle salinemia occurs </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="206.32" onclick="seekTo(206.32)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="206.32" data-end="212.6" title="3:26">when abnormal beta chains are produced. The abnormal beta chain contains valine instead </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="212.6" data-end="219.16" title="3:32">of glutamic acid. This substitution causes the deoxygenated hemoglobin chains to polymerise </span></li>
+    <li><span class="segment a-seg" data-start="219.16" data-end="224.72" title="3:39">and precipitate within red blood cells, resulting in distortion and increased red blood cell </span></li>
+    <li><span class="segment a-seg" data-start="224.72" data-end="231.54" title="3:44">rigidity. These distorted red blood cells impede blood flow and increase blood viscosity. </span></li>
+    <li><span class="segment a-seg" data-start="231.54" data-end="239.0" title="3:51">This can result in capillary and venous thrombosis and organ infarction. It can also cause gallstones </span></li>
+    <li><span class="segment a-seg" data-start="239.08" data-end="246.12" title="3:59">due to increased bilirubin concentration and bony deformity due to increased erythropoiesis. </span></li>
+    <li><span class="segment a-seg" data-start="246.12" data-end="252.72" title="4:06">Sickle cell crises occur following vascular occlusion and can be extremely painful. </span></li>
+    <li><span class="segment a-seg" data-start="252.72" data-end="259.36" title="4:12">Homozygotes are said to have sickle cell disease and possess only HBS, but heterozygotes are said </span></li>
+    <li><span class="segment a-seg" data-start="259.36" data-end="266.84" title="4:19">to have sickle cell trait and have both normal HBA and abnormal HBA. Sickle cell trait is </span></li>
+    <li><span class="segment a-seg" data-start="266.84" data-end="273.52" title="4:26">mostly asymptomatic. It is most common in West Central Africa and parts of India and </span></li>
+    <li><span class="segment a-seg" data-start="273.52" data-end="281.16" title="4:33">Saudi Arabia. The incidence of sickle cell disease in the black UK population is 1% and </span></li>
+    <li><span class="segment a-seg" data-start="281.16" data-end="288.66" title="4:41">the incidence of sickle cell trait is 10%. If you're feeling really confident you could </span></li>
+    <li><span class="segment a-seg" data-start="288.66" data-end="296.64" title="4:48">continue to talk about the anesthetic considerations of sickle cell. Preoperatively, all the </span></li>
+    <li><span class="segment a-seg" data-start="296.64" data-end="302.44" title="4:56">races mentioned above should be screened for sickle cell with a sickled ex test and electrophoresis. </span></li>
+    <li><span class="segment a-seg" data-start="302.44" data-end="309.24" title="5:02">Patients with severe disease with end organ failure should be investigated appropriately and </span></li>
+    <li><span class="segment a-seg" data-start="309.24" data-end="315.72" title="5:09">optimized in cases of renal and respiratory impairment. Exchange transfusion is sometimes </span></li>
+    <li><span class="segment a-seg" data-start="315.72" data-end="323.44" title="5:15">performed before major surgery to reduce the amount of HBS. During anesthesia, hypoxemia, </span></li>
+    <li><span class="segment a-seg" data-start="323.44" data-end="331.44" title="5:23">hypothermia, dehydration and acidosis should be prevented at all times. Frequent arterial blood </span></li>
+    <li><span class="segment a-seg" data-start="331.44" data-end="338.36" title="5:31">gases should be performed. Tornocase should be avoided in sickle cell disease. Postoperatively, </span></li>
+    <li><span class="segment a-seg" data-start="338.36" data-end="344.32" title="5:38">patients should ideally be nursed in a high dependency area and oxygen should be administered </span></li>
+    <li><span class="segment a-seg" data-start="344.32" data-end="352.12" title="5:44">for 24 hours and they should be kept well hydrated and warm. Day case surgery is not appropriate. </span></li>
+    <li><span class="segment a-seg" data-start="352.12" data-end="359.4" title="5:52">Postoperative analgesia can sometimes be difficult to manage as frequent sicklers can be very tolerant </span></li>
+    <li><span class="segment a-seg" data-start="374.4" data-end="382.04" title="6:14">You should be able to draw the oxyhemoglobin dissociation curve effortlessly so make sure </span></li>
+    <li><span class="segment a-seg" data-start="382.04" data-end="388.76" title="6:22">you practice, label the axis accurately and always begin the curve by plotting the key points. </span></li>
+    <li><span class="segment a-seg" data-start="388.76" data-end="393.52" title="6:28">If the examiners see you know it well they will be less likely to ask you sticky questions </span></li>
+    <li><span class="segment a-seg" data-start="393.52" data-end="399.8" title="6:33">about huffness constant. The units for PO2 should preferably be in kilopascals but you </span></li>
+    <li><span class="segment a-seg" data-start="399.8" data-end="407.32" title="6:39">would not fail for using millimetres of mercury. The oxyhemoglobin dissociation curve is a plot </span></li>
+    <li><span class="segment a-seg" data-start="407.32" data-end="414.28" title="6:47">of the oxygen saturation of hemoglobin against the partial pressure of oxygen for normal hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="414.28" data-end="424.4" title="6:54">at 37 degrees C at a normal PO2. What is the shape of the oxyhemoglobin dissociation curve </span></li>
+    <li><span class="segment a-seg" data-start="424.4" data-end="432.64" title="7:04">and what is its significance? The oxyhemoglobin dissociation curve is sigmoid in shape. This </span></li>
+    <li><span class="segment a-seg" data-start="432.68" data-end="438.68" title="7:12">reflects the increased affinity of hemoglobin for oxygen as each successive oxygen molecule </span></li>
+    <li><span class="segment a-seg" data-start="438.68" data-end="443.76" title="7:18">binds to it. This is termed co-operative binding. </span></li>
+    <li><span class="segment a-seg" data-start="443.76" data-end="453.16" title="7:23">Arterial blood saturations are usually above 97%. This corresponds to a PO2 of 13.3 kilopascals </span></li>
+    <li><span class="segment a-seg" data-start="453.16" data-end="460.16" title="7:33">and is on the flat part of the curve. In venous blood the saturations are about 75%. This </span></li>
+    <li><span class="segment a-seg" data-start="460.2" data-end="467.12" title="7:40">corresponds to the start of the steep part of the curve and a PO2 of 5.3 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="467.12" data-end="474.12" title="7:47">Clinically the sigmoid shape is important because a small drop in PO2 at normal oxygen levels </span></li>
+    <li><span class="segment a-seg" data-start="474.6" data-end="480.32" title="7:54">causes only a slight fall in arterial saturation of oxygen because the curve is flat at this </span></li>
+    <li><span class="segment a-seg" data-start="480.32" data-end="487.16" title="8:00">point. However in disease states where oxygen levels are already low and on the steep part </span></li>
+    <li><span class="segment a-seg" data-start="487.16" data-end="494.16" title="8:07">of the curve the same fall in PO2 will cause a sharp fall in saturation of oxygen. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="495.12" onclick="seekTo(495.12)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="495.12" data-end="502.12" title="8:15">What is the P50? The P50 is the point on the oxyhemoglobin dissociation curve where the </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="503.0" data-end="510.0" title="8:23">hemoglobin is 50% saturated and corresponds to a PO2 of 3.5 kilopascals. The P50 is the point </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="510.64" onclick="seekTo(510.64)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="510.64" data-end="517.64" title="8:30">which best describes the position of the curve. The examiners will expect you to continue to </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="520.0" data-end="527.0" title="8:40">talk about the P50 and what shifts the oxyhemoglobin dissociation curve to the right and to the left. </span></li>
+    <li><span class="segment a-seg" data-start="527.0" data-end="532.56" title="8:47">You should practice talking and drawing at the same time to make best use of time. If you </span></li>
+    <li><span class="segment a-seg" data-start="532.56" data-end="536.72" title="8:52">know this topic you should be able to answer everything quickly allowing the examiners to </span></li>
+    <li><span class="segment a-seg" data-start="536.76" data-end="542.2" title="8:56">move on to other things and collect as many points as possible. </span></li>
+    <li><span class="segment a-seg" data-start="542.2" data-end="549.2" title="9:02">The curve will shift to the right in acidosis, hypoxia, high levels of 2-3 dpg, hyperthermia </span></li>
+    <li><span class="segment a-seg" data-start="551.32" data-end="558.32" title="9:11">and hypercapnia. This causes lower saturation levels for the same PO2 resulting in oxygen </span></li>
+    <li><span class="segment a-seg" data-start="559.04" data-end="566.04" title="9:19">being offloaded more easily to surrounding tissues. Physiologically this ensures greater </span></li>
+    <li><span class="segment a-seg" data-start="566.04" data-end="571.28" title="9:26">tissue oxygenation in states of reduced tissue perfusion. </span></li>
+    <li><span class="segment a-seg" data-start="571.28" data-end="578.28" title="9:31">The curve will shift to the left in the opposite situations i.e. alkalosis and hypothermia. </span></li>
+    <li><span class="segment a-seg" data-start="578.92" data-end="585.92" title="9:38">In addition, the curve for fetal hemoglobin, carboxyhemoglobin and meth hemoglobin will move </span></li>
+    <li><span class="segment a-seg" data-start="585.92" data-end="590.92" title="9:45">the curve to the left because they all have a higher affinity for oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="591.92" data-end="597.92" title="9:51">In HBF, this ensures that oxygen is readily transferred from the maternal blood to the </span></li>
+    <li><span class="segment a-seg" data-start="597.92" data-end="602.92" title="9:57">fetal blood. It also results in the fetus tolerating greater levels of acidosis. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="604.92" onclick="seekTo(604.92)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="604.92" data-end="606.92" title="10:04">What is the Bohr effect? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="608.92" data-end="614.92" title="10:08">The Bohr effect is the resultant shift in the oxyhemoglobin dissociation curve to the right </span></li>
+    <li><span class="segment a-seg" data-start="614.92" data-end="619.92" title="10:14">following a rise in PCO2 and or a fall in the pH. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="621.92" onclick="seekTo(621.92)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="621.92" data-end="624.92" title="10:21">What is 2-3 diphosphoglycerate? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="626.92" data-end="633.92" title="10:26">2-3 dpg is a molecule formed by red blood cells during glycolysis which binds strongly </span></li>
+    <li><span class="segment a-seg" data-start="633.92" data-end="636.92" title="10:33">to the beta chains of deoxygenated hemoglobin. </span></li>
+    <li><span class="segment a-seg" data-start="637.92" data-end="643.92" title="10:37">It reduces oxygen binding and shifts the oxyhemoglobin dissociation curve to the right. </span></li>
+    <li><span class="segment a-seg" data-start="644.92" data-end="655.92" title="10:44">Levels are increased by anemia, alkalosis, chronic hypoxemia, high altitude, exercise, pregnancy and hyperthyroidism. </span></li>
+    <li><span class="segment a-seg" data-start="656.92" data-end="662.92" title="10:56">Levels are reduced in stored blood due to the acidosis and following transfusion of packed </span></li>
+    <li><span class="segment a-seg" data-start="662.92" data-end="668.92" title="11:02">red cells, it takes up to 24 hours to restore 2-3 dpg levels. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="669.92" onclick="seekTo(669.92)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="669.92" data-end="673.92" title="11:09">What is the affinity for oxygen for carboxyhemoglobin? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="675.92" data-end="681.92" title="11:15">Carbon monoxide has 250 times more affinity for hemoglobin than oxygen. </span></li>
+    <li><span class="segment a-seg" data-start="682.92" data-end="688.92" title="11:22">Therefore, in carbon monoxide poisoning, carbon monoxide binds tightly to hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="688.92" data-end="692.92" title="11:28">in place of oxygen, thus resulting in hypoxia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="694.92" onclick="seekTo(694.92)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="694.92" data-end="697.92" title="11:34">Tell me more about carbon monoxide poisoning. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="699.92" data-end="706.92" title="11:39">Carbon monoxide poisoning results from inhaling fumes from car exhausts, coal and gas fires. </span></li>
+    <li><span class="segment a-seg" data-start="706.92" data-end="709.92" title="11:46">It is an odourless and colourless gas. </span></li>
+    <li><span class="segment a-seg" data-start="709.92" data-end="715.92" title="11:49">It is not directly toxic, but when present in large amounts it causes tissue ischemia </span></li>
+    <li><span class="segment a-seg" data-start="715.92" data-end="718.92" title="11:55">by reducing oxygen carriage in the blood. </span></li>
+    <li><span class="segment a-seg" data-start="719.92" data-end="726.92" title="11:59">Carbon monoxide values in the blood are normally less than 2% in non-smokers and 5-6% in smokers. </span></li>
+    <li><span class="segment a-seg" data-start="726.92" data-end="733.92" title="12:06">At 10-30% mild symptoms start to occur and above 60% symptoms are very severe. </span></li>
+    <li><span class="segment a-seg" data-start="734.92" data-end="741.92" title="12:14">Mild symptoms include headache, weakness, dizziness and GI tract disturbance. </span></li>
+    <li><span class="segment a-seg" data-start="742.92" data-end="747.92" title="12:22">In severe cases, convulsions, coma and death can result. </span></li>
+    <li><span class="segment a-seg" data-start="748.92" data-end="753.92" title="12:28">Patients with carbon monoxide poisoning are sometimes said to have a cherry red appearance. </span></li>
+    <li><span class="segment a-seg" data-start="754.92" data-end="759.92" title="12:34">Pulse oximetry in carbon monoxide poisoning is misleading, as it will give a high reading </span></li>
+    <li><span class="segment a-seg" data-start="759.92" data-end="766.92" title="12:39">despite profound hypoxia, as carboxy hemoglobin is interpreted as oxygenated hemoglobin. </span></li>
+    <li><span class="segment a-seg" data-start="767.92" data-end="771.92" title="12:47">Carbon monoxide poisoning is treated with oxygen therapy. </span></li>
+    <li><span class="segment a-seg" data-start="772.92" data-end="778.92" title="12:52">Its half-life in air is 4 hours, and with 100% oxygen it is reduced to 1 hour. </span></li>
+    <li><span class="segment a-seg" data-start="779.92" data-end="785.92" title="12:59">Hyperbaric oxygen can be used to reduce the half-life to less than 30 minutes and is recommended </span></li>
+    <li><span class="segment a-seg" data-start="785.92" data-end="792.92" title="13:05">in patients with convulsions, arrhythmias, in pregnancy and where levels are above 40%. </span></li>
+    <li><span class="segment a-seg" data-start="793.92" data-end="797.92" title="13:13">Neurological problems can persist in severe cases. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="798.92" onclick="seekTo(798.92)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="798.92" data-end="801.92" title="13:18">What is met hemoglobinemia? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="802.92" data-end="812.92" title="13:22">Meth hemoglobinemia is the presence of circulating hemoglobin in which the iron atom is in the ferric state, i.e. Fe3+. </span></li>
+    <li><span class="segment a-seg" data-start="813.92" data-end="815.92" title="13:33">Normally levels are less than 1%. </span></li>
+    <li><span class="segment a-seg" data-start="816.92" data-end="822.92" title="13:36">These levels can rise due to congenital defects or following administration of certain drugs. </span></li>
+    <li><span class="segment a-seg" data-start="823.92" data-end="829.92" title="13:43">Congenital methemoglobinemia is caused by a deficiency of enzymes that normally convert </span></li>
+    <li><span class="segment a-seg" data-start="830.92" data-end="833.92" title="13:50">methemoglobin back into hemoglobin. </span></li>
+    <li><span class="segment a-seg" data-start="834.92" data-end="842.92" title="13:54">Drugs which cause methemoglobinemia include prylocaine, quinolones, nitrites and sulfonomides. </span></li>
+    <li><span class="segment a-seg" data-start="844.92" data-end="851.92" title="14:04">If you know more about methemoglobin then keep talking, or you can stop here and wait for the examiner to ask further questions. </span></li>
+    <li><span class="segment a-seg" data-start="853.92" data-end="858.92" title="14:13">Meth hemoglobin is dark and gives patients a cyanosed look. </span></li>
+    <li><span class="segment a-seg" data-start="859.92" data-end="864.92" title="14:19">It causes pulse oximetry to be inaccurate and readings tend towards 85%. </span></li>
+    <li><span class="segment a-seg" data-start="865.92" data-end="875.92" title="14:25">It is less able to bind oxygen, but is then also less likely to offload oxygen, hence shifting the oxy hemoglobin dissociation curve to the left. </span></li>
+    <li><span class="segment a-seg" data-start="876.92" data-end="881.92" title="14:36">At levels over 20%, symptoms start to occur. </span></li>
+    <li><span class="segment a-seg" data-start="882.92" data-end="885.92" title="14:42">These include headache and shortness of breath. </span></li>
+    <li><span class="segment a-seg" data-start="886.92" data-end="893.92" title="14:46">Meth hemoglobinemia is treated with reducing agents such as methylene blue or ascorbic acid. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

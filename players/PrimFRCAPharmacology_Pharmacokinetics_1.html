@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Pharmacokinetics 1</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Pharmacokinetics 1</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Pharmacokinetics_1.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">21 questions &nbsp;|&nbsp; 211 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.24" title="0:00">What do you mean by the term pharmacokinetics? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.24" data-end="15.72" title="0:11">This question is key to demonstrating a good knowledge of pharmacokinetics. </span></li>
+    <li><span class="segment a-seg" data-start="15.72" data-end="19.56" title="0:15">If you do not know the answer to this question, you will struggle to convince the examiners </span></li>
+    <li><span class="segment a-seg" data-start="19.56" data-end="24.52" title="0:19">you have a sound knowledge of pharmacokinetics. </span></li>
+    <li><span class="segment a-seg" data-start="24.52" data-end="28.4" title="0:24">Pharmacokinetics is the way the body handles a drug. </span></li>
+    <li><span class="segment a-seg" data-start="28.4" data-end="39.08" title="0:28">There are four different aspects of pharmacokinetics, absorption, distribution, metabolism and excretion. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="39.08" onclick="seekTo(39.08)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="39.08" data-end="45.84" title="0:39">A variety of roots can be used to administer drugs, which roots are you aware of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="45.84" data-end="50.2" title="0:45">This one is a surprisingly simple question, do not try and make things more difficult </span></li>
+    <li><span class="segment a-seg" data-start="50.2" data-end="53.32" title="0:50">for yourself. </span></li>
+    <li><span class="segment a-seg" data-start="53.32" data-end="60.48" title="0:53">Its commonly used by anesthetists to administer drugs include oral, intravenous, intramuscular, </span></li>
+    <li><span class="segment a-seg" data-start="60.48" data-end="69.24" title="1:00">inhalational, sublingual, rectal, transdermal, epideral and intrathecal. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="69.24" onclick="seekTo(69.24)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="69.24" data-end="72.88" title="1:09">What is bioavailability? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="72.88" data-end="78.92" title="1:12">Bioavailability is the fraction of the administered drug reaching the systemic circulation, compared </span></li>
+    <li><span class="segment a-seg" data-start="79.0" data-end="83.4" title="1:19">with the amount if the same dose of the drug was given intravenously. </span></li>
+    <li><span class="segment a-seg" data-start="83.4" data-end="90.6" title="1:23">Therefore, the bioavailability for a drug given intravenously is 100%. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="90.6" onclick="seekTo(90.6)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="90.6" data-end="94.0" title="1:30">How can bioavailability be measured? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="94.0" data-end="99.6" title="1:34">This question will be easier to answer if you are able to draw a simple graph. </span></li>
+    <li><span class="segment a-seg" data-start="99.6" data-end="104.72" title="1:39">Bioavailability can be measured by plotting the plasma concentration of the test dose and </span></li>
+    <li><span class="segment a-seg" data-start="104.72" data-end="108.2" title="1:44">the intravenous doses against time. </span></li>
+    <li><span class="segment a-seg" data-start="108.2" data-end="112.92" title="1:48">You must then work out the area under the curve for both the test dose and the intravenous </span></li>
+    <li><span class="segment a-seg" data-start="112.92" data-end="114.32" title="1:52">dose. </span></li>
+    <li><span class="segment a-seg" data-start="114.32" data-end="120.0" title="1:54">The bioavailability is the ratio of the area under the curve of the test dose divided by </span></li>
+    <li><span class="segment a-seg" data-start="120.0" data-end="122.36" title="2:00">the intravenous dose. </span></li>
+    <li><span class="segment a-seg" data-start="122.36" data-end="128.64" title="2:02">In summary, bioavailability is the area under the test dose curve divided by the area under </span></li>
+    <li><span class="segment a-seg" data-start="128.64" data-end="132.28" title="2:08">the IV dose curve. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="132.28" onclick="seekTo(132.28)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="132.28" data-end="137.08" title="2:12">What factors influence bioavailability? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="137.08" data-end="141.68" title="2:17">Remember to start by classifying your answer. </span></li>
+    <li><span class="segment a-seg" data-start="141.68" data-end="147.72" title="2:21">Several factors can influence bioavailability, such as the root of administration, pharmaceutical </span></li>
+    <li><span class="segment a-seg" data-start="147.72" data-end="157.72" title="2:27">preparation, physical chemical interactions, patient factors and pharmacokinetic factors. </span></li>
+    <li><span class="segment a-seg" data-start="157.72" data-end="161.76" title="2:37">The root of administration influences the bioavailability. </span></li>
+    <li><span class="segment a-seg" data-start="161.76" data-end="168.0" title="2:41">By definition, intravenous administration has a bioavailability of 100%. </span></li>
+    <li><span class="segment a-seg" data-start="168.0" data-end="174.28" title="2:48">Whilst the bioavailability of sublingual, transdermal, subcutaneous and the oral root </span></li>
+    <li><span class="segment a-seg" data-start="174.28" data-end="177.36" title="2:54">is much lower. </span></li>
+    <li><span class="segment a-seg" data-start="177.36" data-end="181.92" title="2:57">The pharmaceutical preparation also affects bioavailability. </span></li>
+    <li><span class="segment a-seg" data-start="181.92" data-end="187.12" title="3:01">If a drug has a large particle size or is significantly protein bound, then there will </span></li>
+    <li><span class="segment a-seg" data-start="187.12" data-end="192.6" title="3:07">be delayed absorption compared to a drug which is presented with a small particle size </span></li>
+    <li><span class="segment a-seg" data-start="192.6" data-end="196.24" title="3:12">or limited protein binding. </span></li>
+    <li><span class="segment a-seg" data-start="196.24" data-end="201.52" title="3:16">Physical chemical interactions can potentially interact or inactivate drugs. </span></li>
+    <li><span class="segment a-seg" data-start="201.52" data-end="206.4" title="3:21">For example, the absorption of tetracyclins is reduced by the concurrent administration </span></li>
+    <li><span class="segment a-seg" data-start="206.4" data-end="208.72" title="3:26">of milk. </span></li>
+    <li><span class="segment a-seg" data-start="208.72" data-end="215.04" title="3:28">It is also important to take into consideration various patient factors, which may affect the </span></li>
+    <li><span class="segment a-seg" data-start="215.04" data-end="217.92" title="3:35">absorption of drugs. </span></li>
+    <li><span class="segment a-seg" data-start="217.92" data-end="223.04" title="3:37">Patients with celiac disease, tropical sprue and other congenital or acquired malabsorption </span></li>
+    <li><span class="segment a-seg" data-start="223.04" data-end="228.48" title="3:43">syndromes will affect the absorption of drugs. </span></li>
+    <li><span class="segment a-seg" data-start="228.48" data-end="236.32" title="3:48">Trauma and drugs such as opiates will also delay gastric transit time, slowing absorption. </span></li>
+    <li><span class="segment a-seg" data-start="236.32" data-end="245.28" title="3:56">This past metabolism is an important pharmacokinetic factor that affects bioavailability. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="245.28" onclick="seekTo(245.28)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="245.28" data-end="250.56" title="4:05">What do you mean by first past metabolism? </span><span class="segment q-seg" data-start="250.56" data-end="256.08" title="4:10">When a drug is absorbed from the gut, it passes to the liver via the portal tract before entering </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="256.08" data-end="258.92" title="4:16">the systemic circulation. </span></li>
+    <li><span class="segment a-seg" data-start="258.92" data-end="264.92" title="4:18">First past metabolism is the metabolism of the drug before it has reached the systemic circulation. </span></li>
+    <li><span class="segment a-seg" data-start="264.92" data-end="270.48" title="4:24">This can occur in the bowel wall or in the hepatocytes of the liver. </span></li>
+    <li><span class="segment a-seg" data-start="270.48" data-end="276.12" title="4:30">As a result of first past metabolism, an adequate plasma concentration may not be achieved when </span></li>
+    <li><span class="segment a-seg" data-start="276.12" data-end="282.96" title="4:36">a drug is given orally at the same dose as when it is given intravenously. </span></li>
+    <li><span class="segment a-seg" data-start="282.96" data-end="289.0" title="4:42">Drunks which induce hepatic enzymes such as rifampicin, phenobarbitome will increase </span></li>
+    <li><span class="segment a-seg" data-start="289.0" data-end="294.4" title="4:49">the metabolism of other drugs by the liver and as a result increase the first past metabolism </span></li>
+    <li><span class="segment a-seg" data-start="294.4" data-end="297.68" title="4:54">and reduce the bioavailability. </span></li>
+    <li><span class="segment a-seg" data-start="297.68" data-end="304.88" title="4:57">Conversely, drugs which inhibit hepatic enzymes such as pimetidine and amiodarone will reduce </span></li>
+    <li><span class="segment a-seg" data-start="304.88" data-end="310.04" title="5:04">first past metabolism and as a result reduce the amount of the drug metabolised in the liver </span></li>
+    <li><span class="segment a-seg" data-start="310.04" data-end="319.0" title="5:10">and therefore increase the amount of drug reaching the systemic circulation and hence its bioavailability. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="319.0" onclick="seekTo(319.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="319.0" data-end="323.8" title="5:19">What is the hepatic extraction ratio? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="323.8" data-end="329.92" title="5:23">The hepatic extraction ratio is the fraction of drug removed from the blood by the liver. </span></li>
+    <li><span class="segment a-seg" data-start="329.92" data-end="332.4" title="5:29">It depends on three factors. </span></li>
+    <li><span class="segment a-seg" data-start="332.4" data-end="341.04" title="5:32">The hepatic blood flow, the uptake into the hepatocyte and the enzyme metabolic capacity. </span></li>
+    <li><span class="segment a-seg" data-start="341.04" data-end="350.32" title="5:41">Drugs with a high extraction ratio include propranolol, opiates and lignocaine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="350.32" onclick="seekTo(350.32)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="350.32" data-end="356.4" title="5:50">Which routes of administration avoid first past metabolism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="356.4" data-end="364.28" title="5:56">If a drug is administered as a sublingual, buckle, nasal, rectal or transdermal preparation, </span></li>
+    <li><span class="segment a-seg" data-start="364.28" data-end="368.6" title="6:04">they avoid first past metabolism. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="368.6" onclick="seekTo(368.6)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="368.6" data-end="375.2" title="6:08">Which drugs can be administered transdermally and what are its advantages? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="375.2" data-end="380.12" title="6:15">This can be given via the skin for their topical effects such as steroids or can be </span></li>
+    <li><span class="segment a-seg" data-start="380.12" data-end="383.72" title="6:20">given to avoid first past metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="383.72" data-end="394.08" title="6:23">Fentanyl, nitrates, ethanol, estradiol and hyacin are all drugs which are given transdermally. </span></li>
+    <li><span class="segment a-seg" data-start="394.08" data-end="399.04" title="6:34">Transdermal formulations are produced to ensure a slow, constant release of drug. </span></li>
+    <li><span class="segment a-seg" data-start="399.04" data-end="405.8" title="6:39">This provides a steady plasma concentration without significant peaks and troughs. </span></li>
+    <li><span class="segment a-seg" data-start="405.8" data-end="411.56" title="6:45">Transdermal preparations can also be helpful when the oral route is not tolerated or compliance </span></li>
+    <li><span class="segment a-seg" data-start="411.56" data-end="414.64" title="6:51">is a problem. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="414.64" onclick="seekTo(414.64)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="414.64" data-end="420.0" title="6:54">What factors influence transdermal absorption? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="420.0" data-end="426.88" title="7:00">The lipid bilayers of the stratum corneum prevent the absorption of polar substances and only </span></li>
+    <li><span class="segment a-seg" data-start="426.88" data-end="432.2" title="7:06">highly lipid soluble drugs can be absorbed transdermally. </span></li>
+    <li><span class="segment a-seg" data-start="432.2" data-end="438.88" title="7:12">The site of application is important for transdermal absorption and it must have a good blood supply. </span></li>
+    <li><span class="segment a-seg" data-start="438.88" data-end="448.48" title="7:18">The concentration of the drug and the contact surface area will also affect transdermal absorption. </span></li>
+    <li><span class="segment a-seg" data-start="453.72" data-end="460.96" title="7:33">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="460.96" onclick="seekTo(460.96)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="460.96" data-end="467.84" title="7:40">What are the advantages and disadvantages of intramuscular drug administration? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="467.84" data-end="474.36" title="7:47">Intramuscular drug administration has a bioavailability that approaches 100% and has a much more rapid </span></li>
+    <li><span class="segment a-seg" data-start="474.36" data-end="477.6" title="7:54">speed of onset than oral administration. </span></li>
+    <li><span class="segment a-seg" data-start="477.6" data-end="481.52" title="7:57">The rate of absorption will depend heavily on the regional perfusion at the site of the </span></li>
+    <li><span class="segment a-seg" data-start="481.52" data-end="483.84" title="8:01">intramuscular injection. </span></li>
+    <li><span class="segment a-seg" data-start="483.84" data-end="490.2" title="8:03">The deltoid muscle, gluteus and quadriceps have a good blood supply so are often used </span></li>
+    <li><span class="segment a-seg" data-start="490.2" data-end="493.0" title="8:10">for intramuscular injections. </span></li>
+    <li><span class="segment a-seg" data-start="493.0" data-end="498.2" title="8:13">Poorly perfused sites will delay absorption and the patient may receive a second dose before </span></li>
+    <li><span class="segment a-seg" data-start="498.2" data-end="501.28" title="8:18">the first has been fully absorbed. </span></li>
+    <li><span class="segment a-seg" data-start="501.28" data-end="506.64" title="8:21">If the perfusion is then restored, the patient will receive a large bolus and the levels </span></li>
+    <li><span class="segment a-seg" data-start="506.64" data-end="509.88" title="8:26">may rise into the toxic range. </span></li>
+    <li><span class="segment a-seg" data-start="509.88" data-end="515.04" title="8:29">Intramuscular injections are painful and unpleasant for the patient. </span></li>
+    <li><span class="segment a-seg" data-start="515.04" data-end="523.92" title="8:35">In addition they may cause a local abscess, hematoma or inadvert intravenous administration. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="523.92" onclick="seekTo(523.92)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="523.92" data-end="529.76" title="8:43">Describe the effect of particle size on inhalational drug administration. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="529.76" data-end="533.76" title="8:49">You may not be expecting a question like this but don't let your mind go blank. </span></li>
+    <li><span class="segment a-seg" data-start="533.76" data-end="537.76" title="8:53">Just think about the different drugs we administer as inhalation agents and why we do so. </span></li>
+    <li><span class="segment a-seg" data-start="539.96" data-end="544.96" title="8:59">Drugs which are administered by inhalation can have local or systemic effects. </span></li>
+    <li><span class="segment a-seg" data-start="544.96" data-end="549.36" title="9:04">The size of the particle dictates whether the drug will make it to the alveolus or stay </span></li>
+    <li><span class="segment a-seg" data-start="549.36" data-end="551.56" title="9:09">in the upper airways. </span></li>
+    <li><span class="segment a-seg" data-start="551.56" data-end="556.92" title="9:11">If a drug reaches the alveoli then it will be absorbed and will cause systemic effects. </span></li>
+    <li><span class="segment a-seg" data-start="556.92" data-end="562.36" title="9:16">If the drug stays in the upper airways then the drug will only cause local effects. </span></li>
+    <li><span class="segment a-seg" data-start="562.36" data-end="568.16" title="9:22">Droplets of less than one micron in diameter which can be produced by nebulizer will reach </span></li>
+    <li><span class="segment a-seg" data-start="568.16" data-end="570.56" title="9:28">the alveoli. </span></li>
+    <li><span class="segment a-seg" data-start="570.56" data-end="578.04" title="9:30">Any particles smaller than this will only reach the airway mucosa from the larynx to the bronchials. </span></li>
+    <li><span class="segment a-seg" data-start="578.04" data-end="583.52" title="9:38">The airways are the intended site of action of inhaled or nebulized bronchodolators. </span></li>
+    <li><span class="segment a-seg" data-start="583.52" data-end="589.92" title="9:43">However drugs given for a local effect may be absorbed and cause unwanted systemic effects. </span></li>
+    <li><span class="segment a-seg" data-start="589.92" data-end="595.04" title="9:49">For example the cushingoid side effects of chronic inhaled steroids or a tachycardia </span></li>
+    <li><span class="segment a-seg" data-start="595.04" data-end="600.44" title="9:55">and hypokalemia from high doses of beta-2 agonists. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="600.44" onclick="seekTo(600.44)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="600.44" data-end="605.3" title="10:00">What determines how a drug is distributed in the body? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="605.3" data-end="611.12" title="10:05">The distribution of a drug throughout the body depends on how well it can cross cell membranes. </span></li>
+    <li><span class="segment a-seg" data-start="611.12" data-end="618.52" title="10:11">This in turn is influenced by lipid solubility, protein binding, ionization and molecular size. </span></li>
+    <li><span class="segment a-seg" data-start="618.52" data-end="623.12" title="10:18">If a drug is highly lipid soluble then it is freely able to pass through cell membranes </span></li>
+    <li><span class="segment a-seg" data-start="623.12" data-end="628.28" title="10:23">and as a result is often extensively distributed throughout the body. </span></li>
+    <li><span class="segment a-seg" data-start="628.28" data-end="632.88" title="10:28">Drugs which can freely pass out of the plasma are initially distributed to tissues with </span></li>
+    <li><span class="segment a-seg" data-start="632.88" data-end="639.92" title="10:32">the highest blood flow such as brain, lung, kidney, thyroid and adrenals and then distributed </span></li>
+    <li><span class="segment a-seg" data-start="639.92" data-end="645.6" title="10:39">to tissues with moderate blood flow such as muscle and then finally to tissues with a </span></li>
+    <li><span class="segment a-seg" data-start="645.6" data-end="649.88" title="10:45">poor blood flow such as fat. </span></li>
+    <li><span class="segment a-seg" data-start="649.88" data-end="654.24" title="10:49">Brain binding acts to hold the drug within the circulation and prevent movement into </span></li>
+    <li><span class="segment a-seg" data-start="654.24" data-end="656.24" title="10:54">tissues. </span></li>
+    <li><span class="segment a-seg" data-start="656.24" data-end="660.96" title="10:56">Warfarin is an example of a drug which is extensively protein bound and consequently </span></li>
+    <li><span class="segment a-seg" data-start="660.96" data-end="664.68" title="11:00">remains in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="664.68" data-end="669.36" title="11:04">Polarity is also important in the distribution of drugs throughout the body. </span></li>
+    <li><span class="segment a-seg" data-start="669.36" data-end="674.56" title="11:09">Polar drugs are unable to pass through cell membranes unless there are fenestrations within </span></li>
+    <li><span class="segment a-seg" data-start="674.56" data-end="677.0" title="11:14">the cell membrane. </span></li>
+    <li><span class="segment a-seg" data-start="677.0" data-end="685.36" title="11:17">One depolarizing muscle relaxants are polar so they have a very limited distribution. </span></li>
+    <li><span class="segment a-seg" data-start="685.36" data-end="690.76" title="11:25">They are able to pass into muscles through fenestrations in the cell membrane but otherwise are confined </span></li>
+    <li><span class="segment a-seg" data-start="690.76" data-end="693.36" title="11:30">to the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="693.36" data-end="697.96" title="11:33">Large molecules are also unable to leave the plasma as they are too large to pass between </span></li>
+    <li><span class="segment a-seg" data-start="697.96" data-end="699.96" title="11:37">cells. </span></li>
+    <li><span class="segment a-seg" data-start="699.96" data-end="707.24" title="11:39">Exchan 70 is a drug which has large molecules so it is unable to leave the plasma. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="707.24" onclick="seekTo(707.24)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="707.24" data-end="710.68" title="11:47">What is a prodrug? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="710.68" data-end="716.16" title="11:50">Drug metabolism normally reduces the activity of a drug however some drugs are in an inactive </span></li>
+    <li><span class="segment a-seg" data-start="716.16" data-end="721.48" title="11:56">form until they undergo metabolism when they become an active moiety. </span></li>
+    <li><span class="segment a-seg" data-start="721.48" data-end="724.56" title="12:01">These drugs are called prodrugs. </span></li>
+    <li><span class="segment a-seg" data-start="724.56" data-end="730.76" title="12:04">The definition of a prodrug is a drug that has no inherent activity but can be converted </span></li>
+    <li><span class="segment a-seg" data-start="730.76" data-end="733.96" title="12:10">by the body into an active drug. </span></li>
+    <li><span class="segment a-seg" data-start="733.96" data-end="739.76" title="12:13">Enalapryl and dimorphine are examples of prodrugs that we use commonly. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="739.76" onclick="seekTo(739.76)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="739.76" data-end="745.16" title="12:19">How are drugs metabolised? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="745.16" data-end="749.52" title="12:25">Although you will not be expected to know the different stages of drug metabolism in detail </span></li>
+    <li><span class="segment a-seg" data-start="749.52" data-end="755.8" title="12:29">it is important that you are able to give a broad overview of the processes involved. </span></li>
+    <li><span class="segment a-seg" data-start="755.8" data-end="757.88" title="12:35">There are two phases of metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="757.88" data-end="763.8" title="12:37">Phase 1, the non-synthetic phase and phase 2, the synthetic phase. </span></li>
+    <li><span class="segment a-seg" data-start="763.8" data-end="768.88" title="12:43">Most drugs first undergo phase 1 metabolism before undergoing phase 2 metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="768.88" data-end="774.56" title="12:48">However, some drugs are metabolised by phase 2 reactions only. </span></li>
+    <li><span class="segment a-seg" data-start="774.56" data-end="779.72" title="12:54">Phase 1 reactions include oxidation, reduction and hydrolysis. </span></li>
+    <li><span class="segment a-seg" data-start="779.72" data-end="783.96" title="12:59">The majority of phase 1 reactions are catalyzed by a group of enzymes in the liver called </span></li>
+    <li><span class="segment a-seg" data-start="783.96" data-end="786.6" title="13:03">cytochrome P450. </span></li>
+    <li><span class="segment a-seg" data-start="786.6" data-end="791.2" title="13:06">However, they are not responsible for all the reactions. </span></li>
+    <li><span class="segment a-seg" data-start="791.2" data-end="797.6" title="13:11">Adrenaline, noradrenaline and dopamine are metabolised by an enzyme called mitochondrial </span></li>
+    <li><span class="segment a-seg" data-start="797.6" data-end="801.52" title="13:17">enzyme monoamine oxidase. </span></li>
+    <li><span class="segment a-seg" data-start="801.52" data-end="805.92" title="13:21">In addition, some phase 1 reactions take place in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="805.92" data-end="811.96" title="13:25">Atrocurium undergoes Hoffman degradation in a pH and temperature-dependent manner, whilst </span></li>
+    <li><span class="segment a-seg" data-start="811.96" data-end="818.08" title="13:31">esterases are metabolised by non-specific esterases. </span></li>
+    <li><span class="segment a-seg" data-start="818.08" data-end="825.04" title="13:38">Other exceptions to the normal phase 1 metabolism by P450 include GTN, which is inactivated </span></li>
+    <li><span class="segment a-seg" data-start="825.04" data-end="830.72" title="13:45">by the gastric mucosa and angiotensin-converting enzyme inhibitors, which are metabolised in </span></li>
+    <li><span class="segment a-seg" data-start="830.72" data-end="833.32" title="13:50">the lung. </span></li>
+    <li><span class="segment a-seg" data-start="833.32" data-end="838.32" title="13:53">Phase 2, or the synthetic phase, increases the water solubility of the metabolites in order </span></li>
+    <li><span class="segment a-seg" data-start="838.32" data-end="842.96" title="13:58">to allow the drug to be excreted in the urine or the bile. </span></li>
+    <li><span class="segment a-seg" data-start="842.96" data-end="854.12" title="14:02">Phase 2 reactions include glucuronidation, sulfation, acetylation, methylation and glycination. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="854.12" onclick="seekTo(854.12)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="854.12" data-end="859.4" title="14:14">What is the difference between elimination and excretion? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="859.4" data-end="863.76" title="14:19">During this one through carefully before answering, it is just the type of question that you could </span></li>
+    <li><span class="segment a-seg" data-start="863.76" data-end="868.32" title="14:23">get yourself into a model over. </span></li>
+    <li><span class="segment a-seg" data-start="868.32" data-end="874.76" title="14:28">Elimination is the removal of the drug from the plasma, so includes distribution and metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="874.76" data-end="879.2" title="14:34">Excretion is the removal of the drug from the body. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="879.2" onclick="seekTo(879.2)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="879.2" data-end="883.6" title="14:39">Where are the main sites of drug excretion? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="883.6" data-end="887.56" title="14:43">Drugs are chiefly excreted in the bile and in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="887.56" data-end="892.72" title="14:47">Drug and tears also excrete small quantities of some drugs. </span></li>
+    <li><span class="segment a-seg" data-start="892.72" data-end="896.8" title="14:52">In general, drugs with a high molecular weight are too large to be filtered or secreted by </span></li>
+    <li><span class="segment a-seg" data-start="896.8" data-end="902.32" title="14:56">the kidney, so preferentially excreted in the bile, whereas drugs with a small molecular </span></li>
+    <li><span class="segment a-seg" data-start="902.32" data-end="905.36" title="15:02">weight are excreted in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="905.36" data-end="909.32" title="15:05">There are three processes by which drugs are excreted in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="909.32" data-end="915.6" title="15:09">Firstly, drugs which are small, poorly lipid soluble and are not protein-bound are filtered </span></li>
+    <li><span class="segment a-seg" data-start="915.6" data-end="921.28" title="15:15">at the glomerulus and pass into the glomerular ultra-filtrate and consequently the urine. </span></li>
+    <li><span class="segment a-seg" data-start="921.28" data-end="925.6" title="15:21">The second method is by active transport in the proximal convoluted tubule. </span></li>
+    <li><span class="segment a-seg" data-start="925.6" data-end="931.48" title="15:25">Here, drugs are secreted into the urine against their concentration gradients, using energy </span></li>
+    <li><span class="segment a-seg" data-start="931.48" data-end="934.04" title="15:31">consuming processes. </span></li>
+    <li><span class="segment a-seg" data-start="934.04" data-end="938.72" title="15:34">The third method is the diffusion of the drugs down their concentration gradient in the distal </span></li>
+    <li><span class="segment a-seg" data-start="938.72" data-end="942.0" title="15:38">convoluted tubule. </span></li>
+    <li><span class="segment a-seg" data-start="942.0" data-end="946.68" title="15:42">Acetic drugs are preferentially excreted in acidic urine as this increases the amount </span></li>
+    <li><span class="segment a-seg" data-start="946.68" data-end="952.04" title="15:46">present in an ionized form where they are unable to be reabsorbed. </span></li>
+    <li><span class="segment a-seg" data-start="952.04" data-end="958.24" title="15:52">Conversely, acidic drugs are preferentially excreted in an alkaline urine. </span></li>
+    <li><span class="segment a-seg" data-start="958.24" data-end="964.24" title="15:58">In biliary excretion, the drugs are excreted from the hepatocyte into the biliary coniculus </span></li>
+    <li><span class="segment a-seg" data-start="964.24" data-end="966.96" title="16:04">against their concentration gradient. </span></li>
+    <li><span class="segment a-seg" data-start="966.96" data-end="972.36" title="16:06">It is an energy consuming process. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="972.36" onclick="seekTo(972.36)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="972.36" data-end="977.84" title="16:12">What consideration do you need to take in a patient with renal disease? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="977.84" data-end="982.04" title="16:17">In patients with renal disease, caution must be taken when administrating drugs that are </span></li>
+    <li><span class="segment a-seg" data-start="982.04" data-end="986.6" title="16:22">normally excreted via the renal tract as they may accumulate. </span></li>
+    <li><span class="segment a-seg" data-start="986.6" data-end="990.44" title="16:26">If a drug's clearance is entirely renal, a single dose of the drug in a patient with </span></li>
+    <li><span class="segment a-seg" data-start="990.44" data-end="995.36" title="16:30">renal impairment may have a significantly prolonged effect. </span></li>
+    <li><span class="segment a-seg" data-start="995.36" data-end="999.84" title="16:35">If it is imperative to give a drug that is excreted by the renal system to a patient with </span></li>
+    <li><span class="segment a-seg" data-start="999.84" data-end="1004.0" title="16:39">renal impairment, a dose reduction must be made. </span></li>
+    <li><span class="segment a-seg" data-start="1004.0" data-end="1008.48" title="16:44">Firstly, you must consider the volume of distribution. </span></li>
+    <li><span class="segment a-seg" data-start="1008.48" data-end="1012.3" title="16:48">If the volume of distribution is normal, then the loading dose is the same that you would </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1012.3" onclick="seekTo(1012.3)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1012.3" data-end="1014.36" title="16:52">give a patient in health. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1014.36" data-end="1019.36" title="16:54">However, if the volume of distribution is increased, as it often is in patients with </span></li>
+    <li><span class="segment a-seg" data-start="1019.36" data-end="1025.0" title="16:59">renal impairments due to fluid retention, then the loading dose may need to be higher </span></li>
+    <li><span class="segment a-seg" data-start="1025.0" data-end="1028.48" title="17:05">than the patients without renal impairment. </span></li>
+    <li><span class="segment a-seg" data-start="1028.48" data-end="1036.96" title="17:08">In both situations, repeated doses and the frequency of the doses must be reduced. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1036.96" onclick="seekTo(1036.96)">
+    <div class="q-label">Q20</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1036.96" data-end="1043.72" title="17:16">What investigations would be helpful in determining the dose reduction in renal impairment? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1043.72" data-end="1048.72" title="17:23">The creatinine clearance is useful in estimating the dose reduction required for a given degree </span></li>
+    <li><span class="segment a-seg" data-start="1048.72" data-end="1050.8" title="17:28">of renal impairment. </span></li>
+    <li><span class="segment a-seg" data-start="1050.8" data-end="1056.88" title="17:30">The new dose is determined using the formula, reduced doses equal to the usual dose multiplied </span></li>
+    <li><span class="segment a-seg" data-start="1056.88" data-end="1063.76" title="17:36">by the ratio of impaired creatinine clearance to normal creatinine clearance. </span></li>
+    <li><span class="segment a-seg" data-start="1063.76" data-end="1068.12" title="17:43">Is there a similar formula for working out drug alterations for patients with hepatic </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1068.12" onclick="seekTo(1068.12)">
+    <div class="q-label">Q21</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1068.12" data-end="1069.12" title="17:48">impairment? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1069.12" data-end="1076.36" title="17:49">No, there's no single measure of hepatic function compared with the creatinine clearance in renal </span></li>
+    <li><span class="segment a-seg" data-start="1076.36" data-end="1077.36" title="17:56">impairment. </span></li>
+    <li><span class="segment a-seg" data-start="1078.0" data-end="1081.2" title="17:58">There are several different tests we use to measure liver function. </span></li>
+    <li><span class="segment a-seg" data-start="1081.2" data-end="1087.2" title="18:01">There are the tests which measure synthetic function, such as the INR and albumin, and </span></li>
+    <li><span class="segment a-seg" data-start="1087.2" data-end="1092.6" title="18:07">tests which measure inflammatory damage, such as the amino transaminase levels. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

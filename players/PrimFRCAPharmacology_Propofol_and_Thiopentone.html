@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Propofol and Thiopentone</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Propofol and Thiopentone</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Propofol_and_Thiopentone.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 214 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="15.28" title="0:00">What are the properties of an ideal intravenous anesthetic agent? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="15.28" data-end="18.08" title="0:15">Classify, classify, classify. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="18.08" onclick="seekTo(18.08)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="18.08" data-end="23.36" title="0:18">When asked the properties of an any ideal drug categorize the answer into physical or </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="23.36" data-end="29.88" title="0:23">pharmaceutical, pharmacokinetic and pharmacodynamic properties. </span></li>
+    <li><span class="segment a-seg" data-start="29.88" data-end="36.88" title="0:29">An ideal intravenous anesthetic agent would be soluble in water, stable in solution and </span></li>
+    <li><span class="segment a-seg" data-start="36.88" data-end="40.52" title="0:36">would not require reconstitution before use. </span></li>
+    <li><span class="segment a-seg" data-start="40.52" data-end="46.0" title="0:40">It would also be stable in the presence of air and light and have a long shelf life at </span></li>
+    <li><span class="segment a-seg" data-start="46.0" data-end="47.88" title="0:46">room temperature. </span></li>
+    <li><span class="segment a-seg" data-start="47.88" data-end="54.0" title="0:47">It should not support bacterial growth and should be compatible with other drugs and fluids. </span></li>
+    <li><span class="segment a-seg" data-start="54.0" data-end="57.24" title="0:54">It should not have any additives. </span></li>
+    <li><span class="segment a-seg" data-start="57.24" data-end="64.04" title="0:57">With regard to pharmacokinetics, an ideal anesthetic agent would have a rapid onset with a high </span></li>
+    <li><span class="segment a-seg" data-start="64.04" data-end="66.36" title="1:04">oil water solubility. </span></li>
+    <li><span class="segment a-seg" data-start="66.36" data-end="72.96" title="1:06">It would be non-cumulative with infusion and would have a rapid and predictable recovery. </span></li>
+    <li><span class="segment a-seg" data-start="72.96" data-end="77.0" title="1:12">It would be completely metabolized to inactive substances. </span></li>
+    <li><span class="segment a-seg" data-start="77.0" data-end="83.44" title="1:17">It would also be safe to use in renal or liver impairment. </span></li>
+    <li><span class="segment a-seg" data-start="83.44" data-end="90.32" title="1:23">In terms of pharmacodynamics, an ideal anesthetic agent would cause no pain on injection and would </span></li>
+    <li><span class="segment a-seg" data-start="90.32" data-end="95.52" title="1:30">be safe following extravasation or intra arterial injection. </span></li>
+    <li><span class="segment a-seg" data-start="95.52" data-end="100.6" title="1:35">It would induce anesthesia within one arm brain circulation time. </span></li>
+    <li><span class="segment a-seg" data-start="100.6" data-end="107.48" title="1:40">It would have some analgesic and anti-emetic properties and cause a degree of muscle relaxation. </span></li>
+    <li><span class="segment a-seg" data-start="107.48" data-end="110.0" title="1:47">There would be no emergence phenomena. </span></li>
+    <li><span class="segment a-seg" data-start="110.0" data-end="114.88" title="1:50">The drug would be anti-epileptic and it would not cause an increase in cerebral blood flow </span></li>
+    <li><span class="segment a-seg" data-start="114.88" data-end="117.24" title="1:54">or intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="117.24" data-end="123.08" title="1:57">Ideally, there would be minimal cardiovascular or respiratory depression and the agent would </span></li>
+    <li><span class="segment a-seg" data-start="123.08" data-end="126.76" title="2:03">not cause histamine release or bronchospasm. </span></li>
+    <li><span class="segment a-seg" data-start="126.76" data-end="133.12" title="2:06">It should also be safe in pregnancy and pediatrics and should not be teratogenic. </span></li>
+    <li><span class="segment a-seg" data-start="133.12" data-end="141.0" title="2:13">Their concept remains useful nonetheless as a yardstick for assessing new agents. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="141.0" onclick="seekTo(141.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="141.0" data-end="148.0" title="2:21">What is the ideal agent for total intravenous anesthesia and explain why? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="148.0" data-end="154.68" title="2:28">The ideal agent for total intravenous anesthesia would be short-acting with a short half-life </span></li>
+    <li><span class="segment a-seg" data-start="154.68" data-end="159.24" title="2:34">to reduce the risk of accumulation and prolonged recovery. </span></li>
+    <li><span class="segment a-seg" data-start="159.24" data-end="165.0" title="2:39">It would also provide a smooth and rapid induction, have a high metabolic clearance </span></li>
+    <li><span class="segment a-seg" data-start="165.0" data-end="167.4" title="2:45">and rapid elimination. </span></li>
+    <li><span class="segment a-seg" data-start="167.4" data-end="173.16" title="2:47">Propofol is an ideal agent in this respect as it confers these properties. </span></li>
+    <li><span class="segment a-seg" data-start="173.16" data-end="180.16" title="2:53">Its pharmacological profile and linear pharmacokinetics allow it to be given by infusion whilst still </span></li>
+    <li><span class="segment a-seg" data-start="180.16" data-end="183.52" title="3:00">providing good recovery characteristics. </span></li>
+    <li><span class="segment a-seg" data-start="183.52" data-end="188.96" title="3:03">It can be used together with alfentanyl, fentanyl or remifentanyl. </span></li>
+    <li><span class="segment a-seg" data-start="188.96" data-end="194.48" title="3:08">During a propofol infusion, the peripheral compartments are steadily loaded. </span></li>
+    <li><span class="segment a-seg" data-start="194.48" data-end="199.68" title="3:14">With increasing duration of the infusion, more peripheral loading will occur such that in </span></li>
+    <li><span class="segment a-seg" data-start="199.68" data-end="205.08" title="3:19">time there will be a greater load of propofol to redistribute from the peripheral compartments </span></li>
+    <li><span class="segment a-seg" data-start="205.08" data-end="208.0" title="3:25">back into the central compartment. </span></li>
+    <li><span class="segment a-seg" data-start="208.0" data-end="213.12" title="3:28">This maintains the propofol concentration in the plasma and consequently its duration </span></li>
+    <li><span class="segment a-seg" data-start="213.12" data-end="214.96" title="3:33">of action. </span></li>
+    <li><span class="segment a-seg" data-start="214.96" data-end="218.48" title="3:34">The pharmacokinetics of propofol are predictable. </span></li>
+    <li><span class="segment a-seg" data-start="218.48" data-end="223.72" title="3:38">As the infusion starts to load the second and third compartments, they approach steady </span></li>
+    <li><span class="segment a-seg" data-start="223.72" data-end="230.0" title="3:43">state and the final rate of infusion falls to match the rate of drug excretion. </span></li>
+    <li><span class="segment a-seg" data-start="230.0" data-end="235.2" title="3:50">During prolonged infusion, the context sensitive half-life increases. </span></li>
+    <li><span class="segment a-seg" data-start="235.2" data-end="241.56" title="3:55">However, if the infusion has been carefully titrated or used in low dose in combination </span></li>
+    <li><span class="segment a-seg" data-start="241.56" data-end="247.32" title="4:01">with a remifentanyl infusion, wake-up may still be relatively fast. </span></li>
+    <li><span class="segment a-seg" data-start="247.32" data-end="254.28" title="4:07">Most sensitive half-life is approximately 20 minutes after 2 hours in fusion, 30 minutes </span></li>
+    <li><span class="segment a-seg" data-start="254.28" data-end="260.36" title="4:14">after 6 hours in fusion and 50 minutes after 9 hours in fusion. </span></li>
+    <li><span class="segment a-seg" data-start="260.36" data-end="265.88" title="4:20">It should be remembered that there are pharmacokinetic variations between patients, therefore </span></li>
+    <li><span class="segment a-seg" data-start="265.88" data-end="270.68" title="4:25">the infusion must still be titrated to effect. </span></li>
+    <li><span class="segment a-seg" data-start="270.68" data-end="275.52" title="4:30">Propofol tiva is particularly useful in neuroanesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="275.52" data-end="281.4" title="4:35">In addition to the advantageous properties already mentioned, it does not impair auto-regulation </span></li>
+    <li><span class="segment a-seg" data-start="281.4" data-end="287.8" title="4:41">or cause any increase in cerebral blood flow, cerebral metabolic rate for oxygen or intracranial </span></li>
+    <li><span class="segment a-seg" data-start="287.8" data-end="290.4" title="4:47">pressure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="290.4" onclick="seekTo(290.4)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="290.4" data-end="296.0" title="4:50">Can you draw the structures of propofol and thiopentone? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="296.0" data-end="300.08" title="4:56">These are drugs that are familiar to all any statistics and therefore the examiners will </span></li>
+    <li><span class="segment a-seg" data-start="300.08" data-end="305.32" title="5:00">expect you to be able to draw their chemical structures. </span></li>
+    <li><span class="segment a-seg" data-start="305.32" data-end="313.4" title="5:05">Thiopentone is a substituted stable phenolic compound, 2-6 diisopropylphenol. </span></li>
+    <li><span class="segment a-seg" data-start="313.4" data-end="323.52" title="5:13">Thiopentone is a sulfur analog of the oxybarbiturate pentobarbitone, 5 ethyl, 5 methylbutyl, thiobarbituric </span></li>
+    <li><span class="segment a-seg" data-start="323.52" data-end="326.12" title="5:23">acid. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="326.12" onclick="seekTo(326.12)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="326.12" data-end="330.76" title="5:26">What is in the thiopentone ampoule? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="330.76" data-end="337.88" title="5:30">The thiopentone is supplied in a rubber-topped bottle as a pale yellow powder of 5 ethyl, </span></li>
+    <li><span class="segment a-seg" data-start="337.88" data-end="346.68" title="5:37">5 methylbutyl, thiobarbituric acid containing 6% anhydrous sodium carbonate. </span></li>
+    <li><span class="segment a-seg" data-start="346.68" data-end="352.96" title="5:46">The gaseous environment within the bottle is nitrogen, which prevents oxidation. </span></li>
+    <li><span class="segment a-seg" data-start="352.96" data-end="358.7" title="5:52">The sodium carbonate prevents carbon dioxide in the air from forming free acid that would </span></li>
+    <li><span class="segment a-seg" data-start="358.7" data-end="361.18" title="5:58">react with the thiopentone. </span></li>
+    <li><span class="segment a-seg" data-start="361.18" data-end="369.58" title="6:01">The sodium iron replaces the hydrogen iron that associates C1 and C2 of the base compound. </span></li>
+    <li><span class="segment a-seg" data-start="369.58" data-end="376.94" title="6:09">The powder is readily soluble in water, producing a 2.5% solution with a pH of 11. </span></li>
+    <li><span class="segment a-seg" data-start="376.94" data-end="382.06" title="6:16">All salts of weak acids are alkaline in solution. </span></li>
+    <li><span class="segment a-seg" data-start="382.06" data-end="389.14" title="6:22">At pH 11, having a pKa of 7.6, it is almost entirely ionized. </span></li>
+    <li><span class="segment a-seg" data-start="389.14" data-end="398.66" title="6:29">However, once in the blood, the pH falls towards 7.4, at which 61% of the drug is non-ionized. </span></li>
+    <li><span class="segment a-seg" data-start="398.66" data-end="404.38" title="6:38">This non-ionized portion is the more lipid soluble and readily crosses the blood brain </span></li>
+    <li><span class="segment a-seg" data-start="404.38" data-end="411.38" title="6:44">barrier into the lipid-rich brain tissue where it exerts its effect. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="420.94" onclick="seekTo(420.94)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="420.94" data-end="426.62" title="7:00">What properties does the S atom confer to thiopentone? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="426.62" data-end="434.9" title="7:06">Thiopentone is a thiobarbiturate and is the sulfur analogue of pentobarbitone, an oxybarbiturate. </span></li>
+    <li><span class="segment a-seg" data-start="434.9" data-end="440.5" title="7:14">Thiobarbiturates have a fast onset of action and a relatively short duration of action </span></li>
+    <li><span class="segment a-seg" data-start="440.5" data-end="442.78" title="7:20">and recovery period. </span></li>
+    <li><span class="segment a-seg" data-start="442.78" data-end="448.66" title="7:22">These properties make thiopentone a useful anesthetic induction agent, inducing anesthesia </span></li>
+    <li><span class="segment a-seg" data-start="448.66" data-end="453.54" title="7:28">in one arm-brain circulation time of intravenous injection. </span></li>
+    <li><span class="segment a-seg" data-start="453.54" data-end="458.26" title="7:33">They are highly lipid soluble and rapidly cross the blood-brain barrier to penetrate </span></li>
+    <li><span class="segment a-seg" data-start="458.26" data-end="461.34" title="7:38">the brain. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="461.34" onclick="seekTo(461.34)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="461.34" data-end="468.5" title="7:41">What molecule is formed when the sulfur atom is replaced by an oxygen atom? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="468.5" data-end="475.06" title="7:48">Creating the sulfur atom on carbon-2 in thiobarbiturates with oxygen produces an oxybarbiturate </span></li>
+    <li><span class="segment a-seg" data-start="475.06" data-end="478.22" title="7:55">– e.g. phenobarbitone. </span></li>
+    <li><span class="segment a-seg" data-start="478.22" data-end="481.54" title="7:58">Oxybarbiturates are the basic form of barbiturates. </span></li>
+    <li><span class="segment a-seg" data-start="481.54" data-end="486.74" title="8:01">It is believed that the GABA-A receptor has a binding site for these drugs which have </span></li>
+    <li><span class="segment a-seg" data-start="486.74" data-end="490.18" title="8:06">a slow onset and long duration of action. </span></li>
+    <li><span class="segment a-seg" data-start="490.18" data-end="497.02" title="8:10">They are useful hypnotics and sedative agents but are too slow to be used as induction agents. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="498.02" onclick="seekTo(498.02)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="498.02" data-end="503.98" title="8:18">Where in the CNS do propofol and thiopentone act? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="503.98" data-end="510.58" title="8:23">Thiopentone acts on the beta subunits of the GABA-A receptors in the central nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="510.58" data-end="517.22" title="8:30">It causes an increase in the duration of opening of the chloride channels, resulting in hyperpolarisation </span></li>
+    <li><span class="segment a-seg" data-start="517.22" data-end="519.66" title="8:37">and neuronal inhibition. </span></li>
+    <li><span class="segment a-seg" data-start="519.66" data-end="525.18" title="8:39">The mechanism of action of propofol is less clear but is thought to involve reduced opening </span></li>
+    <li><span class="segment a-seg" data-start="525.18" data-end="530.74" title="8:45">times of the sodium channels in the neuronal membranes of the central nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="530.74" data-end="535.88" title="8:50">It does not seem to affect the beta subunit of the GABA-A receptor but may have a role </span></li>
+    <li><span class="segment a-seg" data-start="535.88" data-end="541.06" title="8:55">in regulating the inhibitory glycine receptor. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="541.06" onclick="seekTo(541.06)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="541.06" data-end="544.82" title="9:01">Tell me about propofol. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="544.82" data-end="549.5" title="9:04">Propofol is a central anesthetic agent so detailed knowledge will be expected. </span></li>
+    <li><span class="segment a-seg" data-start="549.5" data-end="554.22" title="9:09">The viver may start with an invitation to discuss propofol so have a clear structure in your </span></li>
+    <li><span class="segment a-seg" data-start="554.22" data-end="558.58" title="9:14">head as to how you are going to present it. </span></li>
+    <li><span class="segment a-seg" data-start="558.58" data-end="562.66" title="9:18">Propofol is the most commonly used induction agent in the UK. </span></li>
+    <li><span class="segment a-seg" data-start="562.66" data-end="568.94" title="9:22">It is also used in total intravenous anesthesia and for sedation in intensive care and during </span></li>
+    <li><span class="segment a-seg" data-start="568.94" data-end="571.74" title="9:28">regional anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="571.74" data-end="578.26" title="9:31">Propofol is two-six diisopropylphenol, a phenol derivative. </span></li>
+    <li><span class="segment a-seg" data-start="578.26" data-end="583.66" title="9:38">Due to its low solubility in water, it is formulated as a white isotonic oil in water </span></li>
+    <li><span class="segment a-seg" data-start="583.66" data-end="594.94" title="9:43">emulsion containing 1 or 2% propofol in 10% soybean oil, 2.25% glycerol, 1.2% purified </span></li>
+    <li><span class="segment a-seg" data-start="594.94" data-end="599.7" title="9:54">egg phosphatide, sodium hydroxide and water. </span></li>
+    <li><span class="segment a-seg" data-start="599.7" data-end="606.1" title="9:59">The emulsion has a pH of 6 to 8.5 and a pKa of 11. </span></li>
+    <li><span class="segment a-seg" data-start="606.1" data-end="613.62" title="10:06">At the physiological pH of 7.4, most of the drug is unionized and therefore active. </span></li>
+    <li><span class="segment a-seg" data-start="613.62" data-end="619.74" title="10:13">It is given intravenously at a dose of 2 to 2.5 milligrams per kilogram for induction </span></li>
+    <li><span class="segment a-seg" data-start="619.74" data-end="628.14" title="10:19">and as an infusion of 4 to 12 milligrams per kilogram per hour for maintenance of anesthesia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="628.14" onclick="seekTo(628.14)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="628.14" data-end="633.1" title="10:28">Describe the pharmacokinetics of propofol. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="633.1" data-end="638.3" title="10:33">Whenever asked about the pharmacokinetics, think about breaking the answer down into absorption, </span></li>
+    <li><span class="segment a-seg" data-start="638.3" data-end="646.38" title="10:38">distribution, metabolism and excretion, ADME for short. </span></li>
+    <li><span class="segment a-seg" data-start="646.38" data-end="650.34" title="10:46">Pharmacokinetics describes what the body does to a drug. </span></li>
+    <li><span class="segment a-seg" data-start="650.34" data-end="657.74" title="10:50">It concerns the absorption, distribution, metabolism and elimination of drugs. </span></li>
+    <li><span class="segment a-seg" data-start="657.74" data-end="659.54" title="10:57">Absorption. </span></li>
+    <li><span class="segment a-seg" data-start="659.54" data-end="668.26" title="10:59">Propofol is only licensed for use via the intravenous route and therefore has 100% bioavailability. </span></li>
+    <li><span class="segment a-seg" data-start="668.26" data-end="674.9" title="11:08">Propofol is 98% protein bound in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="674.9" data-end="679.34" title="11:14">The volume of distribution is 4 liters per kilo. </span></li>
+    <li><span class="segment a-seg" data-start="679.34" data-end="686.3" title="11:19">The distribution half-life is 1.3 to 4.1 minutes, resulting in a brief duration of anesthesia </span></li>
+    <li><span class="segment a-seg" data-start="686.3" data-end="690.3" title="11:26">following bolus administration of the drug. </span></li>
+    <li><span class="segment a-seg" data-start="690.3" data-end="692.1" title="11:30">Metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="692.1" data-end="697.9" title="11:32">Propofol is rapidly metabolized in the liver, mainly to inactive glucuronide, sulfate and </span></li>
+    <li><span class="segment a-seg" data-start="697.9" data-end="704.78" title="11:37">glucuronide conjugates of the hydroxylated metabolite via cytochrome P450. </span></li>
+    <li><span class="segment a-seg" data-start="704.78" data-end="707.54" title="11:44">Extra hepatic mechanisms may contribute. </span></li>
+    <li><span class="segment a-seg" data-start="707.54" data-end="713.74" title="11:47">Its metabolism is unaffected by renal and hepatic disease. </span></li>
+    <li><span class="segment a-seg" data-start="713.74" data-end="714.66" title="11:53">Excretion. </span></li>
+    <li><span class="segment a-seg" data-start="714.66" data-end="720.74" title="11:54">The metabolites are excreted in the urine, with 0.3% being excreted unchanged. </span></li>
+    <li><span class="segment a-seg" data-start="720.74" data-end="726.9" title="12:00">The clearance is 30 to 60 mils per kilo per minute and the terminal elimination half-life </span></li>
+    <li><span class="segment a-seg" data-start="726.9" data-end="729.74" title="12:06">is 5 to 12 hours. </span></li>
+    <li><span class="segment a-seg" data-start="729.74" data-end="733.06" title="12:09">Clearance is reduced in the presence of renal failure. </span></li>
+    <li><span class="segment a-seg" data-start="733.06" data-end="738.1" title="12:13">Under normal conditions, it does not accumulate. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="738.1" onclick="seekTo(738.1)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="738.1" data-end="743.58" title="12:18">Can you compare and contrast propofol and thiopentone? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="743.58" data-end="747.94" title="12:23">Some may advocate drawing a table to answer this question, however if you are not able </span></li>
+    <li><span class="segment a-seg" data-start="747.94" data-end="752.62" title="12:27">to do this quickly and slickly, it may be as easy to simply talk through the features </span></li>
+    <li><span class="segment a-seg" data-start="752.62" data-end="757.5" title="12:32">of both drugs but making sure that you still structure your answer. </span></li>
+    <li><span class="segment a-seg" data-start="757.5" data-end="762.66" title="12:37">This can be done by breaking the properties down into physical, pharmacokinetic and pharmacodynamic </span></li>
+    <li><span class="segment a-seg" data-start="762.66" data-end="766.06" title="12:42">properties. </span></li>
+    <li><span class="segment a-seg" data-start="766.06" data-end="772.5" title="12:46">In terms of the physical nature of the two substances, propofol is an alkyl phenol derivative. </span></li>
+    <li><span class="segment a-seg" data-start="772.5" data-end="781.02" title="12:52">It is white, isotonic is a neutral aqueous emulsion in 10% soybean oil, 1.2% purified </span></li>
+    <li><span class="segment a-seg" data-start="781.02" data-end="789.42" title="13:01">egg phosphatide, 2.25% glycerol, sodium hydroxide and water. </span></li>
+    <li><span class="segment a-seg" data-start="789.42" data-end="792.5" title="13:09">Thiopentone on the other hand is a thiobarbiturate. </span></li>
+    <li><span class="segment a-seg" data-start="792.5" data-end="800.14" title="13:12">It is presented as a hygroscopic yellow powder of sodium thiopentone with 6% sodium bicarbonate, </span></li>
+    <li><span class="segment a-seg" data-start="800.14" data-end="805.7" title="13:20">reconstituted with water to a 2.5% solution. </span></li>
+    <li><span class="segment a-seg" data-start="805.7" data-end="813.06" title="13:25">The dose of propofol is 1.5 to 2.5mg per kilogram as an intravenous bolus for induction </span></li>
+    <li><span class="segment a-seg" data-start="813.06" data-end="821.38" title="13:33">of anesthesia, 4 to 12mg per kilogram per hour as an infusion for maintenance of anesthesia </span></li>
+    <li><span class="segment a-seg" data-start="821.38" data-end="826.78" title="13:41">and 0.3 to 4mg per kilogram as an infusion for sedation. </span></li>
+    <li><span class="segment a-seg" data-start="826.78" data-end="833.14" title="13:46">The dose of thiopentone is 4 to 6mg per kilogram as an intravenous bolus for induction of </span></li>
+    <li><span class="segment a-seg" data-start="833.14" data-end="836.22" title="13:53">anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="836.22" data-end="842.54" title="13:56">Regarding their physical properties, propofol has a molecular weight of 178 and a pH of </span></li>
+    <li><span class="segment a-seg" data-start="842.54" data-end="844.98" title="14:02">6 to 8.5. </span></li>
+    <li><span class="segment a-seg" data-start="844.98" data-end="852.22" title="14:04">It has a pKa in water of 11 so that at this pH it is almost entirely unionized. </span></li>
+    <li><span class="segment a-seg" data-start="852.22" data-end="856.7" title="14:12">Of the drug, 98% is protein bound. </span></li>
+    <li><span class="segment a-seg" data-start="856.7" data-end="865.22" title="14:16">In contrast, thiopentone has a molecular weight of 264, its solution has a pH of 11 and a pKa </span></li>
+    <li><span class="segment a-seg" data-start="865.22" data-end="870.34" title="14:25">of 7.6, at which it is almost entirely ionized. </span></li>
+    <li><span class="segment a-seg" data-start="870.34" data-end="878.62" title="14:30">However, once in the blood, the pH falls towards 7.4 at which 61% of the drug is unionized, </span></li>
+    <li><span class="segment a-seg" data-start="878.62" data-end="883.06" title="14:38">so is more lipid soluble and can readily penetrate the brain. </span></li>
+    <li><span class="segment a-seg" data-start="883.06" data-end="889.7" title="14:43">Of the drug, 60 to 80% is reversibly brown to protein, mainly albumin and is therefore </span></li>
+    <li><span class="segment a-seg" data-start="889.7" data-end="893.9" title="14:49">non-diffusable and inactive. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="893.9" onclick="seekTo(893.9)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="893.9" data-end="899.22" title="14:53">When considering the pharmacodynamics, both propofol and thiopentone have a rapid onset </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="899.22" data-end="905.78" title="14:59">of action and recovery, although late recovery with thiopentone is delayed. </span></li>
+    <li><span class="segment a-seg" data-start="905.78" data-end="913.46" title="15:05">Both propofol and thiopentone induce anesthesia in one brain arm circulation time. </span></li>
+    <li><span class="segment a-seg" data-start="913.46" data-end="920.06" title="15:13">Propofol has a distribution half-life of 1.3 to 4.1 minutes, resulting in a brief duration </span></li>
+    <li><span class="segment a-seg" data-start="920.06" data-end="923.9" title="15:20">of anesthesia following bolus administration of the drug. </span></li>
+    <li><span class="segment a-seg" data-start="923.9" data-end="929.94" title="15:23">Consciousness is lost in about 30 seconds and waking occurs about 10 minutes after a single </span></li>
+    <li><span class="segment a-seg" data-start="929.94" data-end="931.94" title="15:29">dose. </span></li>
+    <li><span class="segment a-seg" data-start="931.94" data-end="936.06" title="15:31">Propofol lasts for 5 to 15 minutes. </span></li>
+    <li><span class="segment a-seg" data-start="936.06" data-end="941.94" title="15:36">Propofol is non-cumulative when infused, under normal conditions, making it an ideal agent </span></li>
+    <li><span class="segment a-seg" data-start="941.94" data-end="946.1" title="15:41">for total intravenous anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="946.1" data-end="951.94" title="15:46">Thiopentone on the other hand is cumulative with repeated administration. </span></li>
+    <li><span class="segment a-seg" data-start="951.94" data-end="958.06" title="15:51">Propofol has a volume of distribution of 4 litres per kilo and a clearance of 30 to 60 </span></li>
+    <li><span class="segment a-seg" data-start="958.06" data-end="961.42" title="15:58">miles per minute per kilo. </span></li>
+    <li><span class="segment a-seg" data-start="961.42" data-end="967.62" title="16:01">Thiopentone has a volume of distribution of 2.5 litres per kilo and a clearance of 3.5 </span></li>
+    <li><span class="segment a-seg" data-start="967.62" data-end="970.38" title="16:07">miles per minute per kilo. </span></li>
+    <li><span class="segment a-seg" data-start="970.38" data-end="976.26" title="16:10">Owing to the high clearance of propofol, plasma levels fall more rapidly than those of thiopentone </span></li>
+    <li><span class="segment a-seg" data-start="976.26" data-end="980.14" title="16:16">following the initial distribution phase. </span></li>
+    <li><span class="segment a-seg" data-start="980.14" data-end="986.34" title="16:20">The elimination half-life of propofol is 5 to 12 hours, whereas it is longer with thiopentone </span></li>
+    <li><span class="segment a-seg" data-start="986.34" data-end="989.18" title="16:26">at 6 to 15 hours. </span></li>
+    <li><span class="segment a-seg" data-start="989.18" data-end="997.78" title="16:29">Both drugs are metabolised in the liver, propofol by oxidation and thiopentone by conjugation. </span></li>
+    <li><span class="segment a-seg" data-start="997.78" data-end="1008.18" title="16:37">Propofol is metabolised to 26 diisopropyl phenol glucuronide and 26 diisopropyl quinol glucuronide. </span></li>
+    <li><span class="segment a-seg" data-start="1008.18" data-end="1015.98" title="16:48">Whereas thiopentone is metabolised to thiopental carboxolic acid, hydroxythiopental and pentobarbital. </span></li>
+    <li><span class="segment a-seg" data-start="1016.98" data-end="1023.7" title="16:56">Both agents are eliminated in the urine, less than 1% unchanged. </span></li>
+    <li><span class="segment a-seg" data-start="1023.7" data-end="1030.02" title="17:03">In terms of their central nervous system effects, both propofol and thiopentone reduce intracranial </span></li>
+    <li><span class="segment a-seg" data-start="1030.02" data-end="1037.38" title="17:10">pressure, cerebral perfusion pressure and cerebral metabolic rate of oxygen consumption. </span></li>
+    <li><span class="segment a-seg" data-start="1037.38" data-end="1043.06" title="17:17">Both drugs are anti-convulsants, but conversely there is a small risk of convulsions when </span></li>
+    <li><span class="segment a-seg" data-start="1043.1" data-end="1046.1" title="17:23">propofol is used in epileptic patients. </span></li>
+    <li><span class="segment a-seg" data-start="1046.1" data-end="1051.46" title="17:26">Excitatory movements are common with propofol. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1051.46" onclick="seekTo(1051.46)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1051.46" data-end="1056.74" title="17:31">When considering the cardiovascular system, both agents cause reduction in systemic vascular </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1056.74" data-end="1061.82" title="17:36">resistance, cardiac output and consequently blood pressure. </span></li>
+    <li><span class="segment a-seg" data-start="1061.82" data-end="1067.82" title="17:41">Vazodilatation with propofol occurs secondary to propofol stimulated production and release </span></li>
+    <li><span class="segment a-seg" data-start="1067.82" data-end="1070.38" title="17:47">of nitric oxide. </span></li>
+    <li><span class="segment a-seg" data-start="1070.46" data-end="1075.54" title="17:50">Thiopental has variable effects on heart rate, usually a slight increase but occasionally </span></li>
+    <li><span class="segment a-seg" data-start="1075.54" data-end="1081.26" title="17:55">profound bradicardia or asistally, possibly due to the emotion. </span></li>
+    <li><span class="segment a-seg" data-start="1081.26" data-end="1087.34" title="18:01">Thiopentone on the other hand causes a compensatory tachycardia. </span></li>
+    <li><span class="segment a-seg" data-start="1087.34" data-end="1093.46" title="18:07">Both agents cause respiratory depression and a reduced response to hypercatnea. </span></li>
+    <li><span class="segment a-seg" data-start="1093.46" data-end="1098.5" title="18:13">A greater suppression of laryngeal reflexes is seen with propofol. </span></li>
+    <li><span class="segment a-seg" data-start="1098.5" data-end="1104.18" title="18:18">Thiopentone may cause luringospasm or bronchoconstriction. </span></li>
+    <li><span class="segment a-seg" data-start="1104.18" data-end="1109.98" title="18:24">Renal and hepatic function are unaffected by propofol, whereas thiopentone causes a decrease </span></li>
+    <li><span class="segment a-seg" data-start="1109.98" data-end="1117.78" title="18:29">in renal plasma flow, an increase in ADH release and consequently a decrease in urine output. </span></li>
+    <li><span class="segment a-seg" data-start="1117.78" data-end="1124.66" title="18:37">Thiopentone has no effect on hepatic function and is used in hepatic ancophyllopathy. </span></li>
+    <li><span class="segment a-seg" data-start="1124.66" data-end="1129.38" title="18:44">Thiopentone possibly has an anti-ametic effect, which may be mediated by antagonism </span></li>
+    <li><span class="segment a-seg" data-start="1129.38" data-end="1133.3" title="18:49">of dopamine D2 receptors. </span></li>
+    <li><span class="segment a-seg" data-start="1133.3" data-end="1138.3" title="18:53">Thiopentone can cause splagnic vasoconstriction. </span></li>
+    <li><span class="segment a-seg" data-start="1138.3" data-end="1144.26" title="18:58">Thiopentone has no effect on the pregnant uterus and is used routinely in obstetrics. </span></li>
+    <li><span class="segment a-seg" data-start="1144.26" data-end="1149.3" title="19:04">Propofol is not licensed in pregnancy as there is high placental transfer and dissociated </span></li>
+    <li><span class="segment a-seg" data-start="1149.3" data-end="1151.62" title="19:09">neonatal depression. </span></li>
+    <li><span class="segment a-seg" data-start="1151.62" data-end="1157.74" title="19:11">In addition, the safety for prolonged propofol infusion in the pediatric population is questioned. </span></li>
+    <li><span class="segment a-seg" data-start="1157.74" data-end="1165.34" title="19:17">It can lead to hyperlipidemia, metabolic acidosis, myocardial failure and death. </span></li>
+    <li><span class="segment a-seg" data-start="1165.34" data-end="1168.46" title="19:25">Propofol causes pain on injection. </span></li>
+    <li><span class="segment a-seg" data-start="1168.46" data-end="1174.42" title="19:28">Thiopentone causes tissue damage with extravasation and arterial constriction and thrombosis with </span></li>
+    <li><span class="segment a-seg" data-start="1174.42" data-end="1177.46" title="19:34">intra arterial injection. </span></li>
+    <li><span class="segment a-seg" data-start="1177.46" data-end="1181.78" title="19:37">Thrombosis is contraindicated in poor freer, whereas propofol appears to be safe. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

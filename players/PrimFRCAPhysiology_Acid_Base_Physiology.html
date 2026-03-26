@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Acid Base Physiology</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Acid Base Physiology</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Acid_Base_Physiology.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 148 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="12.08" title="0:00">Acid-based physiology. Why is it important to control pH and body tissues? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="12.08" data-end="18.84" title="0:12">pH is the negative logarithm to the base 10 of the hydrogen ion concentration. Write down </span></li>
+    <li><span class="segment a-seg" data-start="18.84" data-end="25.84" title="0:18">the formula for pH. It is a measure of the acidity of a solution and a normal arterial </span></li>
+    <li><span class="segment a-seg" data-start="25.84" data-end="34.72" title="0:25">pH is 7.35 to 7.45 which corresponds to a hydrogen ion concentration of 34 to 46 nanomoles </span></li>
+    <li><span class="segment a-seg" data-start="34.72" data-end="40.7" title="0:34">per liter. The maintenance of a stable body pH is important for a number of essential </span></li>
+    <li><span class="segment a-seg" data-start="40.7" data-end="47.26" title="0:40">functions. Enzymes require a specific pH to perform their reactions and may become </span></li>
+    <li><span class="segment a-seg" data-start="47.26" data-end="55.16" title="0:47">deranged outside a narrow range of pH. Likewise membrane excitability and energy production </span></li>
+    <li><span class="segment a-seg" data-start="55.16" data-end="62.28" title="0:55">are affected. pH influences the state of ionization of molecules in the body and therefore whether </span></li>
+    <li><span class="segment a-seg" data-start="62.28" data-end="68.8" title="1:02">they are intra or extracellular. Nervous and endocrine systems can suffer indirect effects </span></li>
+    <li><span class="segment a-seg" data-start="68.8" data-end="76.56" title="1:08">of abnormal pH. Explain the pH scale a little more and give some examples of the relationship </span></li>
+    <li><span class="segment a-seg" data-start="76.56" data-end="83.72" title="1:16">between pH and hydrogen ion concentration. The relationship between hydrogen ion concentration </span></li>
+    <li><span class="segment a-seg" data-start="83.72" data-end="92.46" title="1:23">and pH is inverse so as pH decreases hydrogen ion concentration increases. The negative logarithmic </span></li>
+    <li><span class="segment a-seg" data-start="92.46" data-end="99.0" title="1:32">scale of pH is non-linear which means that for every reduction by one in the pH there </span></li>
+    <li><span class="segment a-seg" data-start="99.0" data-end="109.28" title="1:39">is a 10 fold increase in hydrogen ion concentration. For example if the pH falls from 7.4 to 7.3 </span></li>
+    <li><span class="segment a-seg" data-start="109.28" data-end="117.4" title="1:49">the hydrogen ion concentration increases from 40 to 50 nanomoles per liter. At a pH </span></li>
+    <li><span class="segment a-seg" data-start="117.4" data-end="126.24" title="1:57">of 6.8 the hydrogen ion concentration is 158 nanomoles per liter compared to the concentration </span></li>
+    <li><span class="segment a-seg" data-start="126.24" data-end="135.04" title="2:06">of the pH of 8 when the hydrogen ion level will be 10 nanomoles per liter. What is a hydrogen </span></li>
+    <li><span class="segment a-seg" data-start="135.04" data-end="144.48" title="2:15">ion? A hydrogen ion is a hydrogen molecule without its electron which makes it a proton. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="144.48" onclick="seekTo(144.48)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="144.48" data-end="156.16" title="2:24">Define acid and base. An acid is a substance which donates protons for example HA. A base </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="156.16" data-end="164.44" title="2:36">is a substance that accepts a proton for example A minus. What is the Henderson-Hasselbalch </span></li>
+    <li><span class="segment a-seg" data-start="164.44" data-end="169.32" title="2:44">equation? You should write down the equation and explain </span></li>
+    <li><span class="segment a-seg" data-start="169.32" data-end="174.52" title="2:49">it using the necessary equations described. You will need to practice writing the equations </span></li>
+    <li><span class="segment a-seg" data-start="174.52" data-end="181.16" title="2:54">and explaining it several times. It is worthwhile trying to explain this to many different people. </span></li>
+    <li><span class="segment a-seg" data-start="181.16" data-end="185.2" title="3:01">Whether they are medical or non-medical if they are generous enough to listen take advantage </span></li>
+    <li><span class="segment a-seg" data-start="185.2" data-end="190.28" title="3:05">of the opportunity and teach them such useful pieces of information. It will ensure you </span></li>
+    <li><span class="segment a-seg" data-start="190.28" data-end="195.24" title="3:10">understand and will be able to impress the examiner. </span></li>
+    <li><span class="segment a-seg" data-start="195.24" data-end="200.16" title="3:15">The Henderson-Hasselbalch equation is the equation that describes the relationship between concentrations </span></li>
+    <li><span class="segment a-seg" data-start="200.16" data-end="211.0" title="3:20">of dissociated and undissociated acids and base. The dissociation constant and the pH. </span></li>
+    <li><span class="segment a-seg" data-start="211.0" data-end="219.48" title="3:31">The equation is pH equals pKa plus log to the base 10 of the concentration of base divided </span></li>
+    <li><span class="segment a-seg" data-start="219.48" data-end="225.32" title="3:39">by the concentration of acid. In solution an acid dissociates into hydrogen </span></li>
+    <li><span class="segment a-seg" data-start="225.32" data-end="234.32" title="3:45">ion and a base A minus as is shown in the equation HA dissociates to H plus plus A minus. The </span></li>
+    <li><span class="segment a-seg" data-start="234.32" data-end="240.36" title="3:54">proportions of the acid and base are dependent on the dissociation constants K1 for the forward </span></li>
+    <li><span class="segment a-seg" data-start="240.36" data-end="248.72" title="4:00">reaction and K2 for the backward reaction. These constants are also known as rate constants. </span></li>
+    <li><span class="segment a-seg" data-start="248.72" data-end="257.76" title="4:08">If K1 is greater than K2 there is more hydrogen ion and base in solution and vice versa. </span></li>
+    <li><span class="segment a-seg" data-start="257.76" data-end="263.52" title="4:17">The law of mass action it takes that when K equals K1 over K2 i.e. the rate constants </span></li>
+    <li><span class="segment a-seg" data-start="263.52" data-end="270.6" title="4:23">and K becomes the dissociation constant. The hydrogen ion concentration will equal K times </span></li>
+    <li><span class="segment a-seg" data-start="270.6" data-end="277.6" title="4:30">the concentration of the undissociated acid divided by the concentration of base. Or you </span></li>
+    <li><span class="segment a-seg" data-start="277.6" data-end="283.2" title="4:37">could say that the hydrogen ion concentration depends on the dissociation constant. It also </span></li>
+    <li><span class="segment a-seg" data-start="283.2" data-end="292.64" title="4:43">depends upon the ratio of the concentrations of the base and undissociated acid. Using logs </span></li>
+    <li><span class="segment a-seg" data-start="292.64" data-end="299.68" title="4:52">one can derive the Henderson-Hasselbalch equation. pH is the logarithm of the hydrogen ion concentration. </span></li>
+    <li><span class="segment a-seg" data-start="299.68" data-end="306.36" title="4:59">pKa is the negative log of the dissociation constant and it also happens to be the pH </span></li>
+    <li><span class="segment a-seg" data-start="306.36" data-end="314.64" title="5:06">at which a substance will be 50% dissociated. A lower pKa tends to indicate a strong acid </span></li>
+    <li><span class="segment a-seg" data-start="314.64" data-end="321.4" title="5:14">than a higher pKa. Therefore whether a substance is an acid or a base that is the ability to </span></li>
+    <li><span class="segment a-seg" data-start="321.4" data-end="330.88" title="5:21">donate or accept protons depends on its pH and its degree of dissociation for pKa. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="330.88" onclick="seekTo(330.88)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="330.88" data-end="336.56" title="5:30">What does the body maintain the pH within its normal range? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="336.56" data-end="343.28" title="5:36">The body maintains the pH between 7.35 and 7.45. Therefore the concentration of hydrogen </span></li>
+    <li><span class="segment a-seg" data-start="343.28" data-end="349.88" title="5:43">ions is generally between 34 and 46 nanomiles per liter. It maintains this level by three </span></li>
+    <li><span class="segment a-seg" data-start="349.88" data-end="358.16" title="5:49">mechanisms. Buffering, compensation and correction. Buffering by various systems works instantly </span></li>
+    <li><span class="segment a-seg" data-start="358.16" data-end="363.88" title="5:58">to maintain pH. Compensation occurs more slowly and correction the disorder causing </span></li>
+    <li><span class="segment a-seg" data-start="363.88" data-end="369.68" title="6:03">the disturbance is the ultimate goal but may take longer to achieve. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="369.68" onclick="seekTo(369.68)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="369.68" data-end="377.08" title="6:09">What is a buffer? A buffer is a substance which resists a change in pH by absorbing or </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="377.08" data-end="381.76" title="6:17">releasing hydrogen ions. It normally consists of a weak acid in its conjugate </span></li>
+    <li><span class="segment a-seg" data-start="381.76" data-end="388.92" title="6:21">base resisting pH change when a stronger acid or base is added. </span></li>
+    <li><span class="segment a-seg" data-start="388.92" data-end="394.16" title="6:28">If asked this question follow up your definition with examples. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="394.16" onclick="seekTo(394.16)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="394.16" data-end="399.32" title="6:34">What buffer systems in the body are you aware of? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="399.32" data-end="404.12" title="6:39">Buffer systems in the body can be extracellular or intracellular. There are several buffer systems </span></li>
+    <li><span class="segment a-seg" data-start="404.12" data-end="412.16" title="6:44">in the blood, carbonic acid and bicarbonate buffer system, hemoglobin, plasma proteins </span></li>
+    <li><span class="segment a-seg" data-start="412.16" data-end="417.6" title="6:52">and the phosphate buffer system. The carbonic acid bicarbonate buffer system is the most </span></li>
+    <li><span class="segment a-seg" data-start="417.6" data-end="424.88" title="6:57">important in extracellular fluid. It works as carbonic acid H2CO3 which is formed from </span></li>
+    <li><span class="segment a-seg" data-start="424.88" data-end="432.68" title="7:04">the reaction of carbon dioxide and water. This reaction is catalyzed by carbonic anhydrase. </span></li>
+    <li><span class="segment a-seg" data-start="432.68" data-end="437.84" title="7:12">Carbonic acid dissociates into a hydrogen ion and a bicarbonate ion. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="437.84" onclick="seekTo(437.84)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="437.84" data-end="443.0" title="7:17">When a strong acid is added the hydrogen ions are buffered by the bicarbonate ions and more </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="443.0" data-end="447.36" title="7:23">carbonic acid is formed. This subsequently dissociates into water and </span></li>
+    <li><span class="segment a-seg" data-start="447.36" data-end="453.4" title="7:27">carbon dioxide. Increased arterial carbon dioxide stimulates ventilation and respiratory </span></li>
+    <li><span class="segment a-seg" data-start="453.4" data-end="460.8" title="7:33">compensation occurs. This buffer system has a PK of 6.1 which means </span></li>
+    <li><span class="segment a-seg" data-start="460.88" data-end="467.24" title="7:40">at a pH of 6.1 there is an equal amount of carbonic acid and hydrogen ion and bicarbonate </span></li>
+    <li><span class="segment a-seg" data-start="467.24" data-end="475.84" title="7:47">ions or the system is in equilibrium. It is also in the most vertical part of the dissociation </span></li>
+    <li><span class="segment a-seg" data-start="475.84" data-end="484.08" title="7:55">curve which dictates where this buffer will be most efficient. So the PK equates to a </span></li>
+    <li><span class="segment a-seg" data-start="484.08" data-end="493.32" title="8:04">pH at which a buffer system is most efficient. At a physiological pH of 7.4 the low PK means </span></li>
+    <li><span class="segment a-seg" data-start="493.32" data-end="500.16" title="8:13">the carbonic acid buffer system is good at buffering acids but not so useful for buffering alkalis. </span></li>
+    <li><span class="segment a-seg" data-start="500.16" data-end="506.44" title="8:20">However due to the abundance of carbonic acid the ability of the lungs to excrete CO2 </span></li>
+    <li><span class="segment a-seg" data-start="506.44" data-end="513.84" title="8:26">and the kidneys to regulate bicarbonate this remains the main buffer system. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="513.84" onclick="seekTo(513.84)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="513.84" data-end="518.88" title="8:33">How can you use the Henderson-Hasselbalch equation to determine the hydrogen ion or bicarbonate </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="518.88" data-end="526.48" title="8:38">ion concentration? Again it is essential you can write and explain the equations described </span></li>
+    <li><span class="segment a-seg" data-start="526.48" data-end="533.92" title="8:46">in answer to this or similar questions. The Henderson-Hasselbalch equation is pH equals </span></li>
+    <li><span class="segment a-seg" data-start="533.92" data-end="540.6" title="8:53">pKa plus log of the concentration of base divided by the concentration of under-associated </span></li>
+    <li><span class="segment a-seg" data-start="540.6" data-end="547.52" title="9:00">acid. My carbonate ion is substituted for the base and carbonic acid as the under-associated </span></li>
+    <li><span class="segment a-seg" data-start="547.52" data-end="555.56" title="9:07">acid. As carbonic acid dissociates quickly and is in small concentrations it is very much </span></li>
+    <li><span class="segment a-seg" data-start="555.56" data-end="562.12" title="9:15">related to carbon dioxide. Hence we substitute carbon dioxide in this equation for carbonic </span></li>
+    <li><span class="segment a-seg" data-start="562.12" data-end="570.44" title="9:22">acid. In order to make the substitution one has to multiply by a solubility factor of either </span></li>
+    <li><span class="segment a-seg" data-start="570.44" data-end="577.92" title="9:30">0.03 millimoles per litre per millimetre of mercury pressure or 0.23 millimoles per litre </span></li>
+    <li><span class="segment a-seg" data-start="577.92" data-end="586.84" title="9:37">per kilopascal of pressure. The pKa of the carbonic acid bicarbonate system is 6.1. So </span></li>
+    <li><span class="segment a-seg" data-start="586.84" data-end="594.16" title="9:46">this is also substituted so the final equation would be pH equals 6.1 plus log of the concentration </span></li>
+    <li><span class="segment a-seg" data-start="594.16" data-end="601.44" title="9:54">of bicarbonate divided by the partial pressure of CO2 times 0.03 if the PCO2 is measured </span></li>
+    <li><span class="segment a-seg" data-start="601.44" data-end="606.52" title="10:01">in millimetres of mercury. The bicarbon ion concentration and PCO2 can be measured and </span></li>
+    <li><span class="segment a-seg" data-start="606.52" data-end="614.6" title="10:06">substituted in to calculate the pH and therefore hydrogen ion concentration. Under normal conditions </span></li>
+    <li><span class="segment a-seg" data-start="614.6" data-end="624.12" title="10:14">this would be 6.1 plus the log of 24 divided by 40 times 0.03 and this comes out to 7.4 </span></li>
+    <li><span class="segment a-seg" data-start="639.88" data-end="646.28" title="10:39">you tell me a little more about it? Carbonic anhydrase is the enzyme that catalyzes the </span></li>
+    <li><span class="segment a-seg" data-start="646.28" data-end="651.28" title="10:46">reaction of carbon dioxide and water to form carbonic acid which dissociates to hydrogen </span></li>
+    <li><span class="segment a-seg" data-start="651.32" data-end="657.72" title="10:51">and bicarbonate ions. It is present in large amounts in red blood cells, renal tubules </span></li>
+    <li><span class="segment a-seg" data-start="657.72" data-end="664.44" title="10:57">and lung alveolar cells and plays an important role in buffering as well as in CO2 and O2 </span></li>
+    <li><span class="segment a-seg" data-start="664.44" data-end="671.36" title="11:04">transport. It is also present in gastric mucosa where it is involved in hydrochloric acid production </span></li>
+    <li><span class="segment a-seg" data-start="671.36" data-end="677.0" title="11:11">and in the ciliary body for aqueous humour production. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="677.0" onclick="seekTo(677.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="677.0" data-end="681.48" title="11:17">Tell me a little more about the other buffer systems. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="681.48" data-end="687.72" title="11:21">The other buffer systems are hemoglobin, plasma proteins and the phosphate buffer system. Hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="687.72" data-end="692.68" title="11:27">is the other main buffer system for acids in the body. It is present in red blood cells </span></li>
+    <li><span class="segment a-seg" data-start="692.68" data-end="700.96" title="11:32">as a weak acidic reduced hemoglobin and it is potassium salt, potassium hemoglobin. Its </span></li>
+    <li><span class="segment a-seg" data-start="701.0" data-end="708.48" title="11:41">pKa is 6.8, it buffers hydrogen ions and bicarbonate increases in proportion. Red cell </span></li>
+    <li><span class="segment a-seg" data-start="708.48" data-end="714.64" title="11:48">bicarbonate increases and diffuses out of the cell and may be detected in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="714.64" data-end="718.92" title="11:54">The buffering action is due to the dissociation of the histidine residues located in the globin </span></li>
+    <li><span class="segment a-seg" data-start="718.92" data-end="726.92" title="11:58">chain. Each hemoglobin has 38 histidine residues so there is a lot of buffering capacity. The </span></li>
+    <li><span class="segment a-seg" data-start="726.92" data-end="731.4" title="12:06">oxygenated hemoglobin is a better buffer than oxygenated hemoglobin as it dissociates </span></li>
+    <li><span class="segment a-seg" data-start="731.4" data-end="736.44" title="12:11">to a greater extent. This is the Haldane effect. </span></li>
+    <li><span class="segment a-seg" data-start="736.44" data-end="743.04" title="12:16">Plasma proteins contain amino and carboxyl groups which can buffer hydrogen ions. The pKa's </span></li>
+    <li><span class="segment a-seg" data-start="743.04" data-end="749.52" title="12:23">of these groups are 9 and 2 respectively which means that as a physiological pH 7.4 </span></li>
+    <li><span class="segment a-seg" data-start="749.52" data-end="756.12" title="12:29">they do little buffering. However intracellular pH is lower and the concentrations of proteins </span></li>
+    <li><span class="segment a-seg" data-start="756.2" data-end="762.24" title="12:36">is higher so they contribute to intracellular buffering. Phosphate is an effective buffer </span></li>
+    <li><span class="segment a-seg" data-start="762.24" data-end="769.36" title="12:42">in the extracellular fluid with a pKa of 6.8. Extracellular phosphate levels are low so </span></li>
+    <li><span class="segment a-seg" data-start="769.36" data-end="775.36" title="12:49">it is of negligible importance. However intracellular levels are higher and the intracellular </span></li>
+    <li><span class="segment a-seg" data-start="775.36" data-end="782.44" title="12:55">pH is closer to its pKa allowing more effective buffering to occur. Phosphate is also an </span></li>
+    <li><span class="segment a-seg" data-start="782.44" data-end="789.16" title="13:02">important buffer in the urine. Can you tell me about the compensatory mechanisms </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="789.16" onclick="seekTo(789.16)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="789.16" data-end="795.04" title="13:09">the body uses to maintain pH in the normal range? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="795.04" data-end="799.76" title="13:15">The body compensates for disturbances in the acid based balance using respiratory or renal </span></li>
+    <li><span class="segment a-seg" data-start="799.76" data-end="806.76" title="13:19">compensation. Respiratory compensation occurs within minutes. It operates by control of plasma, </span></li>
+    <li><span class="segment a-seg" data-start="806.76" data-end="813.2" title="13:26">partial pressure of calm dioxide which causes increased ventilation. Subsequent excretion </span></li>
+    <li><span class="segment a-seg" data-start="813.2" data-end="819.68" title="13:33">of excess calm dioxide and the plasma pH is slowly returned towards normal. Acid based </span></li>
+    <li><span class="segment a-seg" data-start="819.68" data-end="824.76" title="13:39">status cannot be completely corrected via this mechanism as it has a control effectiveness </span></li>
+    <li><span class="segment a-seg" data-start="824.76" data-end="828.96" title="13:44">of only 50 to 75%. </span></li>
+    <li><span class="segment a-seg" data-start="828.96" data-end="834.56" title="13:48">Renal compensation occurs more slowly over hours to days. It operates to control plasma </span></li>
+    <li><span class="segment a-seg" data-start="834.56" data-end="840.84" title="13:54">by carbonate by altering the renal secretion of hydrogen ions. The production and the reabsorption </span></li>
+    <li><span class="segment a-seg" data-start="840.84" data-end="848.64" title="14:00">of by carbonate. These mechanisms may correct acid based balance completely because the kidneys </span></li>
+    <li><span class="segment a-seg" data-start="848.64" data-end="853.12" title="14:08">have an efficiency of 100%. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="853.12" onclick="seekTo(853.12)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="853.12" data-end="858.36" title="14:13">What is an anion gap and how do you calculate it? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="858.36" data-end="862.36" title="14:18">An anion gap is the difference between the measured cation and anion concentrations in </span></li>
+    <li><span class="segment a-seg" data-start="862.36" data-end="868.16" title="14:22">the plasma, which is the concentration of sodium plus potassium minus the concentration </span></li>
+    <li><span class="segment a-seg" data-start="868.16" data-end="874.32" title="14:28">of chloride plus bicarbonate. It is useful in the differential diagnosis particularly of </span></li>
+    <li><span class="segment a-seg" data-start="874.32" data-end="881.52" title="14:34">metabolic acidosis. The normal anion gap is 8 to 16 millimoles per litre and it represents </span></li>
+    <li><span class="segment a-seg" data-start="881.52" data-end="890.72" title="14:41">the unmeasured anions present in plasma such as phosphate, sulfate, acetate and ketones. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="890.72" onclick="seekTo(890.72)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="890.72" data-end="895.84" title="14:50">And what conditions may the anion gap be deranged? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="895.84" data-end="901.24" title="14:55">A high anion gap acidosis indicates the presence of unmeasured anions which could be lactate, </span></li>
+    <li><span class="segment a-seg" data-start="901.24" data-end="907.64" title="15:01">ketoacids, exogenous acids or ethanol. Therefore inadequate tissue perfusion causing lactic </span></li>
+    <li><span class="segment a-seg" data-start="907.64" data-end="914.4" title="15:07">acidosis, diabetic ketoacidosis and poisoning will increase the anion gap. Renal failure </span></li>
+    <li><span class="segment a-seg" data-start="914.4" data-end="919.0" title="15:14">will increase the anion gap as organic acids accumulate. </span></li>
+    <li><span class="segment a-seg" data-start="919.0" data-end="926.32" title="15:19">A normal anion gap acidosis may be due to hyperchloremia and bicarbonate loss or retention </span></li>
+    <li><span class="segment a-seg" data-start="926.32" data-end="933.52" title="15:26">of hydrogen ions. The causes of this include gastrointestinal losses, inappropriate normal </span></li>
+    <li><span class="segment a-seg" data-start="933.52" data-end="940.76" title="15:33">saline infusion in large volumes and renal tubular acidosis. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="940.76" onclick="seekTo(940.76)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="940.76" data-end="945.0" title="15:40">What is the base excess? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="945.0" data-end="949.32" title="15:45">The base excess or deficit is the amount of acid or base required to restore a litre of </span></li>
+    <li><span class="segment a-seg" data-start="949.32" data-end="958.72" title="15:49">blood back to a normal pH at PCO2 of 5.3 kilopascals and temperature of 37 degrees celsius. It has </span></li>
+    <li><span class="segment a-seg" data-start="958.72" data-end="965.24" title="15:58">a negative value in acidosis and a positive value in alkalosis. It is useful clinically </span></li>
+    <li><span class="segment a-seg" data-start="965.24" data-end="973.48" title="16:05">to give an idea of the severity of the metabolic component of an acid-based arrangement. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="973.48" onclick="seekTo(973.48)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="973.48" data-end="978.24" title="16:13">What is the Sigurd Anderson Nomogram? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="978.24" data-end="982.96" title="16:18">Familiarise yourself with the Sigurd Anderson Nomogram as it could be shown to you in an </span></li>
+    <li><span class="segment a-seg" data-start="982.96" data-end="991.88" title="16:22">Oscar or Viver to start off a question on acid-base balance pH or PCO2 measurement. The Sigurd </span></li>
+    <li><span class="segment a-seg" data-start="991.88" data-end="998.44" title="16:31">Anderson Nomogram is a graph showing the log of the arterial PCO2 on the y-axis and the </span></li>
+    <li><span class="segment a-seg" data-start="998.44" data-end="1007.4" title="16:38">plasma pH on the x-axis. Base excess, bicarbonate and buffer base are added as separate lines. </span></li>
+    <li><span class="segment a-seg" data-start="1007.4" data-end="1013.04" title="16:47">It is derived from the analysis of many blood samples. It is used to measure the arterial </span></li>
+    <li><span class="segment a-seg" data-start="1013.04" data-end="1020.04" title="16:53">PCO2. Modern blood gas machines calculate the PCO2 automatically. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

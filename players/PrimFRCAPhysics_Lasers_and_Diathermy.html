@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Lasers and Diathermy</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Lasers and Diathermy</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Lasers_and_Diathermy.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">14 questions &nbsp;|&nbsp; 144 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="10.0" title="0:00">Lasers and diaphragmy. What does laser stand for? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="10.0" data-end="18.0" title="0:10">Laser stands for Light Amplification and Stimulated Emission of Radiation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="18.0" onclick="seekTo(18.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="18.0" data-end="21.0" title="0:18">How do lasers work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="21.0" data-end="27.0" title="0:21">A basic diagram may help you keep your answer concise and clear. </span></li>
+    <li><span class="segment a-seg" data-start="27.0" data-end="40.0" title="0:27">Lasers have three basic components. An excitation energy source, such as a flash lamp, a continuous light source, a diode or another laser. </span></li>
+    <li><span class="segment a-seg" data-start="40.0" data-end="49.0" title="0:40">A LASING medium, which could be gas, liquid or solid, and an optical resonator and outlet coupler. </span></li>
+    <li><span class="segment a-seg" data-start="49.0" data-end="56.0" title="0:49">The LASING medium gives the laser its name, for example a carbon dioxide laser. </span></li>
+    <li><span class="segment a-seg" data-start="56.0" data-end="64.0" title="0:56">The medium contains unexcited molecules, otherwise known as molecules in their ground state. </span></li>
+    <li><span class="segment a-seg" data-start="64.0" data-end="69.0" title="1:04">The excitation energy source is used to excite these molecules. </span></li>
+    <li><span class="segment a-seg" data-start="69.0" data-end="79.0" title="1:09">Some of the excited molecules then spontaneously decay back to their ground state and thereby release a photon in a random direction. </span></li>
+    <li><span class="segment a-seg" data-start="79.0" data-end="82.0" title="1:19">This is known as a random emission. </span></li>
+    <li><span class="segment a-seg" data-start="82.0" data-end="91.0" title="1:22">The photon is reflected within the optical resonator back into the LASING medium, where it may collide with another excited atom. </span></li>
+    <li><span class="segment a-seg" data-start="91.0" data-end="99.0" title="1:31">Such a collision causes the excited atom to decay back to its ground state, releasing two photons. </span></li>
+    <li><span class="segment a-seg" data-start="99.0" data-end="109.0" title="1:39">These two photons are then parallel, in step with each other or coherent and of the same wavelength or monochromatic. </span></li>
+    <li><span class="segment a-seg" data-start="109.0" data-end="118.0" title="1:49">This process, emitting parallel, coherent, monochromatic light energy, is known as stimulated emission. </span></li>
+    <li><span class="segment a-seg" data-start="118.0" data-end="127.0" title="1:58">When the LASING medium contains molecules mostly in their excited state, a cascade occurs leading to amplification of light energy. </span></li>
+    <li><span class="segment a-seg" data-start="128.0" data-end="140.0" title="2:08">The laser energy is then delivered to a target area by a delivery system, such as a glass fiber, a fiber optic cable or metal tubing containing mirrors to reflect the light. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="140.0" onclick="seekTo(140.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="140.0" data-end="148.0" title="2:20">When the light energy strikes the tissues, it is reflected, scattered and transmitted to deeper tissues or absorbed. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="148.0" data-end="154.0" title="2:28">It is when absorbed light is converted to heat that a clinical effect is produced. </span></li>
+    <li><span class="segment a-seg" data-start="154.0" data-end="162.0" title="2:34">Different tissue types absorb light of different wavelengths, which is determined by their chemical structure. </span></li>
+    <li><span class="segment a-seg" data-start="162.0" data-end="172.0" title="2:42">Therefore lasers at particular wavelengths will target specific tissues, and it is the wavelengths that define lasers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="172.0" onclick="seekTo(172.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="172.0" data-end="177.0" title="2:52">What different types of lasers do you know? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="177.0" data-end="182.0" title="2:57">Learn some common examples, their wavelengths and uses. </span></li>
+    <li><span class="segment a-seg" data-start="182.0" data-end="185.0" title="3:02">The carbon dioxide laser. </span></li>
+    <li><span class="segment a-seg" data-start="185.0" data-end="196.0" title="3:05">This has a long wavelength of 10,600 nanometers, which is in the far infrared spectrum and is preferentially absorbed by water. </span></li>
+    <li><span class="segment a-seg" data-start="196.0" data-end="202.0" title="3:16">It penetrates to a shallow depth so tissue damage can be observed. </span></li>
+    <li><span class="segment a-seg" data-start="202.0" data-end="211.0" title="3:22">An example of its use would be in resecting tumours of the airway, as it is as effective as a scalpel and achieves hemostasis. </span></li>
+    <li><span class="segment a-seg" data-start="211.0" data-end="217.0" title="3:31">The ND, YAG, neodymium, atrium, aluminium, garnet laser. </span></li>
+    <li><span class="segment a-seg" data-start="217.0" data-end="227.0" title="3:37">This has a wavelength of 1064 or 1320 nanometers, which is in the near infrared spectrum. </span></li>
+    <li><span class="segment a-seg" data-start="227.0" data-end="234.0" title="3:47">It has good tissue penetration and is transmitted through clear fluids and absorbed by dark matter. </span></li>
+    <li><span class="segment a-seg" data-start="234.0" data-end="245.0" title="3:54">It is therefore good for use in cutting and coagulation of tissues, in vascular malformations and ophthalmic surgery, and for black tattoo removal. </span></li>
+    <li><span class="segment a-seg" data-start="245.0" data-end="248.0" title="4:05">The pulsed dye laser. </span></li>
+    <li><span class="segment a-seg" data-start="248.0" data-end="254.0" title="4:08">This has a wavelength of 577 to 585 nanometers. </span></li>
+    <li><span class="segment a-seg" data-start="254.0" data-end="265.0" title="4:14">This targets red blood cells and is therefore useful for treating port wine skin lesions, while causing minimal scarring to the dermis where the energy is dissipated. </span></li>
+    <li><span class="segment a-seg" data-start="265.0" data-end="268.0" title="4:25">The argon laser. </span></li>
+    <li><span class="segment a-seg" data-start="268.0" data-end="279.0" title="4:28">This has a wavelength of 488 and 514 nanometers, which is in the blue green spectrum. It is used in retinal surgery. </span></li>
+    <li><span class="segment a-seg" data-start="279.0" data-end="288.0" title="4:39">There are many other types of lasers, such as the er, YAG, HO YAG, Ruby and KTP lasers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="288.0" onclick="seekTo(288.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="288.0" data-end="293.0" title="4:48">What are the risks of using lasers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="293.0" data-end="298.0" title="4:53">There are general risks and specific anesthetic risks. </span></li>
+    <li><span class="segment a-seg" data-start="298.0" data-end="308.0" title="4:58">The general risks are electrocution or burns from power supplies, burns to skin, clothes or other objects and eye injury. </span></li>
+    <li><span class="segment a-seg" data-start="308.0" data-end="324.0" title="5:08">The parallel output beam of most lasers is focused using a lens. This results in a high power density at the point of focus, but provides a safety mechanism as the beam diverges beyond this point, so reducing the power density. </span></li>
+    <li><span class="segment a-seg" data-start="324.0" data-end="336.0" title="5:24">The lens of the eye can refocus stray light onto the retina, resulting in painless retinal burns, which leave a permanent blind spot in the visual field. </span></li>
+    <li><span class="segment a-seg" data-start="336.0" data-end="346.0" title="5:36">The specific anesthetic risks are in upper airway surgery, when the tracheal tube can be ignited and an airway fire in shoes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="346.0" onclick="seekTo(346.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="346.0" data-end="352.0" title="5:46">What safety precautions should be taken when using lasers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="352.0" data-end="363.0" title="5:52">A designated laser safety officer should be present at all times when lasers are in use, and an illuminating sign should be displayed outside the theatre. </span></li>
+    <li><span class="segment a-seg" data-start="363.0" data-end="367.0" title="6:03">Eye protection must be worn when lasers are in use. </span></li>
+    <li><span class="segment a-seg" data-start="367.0" data-end="375.0" title="6:07">Different wavelengths require different types of protection, so goggles must be appropriate for the wavelength of the laser in use. </span></li>
+    <li><span class="segment a-seg" data-start="375.0" data-end="379.0" title="6:15">Side shields should be present on the goggles. </span></li>
+    <li><span class="segment a-seg" data-start="379.0" data-end="384.0" title="6:19">The patient's eyes must also be appropriately protected. </span></li>
+    <li><span class="segment a-seg" data-start="384.0" data-end="394.0" title="6:24">The patient's skin should be covered with non-combustible drapes, and tissue adjacent to the site of surgery should be protected with damp swabs. </span></li>
+    <li><span class="segment a-seg" data-start="394.0" data-end="397.0" title="6:34">Skin preps should be non-flammable. </span></li>
+    <li><span class="segment a-seg" data-start="397.0" data-end="406.0" title="6:37">Medical instruments used alongside lasers should have matte rather than shiny surfaces to reduce the risks of reflection. </span></li>
+    <li><span class="segment a-seg" data-start="407.0" data-end="418.0" title="6:47">Nitrous oxide and oxygen support combustion, so inspired oxygen concentrations of less than 30% are recommended, in either nitrogen or helium. </span></li>
+    <li><span class="segment a-seg" data-start="418.0" data-end="428.0" title="6:58">Plastic and rubber materials can be ignited by laser, so special laser-resistant endotracheal tubes made of flexible stainless steel are available. </span></li>
+    <li><span class="segment a-seg" data-start="428.0" data-end="432.0" title="7:08">These have twin cuffs that are filled with saline, not air. </span></li>
+    <li><span class="segment a-seg" data-start="432.0" data-end="437.0" title="7:12">Methylene blue can be added to the saline, so puncture is obvious. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="437.0" onclick="seekTo(437.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="437.0" data-end="441.0" title="7:17">How does diaphragmy work? </span><span class="segment q-seg" data-start="441.0" data-end="446.0" title="7:21">Define and classify, then go on to answer the question. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="446.0" data-end="454.0" title="7:26">Diaphragmy is a piece of electro-surgical equipment used to cut, destroy and coagulate tissues during surgery. </span></li>
+    <li><span class="segment a-seg" data-start="454.0" data-end="459.0" title="7:34">It has two forms, monopolar and bipolar diaphragmy. </span></li>
+    <li><span class="segment a-seg" data-start="459.0" data-end="470.0" title="7:39">They both work on the principle of passing an electrical current through tissues, and the heating effect causes the cutting or coagulation required. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="470.0" onclick="seekTo(470.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="470.0" data-end="478.0" title="7:50">Can you explain the basic electrical principles behind this, and why patients are not electrocuted by diaphragmy? </span><span class="segment q-seg" data-start="478.0" data-end="483.0" title="7:58">When a voltage is applied across a conductor, a current flows. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="483.0" data-end="492.0" title="8:03">In the use of diaphragmy, a voltage is supplied via electrodes across the body, which becomes part of the circuit and current flows through it. </span></li>
+    <li><span class="segment a-seg" data-start="492.0" data-end="500.0" title="8:12">This current either heats or causes other physiological effects, which depend on the frequency of the driving voltage. </span></li>
+    <li><span class="segment a-seg" data-start="500.0" data-end="511.0" title="8:20">Direct current or low frequency alternating current, such as the UK main supply, which is at 50 Hz, have effects proportional to the size of the current. </span></li>
+    <li><span class="segment a-seg" data-start="511.0" data-end="521.0" title="8:31">For example, low currents cause tingling and pain, and high currents cause muscle stimulation and ventricular fibrillation. </span></li>
+    <li><span class="segment a-seg" data-start="521.0" data-end="527.0" title="8:41">High frequency voltages have increased heating effects and decreased stimulation. </span></li>
+    <li><span class="segment a-seg" data-start="527.0" data-end="537.0" title="8:47">Frequencies above 100 kHz have entirely heating properties and no stimulation, and this effect in the body is called diaphragmy. </span></li>
+    <li><span class="segment a-seg" data-start="537.0" data-end="544.0" title="8:57">For surgical diaphragmy, an alternating current with frequencies of 0.5 to 1 MHz are used. </span></li>
+    <li><span class="segment a-seg" data-start="544.0" data-end="552.0" title="9:04">There are no physiological effects on skeletal and cardiac muscle at such high frequencies, and electrocution doesn't occur. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="552.0" onclick="seekTo(552.0)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="552.0" data-end="560.0" title="9:12">How the heating effect is used depends on the electrodes and the current density. </span><span class="segment q-seg" data-start="560.0" data-end="566.0" title="9:20">Define current density and explain why it is important in diaphragmy. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="566.0" data-end="570.0" title="9:26">The current density is the current per unit area. </span></li>
+    <li><span class="segment a-seg" data-start="570.0" data-end="582.0" title="9:30">If the current flows in a large material, the heating effect will be minimal or absent, but if the same current flows in a small material, the heating effect will be large. </span></li>
+    <li><span class="segment a-seg" data-start="582.0" data-end="590.0" title="9:42">In other words, the resistance of the material is proportional to its size, so small material has a large resistance. </span></li>
+    <li><span class="segment a-seg" data-start="590.0" data-end="601.0" title="9:50">The heating power is the product of current squared and resistance, which shows for the same current material with a high resistance will have a greater heating power. </span></li>
+    <li><span class="segment a-seg" data-start="601.0" data-end="614.0" title="10:01">In surgical diaphragmy, when one or both electrodes are very small pointed surgical instruments, they will have a high current density, so can be used to cut or coagulate tissue accurately. </span></li>
+    <li><span class="segment a-seg" data-start="615.0" data-end="625.0" title="10:15">This is an active or live electrode, and may have a heating power of up to 200 watts, with a current density of 10 amps per centimetre squared. </span></li>
+    <li><span class="segment a-seg" data-start="625.0" data-end="638.0" title="10:25">In monopolar diaphragmy, there is one live electrode, and the other is a neutral plate which has a much larger surface area, and therefore lower current density, so no heating occurs. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="648.0" onclick="seekTo(648.0)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="648.0" data-end="653.0" title="10:48">What's the different electrode systems? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="653.0" data-end="657.0" title="10:53">There are monopolar and bipolar diaphragmy systems. </span></li>
+    <li><span class="segment a-seg" data-start="658.0" data-end="666.0" title="10:58">Monopolar diaphragmy has two connections to the patient, an active cutting or coagulation electrode, and a neutral plate. </span></li>
+    <li><span class="segment a-seg" data-start="666.0" data-end="674.0" title="11:06">Current passes through both, but the current density at the active electrode is very high, and so high temperatures are generated. </span></li>
+    <li><span class="segment a-seg" data-start="674.0" data-end="682.0" title="11:14">At the neutral plate, the current density is dispersed over a larger area, and so heating doesn't occur. </span></li>
+    <li><span class="segment a-seg" data-start="682.0" data-end="685.0" title="11:22">The patient forms a major part of the circuit. </span></li>
+    <li><span class="segment a-seg" data-start="685.0" data-end="692.0" title="11:25">The neutral plate, and therefore the patient, are kept at earth potential, reducing the risk of stray capacitance. </span></li>
+    <li><span class="segment a-seg" data-start="692.0" data-end="699.0" title="11:32">However, modern diaphragmy machines incorporate isolating capacitors to reduce this problem. </span></li>
+    <li><span class="segment a-seg" data-start="699.0" data-end="706.0" title="11:39">A floating or earth free circuit can also be used to prevent this problem. </span></li>
+    <li><span class="segment a-seg" data-start="706.0" data-end="712.0" title="11:46">Bipolar diaphragmy consists of two small electrodes, both with high current densities, </span></li>
+    <li><span class="segment a-seg" data-start="712.0" data-end="716.0" title="11:52">and the body does not form a major part of the circuit. </span></li>
+    <li><span class="segment a-seg" data-start="716.0" data-end="721.0" title="11:56">The electrodes are normally incorporated in a pair of forceps. </span></li>
+    <li><span class="segment a-seg" data-start="721.0" data-end="727.0" title="12:01">This type of diaphragmy has good coagulation properties, but not such good cutting ability, </span></li>
+    <li><span class="segment a-seg" data-start="727.0" data-end="732.0" title="12:07">and low power is used, which limits its coagulation abilities to small vessels. </span></li>
+    <li><span class="segment a-seg" data-start="732.0" data-end="736.0" title="12:12">The circuit is not earth. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="736.0" onclick="seekTo(736.0)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="736.0" data-end="741.0" title="12:16">Explain the different effects of diaphragmy and how these are achieved. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="741.0" data-end="747.0" title="12:21">Diaphragmy can be used for its cutting or coagulation effect. </span></li>
+    <li><span class="segment a-seg" data-start="747.0" data-end="754.0" title="12:27">Cutting is achieved by a fine arc between a very small active electrode and the tissues. </span></li>
+    <li><span class="segment a-seg" data-start="754.0" data-end="758.0" title="12:34">It produces a rapid heating of the tissues over a small area. </span></li>
+    <li><span class="segment a-seg" data-start="758.0" data-end="764.0" title="12:38">The waveform for cutting diaphragmy is a continuous high frequency sine wave </span></li>
+    <li><span class="segment a-seg" data-start="764.0" data-end="773.0" title="12:44">at a voltage of 250 to 3000 volts and a frequency typically around 0.5 megahertz. </span></li>
+    <li><span class="segment a-seg" data-start="773.0" data-end="777.0" title="12:53">Diagrams of different waveforms would help to illustrate your answer. </span></li>
+    <li><span class="segment a-seg" data-start="777.0" data-end="784.0" title="12:57">Learn the diagrams for the cutting, coagulation and blending modes of diaphragmy. </span></li>
+    <li><span class="segment a-seg" data-start="785.0" data-end="789.0" title="13:05">Coagulation is achieved by spray and desiccation. </span></li>
+    <li><span class="segment a-seg" data-start="789.0" data-end="796.0" title="13:09">Spray coagulation results from arcing from the electrode tip, charring surrounding tissues. </span></li>
+    <li><span class="segment a-seg" data-start="796.0" data-end="799.0" title="13:16">Usually the electrode is a spatula or a ball. </span></li>
+    <li><span class="segment a-seg" data-start="799.0" data-end="805.0" title="13:19">Higher voltages are required to produce arcing between a blunt electrode and the tissues. </span></li>
+    <li><span class="segment a-seg" data-start="805.0" data-end="808.0" title="13:25">Vultages of up to 9 kilovolts are used. </span></li>
+    <li><span class="segment a-seg" data-start="808.0" data-end="812.0" title="13:28">Damped or pulsed waveforms are used for coagulation. </span></li>
+    <li><span class="segment a-seg" data-start="812.0" data-end="816.0" title="13:32">Typically at frequencies of 1 to 1.5 megahertz. </span></li>
+    <li><span class="segment a-seg" data-start="816.0" data-end="822.0" title="13:36">The waveform can be active for as little as 6% of the complete cycle. </span></li>
+    <li><span class="segment a-seg" data-start="822.0" data-end="831.0" title="13:42">Desiccation or contact coagulation in which the tissues are heated by contact between the active electrode and the tissues. </span></li>
+    <li><span class="segment a-seg" data-start="831.0" data-end="838.0" title="13:51">Tissue temperature increases and intracellular water evaporates and tissues become dried out. </span></li>
+    <li><span class="segment a-seg" data-start="839.0" data-end="844.0" title="13:59">Waveform isn't critical and lower voltages and heating power is used. </span></li>
+    <li><span class="segment a-seg" data-start="845.0" data-end="851.0" title="14:05">Blended modes of diaphragmy are used to provide a mixture of cutting and coagulation. </span></li>
+    <li><span class="segment a-seg" data-start="851.0" data-end="861.0" title="14:11">The waves can be pulsed 50% on and 50% off or 25% on and 75% off or other combinations. </span></li>
+    <li><span class="segment a-seg" data-start="861.0" data-end="867.0" title="14:21">Less active waveforms result in better coagulation, the more active the better cutting. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="869.0" onclick="seekTo(869.0)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="869.0" data-end="872.0" title="14:29">What's the potential hazards of diaphragmy? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="873.0" data-end="876.0" title="14:33">Start your answer by classifying the hazards. </span></li>
+    <li><span class="segment a-seg" data-start="878.0" data-end="887.0" title="14:38">There are electrical problems, problems of diathermy interference and problems with diathermy smoke and tissue damage. </span></li>
+    <li><span class="segment a-seg" data-start="888.0" data-end="897.0" title="14:48">Old diathermy machines used to have the neutral plate at earth potential, but earthing the patient is not advisable for electrical safety reasons. </span></li>
+    <li><span class="segment a-seg" data-start="898.0" data-end="907.0" title="14:58">Modern diathermy machines have circuits that are completely isolated by either an isolating capacitor or they have floating circuits. </span></li>
+    <li><span class="segment a-seg" data-start="907.0" data-end="916.0" title="15:07">There is still a problem of stray capacitance, which is when small currents may pass between two parallel plates of a capacitor at higher frequencies, </span></li>
+    <li><span class="segment a-seg" data-start="916.0" data-end="920.0" title="15:16">and stray circuits form causing burns. </span></li>
+    <li><span class="segment a-seg" data-start="920.0" data-end="926.0" title="15:20">This will occur if there is a poor connection with a neutral plate and the current takes the easiest route. </span></li>
+    <li><span class="segment a-seg" data-start="926.0" data-end="935.0" title="15:26">Burns may also occur when the neutral plate has a poor connection with the patient, so increasing current density at the points of contact. </span></li>
+    <li><span class="segment a-seg" data-start="935.0" data-end="944.0" title="15:35">The neutral plate must therefore be securely attached and no other objects should be touching the patient when diathermy is in use. </span></li>
+    <li><span class="segment a-seg" data-start="945.0" data-end="953.0" title="15:45">Lower frequencies also help to reduce this, so 500 kHz is now used instead of up to 2 MHz. </span></li>
+    <li><span class="segment a-seg" data-start="954.0" data-end="961.0" title="15:54">Radio waves are used in diathermy, so sensitive monitors can receive such signals and interference occurs. </span></li>
+    <li><span class="segment a-seg" data-start="961.0" data-end="969.0" title="16:01">Interference can also occur with cardiac pacemaker function, so the neutral plate should be positioned far away from the pacemaker, </span></li>
+    <li><span class="segment a-seg" data-start="969.0" data-end="974.0" title="16:09">or only short bursts of monopolar diathermy used. </span></li>
+    <li><span class="segment a-seg" data-start="974.0" data-end="982.0" title="16:14">Diathermy smoke has become a major pollutant of the operating theatre environment, causing potential hazard to health. </span></li>
+    <li><span class="segment a-seg" data-start="982.0" data-end="991.0" title="16:22">It has been shown to cause inflammatory changes to the respiratory tract, and may contain viable cells resulting in dissemination of disease. </span></li>
+    <li><span class="segment a-seg" data-start="991.0" data-end="997.0" title="16:31">Surgical masks are not adequate protection, so suctioning devices are recommended. </span></li>
+    <li><span class="segment a-seg" data-start="997.0" data-end="1005.0" title="16:37">Diathermy should not be used on delicate end arteries, or it can lead to ischemia and infarction. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1005.0" onclick="seekTo(1005.0)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1005.0" data-end="1009.0" title="16:45">How can diathermy interference be avoided? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1010.0" data-end="1018.0" title="16:50">Interference can be avoided by positioning monitors as far away from diathermy as possible, and by the use of electrical filters. </span></li>
+    <li><span class="segment a-seg" data-start="1018.0" data-end="1029.0" title="16:58">Patient monitoring leads are covered by a sheath of woven metal which is earthed, so interference currents are induced in this filter, and not the signal leads. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1030.0" onclick="seekTo(1030.0)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1030.0" data-end="1033.0" title="17:10">What is the signal-to-noise ratio? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1034.0" data-end="1042.0" title="17:14">Interference in electrical waveforms from capacitance and inductance effect from other sources is known as noise. </span></li>
+    <li><span class="segment a-seg" data-start="1042.0" data-end="1051.0" title="17:22">The signal-to-noise ratio is a way of measuring whether the noise is a practical problem, as it relates the magnitude of the noise to that of the signal. </span></li>
+    <li><span class="segment a-seg" data-start="1051.0" data-end="1057.0" title="17:31">A low signal-to-noise ratio may present a problem in distortion of the signal. </span></li>
+    <li><span class="segment a-seg" data-start="1058.0" data-end="1065.0" title="17:38">Amplification of the waveform will not improve things, as the signal and noise will be amplified by the same factor. </span></li>
+    <li><span class="segment a-seg" data-start="1065.0" data-end="1075.0" title="17:45">Elimination of the source of the noise, differential amplifiers, or electronic filters can be used in such circumstances to improve the signal-to-noise ratio. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Proteins and Haemoglobin</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Proteins and Haemoglobin</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Proteins_and_Haemoglobin.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 88 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="13.28" title="0:00">What is the basic structure of a protein? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="13.28" data-end="17.52" title="0:13">The basic building block of a protein is the amino acid. </span></li>
+    <li><span class="segment a-seg" data-start="17.52" data-end="23.76" title="0:17">Amino acids are characterised by having a carboxyl group and an amine group. </span></li>
+    <li><span class="segment a-seg" data-start="23.76" data-end="29.04" title="0:23">Amino acids join together into polypeptide chains by forming peptide bonds between the </span></li>
+    <li><span class="segment a-seg" data-start="29.04" data-end="34.88" title="0:29">amine group and one amino acid and the carboxyl group of another amino acid. </span></li>
+    <li><span class="segment a-seg" data-start="34.88" data-end="39.6" title="0:34">Proteins are formed by long complex polypeptide chains. </span></li>
+    <li><span class="segment a-seg" data-start="39.6" data-end="43.84" title="0:39">The proteins can twist and wind together to form a secondary structure </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="43.84" onclick="seekTo(43.84)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="43.84" data-end="48.88" title="0:43">when the twisted chains assume complex structures such as sheets or fibers </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="48.88" data-end="54.96" title="0:48">a tertiary structure is produced. In a quaternary protein several tertiary </span></li>
+    <li><span class="segment a-seg" data-start="54.96" data-end="60.72" title="0:54">proteins join together to form a complex protein molecule. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="60.72" onclick="seekTo(60.72)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="60.72" data-end="65.92" title="1:00">Can you give an example of a quaternary protein? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="65.92" data-end="71.28" title="1:05">An example of a quaternary protein is hemoglobin. Hemoglobin consists of four </span></li>
+    <li><span class="segment a-seg" data-start="71.28" data-end="77.12" title="1:11">globin subunits which are complex polypeptide chains. </span></li>
+    <li><span class="segment a-seg" data-start="77.12" data-end="83.84" title="1:17">In adult hemoglobin two of the globin chains are alpha and two are beta subunits. </span></li>
+    <li><span class="segment a-seg" data-start="83.92" data-end="88.08" title="1:23">Beta globin chains are only produced after six months of birth </span></li>
+    <li><span class="segment a-seg" data-start="88.08" data-end="94.48" title="1:28">so fetal hemoglobin contains two alpha and two gamma globin chains. </span></li>
+    <li><span class="segment a-seg" data-start="94.88" data-end="98.8" title="1:34">Each globin chain is covalently bound to its own heme group </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="98.8" onclick="seekTo(98.8)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="98.8" data-end="104.88" title="1:38">which is a porphyrin ring with a central iron atom in the ferrous state. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="104.88" data-end="108.64" title="1:44">Each heme group is able to bind a single atom of oxygen </span></li>
+    <li><span class="segment a-seg" data-start="108.64" data-end="113.84" title="1:48">therefore a heme globin molecule can carry four oxygen molecules. </span></li>
+    <li><span class="segment a-seg" data-start="113.84" data-end="118.72" title="1:53">The four polypeptide chains are joined together by electrostatic interactions </span></li>
+    <li><span class="segment a-seg" data-start="118.72" data-end="123.68" title="1:58">rather than covalent bonds which not only hold the heme globin molecule </span></li>
+    <li><span class="segment a-seg" data-start="123.68" data-end="128.32" title="2:03">together in a stable form but are also responsible for the conformational </span></li>
+    <li><span class="segment a-seg" data-start="128.32" data-end="135.04" title="2:08">change that takes place in the heme globin molecule with oxygenation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="136.0" onclick="seekTo(136.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="136.0" data-end="140.16" title="2:16">Tell me more about the conformational changes that occur in the heme globin molecule </span><span class="segment q-seg" data-start="140.16" data-end="141.36" title="2:20">when oxygen binds. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="144.56" data-end="149.12" title="2:24">The heme globin molecule can be thought as opening and closing as oxygen is taken up </span></li>
+    <li><span class="segment a-seg" data-start="149.12" data-end="153.36" title="2:29">and released. When deoxygenated the heme globin is in a </span></li>
+    <li><span class="segment a-seg" data-start="153.36" data-end="159.12" title="2:33">taught or closed configuration. However when oxygen binds the configuration </span></li>
+    <li><span class="segment a-seg" data-start="159.12" data-end="162.96" title="2:39">becomes more relaxed and some of the electrostatic bonds between the </span></li>
+    <li><span class="segment a-seg" data-start="162.96" data-end="167.84" title="2:42">globin chains are broken. The first oxygen to be taken up by the heme </span></li>
+    <li><span class="segment a-seg" data-start="167.84" data-end="172.64" title="2:47">globin molecule is relatively weakly bound because energy is required to </span></li>
+    <li><span class="segment a-seg" data-start="172.64" data-end="176.72" title="2:52">break the electrostatic bonds holding the tight conformation of the heme </span></li>
+    <li><span class="segment a-seg" data-start="176.72" data-end="181.36" title="2:56">globin molecule. Less energy is required for the binding </span></li>
+    <li><span class="segment a-seg" data-start="181.36" data-end="187.84" title="3:01">of the subsequent oxygen molecules because less electrostatic links must be broken. </span></li>
+    <li><span class="segment a-seg" data-start="187.84" data-end="191.36" title="3:07">This sequential increase in the affinity of oxygen </span></li>
+    <li><span class="segment a-seg" data-start="191.36" data-end="195.04" title="3:11">explains the shape of the oxygen heme globin dissociation curve. </span></li>
+    <li><span class="segment a-seg" data-start="203.28" data-end="207.12" title="3:23">Proteins are required to replace the proteins which are lost continuously </span></li>
+    <li><span class="segment a-seg" data-start="207.12" data-end="211.2" title="3:27">by catabolism. Body proteins are continuously broken </span></li>
+    <li><span class="segment a-seg" data-start="211.2" data-end="215.04" title="3:31">down into amino acids. These amino acids are then </span></li>
+    <li><span class="segment a-seg" data-start="215.04" data-end="219.2" title="3:35">reutilized. However additional dietary protein </span></li>
+    <li><span class="segment a-seg" data-start="219.2" data-end="223.04" title="3:39">is required to maintain the protein balance. </span></li>
+    <li><span class="segment a-seg" data-start="223.04" data-end="226.56" title="3:43">The amino acids which are formed from protein breakdown </span></li>
+    <li><span class="segment a-seg" data-start="226.56" data-end="231.2" title="3:46">not only go on to produce proteins but also contribute to the production of </span></li>
+    <li><span class="segment a-seg" data-start="231.2" data-end="237.12" title="3:51">purines and pyrimidines. Hormones and neurotransmitters. </span></li>
+    <li><span class="segment a-seg" data-start="237.12" data-end="241.6" title="3:57">Other amino acids will enter the citric acid cycle to produce energy. </span></li>
+    <li><span class="segment a-seg" data-start="241.6" data-end="245.92" title="4:01">Take part in gluconeogenesis to help maintain plasma glucose levels </span></li>
+    <li><span class="segment a-seg" data-start="245.92" data-end="250.32" title="4:05">or may contribute to fatty acid synthesis. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="251.12" onclick="seekTo(251.12)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="251.12" data-end="256.16" title="4:11">What do you understand by the term essential amino acids? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="257.12" data-end="262.16" title="4:17">Essential amino acids are amino acids which the body cannot synthesize </span></li>
+    <li><span class="segment a-seg" data-start="262.16" data-end="266.0" title="4:22">and are therefore dependent on dietary intake alone. </span></li>
+    <li><span class="segment a-seg" data-start="266.0" data-end="270.24" title="4:26">They are also essential for human life. Examples are </span></li>
+    <li><span class="segment a-seg" data-start="270.24" data-end="279.12" title="4:30">methionine, arginine, threonine, tryptophan, valine, leucine, phenylalanine, and lysine. </span></li>
+    <li><span class="segment a-seg" data-start="280.48" data-end="285.36" title="4:40">Other amino acids can be synthesized from the breakdown products of carbohydrates or fats. </span></li>
+    <li><span class="segment a-seg" data-start="288.72" data-end="292.56" title="4:48">Remember folks this material belongs to Dr podcast limited </span></li>
+    <li><span class="segment a-seg" data-start="292.56" data-end="296.4" title="4:52">and if you copy it to sell it or distribute it on amongst your friends </span></li>
+    <li><span class="segment a-seg" data-start="296.4" data-end="299.12" title="4:56">you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="300.88" onclick="seekTo(300.88)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="300.88" data-end="304.48" title="5:00">How are proteins metabolized? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="307.84" data-end="314.0" title="5:07">Proteins are digested to amino acids. Excess amino acids are metabolized by a process called </span></li>
+    <li><span class="segment a-seg" data-start="314.0" data-end="320.48" title="5:14">deamination or transamination. Deamination is the removal of the amino group </span></li>
+    <li><span class="segment a-seg" data-start="320.48" data-end="326.32" title="5:20">leaving a carbon skeleton. These carbon skeletons can then enter other pathways </span></li>
+    <li><span class="segment a-seg" data-start="326.4" data-end="333.28" title="5:26">such as the citric acid cycle. Transamination is where the amino group is transferred from </span></li>
+    <li><span class="segment a-seg" data-start="333.28" data-end="339.76" title="5:33">one amino acid to another amino acid to allow excess amino acids to be converted in compounds </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="339.76" onclick="seekTo(339.76)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="339.76" data-end="344.56" title="5:39">which can then be used to make energy for gluconeogenesis or fat synthesis. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="345.84" data-end="352.4" title="5:45">For example the transfer of amino group from alanine to alpha ketoglutarate will produce </span></li>
+    <li><span class="segment a-seg" data-start="352.4" data-end="360.08" title="5:52">pyruvate and glutamate. Pyruvate can then be oxidized to acetyl CoA and enter the citric </span></li>
+    <li><span class="segment a-seg" data-start="360.08" data-end="363.68" title="6:00">acid cycle and produce energy in the form of ATP. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="366.72" onclick="seekTo(366.72)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="366.72" data-end="370.72" title="6:06">What happens to the amino groups which are cleaved from amino acids? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="373.92" data-end="380.8" title="6:13">The removal of amino groups from excess amino acids occurs mainly in two tissues the liver </span></li>
+    <li><span class="segment a-seg" data-start="380.8" data-end="387.76" title="6:20">and the kidneys. In the kidneys the amino group dissociates into ammonia and is excreted in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="388.8" data-end="394.32" title="6:28">In the liver the amino group is combined with carbon dioxide to produce carbonyl phosphate. </span></li>
+    <li><span class="segment a-seg" data-start="395.36" data-end="401.28" title="6:35">Carbonyl phosphate enters the urea cycle which is also called the ornithine cycle </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="401.28" onclick="seekTo(401.28)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="401.28" data-end="407.84" title="6:41">which contributes to the formation of urea. The formation of one molecule of urea requires the </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="407.84" data-end="415.12" title="6:47">energy from three molecules of ATP. Approximately 30 grams of urea is produced every day. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="418.16" onclick="seekTo(418.16)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="418.16" data-end="420.88" title="6:58">How creatine and creatinine synthesized </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="423.84" data-end="430.88" title="7:03">Creatine is found in muscle, the brain and in the blood. It is synthesized in the liver from </span></li>
+    <li><span class="segment a-seg" data-start="430.96" data-end="439.68" title="7:10">methionine, glycine and arginine. In the muscle, creatinine is phosphorylated and contains high </span></li>
+    <li><span class="segment a-seg" data-start="439.68" data-end="447.76" title="7:19">energy phosphoryl bonds which can be used for the generation of ATP from ADP. When muscles contract </span></li>
+    <li><span class="segment a-seg" data-start="447.76" data-end="454.08" title="7:27">the energy for the first few seconds of the contraction is supplied by ATP which is generated </span></li>
+    <li><span class="segment a-seg" data-start="454.08" data-end="461.36" title="7:34">from phosphorylated creatine. Creatine kinase is the enzyme required to phosphorylate creatine </span></li>
+    <li><span class="segment a-seg" data-start="462.0" data-end="466.0" title="7:42">and is used as a marker of skeletal muscle damage after trauma, </span></li>
+    <li><span class="segment a-seg" data-start="466.56" data-end="474.96" title="7:46">markageal infarction or extreme exercise. Creatine is formed in skeletal muscle from </span></li>
+    <li><span class="segment a-seg" data-start="474.96" data-end="482.0" title="7:54">phosphoryl creatine and is formed for excretion in the urine. Creatinine production remains fairly </span></li>
+    <li><span class="segment a-seg" data-start="482.0" data-end="487.84" title="8:02">constant for a given individual and is not reabsorbed in the kidneys. This is why creatine </span></li>
+    <li><span class="segment a-seg" data-start="487.84" data-end="494.8" title="8:07">clearance can be used as an approximate approximation to the glomerular filtration rate. Remember, </span></li>
+    <li><span class="segment a-seg" data-start="494.8" data-end="501.68" title="8:14">a small amount is secreted into the tubules, however this only introduces a small error and the error is </span></li>
+    <li><span class="segment a-seg" data-start="501.68" data-end="509.12" title="8:21">constant. For a more detailed description of creatinine clearance as an approximation of GFR, </span></li>
+    <li><span class="segment a-seg" data-start="509.12" data-end="513.44" title="8:29">please listen to our podcast called renal physiology. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

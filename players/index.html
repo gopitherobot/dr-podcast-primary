@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primary FRCA — Viva Exam Player</title>
+<style>
+  :root { --accent: #2563eb; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    min-height: 100vh;
+    padding: 32px 24px;
+  }
+  .top-header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .top-header h1 {
+    font-size: 1.6rem;
+    color: #f1f5f9;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+  }
+  .top-header p {
+    font-size: 0.85rem;
+    color: #64748b;
+  }
+  .filter-wrap {
+    max-width: 480px;
+    margin: 0 auto 32px;
+  }
+  .filter-wrap input {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #1e293b;
+    color: #e2e8f0;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  .filter-wrap input:focus { border-color: var(--accent); }
+  .filter-wrap input::placeholder { color: #475569; }
+  .category { margin-bottom: 36px; }
+  .cat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .cat-header h2 {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    color: #94a3b8;
+  }
+  .cat-line {
+    flex: 1;
+    height: 1px;
+    background: #1e293b;
+  }
+  .cat-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .cat-pharm .cat-dot { background: #f59e0b; }
+  .cat-phys .cat-dot  { background: #10b981; }
+  .cat-physl .cat-dot { background: #6366f1; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+  }
+  .card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    display: block;
+    transition: border-color 0.15s, color 0.15s, transform 0.1s;
+  }
+  .card:hover {
+    border-color: var(--accent);
+    color: #93c5fd;
+    transform: translateY(-1px);
+  }
+  .card.hidden { display: none; }
+  .card-prefix {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .cat-pharm .card-prefix { color: #f59e0b; }
+  .cat-phys .card-prefix  { color: #10b981; }
+  .cat-physl .card-prefix { color: #818cf8; }
+</style>
+</head>
+<body>
+<div class="top-header">
+  <h1>Primary FRCA — Viva Exam Player</h1>
+  <p>Interactive audio + transcript. Click any phrase to jump to that moment in the recording.</p>
+</div>
+
+<div class="filter-wrap">
+  <input type="text" id="filter" placeholder="Filter topics…" oninput="filterCards(this.value)">
+</div>
+
+<div class="category cat-pharm">
+<div class="cat-header"><div class="cat-dot"></div><h2>Pharmacology</h2><div class="cat-line"></div></div>
+<div class="grid">
+<a class="card" href="PrimFRCAPharmacology_Agonists_and_Antogonists.html"><div class="card-prefix">Pharmacology</div>Agonists and Antogonists</a>
+<a class="card" href="PrimFRCAPharmacology_Analgesics.html"><div class="card-prefix">Pharmacology</div>Analgesics</a>
+<a class="card" href="PrimFRCAPharmacology_ANS_and_Adrenergic_Receptors.html"><div class="card-prefix">Pharmacology</div>ANS and Adrenergic Receptors</a>
+<a class="card" href="PrimFRCAPharmacology_Anti_convulsant_Agents.html"><div class="card-prefix">Pharmacology</div>Anti convulsant Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Anti_emetic_Agents.html"><div class="card-prefix">Pharmacology</div>Anti emetic Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Anti_hypertensive_Agents.html"><div class="card-prefix">Pharmacology</div>Anti hypertensive Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Antiarhthymics_Agents.html"><div class="card-prefix">Pharmacology</div>Antiarhthymics Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Antibiotics.html"><div class="card-prefix">Pharmacology</div>Antibiotics</a>
+<a class="card" href="PrimFRCAPharmacology_Anticholinesterases.html"><div class="card-prefix">Pharmacology</div>Anticholinesterases</a>
+<a class="card" href="PrimFRCAPharmacology_Anticoagulant_Agents.html"><div class="card-prefix">Pharmacology</div>Anticoagulant Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Benzodiazepines.html"><div class="card-prefix">Pharmacology</div>Benzodiazepines</a>
+<a class="card" href="PrimFRCAPharmacology_Blood_Brain_Barrier.html"><div class="card-prefix">Pharmacology</div>Blood Brain Barrier</a>
+<a class="card" href="PrimFRCAPharmacology_Drug_Action_and_Receptors.html"><div class="card-prefix">Pharmacology</div>Drug Action and Receptors</a>
+<a class="card" href="PrimFRCAPharmacology_Drug_Interactions.html"><div class="card-prefix">Pharmacology</div>Drug Interactions</a>
+<a class="card" href="PrimFRCAPharmacology_Drugs_acting_on_the_GI_Tract.html"><div class="card-prefix">Pharmacology</div>Drugs acting on the GI Tract</a>
+<a class="card" href="PrimFRCAPharmacology_Etomidate_and_Ketamine.html"><div class="card-prefix">Pharmacology</div>Etomidate and Ketamine</a>
+<a class="card" href="PrimFRCAPharmacology_Hypoglycaemic_Agents.html"><div class="card-prefix">Pharmacology</div>Hypoglycaemic Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Inhalational_Agents.html"><div class="card-prefix">Pharmacology</div>Inhalational Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Inotropes.html"><div class="card-prefix">Pharmacology</div>Inotropes</a>
+<a class="card" href="PrimFRCAPharmacology_Isomers.html"><div class="card-prefix">Pharmacology</div>Isomers</a>
+<a class="card" href="PrimFRCAPharmacology_Local_Anaesthetics.html"><div class="card-prefix">Pharmacology</div>Local Anaesthetics</a>
+<a class="card" href="PrimFRCAPharmacology_MAC.html"><div class="card-prefix">Pharmacology</div>MAC</a>
+<a class="card" href="PrimFRCAPharmacology_Neuromuscular_Blocking_Agents.html"><div class="card-prefix">Pharmacology</div>Neuromuscular Blocking Agents</a>
+<a class="card" href="PrimFRCAPharmacology_Nitrous_Oxide.html"><div class="card-prefix">Pharmacology</div>Nitrous Oxide</a>
+<a class="card" href="PrimFRCAPharmacology_Pharmacokinetics_1.html"><div class="card-prefix">Pharmacology</div>Pharmacokinetics 1</a>
+<a class="card" href="PrimFRCAPharmacology_Pharmacokinetics_2.html"><div class="card-prefix">Pharmacology</div>Pharmacokinetics 2</a>
+<a class="card" href="PrimFRCAPharmacology_Propofol_and_Thiopentone.html"><div class="card-prefix">Pharmacology</div>Propofol and Thiopentone</a>
+<a class="card" href="PrimFRCAPharmacology_Statistical_Analysis.html"><div class="card-prefix">Pharmacology</div>Statistical Analysis</a>
+<a class="card" href="PrimFRCAPharmacology_Statistical_Data.html"><div class="card-prefix">Pharmacology</div>Statistical Data</a>
+<a class="card" href="PrimFRCAPharmacology_Suxamethonium.html"><div class="card-prefix">Pharmacology</div>Suxamethonium</a>
+</div>
+</div>
+<div class="category cat-phys">
+<div class="cat-header"><div class="cat-dot"></div><h2>Physics</h2><div class="cat-line"></div></div>
+<div class="grid">
+<a class="card" href="PrimFRCAPhysics_Biological_Signals.html"><div class="card-prefix">Physics</div>Biological Signals</a>
+<a class="card" href="PrimFRCAPhysics_Blood_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Blood Pressure Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Breathing_Systems.html"><div class="card-prefix">Physics</div>Breathing Systems</a>
+<a class="card" href="PrimFRCAPhysics_Capnography.html"><div class="card-prefix">Physics</div>Capnography</a>
+<a class="card" href="PrimFRCAPhysics_Cardiac_Output_Measurement.html"><div class="card-prefix">Physics</div>Cardiac Output Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Cylinders_and_Gas Supply.html"><div class="card-prefix">Physics</div>Cylinders and Gas Supply</a>
+<a class="card" href="PrimFRCAPhysics_Defibrilators.html"><div class="card-prefix">Physics</div>Defibrilators</a>
+<a class="card" href="PrimFRCAPhysics_Electrical_Safety.html"><div class="card-prefix">Physics</div>Electrical Safety</a>
+<a class="card" href="PrimFRCAPhysics_Electricity.html"><div class="card-prefix">Physics</div>Electricity</a>
+<a class="card" href="PrimFRCAPhysics_Electrocardiogram.html"><div class="card-prefix">Physics</div>Electrocardiogram</a>
+<a class="card" href="PrimFRCAPhysics_Flow.html"><div class="card-prefix">Physics</div>Flow</a>
+<a class="card" href="PrimFRCAPhysics_Gas_Laws.html"><div class="card-prefix">Physics</div>Gas Laws</a>
+<a class="card" href="PrimFRCAPhysics_Heat_Loss.html"><div class="card-prefix">Physics</div>Heat Loss</a>
+<a class="card" href="PrimFRCAPhysics_Humidification.html"><div class="card-prefix">Physics</div>Humidification</a>
+<a class="card" href="PrimFRCAPhysics_Intracranial_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Intracranial Pressure Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Lasers_and_Diathermy.html"><div class="card-prefix">Physics</div>Lasers and Diathermy</a>
+<a class="card" href="PrimFRCAPhysics_Measurement_of_Anaesthetic_Agents.html"><div class="card-prefix">Physics</div>Measurement of Anaesthetic Agents</a>
+<a class="card" href="PrimFRCAPhysics_Measurement_of_Gas_Volume_and_Flow.html"><div class="card-prefix">Physics</div>Measurement of Gas Volume and Flow</a>
+<a class="card" href="PrimFRCAPhysics_Neuromuscular_Monitoring.html"><div class="card-prefix">Physics</div>Neuromuscular Monitoring</a>
+<a class="card" href="PrimFRCAPhysics_Oxygen_Measurement.html"><div class="card-prefix">Physics</div>Oxygen Measurement</a>
+<a class="card" href="PrimFRCAPhysics_pH_and_CO2_Measurement.html"><div class="card-prefix">Physics</div>pH and CO2 Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Pressure Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Pulse_Oximetry.html"><div class="card-prefix">Physics</div>Pulse Oximetry</a>
+<a class="card" href="PrimFRCAPhysics_Resonance_and_Damping.html"><div class="card-prefix">Physics</div>Resonance and Damping</a>
+<a class="card" href="PrimFRCAPhysics_Scavenging.html"><div class="card-prefix">Physics</div>Scavenging</a>
+<a class="card" href="PrimFRCAPhysics_SI_Units.html"><div class="card-prefix">Physics</div>SI Units</a>
+<a class="card" href="PrimFRCAPhysics_Soda_Lime_and_CO2_Absorption.html"><div class="card-prefix">Physics</div>Soda Lime and CO2 Absorption</a>
+<a class="card" href="PrimFRCAPhysics_Temperature_and_its_Measurement.html"><div class="card-prefix">Physics</div>Temperature and its Measurement</a>
+<a class="card" href="PrimFRCAPhysics_Ultrasound.html"><div class="card-prefix">Physics</div>Ultrasound</a>
+<a class="card" href="PrimFRCAPhysics_Vaporisers.html"><div class="card-prefix">Physics</div>Vaporisers</a>
+</div>
+</div>
+<div class="category cat-physl">
+<div class="cat-header"><div class="cat-dot"></div><h2>Physiology</h2><div class="cat-line"></div></div>
+<div class="grid">
+<a class="card" href="PrimFRCAPhysiology_Acid_Base_Physiology.html"><div class="card-prefix">Physiology</div>Acid Base</a>
+<a class="card" href="PrimFRCAPhysiology_Action_Potentials.html"><div class="card-prefix">Physiology</div>Action Potentials</a>
+<a class="card" href="PrimFRCAPhysiology_Adrenals.html"><div class="card-prefix">Physiology</div>Adrenals</a>
+<a class="card" href="PrimFRCAPhysiology_Altitude_Physiology.html"><div class="card-prefix">Physiology</div>Altitude</a>
+<a class="card" href="PrimFRCAPhysiology_Alveolar_Gas_Equation_and_Shunt.html"><div class="card-prefix">Physiology</div>Alveolar Gas Equation and Shunt</a>
+<a class="card" href="PrimFRCAPhysiology_Cardiac_Cycle.html"><div class="card-prefix">Physiology</div>Cardiac Cycle</a>
+<a class="card" href="PrimFRCAPhysiology_Cerebral_Circulation.html"><div class="card-prefix">Physiology</div>Cerebral Circulation</a>
+<a class="card" href="PrimFRCAPhysiology_Coronary_Circulation.html"><div class="card-prefix">Physiology</div>Coronary Circulation</a>
+<a class="card" href="PrimFRCAPhysiology_CSF.html"><div class="card-prefix">Physiology</div>CSF</a>
+<a class="card" href="PrimFRCAPhysiology_Exercise_Physiology.html"><div class="card-prefix">Physiology</div>Exercise</a>
+<a class="card" href="PrimFRCAPhysiology_Fluid_Balance.html"><div class="card-prefix">Physiology</div>Fluid Balance</a>
+<a class="card" href="PrimFRCAPhysiology_Glucose_and_Metabolism.html"><div class="card-prefix">Physiology</div>Glucose and Metabolism</a>
+<a class="card" href="PrimFRCAPhysiology_Hypoxic_Pulmonary_Vasoconstriction.html"><div class="card-prefix">Physiology</div>Hypoxic Pulmonary Vasoconstriction</a>
+<a class="card" href="PrimFRCAPhysiology_Immunology.html"><div class="card-prefix">Physiology</div>Immunology</a>
+<a class="card" href="PrimFRCAPhysiology_Liver_and_Clotting.html"><div class="card-prefix">Physiology</div>Liver and Clotting</a>
+<a class="card" href="PrimFRCAPhysiology_Lung_Volumes.html"><div class="card-prefix">Physiology</div>Lung Volumes</a>
+<a class="card" href="PrimFRCAPhysiology_Muscle_Physiology.html"><div class="card-prefix">Physiology</div>Muscle</a>
+<a class="card" href="PrimFRCAPhysiology_Neuromuscular_Junction.html"><div class="card-prefix">Physiology</div>Neuromuscular Junction</a>
+<a class="card" href="PrimFRCAPhysiology_Oxyhaemoglobin_Dissociation_Curve.html"><div class="card-prefix">Physiology</div>Oxyhaemoglobin Dissociation Curve</a>
+<a class="card" href="PrimFRCAPhysiology_Pacemaker_Cells.html"><div class="card-prefix">Physiology</div>Pacemaker Cells</a>
+<a class="card" href="PrimFRCAPhysiology_Pituitary_and_Endocrine_Function.html"><div class="card-prefix">Physiology</div>Pituitary and Endocrine Function</a>
+<a class="card" href="PrimFRCAPhysiology_Proteins_and_Haemoglobin.html"><div class="card-prefix">Physiology</div>Proteins and Haemoglobin</a>
+<a class="card" href="PrimFRCAPhysiology_Reflex_Arc.html"><div class="card-prefix">Physiology</div>Reflex Arc</a>
+<a class="card" href="PrimFRCAPhysiology_Renal_Physiology.html"><div class="card-prefix">Physiology</div>Renal</a>
+<a class="card" href="PrimFRCAPhysiology_Respiratory_Compliance.html"><div class="card-prefix">Physiology</div>Respiratory Compliance</a>
+<a class="card" href="PrimFRCAPhysiology_Spinal_Cord.html"><div class="card-prefix">Physiology</div>Spinal Cord</a>
+<a class="card" href="PrimFRCAPhysiology_Starvation_and_Stress_Response.html"><div class="card-prefix">Physiology</div>Starvation and Stress Response</a>
+<a class="card" href="PrimFRCAPhysiology_Thyroid_Gland.html"><div class="card-prefix">Physiology</div>Thyroid Gland</a>
+<a class="card" href="PrimFRCAPhysiology_Valsalva_Manoeuvre.html"><div class="card-prefix">Physiology</div>Valsalva Manoeuvre</a>
+<a class="card" href="PrimFRCAPhysiology_Ventilation_Perfusion_and_Deadspace.html"><div class="card-prefix">Physiology</div>Ventilation Perfusion and Deadspace</a>
+</div>
+</div>
+
+<script>
+function filterCards(q) {
+  q = q.toLowerCase();
+  document.querySelectorAll('.card').forEach(c => {
+    c.classList.toggle('hidden', q && !c.textContent.toLowerCase().includes(q));
+  });
+}
+</script>
+</body>
+</html>

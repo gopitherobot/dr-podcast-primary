@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Hypoglycaemic Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Hypoglycaemic Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Hypoglycaemic_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">12 questions &nbsp;|&nbsp; 192 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="11.36" title="0:00">This question covers the pharmacology of hypoglycemics but could also appear in the clinical </span><span class="segment" data-start="11.36" data-end="16.88" title="0:11">viva and place more relevance on diabetes and the management of patients with diabetes </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="16.88" onclick="seekTo(16.88)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="16.88" data-end="19.6" title="0:16">who are undergoing surgery. </span><span class="segment q-seg" data-start="19.6" data-end="23.8" title="0:19">How has diabetes classified? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="23.8" data-end="29.88" title="0:23">Diabetes is a metabolic disorder characterized by chronic hypoglycemia which leads to </span></li>
+    <li><span class="segment a-seg" data-start="29.88" data-end="36.44" title="0:29">disturbances in carbohydrate, fat and protein metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="36.44" data-end="45.36" title="0:36">It occurs as a result of either insufficient insulin production or insulin resistance. </span></li>
+    <li><span class="segment a-seg" data-start="45.36" data-end="51.24" title="0:45">The World Health Organization and the American Diabetes Association classify the condition </span></li>
+    <li><span class="segment a-seg" data-start="51.24" data-end="54.56" title="0:51">into four different types. </span></li>
+    <li><span class="segment a-seg" data-start="54.56" data-end="63.8" title="0:54">Number one, characterized by beta cell destruction usually leading to absolute insulin deficiency. </span></li>
+    <li><span class="segment a-seg" data-start="63.8" data-end="71.6" title="1:03">These patients are prone to developing ketoacidosis and are typically diagnosed at a young age. </span></li>
+    <li><span class="segment a-seg" data-start="71.6" data-end="79.24" title="1:11">Type two, characterized by insulin resistance with a relative insulin deficiency. </span></li>
+    <li><span class="segment a-seg" data-start="79.24" data-end="83.92" title="1:19">This is by far the most common form of diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="83.92" data-end="89.64" title="1:23">Basically it affects an older group of patients who are often overweight and may demonstrate </span></li>
+    <li><span class="segment a-seg" data-start="89.64" data-end="94.56" title="1:29">features of Syndrome X. </span></li>
+    <li><span class="segment a-seg" data-start="94.56" data-end="102.0" title="1:34">Type three, other types or specific types of secondary diabetes for example due to disorders </span></li>
+    <li><span class="segment a-seg" data-start="102.0" data-end="110.32" title="1:42">of the exocrine pancreas, e.g. pancreatitis or cystic fibrosis, drug induced e.g. steroids </span></li>
+    <li><span class="segment a-seg" data-start="110.32" data-end="118.44" title="1:50">or thiosides or the endocrineopathies, e.g. cushing or acromegli. </span></li>
+    <li><span class="segment a-seg" data-start="118.44" data-end="124.12" title="1:58">And then the fourth type is gestational diabetes mellitus. </span></li>
+    <li><span class="segment a-seg" data-start="124.12" data-end="132.0" title="2:04">This is a more satisfactory way of classifying the disease than others, e.g. IDDM and NIDDM </span></li>
+    <li><span class="segment a-seg" data-start="132.0" data-end="137.88" title="2:12">because it takes into account the pathophysiology of the condition rather than putting the emphasis </span></li>
+    <li><span class="segment a-seg" data-start="137.88" data-end="139.84" title="2:17">on treatment. </span></li>
+    <li><span class="segment a-seg" data-start="139.84" data-end="145.36" title="2:19">Type two diabetes can be on insulin however they do not have insulin-dependent diabetes </span></li>
+    <li><span class="segment a-seg" data-start="145.36" data-end="149.88" title="2:25">mellitus which can be therefore be misleading. </span></li>
+    <li><span class="segment a-seg" data-start="149.88" data-end="156.24" title="2:29">In addition to diabetes itself, two separate conditions known as impaired glucose tolerance </span></li>
+    <li><span class="segment a-seg" data-start="156.24" data-end="160.76" title="2:36">and impaired fasting glucose are recognized. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="160.76" onclick="seekTo(160.76)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="160.76" data-end="164.72" title="2:40">How is diabetes diagnosed? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="164.72" data-end="167.48" title="2:44">This question involves learning some numbers. </span></li>
+    <li><span class="segment a-seg" data-start="167.48" data-end="172.68" title="2:47">In the UK we refer to glucose measurements in millimoles per liter which unfortunately </span></li>
+    <li><span class="segment a-seg" data-start="172.68" data-end="178.48" title="2:52">means lots of decimal points because the definitions were originally set in milligrams per deciliter </span></li>
+    <li><span class="segment a-seg" data-start="178.48" data-end="180.84" title="2:58">as used in the United States. </span></li>
+    <li><span class="segment a-seg" data-start="180.84" data-end="186.04" title="3:00">Also, don't be caught out by the difference in serum glucose and plasma glucose values, </span></li>
+    <li><span class="segment a-seg" data-start="186.04" data-end="192.76" title="3:06">they are different and all definitions below use plasma glucose values. </span></li>
+    <li><span class="segment a-seg" data-start="192.76" data-end="196.96" title="3:12">Diagnosis of diabetes is both clinical and biochemical. </span></li>
+    <li><span class="segment a-seg" data-start="196.96" data-end="203.52" title="3:16">Diagnosis of hyperglycemia include polyureia, polydipsia and weight loss. </span></li>
+    <li><span class="segment a-seg" data-start="203.52" data-end="208.84" title="3:23">Biochemical measurements of plasma or serum glucose concentrations can be either random, </span></li>
+    <li><span class="segment a-seg" data-start="208.84" data-end="215.96" title="3:28">fasting for at least eight hours or part of an oral glucose tolerance test. </span></li>
+    <li><span class="segment a-seg" data-start="215.96" data-end="221.24" title="3:35">Diabetes can be diagnosed if any of the three following criteria are met. </span></li>
+    <li><span class="segment a-seg" data-start="221.4" data-end="227.6" title="3:41">One, the presence of symptoms of hyperglycemia which are polyureia, polydipsia and weight </span></li>
+    <li><span class="segment a-seg" data-start="227.6" data-end="234.44" title="3:47">loss together with a random plasma glucose concentration of 11.1 millimoles per liter or </span></li>
+    <li><span class="segment a-seg" data-start="234.44" data-end="236.28" title="3:54">greater. </span></li>
+    <li><span class="segment a-seg" data-start="236.28" data-end="243.0" title="3:56">Two, a fasting plasma glucose greater than or equal to 7 millimoles per liter. </span></li>
+    <li><span class="segment a-seg" data-start="243.0" data-end="247.08" title="4:03">In order to check fasting plasma glucose the patient should be starved for at least eight </span></li>
+    <li><span class="segment a-seg" data-start="247.08" data-end="249.08" title="4:07">hours. </span></li>
+    <li><span class="segment a-seg" data-start="249.08" data-end="257.56" title="4:09">The third, a two hour postload glucose during an oral glucose tolerance test of 11.1 millimoles </span></li>
+    <li><span class="segment a-seg" data-start="257.56" data-end="260.76" title="4:17">per liter or greater. </span></li>
+    <li><span class="segment a-seg" data-start="260.76" data-end="266.36" title="4:20">The method for performing an oral glucose tolerance test is that after a period of fasting for </span></li>
+    <li><span class="segment a-seg" data-start="266.36" data-end="273.04" title="4:26">at least eight hours, a time zero or baseline plasma glucose level is checked and the patient </span></li>
+    <li><span class="segment a-seg" data-start="273.04" data-end="275.52" title="4:33">is given a glucose solution to drink. </span></li>
+    <li><span class="segment a-seg" data-start="275.52" data-end="279.84" title="4:35">This should contain 75 grams of glucose. </span></li>
+    <li><span class="segment a-seg" data-start="279.84" data-end="285.8" title="4:39">After two hours, a repeat plasma glucose level is checked and if this is 11.1 millimoles </span></li>
+    <li><span class="segment a-seg" data-start="285.8" data-end="291.68" title="4:45">per liter or greater, a diagnosis of diabetes can be made. </span></li>
+    <li><span class="segment a-seg" data-start="291.68" data-end="298.28" title="4:51">Impaired fasting glucose is defined as a fasting plasma glucose of between 5.6 and 6.9 millimoles </span></li>
+    <li><span class="segment a-seg" data-start="298.28" data-end="300.8" title="4:58">per liter. </span></li>
+    <li><span class="segment a-seg" data-start="300.8" data-end="307.96" title="5:00">Basic glucose tolerance is a two hour postload glucose of 7.8 to 11.1 millimoles per liter </span></li>
+    <li><span class="segment a-seg" data-start="307.96" data-end="311.4" title="5:07">whilst doing an oral glucose tolerance test. </span></li>
+    <li><span class="segment a-seg" data-start="311.4" data-end="318.18" title="5:11">So to recap, with regards to random glucose, anything over 11.1 millimoles per liter is </span></li>
+    <li><span class="segment a-seg" data-start="318.18" data-end="320.84" title="5:18">consistent with diabetes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="320.84" onclick="seekTo(320.84)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="320.84" data-end="327.72" title="5:20">When testing fasting plasma glucose, less than 5.6 millimoles per liter is normal, 5.6 </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="327.72" data-end="333.88" title="5:27">to 6.9 millimoles per liter is consistent with impaired fasting glucose and 7 millimoles </span></li>
+    <li><span class="segment a-seg" data-start="333.88" data-end="338.8" title="5:33">per liter or greater gives a diagnosis of diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="338.8" data-end="344.8" title="5:38">In the oral glucose tolerance test, the two hour postload glucose of less than 7.8 millimoles </span></li>
+    <li><span class="segment a-seg" data-start="344.8" data-end="347.08" title="5:44">per liter is normal. </span></li>
+    <li><span class="segment a-seg" data-start="347.08" data-end="354.16" title="5:47">7.8 to 11.1 millimoles per liter suggests impaired glucose tolerance and greater than </span></li>
+    <li><span class="segment a-seg" data-start="354.16" data-end="359.78" title="5:54">11.1 millimoles per liter is diagnostic of diabetes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="359.78" onclick="seekTo(359.78)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="359.78" data-end="366.96" title="5:59">What is the clinical relevance of impaired fasting glucose and impaired glucose tolerance? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="366.96" data-end="373.2" title="6:06">Impaired fasting glucose and impaired glucose tolerance is thought to be a pre-diabetic condition. </span></li>
+    <li><span class="segment a-seg" data-start="373.2" data-end="379.16" title="6:13">These patients are at high risk of developing diabetes and are also at risk of hypertension </span></li>
+    <li><span class="segment a-seg" data-start="379.16" data-end="382.72" title="6:19">and cardiovascular complications. </span></li>
+    <li><span class="segment a-seg" data-start="382.72" data-end="387.24" title="6:22">Patients with impaired fasting glucose and impaired glucose tolerance should be closely </span></li>
+    <li><span class="segment a-seg" data-start="387.24" data-end="391.96" title="6:27">monitored and should receive all the same lifestyle and dietary advice that is offered </span></li>
+    <li><span class="segment a-seg" data-start="391.96" data-end="399.88" title="6:31">to diabetics so that they can reduce their risk of developing diabetes and its complications. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="399.88" onclick="seekTo(399.88)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="399.88" data-end="402.4" title="6:39">What is insulin? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="402.4" data-end="408.2" title="6:42">You should be able to draw a schematic diagram of the A and B chains with a C peptide and </span></li>
+    <li><span class="segment a-seg" data-start="408.2" data-end="411.56" title="6:48">the disulfide bridges. </span></li>
+    <li><span class="segment a-seg" data-start="411.56" data-end="416.08" title="6:51">Insulin is a polypeptide hormone which is produced in the beta cells of the eyelets of </span></li>
+    <li><span class="segment a-seg" data-start="416.08" data-end="418.64" title="6:56">langer hands in the pancreas. </span></li>
+    <li><span class="segment a-seg" data-start="418.64" data-end="426.08" title="6:58">The molecule contains 51 amino acids organized as two chains, A and B. These are joined </span></li>
+    <li><span class="segment a-seg" data-start="426.08" data-end="429.92" title="7:06">by two disulfide bridges. </span></li>
+    <li><span class="segment a-seg" data-start="429.92" data-end="435.08" title="7:09">Insulin is formed by the removal of a C peptide from pro-insulin. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="435.08" onclick="seekTo(435.08)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="435.08" data-end="438.84" title="7:15">What are the actions of insulin? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="438.84" data-end="441.6" title="7:18">Insulin is a powerful anabolic hormone. </span></li>
+    <li><span class="segment a-seg" data-start="441.6" data-end="447.16" title="7:21">It is secreted when the body is in a well fed state and its actions are therefore related </span></li>
+    <li><span class="segment a-seg" data-start="447.16" data-end="452.12" title="7:27">to the breakdown of energy containing molecules. </span></li>
+    <li><span class="segment a-seg" data-start="452.12" data-end="459.56" title="7:32">The actions include increasing glucose uptake by muscle and fat, increasing fat and protein </span></li>
+    <li><span class="segment a-seg" data-start="459.56" data-end="466.12" title="7:39">synthesis and increasing the potassium uptake by cells. </span></li>
+    <li><span class="segment a-seg" data-start="466.12" data-end="474.04" title="7:46">It decreases glycogen breakdown and gluconeogenesis, it decreases fat and protein breakdown and </span></li>
+    <li><span class="segment a-seg" data-start="474.04" data-end="479.32" title="7:54">it decreases ketone body synthesis by the liver. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="488.76" onclick="seekTo(488.76)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="488.76" data-end="494.16" title="8:08">What drugs are used to reduce blood sugar in diabetes mellitus? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="494.16" data-end="499.88" title="8:14">These groups of drugs are used to treat and reduce the blood sugar levels in diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="499.88" data-end="506.04" title="8:19">These include insulin which can be administered intravenously or subcutaneously and is available </span></li>
+    <li><span class="segment a-seg" data-start="506.04" data-end="510.16" title="8:26">as short, medium and long acting preparations. </span></li>
+    <li><span class="segment a-seg" data-start="510.16" data-end="514.12" title="8:30">The other drugs are all oral preparations. </span></li>
+    <li><span class="segment a-seg" data-start="514.12" data-end="517.92" title="8:34">The self-anile ureas such as glycloside. </span></li>
+    <li><span class="segment a-seg" data-start="517.92" data-end="521.44" title="8:37">But by guanites such as metformin. </span></li>
+    <li><span class="segment a-seg" data-start="521.44" data-end="528.92" title="8:41">The thiosolidininodee dunes such as rosyglitizone and acabas. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="528.92" onclick="seekTo(528.92)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="528.92" data-end="533.4" title="8:48">Tell me about the self-anile urea group of drugs. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="533.4" data-end="539.3" title="8:53">Self-anile ureas are drugs which are used to control blood sugar in type 2 diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="539.3" data-end="545.24" title="8:59">They work by displacing insulin from the beta cells of the eyelets of langerhans in the pancreas, </span></li>
+    <li><span class="segment a-seg" data-start="545.24" data-end="550.28" title="9:05">making it more available and are therefore not useful in type 1 diabetics whose beta </span></li>
+    <li><span class="segment a-seg" data-start="550.28" data-end="555.24" title="9:10">cell destruction leads to an absolute deficiency of insulin. </span></li>
+    <li><span class="segment a-seg" data-start="555.24" data-end="564.12" title="9:15">Long time, self-anile urea use may also reduce peripheral resistance to insulin. </span></li>
+    <li><span class="segment a-seg" data-start="564.12" data-end="570.88" title="9:24">Examples of self-anile ureas are glycloside and globenclamide, they are known as second </span></li>
+    <li><span class="segment a-seg" data-start="570.88" data-end="575.76" title="9:30">generation agents, and have a half-life of 8 to 12 hours. </span></li>
+    <li><span class="segment a-seg" data-start="575.76" data-end="582.2" title="9:35">The most well-known first generation self-anile urea is chlorpropromide which has a much longer </span></li>
+    <li><span class="segment a-seg" data-start="582.2" data-end="586.04" title="9:42">half-life of 40 hours. </span></li>
+    <li><span class="segment a-seg" data-start="586.04" data-end="592.08" title="9:46">Self-anile ureas are well absorbed and have oral bioavailability of about 80%. </span></li>
+    <li><span class="segment a-seg" data-start="592.08" data-end="597.32" title="9:52">They are bound to albumin in the plasma and are extensively metabolised in the liver to </span></li>
+    <li><span class="segment a-seg" data-start="597.32" data-end="601.92" title="9:57">inactive metabolites which are then excreted in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="601.92" data-end="607.4" title="10:01">The only exception to this is chlorpropromide which is predominantly excreted unchanged </span></li>
+    <li><span class="segment a-seg" data-start="607.4" data-end="612.68" title="10:07">in the urine and therefore has a prolonged half-life in renal failure. </span></li>
+    <li><span class="segment a-seg" data-start="612.68" data-end="617.16" title="10:12">It's probably worth mentioning that self-anile ureas are generally considered not to cause </span></li>
+    <li><span class="segment a-seg" data-start="617.16" data-end="619.28" title="10:17">hypoglycemic events. </span></li>
+    <li><span class="segment a-seg" data-start="619.28" data-end="625.52" title="10:19">However, agents with longer half-lives do have a risk of this, particularly in the elderly. </span></li>
+    <li><span class="segment a-seg" data-start="625.52" data-end="630.8" title="10:25">This is especially true of chlorpropromide in view of its renal elimination. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="630.8" onclick="seekTo(630.8)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="630.8" data-end="636.12" title="10:30">How do bighuanides work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="636.12" data-end="641.36" title="10:36">Metformin is the only bighuanide available in the United Kingdom and it is also used to </span></li>
+    <li><span class="segment a-seg" data-start="641.36" data-end="643.88" title="10:41">treat type 2 diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="643.88" data-end="652.32" title="10:43">Bighuanides work by decreasing gluconeogenesis and by increasing peripheral insulin utilisation. </span></li>
+    <li><span class="segment a-seg" data-start="652.32" data-end="657.28" title="10:52">They are also thought to delay uptake of glucose from the gut. </span></li>
+    <li><span class="segment a-seg" data-start="657.28" data-end="663.2" title="10:57">Metformin is absorbed slowly and has an oral bioavailability of 60%. </span></li>
+    <li><span class="segment a-seg" data-start="663.2" data-end="669.92" title="11:03">It is not bound by plasma proteins and is excreted unchanged in the urine, making its action significantly </span></li>
+    <li><span class="segment a-seg" data-start="669.92" data-end="672.8" title="11:09">prolonged in renal failure. </span></li>
+    <li><span class="segment a-seg" data-start="672.8" data-end="679.44" title="11:12">Bighuanides can precipitate severe lactic acidosis, especially if taking in renal impairment and </span></li>
+    <li><span class="segment a-seg" data-start="679.44" data-end="683.2" title="11:19">it can also cause hypose. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="683.2" onclick="seekTo(683.2)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="683.2" data-end="689.48" title="11:23">How do you nistize a sick diabetic patient for an amputation of an infected leg? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="689.48" data-end="694.8" title="11:29">This clinical question should be approached in the same way as all clinical virus, considering </span></li>
+    <li><span class="segment a-seg" data-start="694.8" data-end="699.76" title="11:34">carefully pre, intra and post-operative issues. </span></li>
+    <li><span class="segment a-seg" data-start="699.76" data-end="704.96" title="11:39">The examiner may want you to talk purely about your chosen anesthetic technique, however </span></li>
+    <li><span class="segment a-seg" data-start="704.96" data-end="710.32" title="11:44">it is always worth starting by discussing the importance of pre-operative assessment </span></li>
+    <li><span class="segment a-seg" data-start="710.32" data-end="715.4" title="11:50">and optimisation, especially as the condition of the patient will dictate what technique you </span></li>
+    <li><span class="segment a-seg" data-start="715.4" data-end="718.8" title="11:55">do eventually decide to use. </span></li>
+    <li><span class="segment a-seg" data-start="718.8" data-end="724.28" title="11:58">I would consider carefully pre-intra and post-operative issues to this case and would want to discuss </span></li>
+    <li><span class="segment a-seg" data-start="724.28" data-end="727.88" title="12:04">the management and get help from a senior colleague. </span></li>
+    <li><span class="segment a-seg" data-start="727.88" data-end="732.0" title="12:07">Initially it is important to get a history of the diabetes, how long the patient has had </span></li>
+    <li><span class="segment a-seg" data-start="732.0" data-end="737.32" title="12:12">it, how well it is controlled, and what microvascular and macrovascular complications </span></li>
+    <li><span class="segment a-seg" data-start="737.32" data-end="739.48" title="12:17">they may have from it. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="739.48" onclick="seekTo(739.48)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="739.48" data-end="744.6" title="12:19">How often the patient checks their blood sugar, what it normally runs at, and what their last </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="744.6" data-end="747.68" title="12:24">hemoglobin alpha 1c was. </span></li>
+    <li><span class="segment a-seg" data-start="747.68" data-end="753.12" title="12:27">It is also useful to know which healthcare professionals manage their diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="753.12" data-end="757.92" title="12:33">If it is left to the practiceness, they are probably very easy to control. </span></li>
+    <li><span class="segment a-seg" data-start="757.92" data-end="762.2" title="12:37">If they see a diabetologist it is likely to be more complex. </span></li>
+    <li><span class="segment a-seg" data-start="762.2" data-end="765.92" title="12:42">If on the other hand they don't see anyone, then they will always be suspicious of poor </span></li>
+    <li><span class="segment a-seg" data-start="765.92" data-end="771.04" title="12:45">control and have undiagnosed complications. </span></li>
+    <li><span class="segment a-seg" data-start="771.04" data-end="776.28" title="12:51">After taking a full medical and anesthetic history, as I would for any other case, I would examine </span></li>
+    <li><span class="segment a-seg" data-start="776.28" data-end="781.08" title="12:56">the patient, making careful note of their blood pressure, looking for any evidence of cardiovascular </span></li>
+    <li><span class="segment a-seg" data-start="781.08" data-end="786.76" title="13:01">or cerebrovascular disease, and assessing for both autonomic and sensory neuropathies, </span></li>
+    <li><span class="segment a-seg" data-start="786.76" data-end="790.12" title="13:06">and any evidence of stiff joint syndrome. </span></li>
+    <li><span class="segment a-seg" data-start="790.12" data-end="796.56" title="13:10">I would want to see an ECG and would have a very low threshold for requesting an echocardiogram. </span></li>
+    <li><span class="segment a-seg" data-start="796.56" data-end="801.44" title="13:16">Important blood tests would include full blood count, renal and hepatic function tests, and </span></li>
+    <li><span class="segment a-seg" data-start="801.44" data-end="804.16" title="13:21">a clotting screen. </span></li>
+    <li><span class="segment a-seg" data-start="804.16" data-end="809.76" title="13:24">In this case the requirement for amputation suggests peripheral vascular disease, and also possibly </span></li>
+    <li><span class="segment a-seg" data-start="809.76" data-end="814.68" title="13:29">peripheral sensory neuropathy, having allowed the infection to develop to the extent that </span></li>
+    <li><span class="segment a-seg" data-start="814.68" data-end="815.68" title="13:34">it has. </span></li>
+    <li><span class="segment a-seg" data-start="816.16" data-end="820.48" title="13:36">And it is therefore almost certain that the patient will have cardiovascular disease and </span></li>
+    <li><span class="segment a-seg" data-start="820.48" data-end="823.24" title="13:40">that their diabetes is advanced. </span></li>
+    <li><span class="segment a-seg" data-start="823.24" data-end="828.44" title="13:43">This needs to be taken into account when determining the most appropriate form of anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="828.44" data-end="834.88" title="13:48">He is sick, he has got an infective leg, and he is likely to have complications. </span></li>
+    <li><span class="segment a-seg" data-start="834.88" data-end="840.16" title="13:54">And therefore I think he would benefit from the least aggressive anesthetic possible. </span></li>
+    <li><span class="segment a-seg" data-start="840.16" data-end="844.24" title="14:00">After assessing the patient thoroughly, it may be necessary to optimise his condition </span></li>
+    <li><span class="segment a-seg" data-start="844.24" data-end="849.88" title="14:04">prior to surgery, and the findings of the assessment will guide this. </span></li>
+    <li><span class="segment a-seg" data-start="849.88" data-end="854.96" title="14:09">The next decision is whether to give a regional or a general anesthetic, and this can only </span></li>
+    <li><span class="segment a-seg" data-start="854.96" data-end="860.08" title="14:14">be made after a careful and thorough preoperative assessment. </span></li>
+    <li><span class="segment a-seg" data-start="860.08" data-end="863.76" title="14:20">Personally I would choose. </span></li>
+    <li><span class="segment a-seg" data-start="863.76" data-end="868.76" title="14:23">At this point you need to say what you personally would do and why. </span></li>
+    <li><span class="segment a-seg" data-start="868.76" data-end="873.6" title="14:28">If you want to do a spinal, assuming there are no contraindications, then this is perfectly </span></li>
+    <li><span class="segment a-seg" data-start="873.6" data-end="879.4" title="14:33">acceptable, and indeed probably what the majority of anesthesia would do in this case. </span></li>
+    <li><span class="segment a-seg" data-start="879.4" data-end="883.84" title="14:39">If you would want to give a general anesthetic, and you can justify your reasons for doing so, </span></li>
+    <li><span class="segment a-seg" data-start="883.84" data-end="885.88" title="14:43">then this would also be fine. </span></li>
+    <li><span class="segment a-seg" data-start="885.88" data-end="891.12" title="14:45">Either way, you need to consider the safety of the patient during the anesthetic, and therefore </span></li>
+    <li><span class="segment a-seg" data-start="891.12" data-end="896.32" title="14:51">talk about intraoperative monitoring and the need for invasive monitoring, appropriate doses </span></li>
+    <li><span class="segment a-seg" data-start="896.32" data-end="903.12" title="14:56">of anesthetic drugs, and how you will control the blood glucose during the procedure. </span></li>
+    <li><span class="segment a-seg" data-start="903.12" data-end="907.72" title="15:03">Stoperatively this patient should be managed on a high dependency unit, where he can be </span></li>
+    <li><span class="segment a-seg" data-start="907.72" data-end="914.12" title="15:07">closely monitored to minimise the risk of further complications. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="914.12" onclick="seekTo(914.12)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="914.12" data-end="922.12" title="15:14">What complications of diabetes have an effect on the administration of anesthesia? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="922.12" data-end="926.84" title="15:22">Diabetes is a multi-system disorder, and as a result can affect most organ systems of </span></li>
+    <li><span class="segment a-seg" data-start="926.84" data-end="928.88" title="15:26">the body. </span></li>
+    <li><span class="segment a-seg" data-start="928.88" data-end="934.24" title="15:28">Genes of diabetes can be classified as macrovascular and microvascular. </span></li>
+    <li><span class="segment a-seg" data-start="934.24" data-end="939.72" title="15:34">They arise not only as a result of chronic hyperglycemia, but also due to poorly controlled </span></li>
+    <li><span class="segment a-seg" data-start="939.72" data-end="941.56" title="15:39">hypertension. </span></li>
+    <li><span class="segment a-seg" data-start="941.56" data-end="946.44" title="15:41">It is for this reason that good blood pressure control is imperative in the day-to-day management </span></li>
+    <li><span class="segment a-seg" data-start="946.44" data-end="949.24" title="15:46">of diabetes. </span></li>
+    <li><span class="segment a-seg" data-start="949.24" data-end="955.0" title="15:49">Macrovascular complications include hypertension, ischemic heart disease, and cerebrovascular </span></li>
+    <li><span class="segment a-seg" data-start="955.0" data-end="957.76" title="15:55">disease. </span></li>
+    <li><span class="segment a-seg" data-start="957.76" data-end="963.6" title="15:57">The complications can be broken down into nephropathy, neuropathy, which can be both </span></li>
+    <li><span class="segment a-seg" data-start="963.6" data-end="967.52" title="16:03">autonomic and peripheral, and retinopathy. </span></li>
+    <li><span class="segment a-seg" data-start="967.52" data-end="972.76" title="16:07">In addition, some patients get what is known as stiff joint syndrome, which can have implications </span></li>
+    <li><span class="segment a-seg" data-start="972.76" data-end="975.72" title="16:12">for the anesthetist. </span></li>
+    <li><span class="segment a-seg" data-start="975.72" data-end="981.4" title="16:15">All of these complications have an effect on the administration of anesthesia, either by dictating </span></li>
+    <li><span class="segment a-seg" data-start="981.4" data-end="987.04" title="16:21">the technique of anesthetic used, or by making it a higher risk event. </span></li>
+    <li><span class="segment a-seg" data-start="987.04" data-end="992.48" title="16:27">This should be on optimizing the patient pre-operatively and on minimizing the risk of </span></li>
+    <li><span class="segment a-seg" data-start="992.48" data-end="996.28" title="16:32">further complications arising during the perioperative period. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  MAC</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  MAC</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_MAC.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">4 questions &nbsp;|&nbsp; 65 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="16.48" title="0:00">To answer this question, you need to know about the mayor-overton hypothesis of the </span><span class="segment" data-start="16.48" data-end="21.92" title="0:16">mechanism of action of volatile anesthetics. Nobody really understands how volatile agents </span><span class="segment" data-start="21.92" data-end="26.88" title="0:21">work, but this hypothesis is widely accepted. </span><span class="segment" data-start="26.88" data-end="34.44" title="0:26">Lipid-solubility is a way of representing the lipid-solubility of an anesthetic agent. </span><span class="segment" data-start="34.44" data-end="41.24" title="0:34">The Maya-overton hypothesis suggests a link between the lipid-solubility, or the oil-gas </span><span class="segment" data-start="41.24" data-end="49.52" title="0:41">partition coefficient, and potency, or the MAC, of an inhaled anesthetic agent. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="49.52" onclick="seekTo(49.52)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="49.52" data-end="55.28" title="0:49">When plotting a logarithmic graph of one against the other, the hypothesis proposes </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="55.28" data-end="60.9" title="0:55">that there will be a straight line showing an inverse relationship. In other words, when </span></li>
+    <li><span class="segment a-seg" data-start="60.9" data-end="69.24" title="1:00">log MAC is high, log oil-gas partition coefficient will be low, and vice versa. </span></li>
+    <li><span class="segment a-seg" data-start="69.24" data-end="76.76" title="1:09">The mayor-overton hypothesis is actually a hypothesis of the mechanism of action of anesthetics. </span></li>
+    <li><span class="segment a-seg" data-start="76.76" data-end="81.6" title="1:16">It states that the action is related to the lipid-solubility of the anesthetic agent, </span></li>
+    <li><span class="segment a-seg" data-start="81.6" data-end="87.6" title="1:21">and that it takes place at the level of the central nervous system cell membrane. </span></li>
+    <li><span class="segment a-seg" data-start="87.6" data-end="94.26" title="1:27">If this hypothesis was entirely correct, the product of MAC multiplied by oil-gas partition </span></li>
+    <li><span class="segment a-seg" data-start="94.26" data-end="101.64" title="1:34">coefficient would be a constant value. This is however not the case. New agents have </span></li>
+    <li><span class="segment a-seg" data-start="101.64" data-end="107.36" title="1:41">a value which is different from older agents, which suggests that there must be either different </span></li>
+    <li><span class="segment a-seg" data-start="107.36" data-end="112.32" title="1:47">sites of action or different mechanisms. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="112.32" onclick="seekTo(112.32)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="112.32" data-end="115.4" title="1:52">Define mark. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="115.4" data-end="123.12" title="1:55">MAC stands for minimum alveolar concentration. MAC is the minimum alveolar concentration </span></li>
+    <li><span class="segment a-seg" data-start="123.12" data-end="131.0" title="2:03">of inhalation anesthetic agent at sea level in 100% oxygen, at which 50% of un-premedicated </span></li>
+    <li><span class="segment a-seg" data-start="131.0" data-end="138.0" title="2:11">experimental animals will fail to respond to a standard midline incision. </span></li>
+    <li><span class="segment a-seg" data-start="138.0" data-end="145.76" title="2:18">Strictly, this is MAC50, although MAC50 is taken to be the standard and is therefore simply </span></li>
+    <li><span class="segment a-seg" data-start="145.76" data-end="152.28" title="2:25">known as MAC or MAC. If you wanted to consider the concentration of anesthetic which would </span></li>
+    <li><span class="segment a-seg" data-start="152.28" data-end="160.32" title="2:32">prevent response to a stimulus in 90% of patients, it would be called MAC90. </span></li>
+    <li><span class="segment a-seg" data-start="160.32" data-end="166.16" title="2:40">MAC is therefore inversely related to potency. In other words, an agent with a high MAC has </span></li>
+    <li><span class="segment a-seg" data-start="166.16" data-end="169.36" title="2:46">a low potency. </span></li>
+    <li><span class="segment a-seg" data-start="169.36" data-end="175.48" title="2:49">MAC is useful in clinical practice as the alveolar concentration of volatile agents can be measured </span></li>
+    <li><span class="segment a-seg" data-start="175.48" data-end="183.56" title="2:55">easily by measuring the end tidal concentration. Rapid, cerebral blood flow means that equilibrium </span></li>
+    <li><span class="segment a-seg" data-start="183.56" data-end="191.04" title="3:03">between alveolar and brain concentration occurs rapidly. And once equilibrium is reached, </span></li>
+    <li><span class="segment a-seg" data-start="191.04" data-end="198.52" title="3:11">the actual concentrations in the alveoli and the brain tissue are virtually equal. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="198.52" onclick="seekTo(198.52)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="198.52" data-end="202.28" title="3:18">What factors affect MAC? </span><span class="segment q-seg" data-start="202.28" data-end="207.12" title="3:22">When trying to remember what increases and decreases MAC, it may be helpful to think of </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="207.12" data-end="212.24" title="3:27">it as low things and things that slow your body down and make it lower and high things </span></li>
+    <li><span class="segment a-seg" data-start="212.28" data-end="217.12" title="3:32">and things that make your body speed up and make it higher. The only one that might catch </span></li>
+    <li><span class="segment a-seg" data-start="217.12" data-end="224.88" title="3:37">you out is pregnancy which decreases MAC. The following lists to illustrate what I mean. </span></li>
+    <li><span class="segment a-seg" data-start="224.88" data-end="232.88" title="3:44">MAC can be increased and decreased by different factors. It is decreased by increasing age, </span></li>
+    <li><span class="segment a-seg" data-start="232.88" data-end="247.6" title="3:52">hypovolemia, hypothermia, hypoxia, hypocapnea, hyponatremia, anemia, pregnancy, coexisting </span></li>
+    <li><span class="segment a-seg" data-start="247.6" data-end="256.32" title="4:07">diseases such as hypothyroidism, acute alcohol consumption, drugs which suppress the central </span></li>
+    <li><span class="segment a-seg" data-start="256.32" data-end="265.88" title="4:16">nervous system, e.g. opioids and benzodiazepines, other drugs such as clonidine, lidocaine and </span></li>
+    <li><span class="segment a-seg" data-start="265.88" data-end="279.24" title="4:25">nitrous oxide. MAC is increased by decreasing age, hypothermia, hypocapnea, hyponatremia, </span></li>
+    <li><span class="segment a-seg" data-start="279.24" data-end="290.44" title="4:39">viral toxicosis, chronic alcohol and opioid abuse, severe anxiety, simple though adrenal </span></li>
+    <li><span class="segment a-seg" data-start="290.44" data-end="299.88" title="4:50">stimulation and increases in ambient pressure. It is also worth mentioning that gender, weight, </span></li>
+    <li><span class="segment a-seg" data-start="299.88" data-end="308.24" title="4:59">height and duration of anesthesia do not auto-MAC. MAC is normally distributed and it is therefore </span></li>
+    <li><span class="segment a-seg" data-start="308.24" data-end="314.8" title="5:08">important to remember that not all patients will be unresponsive to the standard surgical </span></li>
+    <li><span class="segment a-seg" data-start="314.8" data-end="324.04" title="5:14">stimulus. Equally, some patients will be unresponsive with less than one MAC. MAC relates to movement </span></li>
+    <li><span class="segment a-seg" data-start="324.04" data-end="330.84" title="5:24">and not awareness. The alveolar concentration of volatile anesthetic required to prevent </span></li>
+    <li><span class="segment a-seg" data-start="330.84" data-end="337.36" title="5:30">awareness is less than the concentration to prevent movement or MAC in other words. </span></li>
+    <li><span class="segment a-seg" data-start="337.36" data-end="345.04" title="5:37">Doses of MAC of different agents you simultaneously are additive. So in other words, if you use </span></li>
+    <li><span class="segment a-seg" data-start="345.04" data-end="352.72" title="5:45">half a MAC of one agent, i.e. see the fluorine, and half a MAC of another agent, e.g. nitrous </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="368.16" onclick="seekTo(368.16)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="368.16" data-end="376.24" title="6:08">What is the oil gas coefficient and MAC of isofluorine, desfluorine and cevofluorine? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="376.24" data-end="380.56" title="6:16">This is two columns of the table of physical properties of volatile agents that you just </span></li>
+    <li><span class="segment a-seg" data-start="380.56" data-end="386.0" title="6:20">have to learn prior to the exam. It is best to learn the values for all anesthetic agents </span></li>
+    <li><span class="segment a-seg" data-start="386.0" data-end="391.28" title="6:26">including halothane, nitrous oxide and xenon, although in a viver you'd be likely to be </span></li>
+    <li><span class="segment a-seg" data-start="391.28" data-end="397.04" title="6:31">asked about agents which you commonly use, which may of course include nitrous oxide. </span></li>
+    <li><span class="segment a-seg" data-start="397.04" data-end="401.92" title="6:37">You'll find that in the MCQ a knowledge of all of these agents will be expected. It's </span></li>
+    <li><span class="segment a-seg" data-start="401.92" data-end="405.8" title="6:41">probably easiest to sit down with the table and a blank piece of paper in front of you </span></li>
+    <li><span class="segment a-seg" data-start="405.8" data-end="412.4" title="6:45">to learn this, rather than listening to the values, but we'll go through them here. </span></li>
+    <li><span class="segment a-seg" data-start="412.4" data-end="422.04" title="6:52">Cevofluorine has a MAC of 0.75% and an oil gas partition coefficient of 224. Isofluorine </span></li>
+    <li><span class="segment a-seg" data-start="422.04" data-end="432.04" title="7:02">has a MAC of 1.17% and an oil gas partition coefficient of 98, which is the same as N-fluorine </span></li>
+    <li><span class="segment a-seg" data-start="432.04" data-end="437.4" title="7:12">although the MAC of N-fluorine is 1.68. </span></li>
+    <li><span class="segment a-seg" data-start="437.4" data-end="446.44" title="7:17">Cevofluorine has a MAC of 1.8% and an oil gas partition coefficient of 80. </span></li>
+    <li><span class="segment a-seg" data-start="446.44" data-end="455.4" title="7:26">Desflorine has a MAC of 6.6% and an oil gas partition coefficient of 29. </span></li>
+    <li><span class="segment a-seg" data-start="455.4" data-end="465.12" title="7:35">Nitrous oxide has a MAC of 105% and an oil gas partition coefficient of 1.4 and xenon has </span></li>
+    <li><span class="segment a-seg" data-start="465.12" data-end="472.32" title="7:45">a MAC of 71% and an oil gas partition coefficient of 1.9. </span></li>
+    <li><span class="segment a-seg" data-start="472.32" data-end="479.6" title="7:52">In general, remember that those with lower MACs have higher oil gas partition coefficients </span></li>
+    <li><span class="segment a-seg" data-start="479.6" data-end="484.88" title="7:59">and those with high MACs have high oil gas partition coefficients. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

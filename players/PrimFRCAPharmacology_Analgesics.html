@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Analgesics</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Analgesics</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Analgesics.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">16 questions &nbsp;|&nbsp; 256 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.92" title="0:00">What is the difference between an opiate and an opioid? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.92" data-end="16.44" title="0:11">This is a common question, so make sure you can give a clear definition of an opiate and </span></li>
+    <li><span class="segment a-seg" data-start="16.44" data-end="19.0" title="0:16">an opioid. </span></li>
+    <li><span class="segment a-seg" data-start="19.0" data-end="25.8" title="0:19">The term opiate refers to all naturally occurring substances that have morphine-like properties. </span></li>
+    <li><span class="segment a-seg" data-start="25.8" data-end="30.96" title="0:25">This is different to an opioid, which is a much more general term that includes synthetic </span></li>
+    <li><span class="segment a-seg" data-start="30.96" data-end="36.4" title="0:30">substances that have an affinity for opioid receptors. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="36.4" onclick="seekTo(36.4)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="36.4" data-end="42.92" title="0:36">What is the classification, action and distribution of each type of opioid receptor? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="42.92" data-end="48.12" title="0:42">Opioid receptors are G-protein coupled receptors that are located throughout the central nervous </span></li>
+    <li><span class="segment a-seg" data-start="48.12" data-end="54.36" title="0:48">system with high concentrations in the nuclei of the tractors solidarius. </span></li>
+    <li><span class="segment a-seg" data-start="54.36" data-end="59.88" title="0:54">The peri-acreductal grey area, the cerebral cortex and the thalamus. </span></li>
+    <li><span class="segment a-seg" data-start="59.88" data-end="65.8" title="0:59">They are also located within the spinal cord, the gastrointestinal tract and have also now </span></li>
+    <li><span class="segment a-seg" data-start="65.8" data-end="73.24" title="1:05">been found on peripheral afferent nerve terminals and several other organs. </span></li>
+    <li><span class="segment a-seg" data-start="73.24" data-end="79.16" title="1:13">The classification of opioid receptors is confused by different terminology. </span></li>
+    <li><span class="segment a-seg" data-start="79.16" data-end="84.16" title="1:19">There are three types of receptor that are considered true opioid receptors, traditionally </span></li>
+    <li><span class="segment a-seg" data-start="84.16" data-end="89.76" title="1:24">classified as Mu, Kappa and Delta receptors. </span></li>
+    <li><span class="segment a-seg" data-start="89.76" data-end="94.76" title="1:29">The receptors were named using the first letter of the first ligand that was found to bind </span></li>
+    <li><span class="segment a-seg" data-start="94.76" data-end="95.76" title="1:34">to them. </span></li>
+    <li><span class="segment a-seg" data-start="95.76" data-end="102.64" title="1:35">For example, morphine was the first chemical shown to bind to Mu receptors. </span></li>
+    <li><span class="segment a-seg" data-start="102.64" data-end="106.8" title="1:42">A number of different subtypes of each receptor exist. </span></li>
+    <li><span class="segment a-seg" data-start="106.8" data-end="112.0" title="1:46">There are two Mu, three Kappa and two Delta. </span></li>
+    <li><span class="segment a-seg" data-start="112.0" data-end="124.84" title="1:52">These receptors have been reclassified recently into OP-1, Delta, OP-2, Kappa and OP-3, Mu. </span></li>
+    <li><span class="segment a-seg" data-start="124.84" data-end="132.16" title="2:04">In addition, a new opioid receptor has been identified known as nociceptin receptor or </span></li>
+    <li><span class="segment a-seg" data-start="132.16" data-end="136.76" title="2:12">ORL-1 receptor. </span></li>
+    <li><span class="segment a-seg" data-start="136.76" data-end="144.06" title="2:16">The International Union of Pharmacology Subcommittee has now recommended that appropriate terminology </span></li>
+    <li><span class="segment a-seg" data-start="144.06" data-end="153.56" title="2:24">for three classical receptors and the non-classical nociceptin receptor should be MOP, DOP, KOP </span></li>
+    <li><span class="segment a-seg" data-start="153.56" data-end="160.24" title="2:33">and NOP, resectively, MOP, DOP, copper, NOP. </span></li>
+    <li><span class="segment a-seg" data-start="160.24" data-end="165.68" title="2:40">The sigma receptor, previously thought to be an opioid receptor, is no longer classified </span></li>
+    <li><span class="segment a-seg" data-start="165.68" data-end="170.48" title="2:45">as such, because it does not meet all the necessary criteria. </span></li>
+    <li><span class="segment a-seg" data-start="170.48" data-end="177.04" title="2:50">For example, naloxone does not reverse the effects of its stimulation. </span></li>
+    <li><span class="segment a-seg" data-start="177.04" data-end="182.4" title="2:57">The actions and distributions of the classical opioid receptors are as follows. </span></li>
+    <li><span class="segment a-seg" data-start="182.4" data-end="189.36" title="3:02">Mu receptor activation causes analgesia, meiosis and euphoria, which are predominantly Mu1 subtype </span></li>
+    <li><span class="segment a-seg" data-start="189.36" data-end="191.64" title="3:09">mediated effects. </span></li>
+    <li><span class="segment a-seg" data-start="191.64" data-end="197.84" title="3:11">It also causes respiratory depression, bradycardia and inhibition of gut motility, which are </span></li>
+    <li><span class="segment a-seg" data-start="197.84" data-end="202.76" title="3:17">predominantly Mu2 subtype mediated effects. </span></li>
+    <li><span class="segment a-seg" data-start="202.76" data-end="210.16" title="3:22">Mu receptors are responsible for supraspinal analgesia, so therefore act at brain level. </span></li>
+    <li><span class="segment a-seg" data-start="210.16" data-end="214.6" title="3:30">Stimulation of mu receptors also causes physical dependence. </span></li>
+    <li><span class="segment a-seg" data-start="214.6" data-end="221.24" title="3:34">The prototype agonist for Mu1 and Mu2 receptors is morphine. </span></li>
+    <li><span class="segment a-seg" data-start="221.24" data-end="226.6" title="3:41">Delta receptor activation results in analgesia and respiratory depression. </span></li>
+    <li><span class="segment a-seg" data-start="226.6" data-end="229.12" title="3:46">Analygesia is produced at spinal level. </span></li>
+    <li><span class="segment a-seg" data-start="229.12" data-end="231.44" title="3:49">Their precise role is unclear. </span></li>
+    <li><span class="segment a-seg" data-start="231.44" data-end="236.84" title="3:51">The prototype agonist are encephalin. </span></li>
+    <li><span class="segment a-seg" data-start="236.84" data-end="243.96" title="3:56">Alpha receptor activation results in sedation, meiosis, respiratory depression, inhibition of </span></li>
+    <li><span class="segment a-seg" data-start="243.96" data-end="250.44" title="4:03">ADH release and analgesia, which is again at spinal level. </span></li>
+    <li><span class="segment a-seg" data-start="250.44" data-end="255.52" title="4:10">Stimulation also causes physical dependence, though different to that cause by Mu receptor </span></li>
+    <li><span class="segment a-seg" data-start="255.52" data-end="257.36" title="4:15">activation. </span></li>
+    <li><span class="segment a-seg" data-start="257.36" data-end="264.32" title="4:17">The prototype agonist is keto cyclazrazine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="264.32" onclick="seekTo(264.32)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="264.32" data-end="269.96" title="4:24">How do opioids work at a molecular level? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="269.96" data-end="276.84" title="4:29">Opioid receptors essentially presynaptic and are coupled with inhibitory G proteins. </span></li>
+    <li><span class="segment a-seg" data-start="276.84" data-end="283.48" title="4:36">Their activation has a number of actions including closing of voltage sensitive calcium channels, </span></li>
+    <li><span class="segment a-seg" data-start="283.48" data-end="290.36" title="4:43">stimulation of potassium efflux, leading to hyperpolarization of the cell membrane and </span></li>
+    <li><span class="segment a-seg" data-start="290.36" data-end="294.64" title="4:50">reduced cyclic adenosine monophosphate production. </span></li>
+    <li><span class="segment a-seg" data-start="294.64" data-end="302.4" title="4:54">Overall, the effect is a reduction in neuronal cell excitability that results in reduced transmission </span></li>
+    <li><span class="segment a-seg" data-start="302.4" data-end="306.2" title="5:02">of nociceptive impulses. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="306.2" onclick="seekTo(306.2)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="306.2" data-end="311.6" title="5:06">What are the roots of administration available for opioids? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="311.6" data-end="318.0" title="5:11">Arts can be administered intravenously, intramuscularly orally, via the epidural or </span></li>
+    <li><span class="segment a-seg" data-start="318.0" data-end="323.0" title="5:18">intrathecal root or transdermally. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="323.0" onclick="seekTo(323.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="323.0" data-end="328.08" title="5:23">What are the pharmacodynamic effects of opioids? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="328.08" data-end="334.36" title="5:28">Remember, whenever describing the effects of any drug, make sure you classify your answer. </span></li>
+    <li><span class="segment a-seg" data-start="334.36" data-end="340.16" title="5:34">This question is best answered by looking at individual body systems and turn. </span></li>
+    <li><span class="segment a-seg" data-start="340.16" data-end="344.56" title="5:40">There are many effects of opioids on numerous body systems. </span></li>
+    <li><span class="segment a-seg" data-start="344.56" data-end="352.36" title="5:44">Effects on the central nervous system include analgesia, sedation, euphoria and dysphoria, </span></li>
+    <li><span class="segment a-seg" data-start="352.36" data-end="356.32" title="5:52">hallucinations, tolerance and dependence. </span></li>
+    <li><span class="segment a-seg" data-start="356.32" data-end="362.6" title="5:56">Opioids are most effective in relieving dull, continuously and poorly localised pain arising </span></li>
+    <li><span class="segment a-seg" data-start="362.6" data-end="364.4" title="6:02">from viscera. </span></li>
+    <li><span class="segment a-seg" data-start="364.4" data-end="370.12" title="6:04">They are typically less effective against superficial and sharp pain. </span></li>
+    <li><span class="segment a-seg" data-start="370.12" data-end="378.12" title="6:10">Neuropathic pain can be very resistant, but opioids may reduce pain intensity. </span></li>
+    <li><span class="segment a-seg" data-start="378.12" data-end="384.24" title="6:18">Tolerance is the decrease in effect seen despite maintaining a given concentration of drug. </span></li>
+    <li><span class="segment a-seg" data-start="384.24" data-end="390.76" title="6:24">The mechanism is not fully understood, but could involve down-regulation of opioid receptors </span></li>
+    <li><span class="segment a-seg" data-start="390.76" data-end="395.84" title="6:30">or decreased production of endogenous opioids. </span></li>
+    <li><span class="segment a-seg" data-start="395.84" data-end="402.76" title="6:35">Tolerance exists when the sudden withdrawal of an opioid, after repeated use over a prolonged </span></li>
+    <li><span class="segment a-seg" data-start="402.76" data-end="409.04" title="6:42">period, results in various physical and psychological signs. </span></li>
+    <li><span class="segment a-seg" data-start="409.04" data-end="419.36" title="6:49">These signs include restlessness, irritability, sweating, muscle cramps, vomiting and diarrhea. </span></li>
+    <li><span class="segment a-seg" data-start="419.36" data-end="426.52" title="6:59">The cardiovascular effects include mild bradycardia as a result of decreased sympathetic drive </span></li>
+    <li><span class="segment a-seg" data-start="426.52" data-end="431.48" title="7:06">and a direct effect on the sino-atrial node. </span></li>
+    <li><span class="segment a-seg" data-start="431.48" data-end="438.12" title="7:11">Peripheral vasodilotation is caused by histamine release and reduced sympathetic drive may result </span></li>
+    <li><span class="segment a-seg" data-start="438.12" data-end="445.8" title="7:18">in a slight fall in blood pressure that may be significant in hypovolemic patients. </span></li>
+    <li><span class="segment a-seg" data-start="445.8" data-end="448.88" title="7:25">Opioids affect the respiratory system. </span></li>
+    <li><span class="segment a-seg" data-start="448.88" data-end="452.56" title="7:28">The respiratory depression is mediated via mu-receptors at the respiratory centres in </span></li>
+    <li><span class="segment a-seg" data-start="452.56" data-end="454.92" title="7:32">the brainstem. </span></li>
+    <li><span class="segment a-seg" data-start="454.92" data-end="460.48" title="7:34">Respiratory rate falls, more than tidal volume and the sensitivity of the brainstem to calm </span></li>
+    <li><span class="segment a-seg" data-start="460.48" data-end="463.12" title="7:40">dioxide is reduced. </span></li>
+    <li><span class="segment a-seg" data-start="463.12" data-end="469.84" title="7:43">The brainstem response to hypoxia is less affected, but notably, if hypoxic stimulus is removed </span></li>
+    <li><span class="segment a-seg" data-start="469.84" data-end="477.36" title="7:49">by supplemental oxygen, there may be augmentation of respiratory depression. </span></li>
+    <li><span class="segment a-seg" data-start="477.36" data-end="484.08" title="7:57">It also have an antitussive action, that is, they suppress the cough. </span></li>
+    <li><span class="segment a-seg" data-start="484.08" data-end="489.8" title="8:04">Large doses of opioids, particularly remifentanyl, may occasionally produce generalised muscle </span></li>
+    <li><span class="segment a-seg" data-start="489.8" data-end="498.88" title="8:09">rigidity, especially of the thoracic wall and therefore they will interfere with ventilation. </span></li>
+    <li><span class="segment a-seg" data-start="498.88" data-end="504.28" title="8:18">Direct stimulation of the chemo-receptor trigger zone causes nausea and vomiting. </span></li>
+    <li><span class="segment a-seg" data-start="504.28" data-end="510.52" title="8:24">Direct muscle tone is increased by opioids, but motility is decreased, resulting in delayed </span></li>
+    <li><span class="segment a-seg" data-start="510.52" data-end="517.44" title="8:30">absorption, increased pressure in the biliary system and constipation. </span></li>
+    <li><span class="segment a-seg" data-start="517.44" data-end="524.92" title="8:37">Endocrine effects include inhibition of the release of ACTH, prolactin and gonadotropic </span></li>
+    <li><span class="segment a-seg" data-start="524.92" data-end="531.48" title="8:44">hormone, and increased secretion of ADH. </span></li>
+    <li><span class="segment a-seg" data-start="531.48" data-end="536.36" title="8:51">Estrogen of mu and capper receptors in the edinger Westphal nucleus of the oculomotor </span></li>
+    <li><span class="segment a-seg" data-start="536.36" data-end="543.44" title="8:56">nerve results in constriction of the pupils, meiosis. </span></li>
+    <li><span class="segment a-seg" data-start="543.44" data-end="549.52" title="9:03">Some opioids, especially morphine, cause histamine release from mass cells, resulting in urtic </span></li>
+    <li><span class="segment a-seg" data-start="549.52" data-end="554.84" title="9:09">area, itching, bronchospasm and hypotension. </span></li>
+    <li><span class="segment a-seg" data-start="554.84" data-end="561.28" title="9:14">Itching occurs most often after intrathecalopioids, and is more pronounced on the face, nose and </span></li>
+    <li><span class="segment a-seg" data-start="561.28" data-end="564.48" title="9:21">torso. </span></li>
+    <li><span class="segment a-seg" data-start="564.48" data-end="571.48" title="9:24">The mechanism of this is centrally mediated and may be reversed by naloxone. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="571.48" onclick="seekTo(571.48)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="571.48" data-end="576.8" title="9:31">Why do morphine, fentanyl and alfentanyl have such different onset times and duration of </span><span class="segment q-seg" data-start="576.8" data-end="579.32" title="9:36">action? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="579.32" data-end="584.16" title="9:39">This is a commonly asked question, so make sure you prepare an answer before the exam. </span></li>
+    <li><span class="segment a-seg" data-start="584.16" data-end="589.92" title="9:44">If you cannot remember the specific figures, just state the principles involved. </span></li>
+    <li><span class="segment a-seg" data-start="589.92" data-end="596.48" title="9:49">The terminal half-life of alfentanyl is 100 minutes, which is half that a fentanyl, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="596.48" onclick="seekTo(596.48)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="596.48" data-end="603.2" title="9:56">which has a terminal half-life of 190 minutes, but the clearance of alfentanyl is much smaller </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="603.2" data-end="610.6" title="10:03">at 6ml per kilogram per minute, as opposed to 13ml per gram per minute of fentanyl. </span></li>
+    <li><span class="segment a-seg" data-start="610.6" data-end="616.56" title="10:10">The shorter terminal half-life of alfentanyl is due to the smaller volume of distribution </span></li>
+    <li><span class="segment a-seg" data-start="616.56" data-end="619.16" title="10:16">compared to fentanyl. </span></li>
+    <li><span class="segment a-seg" data-start="619.16" data-end="625.2" title="10:19">They compare with alfentanyl having a volume of distribution of 0.53 liters per kilogram </span></li>
+    <li><span class="segment a-seg" data-start="625.2" data-end="629.04" title="10:25">and fentanyl four liters per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="629.04" data-end="635.64" title="10:29">These differences arise because fentanyl is highly lipid soluble and is extensively taken </span></li>
+    <li><span class="segment a-seg" data-start="635.64" data-end="639.28" title="10:35">up by fat and muscle. </span></li>
+    <li><span class="segment a-seg" data-start="639.28" data-end="645.48" title="10:39">This redistribution also explains why fentanyl has a shorter duration of action when compared </span></li>
+    <li><span class="segment a-seg" data-start="645.48" data-end="649.84" title="10:45">to morphine, despite a slower clearance. </span></li>
+    <li><span class="segment a-seg" data-start="649.84" data-end="653.92" title="10:49">Morphine has a clearance of 16ml per kilogram per minute, and if you remember fentanyl has </span></li>
+    <li><span class="segment a-seg" data-start="653.92" data-end="657.96" title="10:53">a clearance of 13ml per kilogram per minute. </span></li>
+    <li><span class="segment a-seg" data-start="657.96" data-end="663.56" title="10:57">The high lipid solubility of fentanyl, when compared with morphine, also means therefore </span></li>
+    <li><span class="segment a-seg" data-start="663.56" data-end="672.2" title="11:03">that it crosses the blood-brain barrier faster, and therefore exerts a more rapid onset of action. </span></li>
+    <li><span class="segment a-seg" data-start="672.2" data-end="680.36" title="11:12">fentanyl is poorly lipid soluble, and therefore has a much smaller initial volume of distribution. </span></li>
+    <li><span class="segment a-seg" data-start="680.36" data-end="687.48" title="11:20">Despite this, it has a rapid onset of action, as it is a weak base with a pKa of 6.5, and </span></li>
+    <li><span class="segment a-seg" data-start="687.48" data-end="695.2" title="11:27">therefore a body pH, the unbound drug is nearly 90% unionized. </span></li>
+    <li><span class="segment a-seg" data-start="695.2" data-end="701.56" title="11:35">As it is unionized, the molecules can cross the blood-brain barrier easily, and exert a </span></li>
+    <li><span class="segment a-seg" data-start="701.56" data-end="705.32" title="11:41">rapid central effect. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="705.32" onclick="seekTo(705.32)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="705.32" data-end="710.4" title="11:45">How is morphine metabolized and excreted? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="710.4" data-end="716.24" title="11:50">Morphine is conjugated in the liver to morphine 3 glucuronide, 70%. </span></li>
+    <li><span class="segment a-seg" data-start="716.24" data-end="724.84" title="11:56">Morphine 6 glucuronide, 5 to 10%, and demethylated to norm morphine 20 to 25%. </span></li>
+    <li><span class="segment a-seg" data-start="724.84" data-end="730.6" title="12:04">Morphine 6 glucuronide is an active metabolite, more potent than morphine. </span></li>
+    <li><span class="segment a-seg" data-start="730.6" data-end="737.12" title="12:10">It is excreted predominantly in the urine, as conjugated metabolites, less than 10% is </span></li>
+    <li><span class="segment a-seg" data-start="737.12" data-end="741.12" title="12:17">excreted unchanged. </span></li>
+    <li><span class="segment a-seg" data-start="746.28" data-end="753.48" title="12:26">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="753.48" onclick="seekTo(753.48)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="753.48" data-end="756.84" title="12:33">Tell me about Remifentanyl. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="756.84" data-end="760.36" title="12:36">Remifentanyl is a pure mu agonist. </span></li>
+    <li><span class="segment a-seg" data-start="760.36" data-end="768.28" title="12:40">It is a synthetic anilinopepyridine opioid, with methyl ester linkage. </span></li>
+    <li><span class="segment a-seg" data-start="768.28" data-end="774.84" title="12:48">While it shares many of the effects associated with opioids, its metabolism makes it unique. </span></li>
+    <li><span class="segment a-seg" data-start="774.84" data-end="780.76" title="12:54">It is mainly used to provide the analgesic component during general anesthesia, but has </span></li>
+    <li><span class="segment a-seg" data-start="780.76" data-end="786.72" title="13:00">a developing role in many other areas of anesthetics, including analgesia on intensive care </span></li>
+    <li><span class="segment a-seg" data-start="786.72" data-end="789.32" title="13:06">and in obstetrics. </span></li>
+    <li><span class="segment a-seg" data-start="789.32" data-end="796.6" title="13:09">It is presented as a life-filized white powder in 1 milligram, 2 milligram or 5 milligram </span></li>
+    <li><span class="segment a-seg" data-start="796.6" data-end="802.56" title="13:16">vials of Remifentanyl hydrochloride in a glycine buffer. </span></li>
+    <li><span class="segment a-seg" data-start="802.56" data-end="809.08" title="13:22">This is reconstituted, forming a clear, colourless solution for injection. </span></li>
+    <li><span class="segment a-seg" data-start="809.08" data-end="816.68" title="13:29">Due to the glycine buffer, Remifentanyl is not licensed for epidural or intrathecal use. </span></li>
+    <li><span class="segment a-seg" data-start="816.68" data-end="822.64" title="13:36">It is used intravenously, in boluses of 1 microgram per kilo and may be infused at </span></li>
+    <li><span class="segment a-seg" data-start="822.64" data-end="829.68" title="13:42">a rate of 0.025 to 1 micrograms per kilo per minute. </span></li>
+    <li><span class="segment a-seg" data-start="829.68" data-end="834.04" title="13:49">The peak effect of the drug occurs within 1 to 3 minutes. </span></li>
+    <li><span class="segment a-seg" data-start="834.04" data-end="840.0" title="13:54">The offset is rapid and predictable even after prolonged effusion. </span></li>
+    <li><span class="segment a-seg" data-start="840.0" data-end="846.64" title="14:00">This is because the context sensitive half-life is independent of the time it has been infused. </span></li>
+    <li><span class="segment a-seg" data-start="846.64" data-end="854.04" title="14:06">It can therefore be used to give high dose opioid analgesia to provide cardiovascular stability </span></li>
+    <li><span class="segment a-seg" data-start="854.04" data-end="858.68" title="14:14">during very stimulating surgery without post-operative effects. </span></li>
+    <li><span class="segment a-seg" data-start="858.68" data-end="864.92" title="14:18">However, it is important to remember that other analgesics must be given post-operatively </span></li>
+    <li><span class="segment a-seg" data-start="864.92" data-end="869.48" title="14:24">as the effects of Remifentanyl will have worn off. </span></li>
+    <li><span class="segment a-seg" data-start="869.48" data-end="876.44" title="14:29">Remifentanyl decreases the mean arterial pressure and particularly heart rate by 20%. </span></li>
+    <li><span class="segment a-seg" data-start="876.44" data-end="881.64" title="14:36">Microcardial contractility and cardiac output may also decrease. </span></li>
+    <li><span class="segment a-seg" data-start="881.64" data-end="887.76" title="14:41">It is a potent respiratory depressant causing a decrease in both respiratory rate and tidal </span></li>
+    <li><span class="segment a-seg" data-start="887.76" data-end="888.76" title="14:47">volume. </span></li>
+    <li><span class="segment a-seg" data-start="888.76" data-end="896.8" title="14:48">It also diminishes the ventilatory response to hypoxia and hypercarbia. </span></li>
+    <li><span class="segment a-seg" data-start="896.8" data-end="903.92" title="14:56">Chest wall rigidity known as wooden chest phenomenon may occur, which appears to be an effect via </span></li>
+    <li><span class="segment a-seg" data-start="903.92" data-end="910.88" title="15:03">muoreceptors located on GABA interneurones. </span></li>
+    <li><span class="segment a-seg" data-start="910.88" data-end="916.36" title="15:10">This phenomenon can be relieved by muscle relaxants. </span></li>
+    <li><span class="segment a-seg" data-start="916.36" data-end="922.48" title="15:16">Remifentanyl does not cause histamine release and therefore does not precipitate bronchospasm. </span></li>
+    <li><span class="segment a-seg" data-start="922.48" data-end="926.36" title="15:22">It has centrally mediated vagal activity. </span></li>
+    <li><span class="segment a-seg" data-start="926.36" data-end="930.88" title="15:26">It has minimal hypnotic or sedative effects. </span></li>
+    <li><span class="segment a-seg" data-start="930.88" data-end="938.32" title="15:30">Emotional like other opioids decreases gastrointestinal motility, but appears to have a relatively </span></li>
+    <li><span class="segment a-seg" data-start="938.32" data-end="944.88" title="15:38">low incidence of nausea and vomiting associated with its use. </span></li>
+    <li><span class="segment a-seg" data-start="944.88" data-end="952.16" title="15:44">Side effects include respiratory depression, bradycardia, nausea and vomiting. </span></li>
+    <li><span class="segment a-seg" data-start="952.16" data-end="958.8" title="15:52">The metabolism of Remifentanyl is what really distinguishes it from other opioids. </span></li>
+    <li><span class="segment a-seg" data-start="958.8" data-end="967.04" title="15:58">It rapidly undergoes ester hydrolysis by nonspecific and plasma esterases to a carboxylic </span></li>
+    <li><span class="segment a-seg" data-start="967.04" data-end="975.04" title="16:07">acid derivative which is 300 to 1,000 fold less potent than Remifentanyl itself. </span></li>
+    <li><span class="segment a-seg" data-start="975.04" data-end="978.8" title="16:15">These derivatives are then excreted in the urine. </span></li>
+    <li><span class="segment a-seg" data-start="978.8" data-end="984.52" title="16:18">The clearance of Remifentanyl is 40 mils per kilogram per minute and the elimination half </span></li>
+    <li><span class="segment a-seg" data-start="984.52" data-end="988.48" title="16:24">life is 10 minutes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="988.48" onclick="seekTo(988.48)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="988.48" data-end="992.12" title="16:28">How does Naubufen act? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="992.12" data-end="1000.8" title="16:32">Naubufen is a mixed opioid agonist antagonist, i.e. it exerts agonist effects at one opioid </span></li>
+    <li><span class="segment a-seg" data-start="1000.8" data-end="1005.6" title="16:40">receptor and antagonist effects at the other. </span></li>
+    <li><span class="segment a-seg" data-start="1005.6" data-end="1013.16" title="16:45">It is a semi-synthetic phenanthrene derivative and is presented as a clear colourless solution </span></li>
+    <li><span class="segment a-seg" data-start="1013.16" data-end="1019.8" title="16:53">for injection. It contains 10 milligrams per mil of Naubufen. </span></li>
+    <li><span class="segment a-seg" data-start="1019.8" data-end="1024.76" title="16:59">It can be administered intravenously, intramuscularly or subcutaneously. </span></li>
+    <li><span class="segment a-seg" data-start="1024.76" data-end="1031.12" title="17:04">It is an agonist at kappa receptors and antagonist at mu receptors. </span></li>
+    <li><span class="segment a-seg" data-start="1031.12" data-end="1038.16" title="17:11">Naubufen therefore produces analgesia as a kappa effect while antagonising respiratory </span></li>
+    <li><span class="segment a-seg" data-start="1038.16" data-end="1044.8" title="17:18">depression and dependency problems that are associated with the mu receptor. </span></li>
+    <li><span class="segment a-seg" data-start="1044.8" data-end="1051.72" title="17:24">Side effects include sedation, dizziness, vertigo, dry mouth and headache. </span></li>
+    <li><span class="segment a-seg" data-start="1051.72" data-end="1059.36" title="17:31">Importantly Naubufen is ineffective in obtaining cardiovascular responses to laryngoscopy. </span></li>
+    <li><span class="segment a-seg" data-start="1059.36" data-end="1064.2" title="17:39">The drug will precipitate withdrawal symptoms in opioid addicts. </span></li>
+    <li><span class="segment a-seg" data-start="1064.2" data-end="1068.92" title="17:44">It is reversed by naloxone. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1068.92" onclick="seekTo(1068.92)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1068.92" data-end="1075.92" title="17:48">What is the mode of action of nonsteroidal anti-inflammatory drugs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1075.92" data-end="1080.56" title="17:55">It will be helpful to draw a diagram showing how prostaglandin and thromboxane are produced </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1080.56" onclick="seekTo(1080.56)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1080.56" data-end="1084.76" title="18:00">when answering this question. Start with membrane phospholipids which are converted </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1084.76" data-end="1090.88" title="18:04">to arachidonic acid by phospholipase A2. Next show the conversion of arachidonic acid </span></li>
+    <li><span class="segment a-seg" data-start="1090.88" data-end="1098.76" title="18:10">into the cycloendoproxidases, prostaglandin, thromboxane and prostagland by cyclooxygenase. </span></li>
+    <li><span class="segment a-seg" data-start="1098.76" data-end="1108.4" title="18:18">Remember to add on as a side branch the conversion of arachidonic acid into leukotrines by lipooxygenase. </span></li>
+    <li><span class="segment a-seg" data-start="1108.4" data-end="1114.24" title="18:28">Nonsteroidal anti-inflammatory drugs inhibit the enzyme cyclooxygenase. </span></li>
+    <li><span class="segment a-seg" data-start="1114.24" data-end="1120.2" title="18:34">They therefore prevent the production of both prostaglandins and thromboxanes from membrane </span></li>
+    <li><span class="segment a-seg" data-start="1120.2" data-end="1129.84" title="18:40">phospholipids. Degreased prostaglandin E2 and prostaglandin F2 alpha synthesis results </span></li>
+    <li><span class="segment a-seg" data-start="1129.84" data-end="1136.04" title="18:49">in anti-inflammatory action. Whilst reduced thromboxane synthesis results in decreased </span></li>
+    <li><span class="segment a-seg" data-start="1136.04" data-end="1142.88" title="18:56">platelet aggregation and adhesiveness. The anti-piratic effects of nonsteroidal anti-inflammatory </span></li>
+    <li><span class="segment a-seg" data-start="1142.88" data-end="1150.16" title="19:02">agents are due to inhibition of centrally produced prostaglandins. </span></li>
+    <li><span class="segment a-seg" data-start="1150.16" data-end="1158.4" title="19:10">Reduced prostaglandin synthesis in gastric mucosal cells can lead to ulceration. Lipooxygenase </span></li>
+    <li><span class="segment a-seg" data-start="1158.4" data-end="1167.28" title="19:18">is not inhibited by nonsteroidal anti-inflammatories. In fact when NSAIDs are given and the cyclooxygenase </span></li>
+    <li><span class="segment a-seg" data-start="1167.28" data-end="1174.8" title="19:27">pathway blocked more arachidonic acid is converted into leukotrine. This is thought to be the </span></li>
+    <li><span class="segment a-seg" data-start="1174.8" data-end="1184.36" title="19:34">mechanism behind exacerbation of asthma with NSAID use. Aspirin produces irreversible inhibition </span></li>
+    <li><span class="segment a-seg" data-start="1184.36" data-end="1192.56" title="19:44">by enzyme acetylation. So synthesis of new cyclooxygenase must occur for further production </span></li>
+    <li><span class="segment a-seg" data-start="1192.64" data-end="1200.64" title="19:52">of prostaglandins and thromboxanes. Other NSAIDs produce reversible enzyme inhibition. So when </span></li>
+    <li><span class="segment a-seg" data-start="1200.64" data-end="1209.12" title="20:00">plasma NSAID levels full the activity of the cyclooxygenase resumes. What is the difference </span></li>
+    <li><span class="segment a-seg" data-start="1209.12" data-end="1218.84" title="20:09">between Cox1 and Cox2 inhibitors and the respect of side effects? Cox exists as two enzymes or </span></li>
+    <li><span class="segment a-seg" data-start="1218.92" data-end="1233.32" title="20:18">iso enzymes. Cox1 and Cox2. Cox1 is a constitutive enzyme whereas Cox2 is induced at sites of inflammation. </span></li>
+    <li><span class="segment a-seg" data-start="1233.32" data-end="1244.44" title="20:33">The existing NSAIDs are not selective. Inhibition of Cox1 appears to underline the majority of </span></li>
+    <li><span class="segment a-seg" data-start="1244.52" data-end="1252.6" title="20:44">unwanted effects of NSAIDs such as gastrointestinal irritation and bleeding and nephrotoxicity. </span></li>
+    <li><span class="segment a-seg" data-start="1254.12" data-end="1262.6" title="20:54">In the stomach the prostaglandins, prostaglandin E2 and prostaglandin I2, inhibit acid secretion </span></li>
+    <li><span class="segment a-seg" data-start="1263.4" data-end="1272.12" title="21:03">and have a gastroprotective effect whereas in the kidney, prostaglandin E2 and prostaglandin I2 </span></li>
+    <li><span class="segment a-seg" data-start="1272.2" data-end="1281.56" title="21:12">act as local vasodilators. Therefore inhibition of their synthesis reduces renal blood flow and </span></li>
+    <li><span class="segment a-seg" data-start="1281.56" data-end="1288.84" title="21:21">may precipitate acute renal failure. In addition the prolonged use of NSAIDs is associated with </span></li>
+    <li><span class="segment a-seg" data-start="1288.84" data-end="1293.56" title="21:28">risk of chronic renal failure due to the development of interstitial nephritis. </span></li>
+    <li><span class="segment a-seg" data-start="1294.12" data-end="1302.76" title="21:34">Cox2 inhibition appears to provide the anti-inflammatory analgesic and anti-piratic effects. </span></li>
+    <li><span class="segment a-seg" data-start="1304.36" data-end="1312.04" title="21:44">However this may be a simplistic division as Cox2 is also involved in the production of </span></li>
+    <li><span class="segment a-seg" data-start="1312.04" data-end="1320.6" title="21:52">protective prostaglandins in the presence of H. pylori induced gastritis. In addition it appears </span></li>
+    <li><span class="segment a-seg" data-start="1320.68" data-end="1327.08" title="22:00">that Cox2 inhibitors may increase the risk of cardiac events and have only been shown to reduce </span></li>
+    <li><span class="segment a-seg" data-start="1327.08" data-end="1335.0" title="22:07">the incidence of gastrointestinal side effects. Currently Cox2 inhibitors are only recommended in </span></li>
+    <li><span class="segment a-seg" data-start="1335.0" data-end="1341.88" title="22:15">those at increased risk of GI side effects and where low dose aspirin is not used. </span></li>
+    <li><span class="segment a-seg" data-start="1342.44" data-end="1352.6" title="22:22">In addition to the GI and renal effects discussed, NSAIDs can trigger NSAIDs sensitive asthma. </span></li>
+    <li><span class="segment a-seg" data-start="1353.56" data-end="1361.64" title="22:33">This occurs in up to 20% of asthmatics. Children are usually unaffected. The mechanism is suggested </span></li>
+    <li><span class="segment a-seg" data-start="1361.64" data-end="1369.72" title="22:41">as that by inhibiting cyclooxonease more arachidonic acid is converted to leukotrines which are known </span></li>
+    <li><span class="segment a-seg" data-start="1369.8" data-end="1377.88" title="22:49">to precipitate bronchospasm. NSAIDs also affect plate diffuction due to reduced thromboxane A2 </span></li>
+    <li><span class="segment a-seg" data-start="1377.88" data-end="1386.04" title="22:57">production. This prevents platelet aggregation and vasoconstriction. There are several important </span></li>
+    <li><span class="segment a-seg" data-start="1386.04" data-end="1390.28" title="23:06">drug interaction involving the non-steroidal anti-inflammatory agents. </span></li>
+    <li><span class="segment a-seg" data-start="1391.48" data-end="1398.36" title="23:11">Caution should be exercised when administrating these agents with anticoagulants such as heparin </span></li>
+    <li><span class="segment a-seg" data-start="1398.44" data-end="1405.08" title="23:18">or warfarin, especially warfarin as it may be displaced from its plasma protein binding sites </span></li>
+    <li><span class="segment a-seg" data-start="1405.72" data-end="1414.28" title="23:25">leading to an unpredictable increased effect. Serum lithium levels may also be affected. </span></li>
+    <li><span class="segment a-seg" data-start="1415.88" data-end="1423.56" title="23:35">Up to 15% of patients may have raised serum transeminase levels as a result of nonsteroidal </span></li>
+    <li><span class="segment a-seg" data-start="1423.56" data-end="1427.32" title="23:43">anti-inflammatory agents inducing hepatotoxicity. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1430.92" onclick="seekTo(1430.92)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1430.92" data-end="1435.64" title="23:50">Compare and contrast the properties and uses of catarallac and ibuprofen. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1437.88" data-end="1445.0" title="23:57">Ibuprofen is a proprionic acid. It is licensed for adult and pediatric use above one year of age. </span></li>
+    <li><span class="segment a-seg" data-start="1445.8" data-end="1453.08" title="24:05">The suggested maximum adult dose is 1.8 grams daily. The recommended pediatric dose is 20 </span></li>
+    <li><span class="segment a-seg" data-start="1453.16" data-end="1460.52" title="24:13">milligrams per kilogram daily. It has mild antipyretic anti-inflammatory and analgesic effects. </span></li>
+    <li><span class="segment a-seg" data-start="1461.72" data-end="1467.24" title="24:21">It has the lowest incidence of side effects of the commonly used nonsteroidal anti-inflammatory </span></li>
+    <li><span class="segment a-seg" data-start="1467.24" data-end="1475.88" title="24:27">agents. Ibuprofen has an elimination half-life of two to three hours and it is 99% protein bound. </span></li>
+    <li><span class="segment a-seg" data-start="1476.76" data-end="1484.6" title="24:36">Catarallac is an acetic acid derivative. It has potent analgesic and antipyretic activity, </span></li>
+    <li><span class="segment a-seg" data-start="1485.16" data-end="1491.48" title="24:45">but limited anti-inflammatory action. It shares the side effect profile with other nonsteroidal </span></li>
+    <li><span class="segment a-seg" data-start="1491.48" data-end="1497.56" title="24:51">anti-inflammatory agents. It is specifically contraindicated in patients on heparin, </span></li>
+    <li><span class="segment a-seg" data-start="1498.12" data-end="1503.88" title="24:58">despite evidence suggesting that there may not be any reaction of clinical significance. </span></li>
+    <li><span class="segment a-seg" data-start="1504.76" data-end="1511.0" title="25:04">Catarallac has an elimination half-life of five hours and it is 99% protein bound. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1512.76" onclick="seekTo(1512.76)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1512.76" data-end="1514.28" title="25:12">How does paracetamol work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1516.2" data-end="1523.88" title="25:16">Despite having no effect on cyclo-oxygenase in vitro, paracetamol has been classified as a nonsteroidal </span></li>
+    <li><span class="segment a-seg" data-start="1523.88" data-end="1532.44" title="25:23">anti-inflammatory drug because of its moderate analgesic and antipyretic effects. It is an </span></li>
+    <li><span class="segment a-seg" data-start="1532.76" data-end="1541.56" title="25:32">acetanilidide derivative. The mode of action is poorly understood. It has been proposed </span></li>
+    <li><span class="segment a-seg" data-start="1541.56" data-end="1547.64" title="25:41">that its antipyretic actions are due to inhibition of prostaglandin synthesis within the central </span></li>
+    <li><span class="segment a-seg" data-start="1547.64" data-end="1554.92" title="25:47">nervous system. It acts peripherally by blocking impulse generation within the bradykinin sensitive </span></li>
+    <li><span class="segment a-seg" data-start="1554.92" data-end="1559.8" title="25:54">chemoreceptors responsible for the generation of afferent nociceptive impulses. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1559.8" onclick="seekTo(1559.8)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1559.8" data-end="1564.6" title="25:59">What is the mechanism of paracetamol toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1566.76" data-end="1573.96" title="26:06">Paracetamol is metabolised by the liver to mainly glucuronide conjugates but also to sulfate </span></li>
+    <li><span class="segment a-seg" data-start="1573.96" data-end="1581.0" title="26:13">and cystane conjugates. These are actively excreted in the urine with only a small fraction </span></li>
+    <li><span class="segment a-seg" data-start="1581.0" data-end="1591.8" title="26:21">being excreted unchanged. An acetyl-paminobenzoquinonamine is a highly toxic metabolite of paracetamol. </span></li>
+    <li><span class="segment a-seg" data-start="1592.6" data-end="1600.28" title="26:32">It is normally produced in very small quantities and is rapidly conjugated by hepatic glutathione </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1600.28" onclick="seekTo(1600.28)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1600.28" data-end="1607.8" title="26:40">which renders it harmless. Following a toxic dose, the hepatic conjugation pathways become </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1607.8" data-end="1617.0" title="26:47">saturated. Glutathione supply becomes depleted and en acetyl-paminobenzoquinonamine results </span></li>
+    <li><span class="segment a-seg" data-start="1617.0" data-end="1625.4" title="26:57">in central lobonochrosis. En acetylcystane and methionine act as alternative supplies of </span></li>
+    <li><span class="segment a-seg" data-start="1625.4" data-end="1632.52" title="27:05">glutathione and can protect against paracetamol related hepatotoxicity if administered with </span></li>
+    <li><span class="segment a-seg" data-start="1632.6" data-end="1640.68" title="27:12">10 to 12 hours of ingestion. En acetylcystane is hydrolyzed to cystane which is a glutathione </span></li>
+    <li><span class="segment a-seg" data-start="1640.68" data-end="1648.44" title="27:20">precursor whilst methionine enhances glutathione synthesis. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

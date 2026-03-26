@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Neuromuscular Blocking Agents</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Neuromuscular Blocking Agents</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Neuromuscular_Blocking_Agents.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">23 questions &nbsp;|&nbsp; 240 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="7.48" title="0:00">Neuro-muscular blocking drugs. </span><span class="segment" data-start="7.48" data-end="13.04" title="0:07">This podcast should be listened to in conjunction with the Neuro-Muscular Junction and Succymophonian </span><span class="segment" data-start="13.04" data-end="16.32" title="0:13">podcasts. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="16.32" onclick="seekTo(16.32)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="16.32" data-end="20.92" title="0:16">What is the Neuro-Muscular Junction? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="20.92" data-end="25.24" title="0:20">It is imperative you know this topic inside out, which is why we have included an overview </span></li>
+    <li><span class="segment a-seg" data-start="25.24" data-end="27.04" title="0:25">in this podcast. </span></li>
+    <li><span class="segment a-seg" data-start="27.04" data-end="31.66" title="0:27">And ideally draw a diagram as you are describing the Neuro-Muscular Junction, remembering to </span></li>
+    <li><span class="segment a-seg" data-start="31.66" data-end="36.08" title="0:31">label all the important features. </span></li>
+    <li><span class="segment a-seg" data-start="36.08" data-end="41.48" title="0:36">The Neuro-Muscular Junction forms a connection between the motor neuron and the skeletal muscle </span></li>
+    <li><span class="segment a-seg" data-start="41.48" data-end="43.4" title="0:41">fibre. </span></li>
+    <li><span class="segment a-seg" data-start="43.4" data-end="48.2" title="0:43">The Neuro-transmitter at this junction is acetylcholine. </span></li>
+    <li><span class="segment a-seg" data-start="48.2" data-end="54.16" title="0:48">The terminal axon of the fast A-alpha motor neuron lies in a groove situated in the middle </span></li>
+    <li><span class="segment a-seg" data-start="54.16" data-end="59.04" title="0:54">of the surface of a single muscle fibre, which it is innovating. </span></li>
+    <li><span class="segment a-seg" data-start="59.04" data-end="64.4" title="0:59">In most muscles, a single terminal axon innovates a single muscle fibre. </span></li>
+    <li><span class="segment a-seg" data-start="64.4" data-end="71.88" title="1:04">However, in some muscles, for example the intraocular, intrinsic laryngeal and some facial </span></li>
+    <li><span class="segment a-seg" data-start="71.88" data-end="79.0" title="1:11">muscle fibres, innovation is by multiple slower A-gamma motor fibres. </span></li>
+    <li><span class="segment a-seg" data-start="79.0" data-end="84.68" title="1:19">The post-synaptic membrane is folded to form peaks and troughs on its surface. </span></li>
+    <li><span class="segment a-seg" data-start="84.68" data-end="91.48" title="1:24">The membrane over the peaks contains acetylcholine receptors, whilst within the troughs the enzyme </span></li>
+    <li><span class="segment a-seg" data-start="91.48" data-end="95.92" title="1:31">acetylcholine esterase is present. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="95.92" onclick="seekTo(95.92)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="95.92" data-end="102.04" title="1:35">When an action potential arrives at the terminal axon, the depolarization causes an influx of </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="102.04" data-end="104.12" title="1:42">calcium ions. </span></li>
+    <li><span class="segment a-seg" data-start="104.12" data-end="110.68" title="1:44">The calcium ions combine with proteins present to facilitate the fusion of synaptic vesicles </span></li>
+    <li><span class="segment a-seg" data-start="110.68" data-end="115.68" title="1:50">containing acetylcholine with the presynaptic membrane. </span></li>
+    <li><span class="segment a-seg" data-start="115.68" data-end="121.88" title="1:55">Following release of acetylcholine into the synaptic cleft, it binds to the acetylcholine </span></li>
+    <li><span class="segment a-seg" data-start="121.88" data-end="127.24" title="2:01">receptors present on the peaks of the post-synaptic membrane. </span></li>
+    <li><span class="segment a-seg" data-start="127.24" data-end="134.08" title="2:07">The central ion channel of the receptor opens, allowing the movement of ions across the membrane. </span></li>
+    <li><span class="segment a-seg" data-start="134.08" data-end="141.4" title="2:14">The movement of these ions allows the generation of a miniature end plate potential. </span></li>
+    <li><span class="segment a-seg" data-start="141.4" data-end="147.6" title="2:21">The summation of several end plate potentials continues until the threshold potential is </span></li>
+    <li><span class="segment a-seg" data-start="147.6" data-end="150.56" title="2:27">reached. </span></li>
+    <li><span class="segment a-seg" data-start="150.56" data-end="156.88" title="2:30">At this point, voltage gated sodium channels open, causing rapid depolarization of the cell </span></li>
+    <li><span class="segment a-seg" data-start="156.88" data-end="158.64" title="2:36">membrane. </span></li>
+    <li><span class="segment a-seg" data-start="158.64" data-end="164.88" title="2:38">This depolarization spreads throughout the muscle fibre and eventually reaches the sarcoplasmic </span></li>
+    <li><span class="segment a-seg" data-start="164.88" data-end="171.48" title="2:44">reticulum causing calcium release and muscle contraction. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="171.48" onclick="seekTo(171.48)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="171.48" data-end="176.56" title="2:51">How is acetylcholine broken down? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="176.56" data-end="182.12" title="2:56">Acetylcholine is broken down by the acetylcholine esterase present within the troughs of the </span></li>
+    <li><span class="segment a-seg" data-start="182.12" data-end="184.8" title="3:02">post-synaptic membrane. </span></li>
+    <li><span class="segment a-seg" data-start="184.8" data-end="190.52" title="3:04">Acetylcholine esterase binds to either the ester group of the acetylcholine molecule </span></li>
+    <li><span class="segment a-seg" data-start="190.52" data-end="194.12" title="3:10">or the quaternary ammonium group. </span></li>
+    <li><span class="segment a-seg" data-start="194.12" data-end="200.9" title="3:14">The choline is removed and recycled, whilst the acetylated enzyme is hydrolyzed to acetic </span></li>
+    <li><span class="segment a-seg" data-start="200.9" data-end="203.8" title="3:20">acid. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="203.8" onclick="seekTo(203.8)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="203.8" data-end="209.76" title="3:23">How would you classify drugs which produce neuromuscular blockade? </span><span class="segment q-seg" data-start="209.76" data-end="214.72" title="3:29">When asked this question, it is tempting to jump in and describe depolarizing and non-depolar </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="214.72" data-end="219.56" title="3:34">erising muscle relaxants, but remember there are other ways to block the neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="219.56" data-end="226.12" title="3:39">junction which become obvious if you know the physiology of the neuromuscular junction. </span></li>
+    <li><span class="segment a-seg" data-start="226.12" data-end="232.12" title="3:46">The passage of neuronal transmission to skeletal muscle can be blocked in a number of ways which </span></li>
+    <li><span class="segment a-seg" data-start="232.12" data-end="236.04" title="3:52">can be classified according to their mechanism of action. </span></li>
+    <li><span class="segment a-seg" data-start="236.04" data-end="243.96" title="3:56">For example, drugs which prevent acetylcholine synthesis prevent acetylcholine release, deplete </span></li>
+    <li><span class="segment a-seg" data-start="243.96" data-end="251.8" title="4:03">acetylcholine stores or block the acetylcholine receptor will all produce blockade at the neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="251.8" data-end="254.76" title="4:11">junction. </span></li>
+    <li><span class="segment a-seg" data-start="254.76" data-end="261.28" title="4:14">Acetylcholine is formed by the combination of choline and acetylchoenzyme A in a reaction </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="261.28" onclick="seekTo(261.28)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="261.28" data-end="267.76" title="4:21">which is catalyzed by the enzyme choline acetyltransferase. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="267.76" data-end="272.6" title="4:27">Acetylcholine is synthesized within the axoplasm of the motor neuron and is transported to </span></li>
+    <li><span class="segment a-seg" data-start="272.6" data-end="278.72" title="4:32">the terminal axon where it is stored in synaptic vesicles. </span></li>
+    <li><span class="segment a-seg" data-start="278.72" data-end="285.48" title="4:38">Choline is derived from the diet and is recycled from the breakdown of other acetylcholine molecules. </span></li>
+    <li><span class="segment a-seg" data-start="285.48" data-end="292.24" title="4:45">Hemecolinium is an example of a drug which prevents acetylcholine synthesis. </span></li>
+    <li><span class="segment a-seg" data-start="292.24" data-end="297.44" title="4:52">It is a synthetic compound which prevents the uptake of choline into the cholinergic nerve </span></li>
+    <li><span class="segment a-seg" data-start="297.44" data-end="302.96" title="4:57">endings, hence reducing acetylcholine synthesis. </span></li>
+    <li><span class="segment a-seg" data-start="302.96" data-end="309.64" title="5:02">Magnesium ions and amineoglycosides inhibit calcium influx into the synaptic terminal </span></li>
+    <li><span class="segment a-seg" data-start="309.64" data-end="313.96" title="5:09">and by doing so prevent the release of acetylcholine. </span></li>
+    <li><span class="segment a-seg" data-start="313.96" data-end="320.48" title="5:13">In contrast, botulinium toxin binds irreversibly to the nicotinic nerve terminals to prevent </span></li>
+    <li><span class="segment a-seg" data-start="320.48" data-end="324.56" title="5:20">acetylcholine release. </span></li>
+    <li><span class="segment a-seg" data-start="324.56" data-end="330.88" title="5:24">The tetanus toxin is an example of a toxin which depletes acetylcholine stores, rendering </span></li>
+    <li><span class="segment a-seg" data-start="330.88" data-end="333.92" title="5:30">the muscle paralyzed. </span></li>
+    <li><span class="segment a-seg" data-start="333.92" data-end="341.32" title="5:33">Neuromuscular blocking drugs fall into two categories depending upon their mode of action, non-depolarizing </span></li>
+    <li><span class="segment a-seg" data-start="341.32" data-end="345.16" title="5:41">and depolarizing. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="345.16" onclick="seekTo(345.16)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="345.16" data-end="350.8" title="5:45">Tell me about depolarizing neuromuscular blockade. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="350.8" data-end="356.72" title="5:50">This topic is covered in a lot more detail in the Suxamethonium podcast. </span></li>
+    <li><span class="segment a-seg" data-start="356.72" data-end="365.68" title="5:56">The only depolarizing drug in routine clinical use in the UK is Suxamethonium, succinylcholine. </span></li>
+    <li><span class="segment a-seg" data-start="365.68" data-end="372.32" title="6:05">Suxamethonium in molecular structure is essentially two acetylcholine molecules joined by an </span></li>
+    <li><span class="segment a-seg" data-start="372.32" data-end="373.88" title="6:12">ester linkage. </span></li>
+    <li><span class="segment a-seg" data-start="373.88" data-end="380.08" title="6:13">It is used to produce rapid and profound muscle relaxation, facilitating intubation of the </span></li>
+    <li><span class="segment a-seg" data-start="380.08" data-end="386.92" title="6:20">citricia, or to produce paralysis for very short surgical procedures and to modify the </span></li>
+    <li><span class="segment a-seg" data-start="386.92" data-end="391.12" title="6:26">effect of seizures following electroconvulsive therapy. </span></li>
+    <li><span class="segment a-seg" data-start="391.12" data-end="397.6" title="6:31">It is presented as a colourless solution of the chloride salt at a concentration of 50 milligrams </span></li>
+    <li><span class="segment a-seg" data-start="397.6" data-end="404.32" title="6:37">per mil and should be stored at 4 degrees C to prevent deterioration. </span></li>
+    <li><span class="segment a-seg" data-start="404.32" data-end="410.16" title="6:44">Suxamethonium solutions are destroyed by an alkaline pH and therefore should not be </span></li>
+    <li><span class="segment a-seg" data-start="410.16" data-end="413.0" title="6:50">mixed with thiopentone. </span></li>
+    <li><span class="segment a-seg" data-start="413.0" data-end="418.28" title="6:53">The mechanism of action of succymethonium is by reversibly binding to the acetylcholine </span></li>
+    <li><span class="segment a-seg" data-start="418.28" data-end="425.8" title="6:58">receptors present on the post-synaptic membrane causing depolarization of the membrane. </span></li>
+    <li><span class="segment a-seg" data-start="425.8" data-end="432.08" title="7:05">Due to the mechanism of breakdown of succymethonium, the depolarization is prolonged and creates </span></li>
+    <li><span class="segment a-seg" data-start="432.12" data-end="437.64" title="7:12">a membrane potential which will not allow generation of further action potentials and </span></li>
+    <li><span class="segment a-seg" data-start="437.64" data-end="441.24" title="7:17">hence muscle relaxation. </span></li>
+    <li><span class="segment a-seg" data-start="441.24" data-end="449.04" title="7:21">Suxamethonium is broken down by butylcholineasterase, also known as plasma or pseudocolinasterase, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="449.04" onclick="seekTo(449.04)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="449.04" data-end="454.04" title="7:29">which is present within the plasma but not the neuromuscular junction. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="454.04" data-end="459.88" title="7:34">The lack of butylcholineasterase within the neuromuscular junction explains the prolonged </span></li>
+    <li><span class="segment a-seg" data-start="459.88" data-end="465.32" title="7:39">duration of action of succymethonium at the acetylcholine receptor. </span></li>
+    <li><span class="segment a-seg" data-start="465.32" data-end="472.24" title="7:45">The hydrolysis of succymethonium by butylcholineasterase produces a weakly active metabolite </span></li>
+    <li><span class="segment a-seg" data-start="472.24" data-end="479.48" title="7:52">succinylmonocoline which is further hydrolyzed by butylcholineasterase to succinic acid and </span></li>
+    <li><span class="segment a-seg" data-start="479.48" data-end="482.04" title="7:59">choline. </span></li>
+    <li><span class="segment a-seg" data-start="482.04" data-end="488.76" title="8:02">Following administration of a dose of succymethonium, only approximately 20% of it reaches the neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="488.8" data-end="490.46" title="8:08">junction. </span></li>
+    <li><span class="segment a-seg" data-start="490.46" data-end="499.96" title="8:10">Because of the rapid metabolism of succymethonium, only between 2 and 10% is excreted in the urine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="499.96" onclick="seekTo(499.96)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="499.96" data-end="505.08" title="8:19">What are the side effects of succymethonium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="505.08" data-end="508.04" title="8:25">Remember the magic number here is 8. </span></li>
+    <li><span class="segment a-seg" data-start="508.04" data-end="513.12" title="8:28">Make sure you go with the commonest first, don't just jump in with MH or you'll be stopped </span></li>
+    <li><span class="segment a-seg" data-start="513.12" data-end="518.12" title="8:33">and taken down a path you would rather avoid. </span></li>
+    <li><span class="segment a-seg" data-start="518.12" data-end="521.52" title="8:38">Cyymethonium has many adverse side effects. </span></li>
+    <li><span class="segment a-seg" data-start="521.52" data-end="524.36" title="8:41">Firstly, myalgia. </span></li>
+    <li><span class="segment a-seg" data-start="524.36" data-end="529.76" title="8:44">This is due to the initial muscular contraction that occurs prior to relaxation. </span></li>
+    <li><span class="segment a-seg" data-start="529.76" data-end="536.28" title="8:49">It is most often seen in young women who are ambulance shortly following the surgical procedure. </span></li>
+    <li><span class="segment a-seg" data-start="536.28" data-end="541.0" title="8:56">Secondly, cardiac arrhythmias. </span></li>
+    <li><span class="segment a-seg" data-start="541.0" data-end="546.4" title="9:01">Arhythmias can be precipitated by the administration of succymethonium through direct action at </span></li>
+    <li><span class="segment a-seg" data-start="546.4" data-end="551.8" title="9:06">the muscarinic acetylcholine receptors present at the sinoatrial node. </span></li>
+    <li><span class="segment a-seg" data-start="551.8" data-end="557.24" title="9:11">The stimulation of these receptors can cause a bradycardia, which is often more pronounced </span></li>
+    <li><span class="segment a-seg" data-start="557.24" data-end="563.0" title="9:17">following the administration of a second dose and in children. </span></li>
+    <li><span class="segment a-seg" data-start="563.0" data-end="568.08" title="9:23">This can be offset or treated by the administration of atropine. </span></li>
+    <li><span class="segment a-seg" data-start="568.08" data-end="574.72" title="9:28">Fatal arrhythmias may also be precipitated by a rise in the concentration of plasma potassium. </span></li>
+    <li><span class="segment a-seg" data-start="575.2" data-end="578.52" title="9:35">Thirdly, hyperkalemia. </span></li>
+    <li><span class="segment a-seg" data-start="578.52" data-end="583.88" title="9:38">In normal patients, there is often a transient rise in serum potassium due to the efflux </span></li>
+    <li><span class="segment a-seg" data-start="583.88" data-end="590.12" title="9:43">of potassium into the extracellular fluid following muscle depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="590.12" data-end="594.24" title="9:50">This release is potentiated in some disease states. </span></li>
+    <li><span class="segment a-seg" data-start="594.24" data-end="600.52" title="9:54">In patients with burns of greater than 10% surface area sustained more than 24 hours </span></li>
+    <li><span class="segment a-seg" data-start="600.52" data-end="606.6" title="10:00">prior to administration and also in patients with neuromuscular disorders due to either </span></li>
+    <li><span class="segment a-seg" data-start="606.6" data-end="611.0" title="10:06">trauma or progressive neuromuscular disease processes. </span></li>
+    <li><span class="segment a-seg" data-start="611.0" data-end="616.76" title="10:11">The pathophysiological process underlying this is similar in both conditions. </span></li>
+    <li><span class="segment a-seg" data-start="616.76" data-end="622.6" title="10:16">There is upregulation of extra-junctional acetylcholine receptors which have substituted </span></li>
+    <li><span class="segment a-seg" data-start="622.6" data-end="626.56" title="10:22">the alpha for the gamma subunit. </span></li>
+    <li><span class="segment a-seg" data-start="626.56" data-end="632.12" title="10:26">Due to this increase in numbers of receptors, stimulation of them produces a much larger </span></li>
+    <li><span class="segment a-seg" data-start="632.12" data-end="637.08" title="10:32">efflux of potassium into the extracellular fluid. </span></li>
+    <li><span class="segment a-seg" data-start="637.08" data-end="643.16" title="10:37">Patients with underlying renal failure may already have disturbed plasma potassium concentrations </span></li>
+    <li><span class="segment a-seg" data-start="643.16" data-end="651.16" title="10:43">and the transient rise seen with administration of succimathenium may precipitate fatal arrhythmias. </span></li>
+    <li><span class="segment a-seg" data-start="651.16" data-end="655.24" title="10:51">Fourthly, an increase in intraocular pressure. </span></li>
+    <li><span class="segment a-seg" data-start="655.24" data-end="661.56" title="10:55">This can increase by about 10-15mm of mercury but only transiently. </span></li>
+    <li><span class="segment a-seg" data-start="661.56" data-end="667.6" title="11:01">Succimathenium should therefore be used cautiously in open-eye injuries and concurrent administration </span></li>
+    <li><span class="segment a-seg" data-start="667.6" data-end="671.52" title="11:07">of thiopentone offsets this rise. </span></li>
+    <li><span class="segment a-seg" data-start="671.52" data-end="674.6" title="11:11">Fifthly, intra gastric pressure. </span></li>
+    <li><span class="segment a-seg" data-start="674.6" data-end="680.88" title="11:14">This rises by about 10 cm of water but is offset by an increase in the lower esophageal </span></li>
+    <li><span class="segment a-seg" data-start="680.88" data-end="684.12" title="11:20">sphincter tone. </span></li>
+    <li><span class="segment a-seg" data-start="684.12" data-end="686.84" title="11:24">Sixthly, anaphylaxis. </span></li>
+    <li><span class="segment a-seg" data-start="686.84" data-end="690.24" title="11:26">Seventh, succimathenium apnea. </span></li>
+    <li><span class="segment a-seg" data-start="690.24" data-end="695.24" title="11:30">Eighth, malignant hypopirexia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="695.24" onclick="seekTo(695.24)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="695.24" data-end="699.48" title="11:35">How can myalgia be prevented? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="699.48" data-end="702.96" title="11:39">There has been limited success in preventing myalgia. </span></li>
+    <li><span class="segment a-seg" data-start="702.96" data-end="709.56" title="11:42">Attempts have been made using a small dose of a non-depolarizing muscle relaxant, diazepam </span></li>
+    <li><span class="segment a-seg" data-start="709.56" data-end="713.28" title="11:49">and dantraline prior to administration of succimathenium. </span></li>
+    <li><span class="segment a-seg" data-start="713.28" data-end="717.16" title="11:53">But results vary. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="717.16" onclick="seekTo(717.16)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="717.16" data-end="722.2" title="11:57">How do non-depolarizing muscle relaxants work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="722.2" data-end="728.96" title="12:02">Non-depolarizing muscle relaxants are competitive antagonists at the neuromuscular junction. </span></li>
+    <li><span class="segment a-seg" data-start="728.96" data-end="737.24" title="12:08">They bind to the alpha subunit of the nicotinic receptor on the post-junctional membrane. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="737.24" onclick="seekTo(737.24)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="737.24" data-end="743.24" title="12:17">How would you classify non-depolarizing muscle relaxants? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="743.24" data-end="750.32" title="12:23">Non-depolarizing muscle relaxants are either amino storoidal compounds or benzoquinoliniums. </span></li>
+    <li><span class="segment a-seg" data-start="750.32" data-end="757.16" title="12:30">Vecuronium, rockuronium and pankuronium are all examples of amino steroids. </span></li>
+    <li><span class="segment a-seg" data-start="757.16" data-end="766.48" title="12:37">Whilst atrocurium, mivocurium and chubochurarin are benzoquinoliniums. </span></li>
+    <li><span class="segment a-seg" data-start="766.48" data-end="771.44" title="12:46">They can be further classified according to their duration of action. </span></li>
+    <li><span class="segment a-seg" data-start="771.44" data-end="776.04" title="12:51">Non-depolarizing muscle relaxants are very short-acting, non-depolarizing muscle relaxant. </span></li>
+    <li><span class="segment a-seg" data-start="776.04" data-end="782.52" title="12:56">Whilst atrocurium and rockuronium are intermediate-acting, and pankuronium is a long-acting muscle </span></li>
+    <li><span class="segment a-seg" data-start="782.52" data-end="786.08" title="13:02">relaxant. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="786.08" onclick="seekTo(786.08)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="786.08" data-end="792.72" title="13:06">How are the non-depolarizing neuromuscular blockers metabolized? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="792.72" data-end="797.76" title="13:12">Non-depolarizing muscle relaxants are metabolized in two different ways. </span></li>
+    <li><span class="segment a-seg" data-start="797.76" data-end="803.72" title="13:17">Vecuronium, such as mivocurium and atrocurium, are hydrolyzed in the plasma, whilst others </span></li>
+    <li><span class="segment a-seg" data-start="803.72" data-end="810.32" title="13:23">like rockuronium and vecuronium are metabolized to varying degrees in the liver. </span></li>
+    <li><span class="segment a-seg" data-start="810.32" data-end="816.96" title="13:30">The unmatabolized fraction of the drug is excreted in the urine or the bile. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="826.72" onclick="seekTo(826.72)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="826.72" data-end="832.0" title="13:46">Tell me more about how atrocurium is metabolized. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="832.0" data-end="841.76" title="13:52">Atrocurium is metabolized by two metabolic pathways, esterhydrolysis and Hofmann elimination. </span></li>
+    <li><span class="segment a-seg" data-start="841.76" data-end="848.96" title="14:01">At body pH and temperature, atrocurium undergoes spontaneous degradation into lordannazine </span></li>
+    <li><span class="segment a-seg" data-start="848.96" data-end="854.8" title="14:08">and a quaternary monochrylate in a process called Hofmann elimination. </span></li>
+    <li><span class="segment a-seg" data-start="854.8" data-end="862.16" title="14:14">With acidosis and hypothermia will slow down Hofmann elimination. </span></li>
+    <li><span class="segment a-seg" data-start="862.16" data-end="868.36" title="14:22">Estehydrolysis accounts for up to 60% of the metabolism of atrocurium and occurs as a result </span></li>
+    <li><span class="segment a-seg" data-start="868.36" data-end="876.4" title="14:28">of non-specific esterases, which are unrelated to plasmacholine esterases. </span></li>
+    <li><span class="segment a-seg" data-start="876.4" data-end="881.92" title="14:36">Estehydrolysis results in the production of lordannazine, a quaternary alcohol, and a </span></li>
+    <li><span class="segment a-seg" data-start="881.92" data-end="884.72" title="14:41">quaternary acid. </span></li>
+    <li><span class="segment a-seg" data-start="884.72" data-end="890.66" title="14:44">Unlike Hofmann elimination, esterhydrolysis is accelerated in acidosis, however in the </span></li>
+    <li><span class="segment a-seg" data-start="890.66" data-end="897.4" title="14:50">clinical range of pH this is unlikely to make a dramatic difference. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="897.4" onclick="seekTo(897.4)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="897.4" data-end="900.48" title="14:57">Is lordannazine an active metabolite? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="900.48" data-end="906.8" title="15:00">No, lordannazine has no neuromuscular blocking properties. </span></li>
+    <li><span class="segment a-seg" data-start="906.8" data-end="913.2" title="15:06">It is a tertiary amine and has a half-life of between two and three hours. </span></li>
+    <li><span class="segment a-seg" data-start="913.2" data-end="918.08" title="15:13">Concerns were made about the effects of lordannazine after it was found that at very high plasma </span></li>
+    <li><span class="segment a-seg" data-start="918.08" data-end="925.36" title="15:18">concentrations, the EEG of anesthetized dogs demonstrated epileptiform changes. </span></li>
+    <li><span class="segment a-seg" data-start="925.36" data-end="931.76" title="15:25">However, even after several days infusion of atrocurium in humans, the plasma concentration </span></li>
+    <li><span class="segment a-seg" data-start="931.76" data-end="935.84" title="15:31">never reaches these levels. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="935.84" onclick="seekTo(935.84)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="935.84" data-end="940.8" title="15:35">What's the side effects of atrocurium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="940.8" data-end="944.68" title="15:40">Atrocurium has the propensity to cause histamine release. </span></li>
+    <li><span class="segment a-seg" data-start="944.68" data-end="948.84" title="15:44">This can either be localised or systemic. </span></li>
+    <li><span class="segment a-seg" data-start="948.84" data-end="954.2" title="15:48">Systemic histamine release can affect both the cardiovascular and respiratory system, leading </span></li>
+    <li><span class="segment a-seg" data-start="954.2" data-end="958.68" title="15:54">to hypotension and bronchospasm. </span></li>
+    <li><span class="segment a-seg" data-start="958.68" data-end="964.24" title="15:58">Atrocurium is also associated with critical illness myopathy. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="964.24" onclick="seekTo(964.24)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="964.24" data-end="968.96" title="16:04">What is cis-atrocurium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="968.96" data-end="975.12" title="16:08">Atrocurium is a mixture of ten stereoisomers because the atrocurium molecule has four chiral </span></li>
+    <li><span class="segment a-seg" data-start="975.12" data-end="977.0" title="16:15">molecules. </span></li>
+    <li><span class="segment a-seg" data-start="977.0" data-end="983.08" title="16:17">Cis-atrocurium is one of the stereoisomers and has a more favourable side effect profile </span></li>
+    <li><span class="segment a-seg" data-start="983.08" data-end="988.72" title="16:23">and its potential for histamine release is extremely low. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="988.72" onclick="seekTo(988.72)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="988.72" data-end="995.24" title="16:28">How does the dose of cis-atrocurium compare to the dose of atrocurium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="995.24" data-end="1001.32" title="16:35">Cis-atrocurium is three to four times more potent than atrocurium. </span></li>
+    <li><span class="segment a-seg" data-start="1001.32" data-end="1007.6" title="16:41">The intubating dose of cis-atrocurium is only 0.2 milligrams per kilogram whereas the </span></li>
+    <li><span class="segment a-seg" data-start="1007.6" data-end="1014.44" title="16:47">intubating dose of atrocurium is approximately 0.5 milligrams per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="1014.44" data-end="1020.16" title="16:54">As a result, the speed of onset of cis-atrocurium is slower than atrocurium. </span></li>
+    <li><span class="segment a-seg" data-start="1020.16" data-end="1026.16" title="17:00">However, the onset time can be improved by giving a larger dose as the potential to cause </span></li>
+    <li><span class="segment a-seg" data-start="1026.16" data-end="1031.28" title="17:06">histamine release is very low. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1031.28" onclick="seekTo(1031.28)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1031.28" data-end="1036.04" title="17:11">What is the intubating dose of atrocurium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1036.04" data-end="1042.32" title="17:16">The intubating dose of atrocurium is 0.6 milligrams per kilogram and intubating conditions </span></li>
+    <li><span class="segment a-seg" data-start="1042.32" data-end="1048.28" title="17:22">are reached within approximately 100 to 120 seconds. </span></li>
+    <li><span class="segment a-seg" data-start="1048.28" data-end="1052.96" title="17:28">If a dose of 1 milligram per kilogram is given, then intubating conditions can be reached </span></li>
+    <li><span class="segment a-seg" data-start="1052.96" data-end="1056.96" title="17:32">within 60 seconds. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1056.96" onclick="seekTo(1056.96)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1056.96" data-end="1063.24" title="17:36">What are the side effects of the amino-steroidal neuromuscular blockers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1063.24" data-end="1066.64" title="17:43">Remember to discuss drug side effects system by system. </span></li>
+    <li><span class="segment a-seg" data-start="1066.64" data-end="1071.96" title="17:46">In this case, the most important systems would be central nervous system, cardiovascular system </span></li>
+    <li><span class="segment a-seg" data-start="1071.96" data-end="1076.08" title="17:51">and the respiratory system. </span></li>
+    <li><span class="segment a-seg" data-start="1076.08" data-end="1081.04" title="17:56">The amino-steroidal neuromuscular blocking agents have no effect on the central nervous </span></li>
+    <li><span class="segment a-seg" data-start="1081.04" data-end="1087.88" title="18:01">system and do not increase intracranial or intraocular pressure. </span></li>
+    <li><span class="segment a-seg" data-start="1087.88" data-end="1092.92" title="18:07">Vecuronium and drocuronium have very limited cardiovascular effects. </span></li>
+    <li><span class="segment a-seg" data-start="1092.92" data-end="1100.6" title="18:12">In contrast, pankuronium causes a tachycardia due to vagalitic effects. </span></li>
+    <li><span class="segment a-seg" data-start="1100.6" data-end="1107.2" title="18:20">All the amino-steroidal agents cause respiratory paralysis, but unlike the benzylquinoliniums, </span></li>
+    <li><span class="segment a-seg" data-start="1107.2" data-end="1112.72" title="18:27">do not cause histamine-induced bronchospasm. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1112.72" onclick="seekTo(1112.72)">
+    <div class="q-label">Q20</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1112.72" data-end="1120.0" title="18:32">How do antibiotics modify the action of non-depolarizing neuromuscular blockers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1120.0" data-end="1126.64" title="18:40">Aminoglycosides and tetracyclins prolong the muscle relaxation produced by non-depolarizing </span></li>
+    <li><span class="segment a-seg" data-start="1126.64" data-end="1128.08" title="18:46">agents. </span></li>
+    <li><span class="segment a-seg" data-start="1128.08" data-end="1133.36" title="18:48">This is thought to be as a result of the antibiotics competing with calcium and thus preventing </span></li>
+    <li><span class="segment a-seg" data-start="1133.36" data-end="1137.36" title="18:53">the release of astylcholine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1137.36" onclick="seekTo(1137.36)">
+    <div class="q-label">Q21</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1137.36" data-end="1144.44" title="18:57">Which other drugs modify the action of non-depolarizing neuromuscular blockers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1144.44" data-end="1152.52" title="19:04">Drugs which prolong the neuromuscular blockade include volatile agents, lithium, local anesthetics </span></li>
+    <li><span class="segment a-seg" data-start="1152.52" data-end="1156.24" title="19:12">and calcium channel antagonists. </span></li>
+    <li><span class="segment a-seg" data-start="1156.24" data-end="1162.12" title="19:16">Medical agents reduce the neurotransmitter release at the neuromuscular junction by depressing </span></li>
+    <li><span class="segment a-seg" data-start="1162.12" data-end="1169.84" title="19:22">the somatic reflexes in the central nervous system and as a result prolong the block. </span></li>
+    <li><span class="segment a-seg" data-start="1169.84" data-end="1176.28" title="19:29">Calcium channel antagonists reduce the calcium influx into the nerve terminal and hence reduce </span></li>
+    <li><span class="segment a-seg" data-start="1176.28" data-end="1184.2" title="19:36">astylcholine release, whilst lithium blocks sodium channels. </span></li>
+    <li><span class="segment a-seg" data-start="1184.2" data-end="1190.84" title="19:44">At low doses, local anesthetics also block sodium channels and can prolong the neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="1190.84" data-end="1194.2" title="19:50">blockade. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1194.2" onclick="seekTo(1194.2)">
+    <div class="q-label">Q22</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1194.2" data-end="1200.52" title="19:54">Which physiological factors influence neuromuscular blockade? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1200.52" data-end="1211.0" title="20:00">Hypothermia, hypermagnesiumia, hypokalemia and acidosis all prolong the neuromuscular block. </span></li>
+    <li><span class="segment a-seg" data-start="1212.0" data-end="1221.0" title="20:12">Magnesium reduces astylcholine release by competing with calcium and reduce levels of </span></li>
+    <li><span class="segment a-seg" data-start="1221.0" data-end="1226.76" title="20:21">potassium make the resting potential more negative. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1226.76" onclick="seekTo(1226.76)">
+    <div class="q-label">Q23</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1226.76" data-end="1232.0" title="20:26">What are the properties of an ideal neuromuscular blocker? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1232.0" data-end="1236.72" title="20:32">It is important you have a good classification for answering questions about the ideal properties </span></li>
+    <li><span class="segment a-seg" data-start="1236.72" data-end="1239.24" title="20:36">of a specific type of drug. </span></li>
+    <li><span class="segment a-seg" data-start="1239.24" data-end="1243.68" title="20:39">This will then lend itself to all the different drugs and make answering the questions significantly </span></li>
+    <li><span class="segment a-seg" data-start="1243.68" data-end="1244.68" title="20:43">easier. </span></li>
+    <li><span class="segment a-seg" data-start="1244.68" data-end="1249.8" title="20:44">I think the easiest classification is to vision into physical properties, the pharmacokinetic </span></li>
+    <li><span class="segment a-seg" data-start="1249.8" data-end="1258.12" title="20:49">properties and the pharmacodynamic properties. </span></li>
+    <li><span class="segment a-seg" data-start="1258.12" data-end="1263.8" title="20:58">The ideal properties of a muscle relaxant can be divided into the physical properties, </span></li>
+    <li><span class="segment a-seg" data-start="1263.8" data-end="1270.0" title="21:03">the pharmacokinetic properties and the pharmacodynamic properties. </span></li>
+    <li><span class="segment a-seg" data-start="1270.0" data-end="1276.44" title="21:10">The physical properties of an ideal neuromuscular blocking agent are that it is cheap, it is </span></li>
+    <li><span class="segment a-seg" data-start="1276.44" data-end="1283.6" title="21:16">water soluble and has a long shelf life with no special storage requirements. </span></li>
+    <li><span class="segment a-seg" data-start="1283.6" data-end="1289.44" title="21:23">The pharmacokinetic properties of an ideal muscle relaxant are that it has a short duration </span></li>
+    <li><span class="segment a-seg" data-start="1289.44" data-end="1296.08" title="21:29">of action with a predictable reversal, that it is non-cumulative so can be given as an </span></li>
+    <li><span class="segment a-seg" data-start="1296.08" data-end="1302.48" title="21:36">infusion when necessary and that it is completely metabolised into non-active metabolites which </span></li>
+    <li><span class="segment a-seg" data-start="1302.48" data-end="1307.56" title="21:42">is not affected by hepatic or renal failure. </span></li>
+    <li><span class="segment a-seg" data-start="1307.56" data-end="1313.2" title="21:47">The pharmacodynamic properties of an ideal neuromuscular blocking agent include a rapid </span></li>
+    <li><span class="segment a-seg" data-start="1313.2" data-end="1321.0" title="21:53">onset of action, hypotency and no cardiovascular or respiratory side effects. </span></li>
+    <li><span class="segment a-seg" data-start="1321.0" data-end="1328.2" title="22:01">It must also be safe to use in children and during pregnancy and ideally have a non-depolarising </span></li>
+    <li><span class="segment a-seg" data-start="1328.2" data-end="1329.36" title="22:08">mechanism of action. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

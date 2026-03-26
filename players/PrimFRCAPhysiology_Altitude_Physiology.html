@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Altitude Physiology</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Altitude Physiology</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Altitude_Physiology.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">6 questions &nbsp;|&nbsp; 93 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="7.28" title="0:00">Altitude Physiology </span><span class="segment" data-start="7.28" data-end="11.84" title="0:07">The composition and temperature of the atmosphere at high altitude is substantially different </span><span class="segment" data-start="11.84" data-end="18.72" title="0:11">to that at sea level. This produces a cascade of physiological and psychological responses. </span><span class="segment" data-start="18.72" data-end="22.6" title="0:18">Understanding these responses will suggest to an examiner that you have a thorough appreciation </span><span class="segment" data-start="22.6" data-end="27.56" title="0:22">of cardiovascular and respiratory physiology. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="27.56" onclick="seekTo(27.56)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="27.56" data-end="33.4" title="0:27">What effects does altitude have on the air that we breathe? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="33.4" data-end="40.72" title="0:33">Barometric pressure decreases almost exponentially as the distance from the earth's surface increases. </span></li>
+    <li><span class="segment a-seg" data-start="40.72" data-end="47.08" title="0:40">This does not affect the composition of the air so the FiO2 will still be 0.21 but the </span></li>
+    <li><span class="segment a-seg" data-start="47.08" data-end="53.08" title="0:47">partial pressure of oxygen will fall accordingly. High altitude is sometimes referred to as </span></li>
+    <li><span class="segment a-seg" data-start="53.08" data-end="60.36" title="0:53">being 1,500 metres above sea level. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="60.36" onclick="seekTo(60.36)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="60.36" data-end="67.16" title="1:00">What compensatory changes occur to maintain tissue oxygenation at high altitude? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="67.16" data-end="73.04" title="1:07">As with all vivour questions, try to classify your answers. </span></li>
+    <li><span class="segment a-seg" data-start="73.04" data-end="77.96" title="1:13">Compensatory changes can be divided into acute which happen immediately and chronic which </span></li>
+    <li><span class="segment a-seg" data-start="77.96" data-end="84.12" title="1:17">develop over a period of weeks to months. Initially the shape of the oxygen hemoglobin </span></li>
+    <li><span class="segment a-seg" data-start="84.12" data-end="93.76" title="1:24">dissociation curve will maintain SAO2 above 90% up to 10,000 feet. But acute desaturation </span></li>
+    <li><span class="segment a-seg" data-start="93.76" data-end="100.56" title="1:33">will start to occur thereafter and acute compensatory mechanisms will commence. </span></li>
+    <li><span class="segment a-seg" data-start="100.56" data-end="106.32" title="1:40">The aortic and carotid bodies will detect the fall in PO2 and stimulate both the respiratory </span></li>
+    <li><span class="segment a-seg" data-start="106.32" data-end="112.44" title="1:46">and cardiovascular systems. Hyperventilation is the most important feature. </span></li>
+    <li><span class="segment a-seg" data-start="112.44" data-end="117.84" title="1:52">For the first couple of days the increased ventilation causes an alkalemia which is gradually </span></li>
+    <li><span class="segment a-seg" data-start="117.84" data-end="124.88" title="1:57">corrected by increased loss of renal bicarbonate. Once the pH is normalised ventilation increases </span></li>
+    <li><span class="segment a-seg" data-start="124.88" data-end="132.92" title="2:04">further as the alkalosis and decreased PCO2 no longer act as a break. </span></li>
+    <li><span class="segment a-seg" data-start="132.92" data-end="138.08" title="2:12">The sinus tachycardia also occurs along with a small reduction in stroke volume. There </span></li>
+    <li><span class="segment a-seg" data-start="138.08" data-end="144.88" title="2:18">is increased fluid loss and the circulating volume falls slightly. Red cell metabolism increases </span></li>
+    <li><span class="segment a-seg" data-start="144.88" data-end="152.5" title="2:24">and extra 2,3 dpg level will be produced. This causes the oxy hemoglobin dissociation </span></li>
+    <li><span class="segment a-seg" data-start="152.5" data-end="160.28" title="2:32">curve to shift to the right thus improving the offloading of oxygen to surrounding tissues. </span></li>
+    <li><span class="segment a-seg" data-start="160.28" data-end="164.44" title="2:40">Although at first the curve is shifted to the left due to the initial alkalemia caused </span></li>
+    <li><span class="segment a-seg" data-start="164.44" data-end="171.64" title="2:44">by hyperventilation. In the long term high altitude causes polycythemia </span></li>
+    <li><span class="segment a-seg" data-start="171.64" data-end="178.88" title="2:51">and a higher hematocrit due to chronic hypoxia stimulating arithopoietin production. Red blood </span></li>
+    <li><span class="segment a-seg" data-start="178.88" data-end="187.48" title="2:58">cell mass also increases and 2,3 dpg levels remain high. Hypoxic pulmonary vasoconstriction </span></li>
+    <li><span class="segment a-seg" data-start="187.48" data-end="194.72" title="3:07">occurs and can cause right ventricular hypertrophy. Myoglobin concentration increases and peripheral </span></li>
+    <li><span class="segment a-seg" data-start="194.72" data-end="201.64" title="3:14">capillary proliferation occurs. At the mitochondria level there is an increase in aerobic enzyme </span></li>
+    <li><span class="segment a-seg" data-start="201.64" data-end="208.04" title="3:21">concentration and an increase in the size of the mitochondria. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="208.04" onclick="seekTo(208.04)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="208.04" data-end="213.4" title="3:28">What are the signs and symptoms of acute mountain sickness? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="213.4" data-end="219.2" title="3:33">Acute mountain sickness is a spectrum of signs and symptoms resulting from a maladaptive </span></li>
+    <li><span class="segment a-seg" data-start="219.2" data-end="226.84" title="3:39">response to altitude. It usually occurs above 2,500 metres. It is caused by reduced partial </span></li>
+    <li><span class="segment a-seg" data-start="226.84" data-end="234.32" title="3:46">pressure of oxygen. It is characterised by nausea, headache, fatigue, loss of appetite, </span></li>
+    <li><span class="segment a-seg" data-start="234.32" data-end="240.68" title="3:54">dizziness and sleep disturbance. In extreme cases acute mountain sickness can result </span></li>
+    <li><span class="segment a-seg" data-start="240.68" data-end="248.76" title="4:00">in either high-altitude pulmonary edema known as HEAP or H-A-P-E or high-altitude cerebral </span></li>
+    <li><span class="segment a-seg" data-start="248.76" data-end="256.76" title="4:08">edema known as HACE-H-A-C-E. Both these conditions can progress rapidly and are often fatal </span></li>
+    <li><span class="segment a-seg" data-start="256.76" data-end="261.76" title="4:16">without treatment and descent to sea level. </span></li>
+    <li><span class="segment a-seg" data-start="261.76" data-end="269.28" title="4:21">HEAP is characterised by persistent dry cough, fever and severe dysnia at rest. As the disease </span></li>
+    <li><span class="segment a-seg" data-start="269.32" data-end="276.0" title="4:29">process progresses the cough becomes productive of pink frothy sputum. The mechanism for HEAP </span></li>
+    <li><span class="segment a-seg" data-start="276.0" data-end="282.68" title="4:36">is uncertain. One hypothesis is that hypoxic pulmonary vasoconstriction causes increased </span></li>
+    <li><span class="segment a-seg" data-start="282.68" data-end="289.08" title="4:42">pulmonary arterial and capillary pressures. Another hypothesis suggests an idiopathic </span></li>
+    <li><span class="segment a-seg" data-start="289.08" data-end="295.52" title="4:49">non-inflammatory increase in the permeability of the vascular endothelium. </span></li>
+    <li><span class="segment a-seg" data-start="295.52" data-end="301.36" title="4:55">Hair pulmonary arterial pressures are associated with the development of HEAP, but it is not </span></li>
+    <li><span class="segment a-seg" data-start="301.36" data-end="306.68" title="5:01">sufficient to explain the formation of pulmonary edema and severe pulmonary hypertension that </span></li>
+    <li><span class="segment a-seg" data-start="306.68" data-end="311.8" title="5:06">can exist in the absence of clinical HEAP in subjects at high-altitude. </span></li>
+    <li><span class="segment a-seg" data-start="311.8" data-end="319.2" title="5:11">HACE generally occurs after a week or more at high-altitude. Its etiology is also uncertain, </span></li>
+    <li><span class="segment a-seg" data-start="319.2" data-end="324.04" title="5:19">but it is thought to be caused by a local vasodilatation of several blood vessels in </span></li>
+    <li><span class="segment a-seg" data-start="324.04" data-end="331.64" title="5:24">response to hypoxia, leading to greater blood flow and consequently greater capillary pressures. </span></li>
+    <li><span class="segment a-seg" data-start="331.64" data-end="338.84" title="5:31">Symptoms include headaches, dizziness and disturbance in vision, mood, memory, coordination, </span></li>
+    <li><span class="segment a-seg" data-start="338.84" data-end="346.84" title="5:38">reasoning, neuromuscular control and concentration. In severe cases it results in convulsions, </span></li>
+    <li><span class="segment a-seg" data-start="346.84" data-end="353.64" title="5:46">decreased consciousness, coma and death. It is unknown what makes people susceptible to </span></li>
+    <li><span class="segment a-seg" data-start="353.64" data-end="361.6" title="5:53">acute mountain sickness, HEAP or HACE. Remember folks, this material belongs to Dr. </span></li>
+    <li><span class="segment a-seg" data-start="361.6" data-end="366.88" title="6:01">Podcast Ltd and if you copy it to sell it or distribute it on amongst your friends you'll </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="366.88" onclick="seekTo(366.88)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="366.88" data-end="376.16" title="6:06">be breaking the law and could be prosecuted. What is chronic mountain sickness? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="376.16" data-end="382.8" title="6:16">Chronic mountain sickness is also known as Mongay's disease, M-O-N-G-E and occurs after </span></li>
+    <li><span class="segment a-seg" data-start="382.8" data-end="389.52" title="6:22">the prolonged exposure to high-altitude despite acclimatisation. It is characterised by excessive </span></li>
+    <li><span class="segment a-seg" data-start="389.52" data-end="396.44" title="6:29">polycythemia, hypoxemia, fatigue and in very severe cases pulmonary hypertension and congestive </span></li>
+    <li><span class="segment a-seg" data-start="396.44" data-end="404.68" title="6:36">heart failure. What is the treatment of AMS? The only definitive </span></li>
+    <li><span class="segment a-seg" data-start="404.68" data-end="411.4" title="6:44">treatment of high-altitude sickness is immediate evacuation to lower altitude or sea level. </span></li>
+    <li><span class="segment a-seg" data-start="411.4" data-end="416.82" title="6:51">Other treatments and therapies are only useful to buy time until this is possible. </span></li>
+    <li><span class="segment a-seg" data-start="416.82" data-end="421.2" title="6:56">Supplementary oxygen can counteract the effects of hypoxia and the most effective equipment </span></li>
+    <li><span class="segment a-seg" data-start="421.2" data-end="427.32" title="7:01">to supply oxygen at high-altitude is an oxygen concentrator that uses vacuum swing absorption </span></li>
+    <li><span class="segment a-seg" data-start="427.32" data-end="432.6" title="7:07">technology. For serious cases of AMS, a gamma-out bag can </span></li>
+    <li><span class="segment a-seg" data-start="432.6" data-end="439.72" title="7:12">be used to reduce the effective altitude by as much as 1,500 metres or 5,000 feet. It </span></li>
+    <li><span class="segment a-seg" data-start="439.8" data-end="446.04" title="7:19">is a portable plastic pressure bag inflated with a foot pump. Drug treatments that may </span></li>
+    <li><span class="segment a-seg" data-start="446.04" data-end="454.24" title="7:26">be useful include nythepene, acetazolamide, sumat-trip-tan, dexamethasone, salmiterol </span></li>
+    <li><span class="segment a-seg" data-start="454.24" data-end="459.2" title="7:34">and sildanafil. In Peru and Bolivia, the indigenous populations </span></li>
+    <li><span class="segment a-seg" data-start="459.2" data-end="466.16" title="7:39">have used coco leaves for centuries to treat mild altitude sickness. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="466.16" onclick="seekTo(466.16)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="466.16" data-end="472.88" title="7:46">What other problems can occur at altitude? There is a high risk of hypothermia at high </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="472.88" data-end="479.44" title="7:52">altitude. The lower pressure causes the air to expand as it rises. This results in cooling </span></li>
+    <li><span class="segment a-seg" data-start="479.44" data-end="485.6" title="7:59">and thus a drop in ambient temperature. Another consideration at high-altitude is the expansion </span></li>
+    <li><span class="segment a-seg" data-start="485.6" data-end="490.24" title="8:05">of gas-containing cavities. This would be a particular problem if it is sending with </span></li>
+    <li><span class="segment a-seg" data-start="490.24" data-end="496.2" title="8:10">a pneumothorax or in individuals with inner-air problems. </span></li>
+    <li><span class="segment a-seg" data-start="496.2" data-end="503.12" title="8:16">Is there any effect on anesthetic equipment at high-altitude? Vaporizers and flowmeters </span></li>
+    <li><span class="segment a-seg" data-start="503.12" data-end="509.84" title="8:23">are affected by high-altitude. Saturated vapor pressure is unaffected by atmospheric pressure. </span></li>
+    <li><span class="segment a-seg" data-start="509.84" data-end="514.76" title="8:29">Thus the partial pressure, the volatile agent in the vaporizer, is the same as it is at </span></li>
+    <li><span class="segment a-seg" data-start="514.76" data-end="521.32" title="8:34">sea level. However, because of the increased atmospheric pressure, the concentration delivered </span></li>
+    <li><span class="segment a-seg" data-start="521.32" data-end="527.84" title="8:41">will be increased. Clinically, however, the anesthetic effect of a volatile is determined </span></li>
+    <li><span class="segment a-seg" data-start="527.84" data-end="534.32" title="8:47">by the alveolar partial pressure of the agent, not its concentration. Therefore, the same </span></li>
+    <li><span class="segment a-seg" data-start="534.32" data-end="541.52" title="8:54">settings can be used as at sea level, providing the temperature is not considerably lower. </span></li>
+    <li><span class="segment a-seg" data-start="541.52" data-end="546.88" title="9:01">Flowmeters are affected by altitude because gases have a lower density. They therefore </span></li>
+    <li><span class="segment a-seg" data-start="546.88" data-end="552.32" title="9:06">under-read at high-altitude. However, since it is the number of molecules that matter </span></li>
+    <li><span class="segment a-seg" data-start="552.32" data-end="558.84" title="9:12">clinically and not the volume of gas, they can be used as normal. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="558.84" onclick="seekTo(558.84)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="558.84" data-end="563.92" title="9:18">What effect does altitude have on athletic performance? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="563.92" data-end="569.28" title="9:23">It is thought that a climatization from living and training at high-altitudes enhances performance </span></li>
+    <li><span class="segment a-seg" data-start="569.28" data-end="576.12" title="9:29">compared to living and training at sea level. However, this may not always be the case. </span></li>
+    <li><span class="segment a-seg" data-start="576.12" data-end="581.88" title="9:36">Any positive acclimatization effects may be negated by a de-training effect as the athletes </span></li>
+    <li><span class="segment a-seg" data-start="581.88" data-end="586.72" title="9:41">are usually not able to exercise with as much intensity at high-altitudes compared to sea </span></li>
+    <li><span class="segment a-seg" data-start="586.72" data-end="592.36" title="9:46">level. Therefore, it is thought that the best compromise is to live high and train </span></li>
+    <li><span class="segment a-seg" data-start="592.36" data-end="598.04" title="9:52">low, although this is a much debated issue and there is a lot of ongoing research in this area. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

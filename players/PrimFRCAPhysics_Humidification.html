@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Humidification</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Humidification</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Humidification.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 147 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="4.56" title="0:00">Humidification </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="4.56" onclick="seekTo(4.56)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="4.56" data-end="11.0" title="0:04">What is the clinical importance of humidification for a NIST test? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.0" data-end="18.6" title="0:11">Humidification is incredibly important to anesthetists, because the normal mechanism for humidifying </span></li>
+    <li><span class="segment a-seg" data-start="18.6" data-end="26.72" title="0:18">inspired gases, the nose, is often bypassed by either an endotracheal tube or a tracheostomy. </span></li>
+    <li><span class="segment a-seg" data-start="26.72" data-end="32.08" title="0:26">This has major consequences on the tracheo bronchial tree if gases supplied to the patient </span></li>
+    <li><span class="segment a-seg" data-start="32.08" data-end="34.68" title="0:32">aren't warmed and humidified. </span></li>
+    <li><span class="segment a-seg" data-start="34.68" data-end="40.44" title="0:34">The airway secretions become dry and tenacious and can lead to thick mucus plugs which can </span></li>
+    <li><span class="segment a-seg" data-start="40.44" data-end="43.16" title="0:40">potentially block the airways. </span></li>
+    <li><span class="segment a-seg" data-start="43.16" data-end="49.68" title="0:43">There is also a reduction of ciliary activity and impairment of the mucociliary escalator. </span></li>
+    <li><span class="segment a-seg" data-start="49.68" data-end="55.68" title="0:49">If the ciliary continuously exposed to dry gases, they soon disappear and the epithelium </span></li>
+    <li><span class="segment a-seg" data-start="55.68" data-end="58.24" title="0:55">becomes keratinized. </span></li>
+    <li><span class="segment a-seg" data-start="58.24" data-end="63.24" title="0:58">Another consequence of prolonged inspiration of dry gases is heat loss through latent heat </span></li>
+    <li><span class="segment a-seg" data-start="63.24" data-end="71.04" title="1:03">of vaporization, as the body has to humidify the gases in the respiratory tract. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="71.04" onclick="seekTo(71.04)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="71.04" data-end="78.16" title="1:11">Which patients are particularly at risk from airway damage if dry inspired gases are used? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="78.16" data-end="85.56" title="1:18">High risk patients include those who are undergoing prolonged anesthesia and intensive care patients. </span></li>
+    <li><span class="segment a-seg" data-start="85.56" data-end="90.84" title="1:25">Patients with underlying respiratory disease are also at risk as damage to the mucociliary </span></li>
+    <li><span class="segment a-seg" data-start="90.84" data-end="94.44" title="1:30">escalator will have much more significance. </span></li>
+    <li><span class="segment a-seg" data-start="94.44" data-end="102.12" title="1:34">Other patients at risk are those at the extremes of age such as neonates and the elderly. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="102.12" onclick="seekTo(102.12)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="102.12" data-end="106.4" title="1:42">How do we express humidity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="106.4" data-end="113.4" title="1:46">Humidity is normally described as either absolute humidity or relative humidity. </span></li>
+    <li><span class="segment a-seg" data-start="113.4" data-end="118.64" title="1:53">Relative humidity is the mass of water vapor present in a given volume of air. </span></li>
+    <li><span class="segment a-seg" data-start="118.64" data-end="124.16" title="1:58">The values of absolute humidity are normally expressed as milligrams per litre or grams </span></li>
+    <li><span class="segment a-seg" data-start="124.16" data-end="130.0" title="2:04">per cubic meter, both of which have the same numerical value. </span></li>
+    <li><span class="segment a-seg" data-start="130.0" data-end="135.24" title="2:10">Relative humidity is the ratio of the mass of water in a given volume of air to the mass </span></li>
+    <li><span class="segment a-seg" data-start="135.24" data-end="140.68" title="2:15">of water required to saturate that given volume of air at the same temperature. </span></li>
+    <li><span class="segment a-seg" data-start="140.68" data-end="145.32" title="2:20">It is usually expressed as a percentage. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="145.32" onclick="seekTo(145.32)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="145.32" data-end="150.24" title="2:25">What methods are available to measure humidity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="150.24" data-end="152.96" title="2:30">Remember, always classify. </span></li>
+    <li><span class="segment a-seg" data-start="152.96" data-end="156.96" title="2:32">With this sort of question, you really don't want to have to get into the finer details </span></li>
+    <li><span class="segment a-seg" data-start="156.96" data-end="162.32" title="2:36">of a Herr hygrometer, so start your answer with a clear classification. </span></li>
+    <li><span class="segment a-seg" data-start="162.32" data-end="167.12" title="2:42">This way you show the examiner you have a clear understanding of the topic and you may escape </span></li>
+    <li><span class="segment a-seg" data-start="167.12" data-end="174.28" title="2:47">without having to go into any further specific details of the different techniques. </span></li>
+    <li><span class="segment a-seg" data-start="174.28" data-end="179.16" title="2:54">Instruments to measure humidity can be divided into those which measure relative humidity </span></li>
+    <li><span class="segment a-seg" data-start="179.16" data-end="183.24" title="2:59">and those which measure absolute humidity. </span></li>
+    <li><span class="segment a-seg" data-start="183.24" data-end="188.96" title="3:03">Relative humidity can be measured using a hair hygrometer, a wet and dry bulb hygrometer </span></li>
+    <li><span class="segment a-seg" data-start="188.96" data-end="192.64" title="3:08">or a regnose hygrometer. </span></li>
+    <li><span class="segment a-seg" data-start="192.8" data-end="199.0" title="3:12">The simplest method of measuring relative humidity is to use a hair hygrometer. </span></li>
+    <li><span class="segment a-seg" data-start="199.0" data-end="205.04" title="3:19">This instrument works on the principle that the hair gets longer as the humidity rises. </span></li>
+    <li><span class="segment a-seg" data-start="205.04" data-end="210.84" title="3:25">The hair is attached to a spring and a pointer and as the length of the hair changes, the </span></li>
+    <li><span class="segment a-seg" data-start="210.84" data-end="214.24" title="3:30">pointer moves over a scale. </span></li>
+    <li><span class="segment a-seg" data-start="214.24" data-end="220.0" title="3:34">The wet and dry bulb hygrometer is another instrument that is used to measure the humidity </span></li>
+    <li><span class="segment a-seg" data-start="220.0" data-end="226.48" title="3:40">and dry bulb hygrometer is another instrument for measuring relative humidity. </span></li>
+    <li><span class="segment a-seg" data-start="226.48" data-end="229.44" title="3:46">This technique uses two thermometers. </span></li>
+    <li><span class="segment a-seg" data-start="229.44" data-end="234.34" title="3:49">One of the thermometers is in equilibrium with the ambient temperature of the room. </span></li>
+    <li><span class="segment a-seg" data-start="234.34" data-end="240.64" title="3:54">The bulb of the second thermometer is surrounded by a wick which is in contact with a water bath. </span></li>
+    <li><span class="segment a-seg" data-start="240.64" data-end="245.28" title="4:00">The temperature displayed by this thermometer is consequently lower than the ambient room </span></li>
+    <li><span class="segment a-seg" data-start="245.28" data-end="249.52" title="4:05">temperature because of the cooling effect of the evaporation of the water surrounding </span></li>
+    <li><span class="segment a-seg" data-start="249.52" data-end="254.22" title="4:09">the bulb, the latent heat of vaporization. </span></li>
+    <li><span class="segment a-seg" data-start="254.22" data-end="259.0" title="4:14">The temperature difference between the two thermometers is related to the rate of evaporation </span></li>
+    <li><span class="segment a-seg" data-start="259.0" data-end="263.68" title="4:19">of water which in turn is related to the ambient humidity. </span></li>
+    <li><span class="segment a-seg" data-start="263.68" data-end="272.72" title="4:23">A figure for the relative humidity is calculated from a set of tables and this temperature difference. </span></li>
+    <li><span class="segment a-seg" data-start="272.72" data-end="278.08" title="4:32">The third way of measuring relative humidity is using a regnose hygrometer. </span></li>
+    <li><span class="segment a-seg" data-start="278.08" data-end="284.4" title="4:38">In this technique, air is bubbled through a solution of ether within a silver tube. </span></li>
+    <li><span class="segment a-seg" data-start="284.4" data-end="289.8" title="4:44">As air passes through the solution, it evaporates the ether and thus reduces the temperature </span></li>
+    <li><span class="segment a-seg" data-start="289.8" data-end="291.28" title="4:49">of the liquid. </span></li>
+    <li><span class="segment a-seg" data-start="291.28" data-end="295.72" title="4:51">The point at which condensation or misting appears on the outer shiny surface of the </span></li>
+    <li><span class="segment a-seg" data-start="295.72" data-end="301.6" title="4:55">tube is called the dew point and represents the temperature at which the ambient air </span></li>
+    <li><span class="segment a-seg" data-start="301.6" data-end="305.8" title="5:01">around the outside of the tube is fully saturated. </span></li>
+    <li><span class="segment a-seg" data-start="305.8" data-end="311.08" title="5:05">The ratio of the saturated vapor pressure at the dew point to the saturated vapor pressure </span></li>
+    <li><span class="segment a-seg" data-start="311.08" data-end="314.84" title="5:11">at ambient temperature gives the relative humidity. </span></li>
+    <li><span class="segment a-seg" data-start="314.84" data-end="319.64" title="5:14">The result is determined from tables. </span></li>
+    <li><span class="segment a-seg" data-start="319.64" data-end="325.56" title="5:19">Absolute rather than relative humidity can be measured using a transducer. </span></li>
+    <li><span class="segment a-seg" data-start="325.56" data-end="331.2" title="5:25">The transducer detects a change in electrical resistance or capacitance as the substance </span></li>
+    <li><span class="segment a-seg" data-start="331.2" data-end="339.08" title="5:31">absorbs water from the atmosphere which is in turn dependent on the ambient humidity. </span></li>
+    <li><span class="segment a-seg" data-start="339.08" data-end="345.0" title="5:39">Mass spectrometry can be used to accurately measure humidity and has a quick response time. </span></li>
+    <li><span class="segment a-seg" data-start="345.0" data-end="351.28" title="5:45">However, the equipment is cumbersome, expensive and rarely ever used. </span></li>
+    <li><span class="segment a-seg" data-start="351.28" data-end="356.32" title="5:51">So in conclusion, the different techniques for measuring humidity that is important you </span></li>
+    <li><span class="segment a-seg" data-start="356.32" data-end="363.48" title="5:56">know about is the Herr hygrometer, the wet and dry bulb hygrometer, regnal hygrometer, </span></li>
+    <li><span class="segment a-seg" data-start="363.48" data-end="367.88" title="6:03">transducers and mass spectrometry. </span></li>
+    <li><span class="segment a-seg" data-start="367.88" data-end="371.12" title="6:07">You mentioned the saturated water vapor pressure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="371.12" onclick="seekTo(371.12)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="371.12" data-end="374.96" title="6:11">What do you mean by this term? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="374.96" data-end="381.76" title="6:14">It is the maximum attainable water vapor pressure at a certain temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="381.76" onclick="seekTo(381.76)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="381.76" data-end="387.88" title="6:21">What is the simplest method we use to humidify inspired gases? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="387.88" data-end="393.8" title="6:27">We commonly use heat and moisture exchangers which provide a passive form of humidification. </span></li>
+    <li><span class="segment a-seg" data-start="393.8" data-end="401.84" title="6:33">HME contain a paper, foam or sponge element which is covered by hygroscopic material enclosed </span></li>
+    <li><span class="segment a-seg" data-start="401.84" data-end="405.84" title="6:41">in a sealed unit with an inlet and an outlet. </span></li>
+    <li><span class="segment a-seg" data-start="405.84" data-end="413.04" title="6:45">As the patient exhales their warm, moist expired gases, they pass through the HME element. </span></li>
+    <li><span class="segment a-seg" data-start="413.04" data-end="418.24" title="6:53">The gas is consequently cooled which causes water to condense on the element. </span></li>
+    <li><span class="segment a-seg" data-start="418.24" data-end="423.56" title="6:58">The element in turn is warmed by the specific heat of the water condensing on it and by the </span></li>
+    <li><span class="segment a-seg" data-start="423.56" data-end="427.56" title="7:03">specific heat of the expired gases. </span></li>
+    <li><span class="segment a-seg" data-start="427.56" data-end="431.68" title="7:07">During inspiration, the reverse of this process occurs. </span></li>
+    <li><span class="segment a-seg" data-start="431.68" data-end="438.04" title="7:11">As cold, dry gases are inspired, they become warmed as they pass through the HME. </span></li>
+    <li><span class="segment a-seg" data-start="438.04" data-end="444.44" title="7:18">In addition, the water which condensed on the HME element during expiration now evaporates </span></li>
+    <li><span class="segment a-seg" data-start="444.44" data-end="448.08" title="7:24">and humidifies the inspiratory gases. </span></li>
+    <li><span class="segment a-seg" data-start="448.08" data-end="453.96" title="7:28">After inspiration, the transfer of heat and water to the inspiratory gases results in cooling </span></li>
+    <li><span class="segment a-seg" data-start="453.96" data-end="459.48" title="7:33">of the HME so it is ready for the next expiration and the whole process can occur again. </span></li>
+    <li><span class="segment a-seg" data-start="467.64" data-end="472.76" title="7:47">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="472.76" onclick="seekTo(472.76)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="472.76" data-end="479.16" title="7:52">How does the efficiency of an HME compare with the normal humidification of inspired </span><span class="segment q-seg" data-start="479.16" data-end="484.0" title="7:59">gases in the nose and farings? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="484.0" data-end="490.32" title="8:04">Under optimum conditions, an HME will achieve an inspired air humidity of 25 grams per cubic </span></li>
+    <li><span class="segment a-seg" data-start="490.32" data-end="491.32" title="8:10">meter. </span></li>
+    <li><span class="segment a-seg" data-start="491.32" data-end="497.48" title="8:11">Normally, the air reaching the trachea is saturated with water vapor to a humidity of 34 grams </span></li>
+    <li><span class="segment a-seg" data-start="497.48" data-end="503.08" title="8:17">per square meter, so HME give a relative humidity of 60 to 70%. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="503.08" onclick="seekTo(503.08)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="503.08" data-end="509.8" title="8:23">What are the disadvantages of HME? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="509.8" data-end="517.72" title="8:29">The HME humidifier takes 15 to 20 minutes to reach its optimum ability to humidify dry gases. </span></li>
+    <li><span class="segment a-seg" data-start="517.72" data-end="523.84" title="8:37">The performance of the HME is affected by inspired tidal volume and minute volumes which </span></li>
+    <li><span class="segment a-seg" data-start="523.84" data-end="528.44" title="8:43">affect the time that the gases are in contact with the HME medium. </span></li>
+    <li><span class="segment a-seg" data-start="528.44" data-end="533.72" title="8:48">The performance is also affected by the water vapor content and temperature of the exhaled </span></li>
+    <li><span class="segment a-seg" data-start="533.72" data-end="537.48" title="8:53">gases. </span></li>
+    <li><span class="segment a-seg" data-start="537.48" data-end="542.76" title="8:57">The efficiency of the system decreases with time and an HME is only recommended for use </span></li>
+    <li><span class="segment a-seg" data-start="542.76" data-end="545.48" title="9:02">for 24 hours. </span></li>
+    <li><span class="segment a-seg" data-start="545.48" data-end="550.8" title="9:05">With the use of an HME, there is an increase in resistance to flow of approximately 0.1 </span></li>
+    <li><span class="segment a-seg" data-start="550.8" data-end="556.64" title="9:10">to 2 centimetres of water, and this resistance is increased more dramatically if the element </span></li>
+    <li><span class="segment a-seg" data-start="556.64" data-end="560.68" title="9:16">becomes blocked with mucous sore secretions. </span></li>
+    <li><span class="segment a-seg" data-start="560.68" data-end="566.58" title="9:20">HME increase the dead space of the breathing circuit, which could increase PCO2 unless </span></li>
+    <li><span class="segment a-seg" data-start="566.58" data-end="569.88" title="9:26">alveolar ventilation is increased. </span></li>
+    <li><span class="segment a-seg" data-start="569.88" data-end="575.84" title="9:29">There is also a risk of infections with organisms such as pseudomonas. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="575.84" onclick="seekTo(575.84)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="575.84" data-end="579.72" title="9:35">What is a hot water bath humidifier? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="579.72" data-end="585.04" title="9:39">A hot water bath humidifier is commonly used in intensive care units to deliver a relative </span></li>
+    <li><span class="segment a-seg" data-start="585.04" data-end="588.92" title="9:45">humidity much higher than is possible with an HME. </span></li>
+    <li><span class="segment a-seg" data-start="588.92" data-end="594.64" title="9:48">This is an active system where the hot water bath is heated to 60 degrees Celsius to inhibit </span></li>
+    <li><span class="segment a-seg" data-start="594.64" data-end="597.64" title="9:54">microbial contamination. </span></li>
+    <li><span class="segment a-seg" data-start="597.64" data-end="602.6" title="9:57">The fresh gas flow is channeled into the container and is directed to pass in close </span></li>
+    <li><span class="segment a-seg" data-start="602.6" data-end="607.96" title="10:02">contact with the hot water, allowing it to gain maximum saturation. </span></li>
+    <li><span class="segment a-seg" data-start="607.96" data-end="613.32" title="10:07">The saturated gases then pass out a long tubing which has poor thermal insulation properties, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="613.32" onclick="seekTo(613.32)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="613.32" data-end="618.32" title="10:13">which causes an essential decrease in the temperature of the inspired gases. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="618.32" data-end="622.24" title="10:18">The temperature of the gases is measured by a thermistor at the patient end, which can </span></li>
+    <li><span class="segment a-seg" data-start="622.24" data-end="625.52" title="10:22">trigger changes in the water bath temperature. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="625.52" onclick="seekTo(625.52)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="625.52" data-end="631.44" title="10:25">When using a hot water humidifier, it is possible to deliver gases at 37 degrees Celsius, </span><span class="segment q-seg" data-start="631.44" data-end="635.28" title="10:31">which are fully saturated. </span><span class="segment q-seg" data-start="635.28" data-end="640.64" title="10:35">What are the disadvantages of using a hot water bath humidifier? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="640.64" data-end="646.32" title="10:40">A disadvantage of using a hot water bath humidifier is that it is an expensive and bulky piece </span></li>
+    <li><span class="segment a-seg" data-start="646.32" data-end="647.76" title="10:46">of equipment. </span></li>
+    <li><span class="segment a-seg" data-start="647.76" data-end="652.2" title="10:47">There is a risk of scolding the patient, although there are thermostats present which will </span></li>
+    <li><span class="segment a-seg" data-start="652.2" data-end="657.72" title="10:52">automatically switch the power to the heater off if extreme temperatures are reached. </span></li>
+    <li><span class="segment a-seg" data-start="657.72" data-end="661.36" title="10:57">There is also a risk of electric shock. </span></li>
+    <li><span class="segment a-seg" data-start="661.36" data-end="666.2" title="11:01">Another potential problem with a hot water bath humidifier is that vaporized water can </span></li>
+    <li><span class="segment a-seg" data-start="666.2" data-end="671.96" title="11:06">condense in a redundant loop of tubing and can both obstruct the gas flow to the patient </span></li>
+    <li><span class="segment a-seg" data-start="671.96" data-end="675.12" title="11:11">or may get blown into the patient's airways. </span></li>
+    <li><span class="segment a-seg" data-start="675.12" data-end="678.84" title="11:15">For this reason, a water trap is always included in the unit. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="679.84" onclick="seekTo(679.84)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="679.84" data-end="684.96" title="11:19">What is a cascade humidifier? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="684.96" data-end="689.68" title="11:24">This is a variation of the hot water bath, where the gas is allowed to bubble through a perforated </span></li>
+    <li><span class="segment a-seg" data-start="689.68" data-end="695.28" title="11:29">plate and through the water to maximise the amount of gas exposed to the water. </span></li>
+    <li><span class="segment a-seg" data-start="695.28" data-end="701.88" title="11:35">The large surface area of the gas exposed to water ensures that the gas becomes fully humidified. </span></li>
+    <li><span class="segment a-seg" data-start="701.88" data-end="704.96" title="11:41">It is more efficient than a hot water bath humidifier. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="705.96" onclick="seekTo(705.96)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="705.96" data-end="710.76" title="11:45">How do nebulizers work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="710.76" data-end="714.0" title="11:50">nebulizers can also be used as a humidifier. </span></li>
+    <li><span class="segment a-seg" data-start="714.0" data-end="720.24" title="11:54">A capillary tube embedded in a water container sits near to a high pressure gas stream. </span></li>
+    <li><span class="segment a-seg" data-start="720.24" data-end="725.6" title="12:00">As gas flows through a venturi, creating a negative pressure, water is entrained through </span></li>
+    <li><span class="segment a-seg" data-start="725.6" data-end="729.64" title="12:05">the capillary tube and broken into fine droplets. </span></li>
+    <li><span class="segment a-seg" data-start="729.64" data-end="734.92" title="12:09">These droplets can be made even smaller by directing them at an anvil. </span></li>
+    <li><span class="segment a-seg" data-start="734.92" data-end="739.88" title="12:14">nebulizers are able to produce droplets of between two and four microns. </span></li>
+    <li><span class="segment a-seg" data-start="739.88" data-end="744.76" title="12:19">These droplets tend to be deposited in the pharynx and upper airways. </span></li>
+    <li><span class="segment a-seg" data-start="744.76" data-end="750.24" title="12:24">There are also ultrasonic devices, in which water is nebulised by a plate that vibrates </span></li>
+    <li><span class="segment a-seg" data-start="750.24" data-end="752.84" title="12:30">at ultrasonic frequencies. </span></li>
+    <li><span class="segment a-seg" data-start="752.84" data-end="758.32" title="12:32">These are not commonly used, because they can deliver gas which is 100% humidified, so </span></li>
+    <li><span class="segment a-seg" data-start="758.32" data-end="761.28" title="12:38">they will easily overload the pulmonary tree with fluid. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

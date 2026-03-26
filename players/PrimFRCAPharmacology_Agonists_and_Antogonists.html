@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Agonists and Antogonists</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Agonists and Antogonists</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Agonists_and_Antogonists.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">15 questions &nbsp;|&nbsp; 102 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="13.94" title="0:00">Agonists and antagonists. What do you understand by the terms affinity and intrinsic activity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="13.94" data-end="19.94" title="0:13">Affinity is how avidly the drug binds to its receptor, or how well the key fits in </span></li>
+    <li><span class="segment a-seg" data-start="19.94" data-end="27.34" title="0:19">the lock. Intrinsic activity, also known as efficacy, is the magnitude of effect that </span></li>
+    <li><span class="segment a-seg" data-start="27.34" data-end="33.0" title="0:27">the drug produces after it has bound to the receptor. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="33.0" onclick="seekTo(33.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="33.0" data-end="39.2" title="0:33">What is an agonist? Give a simple clear definition using the terms they have just asked you to </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="39.2" data-end="41.08" title="0:39">describe. </span></li>
+    <li><span class="segment a-seg" data-start="41.08" data-end="49.0" title="0:41">Anist is a drug which has significant affinity for its receptor and has full intrinsic activity. </span></li>
+    <li><span class="segment a-seg" data-start="49.0" data-end="54.72" title="0:49">So when it binds to the receptor, it produces a maximum response that the receptor is capable </span></li>
+    <li><span class="segment a-seg" data-start="54.72" data-end="62.96" title="0:54">of mediating. This is described as having an intrinsic activity of one. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="62.96" onclick="seekTo(62.96)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="62.96" data-end="65.68" title="1:02">What is a partial agonist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="65.68" data-end="71.4" title="1:05">Again, give a clear definition, and if possible, give an example of a partial agonist to show </span></li>
+    <li><span class="segment a-seg" data-start="71.4" data-end="76.2" title="1:11">the depth of your understanding and the clinical relevance. </span></li>
+    <li><span class="segment a-seg" data-start="76.2" data-end="82.4" title="1:16">A partial agonist is a drug which has significant receptor affinity, but only partial intrinsic </span></li>
+    <li><span class="segment a-seg" data-start="82.48" data-end="90.44" title="1:22">activity. So unlike a true agonist, when the drug binds to the receptor, a maximum response </span></li>
+    <li><span class="segment a-seg" data-start="90.44" data-end="96.04" title="1:30">is never mediated despite an increase in the dose. </span></li>
+    <li><span class="segment a-seg" data-start="96.04" data-end="102.68" title="1:36">It is therefore said to have an intrinsic activity of between 0 and 1. </span></li>
+    <li><span class="segment a-seg" data-start="102.68" data-end="110.44" title="1:42">An example of a partial agonist is buprenorphine, acting at the mu receptor. </span></li>
+    <li><span class="segment a-seg" data-start="110.44" data-end="117.32" title="1:50">Multiple agonists can act as either agonists or antagonists, depending on the circumstances. </span></li>
+    <li><span class="segment a-seg" data-start="117.32" data-end="124.08" title="1:57">If used alone, they are agonists because they produce a response, even if it is not the </span></li>
+    <li><span class="segment a-seg" data-start="124.08" data-end="130.32" title="2:04">maximum response that a true agonist would produce. They also act as agonists if they </span></li>
+    <li><span class="segment a-seg" data-start="130.32" data-end="137.48" title="2:10">are used alongside a low dose of a true agonist. However, if they are used in conjunction with </span></li>
+    <li><span class="segment a-seg" data-start="137.48" data-end="143.08" title="2:17">high doses of a true agonist for the same receptor, the partial agonist will act as </span></li>
+    <li><span class="segment a-seg" data-start="143.08" data-end="149.08" title="2:23">a competitive antagonist. This is because they will compete with the </span></li>
+    <li><span class="segment a-seg" data-start="149.08" data-end="154.84" title="2:29">true agonist for the receptor, preventing the true agonist from having full occupancy </span></li>
+    <li><span class="segment a-seg" data-start="154.84" data-end="159.44" title="2:34">and therefore preventing a maximal response. </span></li>
+    <li><span class="segment a-seg" data-start="159.44" data-end="167.12" title="2:39">So just to recap, the distinguishing feature of a partial agonist is that they fail to produce </span></li>
+    <li><span class="segment a-seg" data-start="167.12" data-end="174.6" title="2:47">a maximal effect even at very high doses when all the receptors are occupied. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="174.6" onclick="seekTo(174.6)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="174.6" data-end="178.72" title="2:54">What is an inverse agonist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="178.72" data-end="186.36" title="2:58">An inverse agonist is a drug which has significant receptor affinity and intrinsic activity, but </span></li>
+    <li><span class="segment a-seg" data-start="186.36" data-end="194.32" title="3:06">it exerts an opposite effect to the endogenous agonist. An example is atropine and acetylcholine </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="207.96" onclick="seekTo(207.96)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="207.96" data-end="214.76" title="3:27">What is an antagonist? An antagonist has significant receptor affinity </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="214.76" data-end="222.84" title="3:34">but has no intrinsic activity. So when a drug binds to the receptor, no response is mediated. </span></li>
+    <li><span class="segment a-seg" data-start="222.84" data-end="230.04" title="3:42">The antagonists are therefore described as having an intrinsic activity of zero. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="230.04" onclick="seekTo(230.04)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="230.04" data-end="234.76" title="3:50">What different types of antagonists do you know about? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="234.76" data-end="239.56" title="3:54">Remember to classify your answer. Different types of antagonists can be confusing so have </span></li>
+    <li><span class="segment a-seg" data-start="239.56" data-end="244.8" title="3:59">a clear structure in your head. It may help to write down the classification as you are describing </span></li>
+    <li><span class="segment a-seg" data-start="244.8" data-end="252.8" title="4:04">it so as not to get yourself confused. Then move on to describe each type in turn. </span></li>
+    <li><span class="segment a-seg" data-start="252.8" data-end="258.32" title="4:12">Antagonists can be classified as reversible or irreversible. </span></li>
+    <li><span class="segment a-seg" data-start="258.32" data-end="267.04" title="4:18">Reversible antagonists can be further subclassified as competitive or non-competitive. </span></li>
+    <li><span class="segment a-seg" data-start="267.04" data-end="273.72" title="4:27">Reversible competitive antagonists are competing for the same receptor as the agonist. This </span></li>
+    <li><span class="segment a-seg" data-start="273.72" data-end="279.8" title="4:33">means that the effect of the antagonist can be overcome by increasing the dose of the </span></li>
+    <li><span class="segment a-seg" data-start="279.88" data-end="287.96" title="4:39">agonist. Examples of competitive antagonists include the non-depolarizing muscle relaxants </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="287.96" onclick="seekTo(287.96)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="287.96" data-end="295.28" title="4:47">which compete for the nicotinic receptor of the neuromuscular junction and beta blockers </span><span class="segment q-seg" data-start="295.28" data-end="302.96" title="4:55">which compete with adrenaline at the beta adrenergic receptor sites in the heart. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="302.96" data-end="309.48" title="5:02">Reversible non-competitive antagonists do not bind to the same site as the agonist nor do </span></li>
+    <li><span class="segment a-seg" data-start="309.48" data-end="316.84" title="5:09">they alter binding of the agonist. Instead they prevent receptor activation through conformational </span></li>
+    <li><span class="segment a-seg" data-start="316.84" data-end="325.0" title="5:16">distortion of the receptor. Because they are non-competitive their action cannot be overcome </span></li>
+    <li><span class="segment a-seg" data-start="325.0" data-end="333.12" title="5:25">by increasing the concentration of the agonist. An example of a reversible non-competitive antagonist </span></li>
+    <li><span class="segment a-seg" data-start="333.12" data-end="340.12" title="5:33">is ketamine which antagonizes glutamate at the NMDA receptors in the central nervous </span></li>
+    <li><span class="segment a-seg" data-start="340.12" data-end="349.84" title="5:40">system. Irreversible antagonists bind irreversibly to the receptor or at a distant site and prevent </span></li>
+    <li><span class="segment a-seg" data-start="349.84" data-end="356.52" title="5:49">the agonists from binding to their receptor. With irreversible antagonism increasing the agonist </span></li>
+    <li><span class="segment a-seg" data-start="356.52" data-end="364.72" title="5:56">dose will not overcome the blockade because the antagonist is bound irreversibly. An example </span></li>
+    <li><span class="segment a-seg" data-start="364.72" data-end="372.4" title="6:04">is phenoxybenzamine which binds irreversibly to alpha adrenoceptors antagonizing the effect </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="372.4" onclick="seekTo(372.4)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="372.4" data-end="382.44" title="6:12">of catecholamines. What is the difference between a competitive antagonist and an inverse agonist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="382.44" data-end="389.96" title="6:22">The difference between an inverse agonist and a competitive antagonist is important. An </span></li>
+    <li><span class="segment a-seg" data-start="389.96" data-end="396.44" title="6:29">inverse agonist will exert its own physiological effect, the opposite to the agonist when it </span></li>
+    <li><span class="segment a-seg" data-start="396.44" data-end="403.64" title="6:36">binds with the receptor. Whereas a competitive antagonist has no direct effect of its own and </span></li>
+    <li><span class="segment a-seg" data-start="403.64" data-end="409.64" title="6:43">simply stops the endogenous agonist exerting its effect. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="409.64" onclick="seekTo(409.64)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="409.64" data-end="417.0" title="6:49">What is the dose response curve? Do not wait to be told to draw the graph, draw it whilst </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="417.0" data-end="422.4" title="6:57">you are describing it. Try to avoid drawing the diagram in silence before describing it </span></li>
+    <li><span class="segment a-seg" data-start="422.4" data-end="428.32" title="7:02">as the examiners are not going to appreciate long pauses of silence. </span></li>
+    <li><span class="segment a-seg" data-start="428.32" data-end="433.64" title="7:08">The dose response curve is a graph with the concentration of the drug on the x-axis and </span></li>
+    <li><span class="segment a-seg" data-start="433.64" data-end="441.12" title="7:13">with the response on the y-axis. It is hyperbolic in shape. This curve shows that as the drug </span></li>
+    <li><span class="segment a-seg" data-start="441.12" data-end="448.68" title="7:21">concentration increases initially the receptor occupancy increases dramatically. So accordingly </span></li>
+    <li><span class="segment a-seg" data-start="448.68" data-end="455.52" title="7:28">the response increases dramatically. However, when the number of empty receptors decreases </span></li>
+    <li><span class="segment a-seg" data-start="455.52" data-end="461.04" title="7:35">the effect of increasing the drug dose has a smaller effect on the response elicited. So </span></li>
+    <li><span class="segment a-seg" data-start="461.04" data-end="467.36" title="7:41">the slope of the curve flattens out completely at 100%. On a dose response curve when the </span></li>
+    <li><span class="segment a-seg" data-start="467.36" data-end="475.24" title="7:47">dose of the agonist is zero the response will also be zero. In addition the maximum response </span></li>
+    <li><span class="segment a-seg" data-start="475.24" data-end="481.44" title="7:55">or in other words the intrinsic activity will always be one. The drug concentration where </span></li>
+    <li><span class="segment a-seg" data-start="481.44" data-end="488.32" title="8:01">50% of the receptors are occupied is the Ka value. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="488.32" onclick="seekTo(488.32)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="488.32" data-end="494.88" title="8:08">What is a log dose response curve? What is its advantages? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="494.88" data-end="500.88" title="8:14">The log dose response curve is a semi-logarithmic plot. The curve is plotted using a logarithmic </span></li>
+    <li><span class="segment a-seg" data-start="500.88" data-end="508.96" title="8:20">scale for the dose on the x-axis and response on the y-axis. Unlike the hyperbolic shape of </span></li>
+    <li><span class="segment a-seg" data-start="508.96" data-end="516.12" title="8:28">the dose response curve this produces the classical sigmoid shaped curve. The hyperbolic shape </span></li>
+    <li><span class="segment a-seg" data-start="516.12" data-end="523.0" title="8:36">of the dose response curve makes it difficult to identify the maximum response and also makes </span></li>
+    <li><span class="segment a-seg" data-start="523.0" data-end="529.64" title="8:43">it hard to make comparisons with other agonists and antagonists. In contrast when using the </span></li>
+    <li><span class="segment a-seg" data-start="529.64" data-end="535.6" title="8:49">log dose response curve the steep part of the curve is approximately linear. This makes the </span></li>
+    <li><span class="segment a-seg" data-start="535.6" data-end="542.44" title="8:55">assessment of the relationship between dose and response easier to understand. The Ka value </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="542.52" onclick="seekTo(542.52)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="542.52" data-end="549.44" title="9:02">where 50% of the receptors are occupied is on the steep linear part of the curve. </span><span class="segment q-seg" data-start="549.44" data-end="556.68" title="9:09">How would the curve for a drug with a lower potency compare to a drug with a higher potency? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="556.68" data-end="563.48" title="9:16">The potency of the drug will cause a parallel shift of the curve to the left or to the right. </span></li>
+    <li><span class="segment a-seg" data-start="563.48" data-end="568.56" title="9:23">A more potent drug will shift the curve to the left because lower concentrations are required </span></li>
+    <li><span class="segment a-seg" data-start="568.56" data-end="574.8" title="9:28">to produce the same response. If a drug is less potent the curve will move to the right </span></li>
+    <li><span class="segment a-seg" data-start="574.8" data-end="581.12" title="9:34">as higher concentrations are required to produce a similar response. The maximum response of </span></li>
+    <li><span class="segment a-seg" data-start="581.12" data-end="587.84" title="9:41">both of the drugs will be the same so the height of the curves will be identical. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="587.84" onclick="seekTo(587.84)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="587.84" data-end="594.24" title="9:47">What else would make the curve move to the right? If a competitive antagonist is given </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="594.24" data-end="600.96" title="9:54">alongside a full agonist this will also cause a parallel shift of the curve to the right. </span></li>
+    <li><span class="segment a-seg" data-start="600.96" data-end="605.16" title="10:00">This is because a higher concentration of the agonist is then required to produce the same </span></li>
+    <li><span class="segment a-seg" data-start="605.16" data-end="610.16" title="10:05">full response because it is competing with the antagonist. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="610.16" onclick="seekTo(610.16)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="610.16" data-end="617.6" title="10:10">What would happen to the shape of the curve if a non-competitive antagonist is given? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="617.6" data-end="623.4" title="10:17">If a non-competitive antagonist is given such as ketamine the log dose curve will again </span></li>
+    <li><span class="segment a-seg" data-start="623.4" data-end="629.32" title="10:23">move to the right and in addition the maximum achievable response is reduced. </span></li>
+    <li><span class="segment a-seg" data-start="629.32" data-end="635.4" title="10:29">This is because with non-competitive antagonists even increasing the dose of the agonist will </span></li>
+    <li><span class="segment a-seg" data-start="635.4" data-end="643.56" title="10:35">not overcome the effects of the antagonist and therefore the maximum response can never be achieved. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="643.56" onclick="seekTo(643.56)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="643.56" data-end="649.8" title="10:43">What would happen to the shape of the curve if the drug is a partial agonist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="649.88" data-end="657.16" title="10:49">If a partial agonist is given there is no parallel shift in the curve however it will be impossible </span></li>
+    <li><span class="segment a-seg" data-start="657.16" data-end="663.88" title="10:57">to elicit the maximum response despite high drug doses so the height of the curve would be smaller. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="666.12" onclick="seekTo(666.12)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="666.12" data-end="667.56" title="11:06">What is the dose ratio? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="669.72" data-end="675.24" title="11:09">The dose ratio is the term used to describe the extent of the rightward shift of the log dose </span></li>
+    <li><span class="segment a-seg" data-start="675.24" data-end="678.68" title="11:15">response curve in the presence of a competitive antagonist. </span></li>
+    <li><span class="segment a-seg" data-start="679.64" data-end="684.12" title="11:19">It is used to determine the factor by which the dose of the agonist must be increased </span></li>
+    <li><span class="segment a-seg" data-start="684.12" data-end="689.72" title="11:24">to produce a maximal response in the presence of the competitive antagonist. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

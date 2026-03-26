@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Neuromuscular Monitoring</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Neuromuscular Monitoring</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Neuromuscular_Monitoring.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">6 questions &nbsp;|&nbsp; 104 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.8" title="0:00">Neuro muscular monitoring. How can you monitor the neuromuscular junction? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.8" data-end="18.0" title="0:11">The degree of blockade of the neuromuscular junction can be assessed by clinical observation </span></li>
+    <li><span class="segment a-seg" data-start="18.0" data-end="24.68" title="0:18">or more precisely by response to electrical stimulation. Clinical assessment at the end </span></li>
+    <li><span class="segment a-seg" data-start="24.68" data-end="30.52" title="0:24">of anesthesia allows the crude estimate of adequate neuromuscular function. The most </span></li>
+    <li><span class="segment a-seg" data-start="30.52" data-end="36.36" title="0:30">useful clinical indicator of adequate reversal is the ability to perform a sustained head </span></li>
+    <li><span class="segment a-seg" data-start="36.36" data-end="45.16" title="0:36">lift for 5 seconds. This suggests under 30% receptor blockade is present. </span></li>
+    <li><span class="segment a-seg" data-start="45.16" data-end="50.76" title="0:45">Other indicators include the ability to generate a tidal volume of approximately 10 mils per </span></li>
+    <li><span class="segment a-seg" data-start="50.76" data-end="58.56" title="0:50">kilo to protrude the tongue or to maintain a sustained hand grip or finally to cough. </span></li>
+    <li><span class="segment a-seg" data-start="58.56" data-end="67.2" title="0:58">However, these may still be possible with 50-80% of receptors blocked. Neuro muscular blockade </span></li>
+    <li><span class="segment a-seg" data-start="67.2" data-end="73.76" title="1:07">can also be assessed by electrical stimulation using a peripheral nerve stimulator. Monitoring </span></li>
+    <li><span class="segment a-seg" data-start="73.76" data-end="82.28" title="1:13">can be visual, tactile, mechanical or electrical. Discuss the components of a peripheral nerve </span></li>
+    <li><span class="segment a-seg" data-start="82.28" data-end="88.78" title="1:22">stimulator. The components include a battery powered stimulator </span></li>
+    <li><span class="segment a-seg" data-start="88.78" data-end="95.2" title="1:28">that consists of an on-off switch and a facility to deliver a variety of simulator patterns </span></li>
+    <li><span class="segment a-seg" data-start="95.2" data-end="101.4" title="1:35">and two electrodes, either ECG electrodes or ball electrodes, that are positioned over </span></li>
+    <li><span class="segment a-seg" data-start="101.4" data-end="107.32" title="1:41">the chosen peripheral nerve. What is the mechanism of action of a peripheral </span></li>
+    <li><span class="segment a-seg" data-start="107.32" data-end="115.12" title="1:47">nerve stimulator? The stimulation is a unipolar square waveform, </span></li>
+    <li><span class="segment a-seg" data-start="115.12" data-end="121.08" title="1:55">a supermaximal stimulus is used to stimulate a peripheral nerve and then the response </span></li>
+    <li><span class="segment a-seg" data-start="121.08" data-end="128.2" title="2:01">of the muscle supplied by this nerve is observed. The muscle contraction can be observed visually, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="128.2" onclick="seekTo(128.2)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="128.2" data-end="136.68" title="2:08">palpated or measured. What is a supermaximal stimulus? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="136.68" data-end="142.6" title="2:16">It is important to eliminate variation in muscle response caused by partial depolarization of </span></li>
+    <li><span class="segment a-seg" data-start="142.6" data-end="148.88" title="2:22">nerve fibres. The stimulus supplied must therefore activate all the nerve fibres on </span></li>
+    <li><span class="segment a-seg" data-start="148.88" data-end="157.44" title="2:28">each occasion. This so-called supermaximal stimulus ensures 100% recruitment of nerve fibres </span></li>
+    <li><span class="segment a-seg" data-start="157.44" data-end="164.4" title="2:37">and therefore a reproducible response. What muscle groups do we commonly use to assess </span></li>
+    <li><span class="segment a-seg" data-start="164.4" data-end="171.12" title="2:44">neuromuscular blockade? Firstly, it is important to consider that any </span></li>
+    <li><span class="segment a-seg" data-start="171.12" data-end="177.0" title="2:51">assessment will only determine the function of that particular muscle group tested and </span></li>
+    <li><span class="segment a-seg" data-start="177.0" data-end="184.0" title="2:57">that neuromuscular blockade may vary considerably in different muscle groups. In general, the </span></li>
+    <li><span class="segment a-seg" data-start="184.0" data-end="190.16" title="3:04">smaller the muscle, the more sensitive it is to muscle relaxants. If the ulnar nerve </span></li>
+    <li><span class="segment a-seg" data-start="190.16" data-end="195.08" title="3:10">is used to assess neuromuscular blockade, electrodes are placed along the ulnar border </span></li>
+    <li><span class="segment a-seg" data-start="195.08" data-end="202.68" title="3:15">of the wrist and thumb adduction is assessed. The ulnar nerve is more sensitive to neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="202.68" data-end="209.16" title="3:22">blocking drugs than the diaphragm and vocal cords. Using the facial nerve for assessment </span></li>
+    <li><span class="segment a-seg" data-start="209.16" data-end="215.08" title="3:29">involves placing electrodes anterior to the tragus of the ear. An assessment of facial </span></li>
+    <li><span class="segment a-seg" data-start="215.08" data-end="220.84" title="3:35">muscle contraction is then made. Under estimation of the degree of blockade is common with this </span></li>
+    <li><span class="segment a-seg" data-start="220.84" data-end="226.84" title="3:40">site, both because of direct muscular stimulation and because the facial nerve is relatively </span></li>
+    <li><span class="segment a-seg" data-start="226.84" data-end="232.96" title="3:46">insensitive to neuromuscular blocking drugs. If the common perineal nerve is used to assess </span></li>
+    <li><span class="segment a-seg" data-start="232.96" data-end="239.0" title="3:52">neuromuscular block, the electrodes are placed lateral to the neck of the fibula and an assessment </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="239.0" onclick="seekTo(239.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="239.0" data-end="248.12" title="3:59">of foot dorsiflexion is made. What types of nerve stimulation patterns are commonly used? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="248.12" data-end="253.28" title="4:08">Start with a brief overview. You may then be asked specifically to talk about one or two </span></li>
+    <li><span class="segment a-seg" data-start="253.28" data-end="261.56" title="4:13">stimulation patterns in detail. Five different types of nerve stimulation patterns are commonly </span></li>
+    <li><span class="segment a-seg" data-start="261.56" data-end="272.2" title="4:21">used. Single twitch, tetanus stimulation, post-tetanic count, train of 4 and double burst. I will </span></li>
+    <li><span class="segment a-seg" data-start="272.2" data-end="279.92" title="4:32">look at these stimulation patterns in detail individually. Starting with a single twitch. </span></li>
+    <li><span class="segment a-seg" data-start="279.92" data-end="287.92" title="4:39">This involves a square wave stimulus of 0.1 to 1 hertz of short duration i.e.1 to 0.2 </span></li>
+    <li><span class="segment a-seg" data-start="287.92" data-end="293.84" title="4:47">milliseconds being applied to a peripheral nerve. A comparison between the measured twitch </span></li>
+    <li><span class="segment a-seg" data-start="293.84" data-end="300.0" title="4:53">height after relaxant administration to the control twitch height before muscle relaxation is made. </span></li>
+    <li><span class="segment a-seg" data-start="300.0" data-end="308.36" title="5:00">There is normally no reduction in twitch height with less than 75% receptor occupancy at the </span></li>
+    <li><span class="segment a-seg" data-start="308.36" data-end="317.88" title="5:08">neuromuscular junction. When using tetanic stimulation, tetanus of 50 to 100 hertz is applied to detect </span></li>
+    <li><span class="segment a-seg" data-start="317.88" data-end="325.96" title="5:17">any residual neuromuscular block. A tetanic burst of 50 hertz for 5 seconds produces a muscle </span></li>
+    <li><span class="segment a-seg" data-start="325.96" data-end="334.04" title="5:25">response comparable with maximal voluntary effort. Absence of fade following this stimulus can be </span></li>
+    <li><span class="segment a-seg" data-start="334.04" data-end="341.64" title="5:34">interpreted as the return to full muscular power. This stimulation pattern is very unpleasant for </span></li>
+    <li><span class="segment a-seg" data-start="341.64" data-end="347.0" title="5:41">conscious patients and even if applied during anesthesia may leave some residual pain. </span></li>
+    <li><span class="segment a-seg" data-start="347.0" data-end="356.52" title="5:47">Another nerve stimulator pattern commonly used is the post-tetanic count. Also known as post-tetanic </span></li>
+    <li><span class="segment a-seg" data-start="356.52" data-end="363.8" title="5:56">potentiation or facilitation. Intense muscle blockade can completely abolish the response to the </span></li>
+    <li><span class="segment a-seg" data-start="363.8" data-end="370.44" title="6:03">train of 4 count. The post-tetanic count is used to produce a response at high levels of </span></li>
+    <li><span class="segment a-seg" data-start="370.44" data-end="376.84" title="6:10">receptor occupancy. It works as tetanic stimulation increases the mobilization of </span></li>
+    <li><span class="segment a-seg" data-start="376.84" data-end="383.16" title="6:16">acetylcholine in the presynaptic membrane. Subsequent electrical stimulation will release </span></li>
+    <li><span class="segment a-seg" data-start="383.16" data-end="389.48" title="6:23">supernormal concentrations of acetylcholine which may be sufficient to overcome the effect of the </span></li>
+    <li><span class="segment a-seg" data-start="389.48" data-end="396.12" title="6:29">non-depolarizing blockade. The number of resultant twitches depends on the degree of neuromuscular </span></li>
+    <li><span class="segment a-seg" data-start="396.12" data-end="402.6" title="6:36">blockade present as well as the frequency, amplitude and duration of the tetanic stimulus. </span></li>
+    <li><span class="segment a-seg" data-start="405.0" data-end="409.88" title="6:45">The train of 4 is used to assess recovery from non-depolarizing blockade. </span></li>
+    <li><span class="segment a-seg" data-start="410.76" data-end="418.36" title="6:50">This stimulation pattern refers to 4 identical stimuli at 2 hertz, 0.5 seconds apart, </span></li>
+    <li><span class="segment a-seg" data-start="418.36" data-end="425.24" title="6:58">therefore of a total of 2 seconds duration. It is applied no more often than every 10 seconds. </span></li>
+    <li><span class="segment a-seg" data-start="426.92" data-end="433.4" title="7:06">The acetylcholine receptor occupancy can be estimated based on the number of detectable twitches. </span></li>
+    <li><span class="segment a-seg" data-start="434.36" data-end="443.24" title="7:14">4 twitches suggest less than 75% receptor blockade. 3 twitches suggest 75% blockade. </span></li>
+    <li><span class="segment a-seg" data-start="444.04" data-end="453.08" title="7:24">2 twitches suggest 80% blockade. 1 twitch suggests 90% blockade and no twitches </span></li>
+    <li><span class="segment a-seg" data-start="453.08" data-end="460.04" title="7:33">suggests 100% receptor occupancy. A comparison is made between the ratios of the </span></li>
+    <li><span class="segment a-seg" data-start="460.04" data-end="467.08" title="7:40">fourth to the first twitch, known as the train of 4 ratio. For adequate respiratory function, </span></li>
+    <li><span class="segment a-seg" data-start="467.08" data-end="470.44" title="7:47">the train of 4 ratio must be greater than 70%. </span></li>
+    <li><span class="segment a-seg" data-start="473.16" data-end="479.88" title="7:53">Finally, double burst stimulation is used again to assess recovery from non-depolarizing blockade. </span></li>
+    <li><span class="segment a-seg" data-start="480.76" data-end="486.52" title="8:00">It allows a more accurate visual assessment than train of 4 for residual neuromuscular blockade. </span></li>
+    <li><span class="segment a-seg" data-start="487.72" data-end="495.32" title="8:07">The stimulation pattern usually consists of 2.50 hertz tetanic stimuli, each made up of 3 </span></li>
+    <li><span class="segment a-seg" data-start="495.32" data-end="501.72" title="8:15">square wave impulses of 20 milliseconds, applied with a 750 millisecond interval. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="513.8" onclick="seekTo(513.8)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="513.8" data-end="517.8" title="8:33">Can it differentiate between depolarizing and non-depolarizing agents? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="519.96" data-end="525.64" title="8:39">A drawing of response patterns following train of 4 stimulation, tetanus, and then further train </span></li>
+    <li><span class="segment a-seg" data-start="525.64" data-end="528.68" title="8:45">of 4 stimulation is the easiest way to answer this question. </span></li>
+    <li><span class="segment a-seg" data-start="530.92" data-end="537.0" title="8:50">There are characteristic stimulation patterns observed with depolarizing and non-depolarizing </span></li>
+    <li><span class="segment a-seg" data-start="537.08" data-end="543.88" title="8:57">agents. To start, by looking at the unblocked response, the observed response with normal </span></li>
+    <li><span class="segment a-seg" data-start="543.88" data-end="550.28" title="9:03">neuromuscular function is equal twitches in response to single electrical pulses or train of 4. </span></li>
+    <li><span class="segment a-seg" data-start="551.08" data-end="554.04" title="9:11">Sustained, tetanic contraction is demonstrated. </span></li>
+    <li><span class="segment a-seg" data-start="555.64" data-end="561.8" title="9:15">With depolarizing neuromuscular block, equal but reduced twitches are seen in response to train of </span></li>
+    <li><span class="segment a-seg" data-start="561.8" data-end="570.76" title="9:21">4, i.e. the train of 4 ratio is 1. Sustained, but reduced, tetanic contraction is demonstrated, </span></li>
+    <li><span class="segment a-seg" data-start="570.76" data-end="577.16" title="9:30">with neither fade nor post-tetanic facilitation. This is known as phase 1 block. </span></li>
+    <li><span class="segment a-seg" data-start="579.24" data-end="584.84" title="9:39">With non-depolarizing neuromuscular blockade, progressively decreasing twitches are seen with </span></li>
+    <li><span class="segment a-seg" data-start="584.92" data-end="592.12" title="9:44">train of 4. Tetanic contraction exhibits fade and post-tetanic facilitation is evident. </span></li>
+    <li><span class="segment a-seg" data-start="592.68" data-end="600.12" title="9:52">This is known as phase 2 block. Notably, if repeated doses of succesimethonium are given, </span></li>
+    <li><span class="segment a-seg" data-start="600.12" data-end="605.16" title="10:00">the twitch response may change from a phase 1 to a phase 2 block pattern. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="607.48" onclick="seekTo(607.48)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="607.48" data-end="610.92" title="10:07">What is the suggestive value of the TOF count prior to reversal? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="611.48" data-end="617.24" title="10:11">You may be shown an example of a device used to monitor neuromuscular blockade, </span></li>
+    <li><span class="segment a-seg" data-start="617.8" data-end="621.8" title="10:17">commonly an accelerometer, and ask to discuss how it works. </span></li>
+    <li><span class="segment a-seg" data-start="623.96" data-end="630.68" title="10:23">Train of 4 count of 3 or 4 should be present prior to administration of reversal agents. </span></li>
+    <li><span class="segment a-seg" data-start="630.68" data-end="638.12" title="10:30">This represents 75% or less receptor occupancy of acetylcholine receptors by neuromuscular blocking </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="638.2" onclick="seekTo(638.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="638.2" data-end="644.44" title="10:38">agents. What devices do you know of to accurately monitor neuromuscular blockade? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="646.76" data-end="651.24" title="10:46">There are several devices available to accurately monitor neuromuscular blockade. </span></li>
+    <li><span class="segment a-seg" data-start="651.88" data-end="657.96" title="10:51">These include mechanical force transducers, accelerometers, and electromiography. </span></li>
+    <li><span class="segment a-seg" data-start="659.32" data-end="661.96" title="10:59">Looking first at mechanical force transducers, </span></li>
+    <li><span class="segment a-seg" data-start="662.84" data-end="669.72" title="11:02">these devices work on the principle that tetanic stimulation of peripheral nerves causes tension </span></li>
+    <li><span class="segment a-seg" data-start="669.72" data-end="676.2" title="11:09">to develop within the muscle. The force of this isometric contraction is measured using a strain </span></li>
+    <li><span class="segment a-seg" data-start="676.2" data-end="684.12" title="11:16">gauge transducer, allowing a measure of neuromuscular function. A control response prior to administration </span></li>
+    <li><span class="segment a-seg" data-start="684.12" data-end="691.56" title="11:24">of neuromuscular blocking drugs must be obtained. Accelerometers are electronic devices that act to </span></li>
+    <li><span class="segment a-seg" data-start="691.56" data-end="699.0" title="11:31">transduce acceleration into electrical potentials that can be measured and displayed. The accelerometer </span></li>
+    <li><span class="segment a-seg" data-start="699.0" data-end="705.88" title="11:39">is usually attached to the thumb. We know that force equals mass times acceleration, </span></li>
+    <li><span class="segment a-seg" data-start="705.88" data-end="710.76" title="11:45">so for a given mass of thumb the acceleration is proportional to applied force. </span></li>
+    <li><span class="segment a-seg" data-start="712.44" data-end="718.6" title="11:52">Finally, electromiography uses EMG responses to assess neuromuscular function. </span></li>
+    <li><span class="segment a-seg" data-start="719.32" data-end="727.4" title="11:59">This technique requires placement of five ECG dots, two stimulating, two recording and one neutral. </span></li>
+    <li><span class="segment a-seg" data-start="728.28" data-end="733.96" title="12:08">The height of the EMG response, or the area under the response curve, can then be measured </span></li>
+    <li><span class="segment a-seg" data-start="733.96" data-end="744.12" title="12:13">and degree of neuromuscular blockade calculated. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

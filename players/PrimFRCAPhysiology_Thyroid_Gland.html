@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Thyroid Gland</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Thyroid Gland</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Thyroid_Gland.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">17 questions &nbsp;|&nbsp; 159 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="11.24" title="0:00">Thyroid. What can you tell me about the anatomy of the thyroid gland? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.24" data-end="18.72" title="0:11">The thyroid gland is situated in the pre-tracheal fascia anterior part of the neck. It is one </span></li>
+    <li><span class="segment a-seg" data-start="18.72" data-end="24.24" title="0:18">of the largest endocrine glands, wearing about 20 grams. It consists of two lobes lying </span></li>
+    <li><span class="segment a-seg" data-start="24.24" data-end="28.64" title="0:24">either side of the trachea with a small bridge of tissue connecting the lobes called </span></li>
+    <li><span class="segment a-seg" data-start="28.64" data-end="35.92" title="0:28">the isthmus. This lies across the trachea at the level of C6. The lateral lobes extend </span></li>
+    <li><span class="segment a-seg" data-start="35.92" data-end="42.08" title="0:35">from the sides of the thyroid cartilage down to the sixth tracheal ring. There is often </span></li>
+    <li><span class="segment a-seg" data-start="42.08" data-end="48.36" title="0:42">a pyramidal lobe projecting up from the isthmus on the left which represents the embryological </span></li>
+    <li><span class="segment a-seg" data-start="48.36" data-end="55.12" title="0:48">descent of the thyroid. It develops from a bud on the floor of the pharynx and descends </span></li>
+    <li><span class="segment a-seg" data-start="55.12" data-end="62.24" title="0:55">into its final position in the neck. The anatomical relations of the thyroid are anteriorly </span></li>
+    <li><span class="segment a-seg" data-start="62.24" data-end="70.24" title="1:02">the strap muscles overlapped by the sternoclider mastoids. The anterior jugular vein runs anteriorly </span></li>
+    <li><span class="segment a-seg" data-start="70.24" data-end="79.0" title="1:10">over the thyroid isthmus. Deep to the thyroid lies the larynx and trachea and further posteriorly </span></li>
+    <li><span class="segment a-seg" data-start="79.0" data-end="85.68" title="1:19">lie the pharynx and esophagus with the crotted sheath on either side. Between the trachea </span></li>
+    <li><span class="segment a-seg" data-start="85.68" data-end="91.96" title="1:25">and esophagus lies the recurrent laryngeal nerve and deep to the upper lobe of the thyroid </span></li>
+    <li><span class="segment a-seg" data-start="91.96" data-end="98.28" title="1:31">lies the external branch of the superior laryngeal nerve en route to supply the cricothyroid </span></li>
+    <li><span class="segment a-seg" data-start="98.28" data-end="105.24" title="1:38">muscle. The blood supply to the thyroid is one of the richest of any organ and consists </span></li>
+    <li><span class="segment a-seg" data-start="105.24" data-end="111.2" title="1:45">of three archeries and three veins. The superior thyroid artery from the internal </span></li>
+    <li><span class="segment a-seg" data-start="111.2" data-end="116.96" title="1:51">carotid and inferior thyroid artery from the thyroid-servical trunk of the first part of </span></li>
+    <li><span class="segment a-seg" data-start="116.96" data-end="124.4" title="1:56">the subclavian supply the upper pole and inferior and posterior part of the gland respectively. </span></li>
+    <li><span class="segment a-seg" data-start="124.4" data-end="131.24" title="2:04">The thyroid-ema artery is absent in many people. When present it arises from the archer they </span></li>
+    <li><span class="segment a-seg" data-start="131.24" data-end="137.28" title="2:11">are the arterial artery or the brachochophallic artery. The superior and middle thyroid veins </span></li>
+    <li><span class="segment a-seg" data-start="137.28" data-end="143.24" title="2:17">drain into the internal jugular vein and the inferior thyroid vein drains into the brachochophallic </span></li>
+    <li><span class="segment a-seg" data-start="143.24" data-end="152.8" title="2:23">veins. What do you know about the histological composition of the thyroid? It would be a good </span></li>
+    <li><span class="segment a-seg" data-start="152.8" data-end="159.72" title="2:32">idea to sketch a picture to help illustrate your answer. The thyroid tissue is composed </span></li>
+    <li><span class="segment a-seg" data-start="159.72" data-end="167.52" title="2:39">of follicles. These consist of cuboidal cells forming a sphere in which there is a protein-rich </span></li>
+    <li><span class="segment a-seg" data-start="167.52" data-end="175.76" title="2:47">material called colloid. The colloid is made up of phyroglobulin. Phyroglobulin is a large </span></li>
+    <li><span class="segment a-seg" data-start="175.76" data-end="183.36" title="2:55">glycoprotein synthesized in the rough endoplasmic reticulum of the cells and the Golgi apparatus </span></li>
+    <li><span class="segment a-seg" data-start="183.36" data-end="189.08" title="3:03">adds on a carbohydrate moiety to form thiroglobulin. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="189.08" onclick="seekTo(189.08)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="189.08" data-end="198.92" title="3:09">How is thyroid hormone formed? There are two main thyroid hormones, thyroxine </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="198.92" data-end="207.4" title="3:18">or T4 and triiodothyronine or T3. These are formed from my ordination of the amino acid </span></li>
+    <li><span class="segment a-seg" data-start="207.4" data-end="214.44" title="3:27">tyrosine. Iodine is obtained from the diet in the form of iodide and actively taken up </span></li>
+    <li><span class="segment a-seg" data-start="214.44" data-end="220.92" title="3:34">into the thyroid follicular cells. Here it diffuses to the apical surface of the cell </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="220.92" onclick="seekTo(220.92)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="220.92" data-end="226.88" title="3:40">where it is oxidized to iodine and diffuses into the adjacent colloid where it is stored </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="226.88" data-end="236.16" title="3:46">as thiroglobulin. Cell service enzymes catalyze the iodination of tyrosine residues in thiroglobulin </span></li>
+    <li><span class="segment a-seg" data-start="236.16" data-end="247.04" title="3:56">to form two compounds, monoiodo tyrosine or MIT and diiodo tyrosine or DIT. Coupling </span></li>
+    <li><span class="segment a-seg" data-start="247.04" data-end="255.84" title="4:07">of these molecules form the precursors of T3 and T4. Two DIT molecules form the precursor </span></li>
+    <li><span class="segment a-seg" data-start="255.84" data-end="264.44" title="4:15">of T4 and one DIT and one MIT form the precursor of T3. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="264.44" onclick="seekTo(264.44)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="264.44" data-end="270.76" title="4:24">When the thyroid cells are stimulated to produce thyroid hormones, vily extend from the </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="270.76" data-end="278.4" title="4:30">follicular cells and engulf some of the colloid. These thiroglobulin containing colloid droplets </span></li>
+    <li><span class="segment a-seg" data-start="278.4" data-end="286.56" title="4:38">are combined in the cell with lysosymes. The lysosymes contain proteolytic enzymes which </span></li>
+    <li><span class="segment a-seg" data-start="286.56" data-end="293.92" title="4:46">break down the thiroglobulin to produce T3 and T4. The hormones are then released into </span></li>
+    <li><span class="segment a-seg" data-start="293.92" data-end="302.34" title="4:53">the general circulation. There are two forms of thyroid hormone T3 and T4. T4 is the principal </span></li>
+    <li><span class="segment a-seg" data-start="302.34" data-end="310.12" title="5:02">secretion with much smaller secretions of T3. However, T3 is much more potent and tissues </span></li>
+    <li><span class="segment a-seg" data-start="310.12" data-end="317.4" title="5:10">convert T4 to T3. What factors stimulate the synthesis and secretion </span></li>
+    <li><span class="segment a-seg" data-start="317.4" data-end="326.76" title="5:17">of thyroid hormone? Thyroid hormone synthesis is stimulated by thyroid stimulating hormone </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="326.76" onclick="seekTo(326.76)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="326.76" data-end="333.16" title="5:26">which is released from the anterior pituitary. This in turn is controlled by thyroid tropin </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="333.16" data-end="340.44" title="5:33">releasing hormone which is released from the hypothalamus. The hypothalamus releases TRH </span></li>
+    <li><span class="segment a-seg" data-start="340.44" data-end="346.44" title="5:40">in response to signals from higher centers in the brain. For example, the thermoregulatory </span></li>
+    <li><span class="segment a-seg" data-start="346.44" data-end="353.92" title="5:46">center in response to reduced temperature. The subsequent release of TSH results in increased </span></li>
+    <li><span class="segment a-seg" data-start="353.92" data-end="361.28" title="5:53">synthesis and release of T3 and T4. These thyroid hormones exert a negative feedback effect </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="375.68" onclick="seekTo(375.68)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="375.68" data-end="382.6" title="6:15">How is thyroid hormone transported? Thyroid hormone is fairly insoluble therefore </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="382.6" data-end="389.8" title="6:22">it is transported bound to plasma proteins. These proteins are mostly thyroid binding globulin </span></li>
+    <li><span class="segment a-seg" data-start="389.8" data-end="396.4" title="6:29">and also to a lesser extent albumin. T4 is more closely associated with plasma proteins </span></li>
+    <li><span class="segment a-seg" data-start="396.4" data-end="404.2" title="6:36">than T3 and therefore more free T3 is available. Consequently, it is removed from the circulation </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="404.2" onclick="seekTo(404.2)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="404.2" data-end="412.52" title="6:44">more rapidly. What are the functions of thyroid hormone? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="412.52" data-end="418.24" title="6:52">Thyroid hormone has many actions. It primarily controls the basic metabolic rate and the </span></li>
+    <li><span class="segment a-seg" data-start="418.24" data-end="424.2" title="6:58">production of heat. It works slowly and has a prolonged period of action. High levels </span></li>
+    <li><span class="segment a-seg" data-start="424.2" data-end="429.88" title="7:04">of thyroid hormone cause most issues excluding the brain to increase their basal metabolic </span></li>
+    <li><span class="segment a-seg" data-start="429.88" data-end="436.84" title="7:09">rate and oxygen consumption. Therefore, high levels increase myocardial contractility and </span></li>
+    <li><span class="segment a-seg" data-start="436.84" data-end="444.2" title="7:16">heart rate to aid increased oxygen delivery. For the same reason, ventilation increases </span></li>
+    <li><span class="segment a-seg" data-start="444.2" data-end="452.2" title="7:24">and red cell concentration rises. Thyroid hormone enhances the glycogenic effect of insulin and </span></li>
+    <li><span class="segment a-seg" data-start="452.2" data-end="460.2" title="7:32">the effects of catecholamines by increasing the number and sensitivity of beta adrenoseptors. </span></li>
+    <li><span class="segment a-seg" data-start="460.2" data-end="466.12" title="7:40">They enhance fat storage in normal quantities but in high concentrations they cause an imbalance </span></li>
+    <li><span class="segment a-seg" data-start="466.12" data-end="472.08" title="7:46">between fat synthesis and breakdown resulting in increased breakdown of fats and proteins </span></li>
+    <li><span class="segment a-seg" data-start="472.08" data-end="479.4" title="7:52">and resulting in the loss of fat stores and lean body mass. Thyroid hormones also increase </span></li>
+    <li><span class="segment a-seg" data-start="479.4" data-end="485.32" title="7:59">growth hormone levels. They are vital in growth and development of the nervous system </span></li>
+    <li><span class="segment a-seg" data-start="485.32" data-end="492.04" title="8:05">and they influence mental alertness and speed of nerve conduction. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="492.04" onclick="seekTo(492.04)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="492.04" data-end="500.28" title="8:12">What are the causes of hyperthyroidism? Excess thyroid hormone results in hyperthyroidism </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="500.28" data-end="508.12" title="8:20">or thyroid toxicosis. There are many causes of hyperthyroidism. 99% of cases are due to </span></li>
+    <li><span class="segment a-seg" data-start="508.12" data-end="516.6" title="8:28">autoimmune disease, usually Graves disease. In Graves disease antibodies bind to and activate </span></li>
+    <li><span class="segment a-seg" data-start="516.6" data-end="525.08" title="8:36">TSH receptors causing increased unregulated production of thyroid hormone. This abnormality </span></li>
+    <li><span class="segment a-seg" data-start="525.08" data-end="532.84" title="8:45">can be triggered in pregnancy, iodine excess, lithium therapy, viral or bacterial infection </span></li>
+    <li><span class="segment a-seg" data-start="532.84" data-end="538.84" title="8:52">and withdrawal of glucocorticoids. It is 7 to 10 times more common in women. </span></li>
+    <li><span class="segment a-seg" data-start="539.96" data-end="548.36" title="8:59">Other causes of hyperthyroidism are carcinoma, increased TSH secretion or administration of </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="548.36" onclick="seekTo(548.36)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="548.36" data-end="555.24" title="9:08">exogenous thyroid hormones. What are the features of hyperthyroidism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="555.88" data-end="563.56" title="9:15">The features of hyperthyroidism can be divided into general features and specific I and cardiac </span></li>
+    <li><span class="segment a-seg" data-start="563.56" data-end="571.72" title="9:23">features. General features include weight loss, malaise, tremor, heat intolerance, proximal </span></li>
+    <li><span class="segment a-seg" data-start="571.72" data-end="580.6" title="9:31">myopathy, gynecomastia and agroita. I features include lid retraction, proptosis and occasionally </span></li>
+    <li><span class="segment a-seg" data-start="580.68" data-end="589.08" title="9:40">visual disturbances. Cardiac features include palpitations, atrial fibrillation, tachycardia </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="589.08" onclick="seekTo(589.08)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="589.08" data-end="596.2" title="9:49">and sometimes cardiac failure. What are the possible anesthetic implications of hyperthyroidism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="598.6" data-end="605.72" title="9:58">The anesthetic considerations may be broken down into pre-intra and post-operative considerations. </span></li>
+    <li><span class="segment a-seg" data-start="606.36" data-end="611.8" title="10:06">Pre-operatively, the thyroid function should be checked and the possibility of other autoimmune </span></li>
+    <li><span class="segment a-seg" data-start="611.8" data-end="618.68" title="10:11">diseases explored. Airway obstruction should be excluded clinically and if necessary with imaging </span></li>
+    <li><span class="segment a-seg" data-start="618.68" data-end="625.48" title="10:18">such as a chest x-ray with thoracic inlet views. Damage to laryngeal nerves should be considered </span></li>
+    <li><span class="segment a-seg" data-start="625.48" data-end="633.16" title="10:25">and assessed if necessary. Jokeal intubation may be difficult and reinforced tubes may be necessary. </span></li>
+    <li><span class="segment a-seg" data-start="633.24" data-end="640.04" title="10:33">Intraoperatively, patients undergoing thyroid surgery have a risk of bleeding which can be </span></li>
+    <li><span class="segment a-seg" data-start="640.04" data-end="646.36" title="10:40">profuse and adrenaline solutions can be injected as well as hypotensive and head up anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="647.72" data-end="654.6" title="10:47">Patients are at a higher risk of arrhythmias due to poor thyroid control and possible inadvertent </span></li>
+    <li><span class="segment a-seg" data-start="654.6" data-end="662.36" title="10:54">carotid sinus massage. Post-operatively airway obstruction is a significant risk if the patient </span></li>
+    <li><span class="segment a-seg" data-start="662.36" data-end="668.52" title="11:02">has undergone thyroid surgery. This may be due to hemorrhage, tracheo-malaysia, </span></li>
+    <li><span class="segment a-seg" data-start="669.16" data-end="676.44" title="11:09">laryngeal nerve damage, hypocalcemia causing tetany due to hypoparathyroidism and edema. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="678.6" onclick="seekTo(678.6)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="678.6" data-end="680.76" title="11:18">What are the causes of hypothyroidism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="683.0" data-end="689.32" title="11:23">An underactive thyroid can be congenital or acquired. Congenital hypothyroidism is rare. </span></li>
+    <li><span class="segment a-seg" data-start="689.96" data-end="697.08" title="11:29">Acquired is more common and affects 2-4% of women of all ages. It is 10 times less common in men. </span></li>
+    <li><span class="segment a-seg" data-start="697.96" data-end="704.76" title="11:37">It is most caused by iodine deficiency in the developing world. Other causes include autoimmune </span></li>
+    <li><span class="segment a-seg" data-start="704.76" data-end="713.72" title="11:44">disease called Hashimoto's thyroiditis, surgery, radioidine therapy or an excessive iodine intake. </span></li>
+    <li><span class="segment a-seg" data-start="713.88" data-end="719.56" title="11:53">It can also follow treatment with other drugs such as amiodarone and lithium. </span></li>
+    <li><span class="segment a-seg" data-start="720.68" data-end="723.48" title="12:00">More rarely it can be due to pituitary disease. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="725.96" onclick="seekTo(725.96)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="725.96" data-end="728.12" title="12:05">What are the features of hypothyroidism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="730.6" data-end="735.72" title="12:10">The features of hypothyroidism can be divided into general and cardiac features. </span></li>
+    <li><span class="segment a-seg" data-start="736.76" data-end="742.6" title="12:16">The general features are lethargy, delayed tendon reflexes, coarse skin and hair, </span></li>
+    <li><span class="segment a-seg" data-start="743.16" data-end="751.24" title="12:23">increased weight, reduced appetite, constipation, horse voice, a lower temperature, menoragia, </span></li>
+    <li><span class="segment a-seg" data-start="751.96" data-end="758.44" title="12:31">myopathy, confusion, a mixodema coma and criticism in children. </span></li>
+    <li><span class="segment a-seg" data-start="759.8" data-end="765.48" title="12:39">Cardiac features are bradycardia, cardiomegalae and sometimes a pericardial effusion. </span></li>
+    <li><span class="segment a-seg" data-start="766.84" data-end="769.88" title="12:46">High cholesterol and ischemic heart disease may occur. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="769.88" onclick="seekTo(769.88)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="769.88" data-end="775.08" title="12:49">What are the anesthetic considerations and hypothyroidism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="777.72" data-end="782.84" title="12:57">Anesthetic considerations include the possibility of other autoimmune diseases being present. </span></li>
+    <li><span class="segment a-seg" data-start="783.88" data-end="790.36" title="13:03">Calm dioxide and heat production are reduced because of slower metabolic rate. Also, drug </span></li>
+    <li><span class="segment a-seg" data-start="790.36" data-end="795.72" title="13:10">metabolism and excretion is reduced leading to higher sensitivity to depressant drugs, </span></li>
+    <li><span class="segment a-seg" data-start="795.72" data-end="797.32" title="13:15">particularly opioids. </span></li>
+    <li><span class="segment a-seg" data-start="798.6" data-end="801.08" title="13:18">Hypoventilation and coma may occur. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="803.4" onclick="seekTo(803.4)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="803.4" data-end="805.48" title="13:23">What are the functions of calcium in the body? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="807.88" data-end="811.48" title="13:27">Calcium has several functions vital to physiological processes. </span></li>
+    <li><span class="segment a-seg" data-start="812.28" data-end="816.68" title="13:32">Plasma calcium is essential to the permeability of nerve tissues to sodium ions. </span></li>
+    <li><span class="segment a-seg" data-start="817.4" data-end="822.28" title="13:37">If calcium levels fall, nerves spontaneously depolarize causing tetany. </span></li>
+    <li><span class="segment a-seg" data-start="823.16" data-end="827.0" title="13:43">If respiratory muscles are affected, the subject is unable to breathe. </span></li>
+    <li><span class="segment a-seg" data-start="828.12" data-end="833.88" title="13:48">Calcium functions as an intracellular messenger, mostly mediating the actions of hormones. </span></li>
+    <li><span class="segment a-seg" data-start="834.92" data-end="839.24" title="13:54">It is also crucial to excitation contraction coupling in muscle </span></li>
+    <li><span class="segment a-seg" data-start="839.24" data-end="842.2" title="13:59">and to astylcholine release at the neuromuscular junction. </span></li>
+    <li><span class="segment a-seg" data-start="843.4" data-end="848.44" title="14:03">Calcium is involved in blood clotting and in the function of many enzyme systems and protein </span></li>
+    <li><span class="segment a-seg" data-start="848.44" data-end="853.4" title="14:08">secretion. It also helps in the control of the body's acid-based status. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="856.04" onclick="seekTo(856.04)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="856.04" data-end="857.88" title="14:16">How is calcium present in the body? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="860.6" data-end="863.4" title="14:20">99% of the calcium in the body is in bone. </span></li>
+    <li><span class="segment a-seg" data-start="864.2" data-end="869.96" title="14:24">0.3% is in muscle and 0.7% is contained in other tissues. </span></li>
+    <li><span class="segment a-seg" data-start="870.92" data-end="875.08" title="14:30">The plasma calcium is normally about 10 milligrams per hundred mils. </span></li>
+    <li><span class="segment a-seg" data-start="876.04" data-end="879.4" title="14:36">40% of this is protein-bound mostly to albumin. </span></li>
+    <li><span class="segment a-seg" data-start="880.36" data-end="886.76" title="14:40">10% is complexed with other molecules such as phosphate and bicarbonate and 50% is ionized. </span></li>
+    <li><span class="segment a-seg" data-start="887.56" data-end="894.04" title="14:47">It is the ionized fraction that is active and is therefore under tight homeostatic control. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="896.44" onclick="seekTo(896.44)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="896.44" data-end="900.04" title="14:56">How is phosphate present in the body and what are its major functions? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="900.04" data-end="905.08" title="15:00">80% of phosphate is in the bone. </span></li>
+    <li><span class="segment a-seg" data-start="905.72" data-end="910.92" title="15:05">15% is in soft tissue and only 0.1% is in extracellular fluid. </span></li>
+    <li><span class="segment a-seg" data-start="911.8" data-end="914.76" title="15:11">It has several essential physiological functions. </span></li>
+    <li><span class="segment a-seg" data-start="915.56" data-end="922.68" title="15:15">It is involved in cell membranes, enzyme regulation, energy storage as ATP, </span></li>
+    <li><span class="segment a-seg" data-start="923.64" data-end="929.0" title="15:23">oxygen transport in 2-3 diphosphoglycerate and in acid-based buffering. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="930.92" onclick="seekTo(930.92)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="930.92" data-end="933.96" title="15:30">How is calcium homeostasis achieved? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="936.44" data-end="940.28" title="15:36">Calcium homeostasis is achieved by a balance between three hormones, </span></li>
+    <li><span class="segment a-seg" data-start="940.84" data-end="945.72" title="15:40">parathyroid hormone, calcitonin and vitamin D metabolites. </span></li>
+    <li><span class="segment a-seg" data-start="946.84" data-end="953.24" title="15:46">These hormones act on bone, the GI tract and the kidney to regulate the extracellular calcium </span></li>
+    <li><span class="segment a-seg" data-start="953.24" data-end="959.8" title="15:53">concentration. Parathyroid hormone is a polypeptide produced in the chief cells of the </span></li>
+    <li><span class="segment a-seg" data-start="959.8" data-end="967.24" title="15:59">parathyroid glands. A decrease in plasma calcium stimulates parathyroid hormone secretion. </span></li>
+    <li><span class="segment a-seg" data-start="968.36" data-end="974.52" title="16:08">Parathyroid hormone then mobilizes calcium from bone stores by stimulating osteoclasts. </span></li>
+    <li><span class="segment a-seg" data-start="975.8" data-end="982.28" title="16:15">It also increases the gastrointestinal absorption of calcium and phosphate indirectly </span></li>
+    <li><span class="segment a-seg" data-start="982.28" data-end="989.48" title="16:22">by the production of a vitamin D metabolite, 125 hydroxycholine calciterole. </span></li>
+    <li><span class="segment a-seg" data-start="991.4" data-end="997.64" title="16:31">Calcytonin is a 32 amino acid polypeptide produced by the thyroid's paraffylicular </span></li>
+    <li><span class="segment a-seg" data-start="997.64" data-end="1004.12" title="16:37">sea cells. It has a minor role in calcium homeostasis as without it other mechanisms </span></li>
+    <li><span class="segment a-seg" data-start="1004.92" data-end="1008.44" title="16:44">adequately maintain plasma calcium within normal limits. </span></li>
+    <li><span class="segment a-seg" data-start="1009.16" data-end="1015.4" title="16:49">It is secreted in response to an increase in plasma calcium and an increase in some </span></li>
+    <li><span class="segment a-seg" data-start="1015.4" data-end="1023.24" title="16:55">gastrointestinal hormones such as gastrin. Its actions are to increase deposition of calcium </span></li>
+    <li><span class="segment a-seg" data-start="1023.24" data-end="1029.88" title="17:03">in bone by inhibiting osteoclasts. It also has a weak action on the kidney decreasing </span></li>
+    <li><span class="segment a-seg" data-start="1029.88" data-end="1038.04" title="17:09">tubular reabsorption of calcium and phosphate. Vitamin D3, or choline calciferal, comes from </span></li>
+    <li><span class="segment a-seg" data-start="1038.04" data-end="1045.4" title="17:18">the diet or the action of ultraviolet light on the skin. It is modified by the liver, </span></li>
+    <li><span class="segment a-seg" data-start="1045.4" data-end="1053.56" title="17:25">then by the kidney, to form 125 hydroxycholine calciferal which is hormonally active. </span></li>
+    <li><span class="segment a-seg" data-start="1054.76" data-end="1059.88" title="17:34">The conversion to the active form is controlled by parathyroid hormone acting on the kidney. </span></li>
+    <li><span class="segment a-seg" data-start="1061.0" data-end="1067.08" title="17:41">If calcium levels fall, parathyroid hormone levels increase and the kidney converts more </span></li>
+    <li><span class="segment a-seg" data-start="1067.16" data-end="1074.52" title="17:47">vitamin D3 to its active metabolite. This works to increase calcium levels by promoting calcium </span></li>
+    <li><span class="segment a-seg" data-start="1074.52" data-end="1078.76" title="17:54">and phosphate reabsorption in the kidney and gastrointestinal tract. </span></li>
+    <li><span class="segment a-seg" data-start="1080.04" data-end="1086.76" title="18:00">It works mostly in the gastrointestinal tract by up-regulating the number and activity of the </span></li>
+    <li><span class="segment a-seg" data-start="1086.76" data-end="1090.68" title="18:06">calcium transport proteins in intestinal mucosal cells. </span></li>
+    <li><span class="segment a-seg" data-start="1091.56" data-end="1099.96" title="18:11">125 hydroxycholine calciferal levels also increase in response to a low phosphate as its effects </span></li>
+    <li><span class="segment a-seg" data-start="1099.96" data-end="1106.6" title="18:19">are to increase plasma calcium and phosphate levels. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

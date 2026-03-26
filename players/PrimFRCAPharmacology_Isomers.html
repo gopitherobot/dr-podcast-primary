@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Isomers</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Isomers</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Isomers.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 96 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="14.04" title="0:00">This is a common question, and it is important to have a succinct answer. Most people know </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="14.04" onclick="seekTo(14.04)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="14.04" data-end="20.72" title="0:14">what isomers are but are unable to give a good definition, make sure you can. Isomers </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="20.72" data-end="26.48" title="0:20">are chemical compounds which have the same molecular formula and therefore the same molecular </span></li>
+    <li><span class="segment a-seg" data-start="26.48" data-end="33.76" title="0:26">weight but have a different structural arrangement. As a result of the different structural </span></li>
+    <li><span class="segment a-seg" data-start="33.76" data-end="38.84" title="0:33">arrangements they have different physical or chemical properties. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="38.84" onclick="seekTo(38.84)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="38.84" data-end="42.32" title="0:38">What are the different types of isomers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="42.32" data-end="46.2" title="0:42">Regardless of how well they know it, it is common for candidates to get confused about </span></li>
+    <li><span class="segment a-seg" data-start="46.2" data-end="51.4" title="0:46">the different types of isomers in the exam. Think it through carefully before answering. </span></li>
+    <li><span class="segment a-seg" data-start="51.4" data-end="55.76" title="0:51">In addition you may find it helpful to write down the different classes and their subdivisions </span></li>
+    <li><span class="segment a-seg" data-start="55.76" data-end="59.04" title="0:55">as you are explaining it. </span></li>
+    <li><span class="segment a-seg" data-start="59.04" data-end="66.36" title="0:59">There are two main classes of isomers, structural isomers and stereoisomers. Structural isomers </span></li>
+    <li><span class="segment a-seg" data-start="66.36" data-end="72.68" title="1:06">have identical chemical formulae but a different order of atomic bonds, hence they have different </span></li>
+    <li><span class="segment a-seg" data-start="72.68" data-end="79.56" title="1:12">chemical structures. Depending on the degree of structural similarity between the two isomers </span></li>
+    <li><span class="segment a-seg" data-start="79.64" data-end="86.2" title="1:19">their pharmacological effect may range from identical to markedly different. Structural </span></li>
+    <li><span class="segment a-seg" data-start="86.2" data-end="94.0" title="1:26">isomers can be further subclassified as chain structuralizomers, positional structuralizomers </span></li>
+    <li><span class="segment a-seg" data-start="94.0" data-end="103.4" title="1:34">and dynamic structuralizomers also called tautomerism. Stereoisomers have both the same atoms and the </span></li>
+    <li><span class="segment a-seg" data-start="103.44" data-end="110.44" title="1:43">same bond structures as each other but they have a different three-dimensional configuration. </span></li>
+    <li><span class="segment a-seg" data-start="112.36" data-end="119.36" title="1:52">Stereoisomers can be subclassified as optical stereoisomers and geometric stereoisomers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="123.0" onclick="seekTo(123.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="123.0" data-end="128.08" title="2:03">Can you tell me more about the different types of structural isomers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="128.08" data-end="135.08" title="2:08">The three different types of structuralizomers are chain structuralizomers, positional structuralizomers </span></li>
+    <li><span class="segment a-seg" data-start="135.36" data-end="142.52" title="2:15">and dynamic structuralizomers. Chainizomers are compounds where the carbon chain alters </span></li>
+    <li><span class="segment a-seg" data-start="142.52" data-end="149.52" title="2:22">but the function groups remain the same. Butane and isobutene are an example of chain structuralizomers. </span></li>
+    <li><span class="segment a-seg" data-start="150.52" data-end="156.52" title="2:30">Position structuralizomers in contrast to chain structuralizomers have the same basic </span></li>
+    <li><span class="segment a-seg" data-start="156.52" data-end="163.52" title="2:36">chain structure but the functional groups are in different positions. Isoflurane and </span></li>
+    <li><span class="segment a-seg" data-start="163.52" data-end="170.52" title="2:43">enflurane are examples of position structuralizomers. Dynamic structuralizomers or tautomerism is </span></li>
+    <li><span class="segment a-seg" data-start="172.52" data-end="178.52" title="2:52">the term given when a molecule exists in two different forms, often depending on the physical </span></li>
+    <li><span class="segment a-seg" data-start="179.52" data-end="186.52" title="2:59">environment. For example, midazolam is ionized at pH of four but changes structure by forming </span></li>
+    <li><span class="segment a-seg" data-start="187.84" data-end="194.84" title="3:07">a seven-membered ring unionized at a physiological pH, rendering it lipid soluble. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="196.12" onclick="seekTo(196.12)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="196.12" data-end="201.32" title="3:16">Can you give some examples of stereoisomers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="201.32" data-end="207.32" title="3:21">As I mentioned earlier, there are two types of stereoisomers, geometric and optical. Geometric </span></li>
+    <li><span class="segment a-seg" data-start="207.32" data-end="213.8" title="3:27">isomers have the same chemical constituents and the same covalent bonds but a difference </span></li>
+    <li><span class="segment a-seg" data-start="213.8" data-end="220.48" title="3:33">in the spatial arrangement of atoms. Geometric isomers occur when a molecule has two dissimilar </span></li>
+    <li><span class="segment a-seg" data-start="220.48" data-end="227.64" title="3:40">groups attached to two carbon atoms, linked either by a double bond or a ring structure. </span></li>
+    <li><span class="segment a-seg" data-start="227.64" data-end="233.04" title="3:47">If the two groups of atoms are on the same side of the covalent bond or ring, then this </span></li>
+    <li><span class="segment a-seg" data-start="233.12" data-end="239.2" title="3:53">arrangement is called cis. However, if the atoms are on opposite sides of the covalent </span></li>
+    <li><span class="segment a-seg" data-start="239.2" data-end="246.2" title="3:59">bond or ring, then this is called trans. Mivacurium contains three geometric isomers. </span></li>
+    <li><span class="segment a-seg" data-start="247.36" data-end="254.36" title="4:07">The majority of the solution is the trans trans isomer. A third is the trans cis isomer and </span></li>
+    <li><span class="segment a-seg" data-start="254.36" data-end="261.36" title="4:14">only six percent is the cis cis isomer. Atrocurium has ten stereoisomers, of which cis atrocurium </span></li>
+    <li><span class="segment a-seg" data-start="262.36" data-end="269.36" title="4:22">is one of them. Opticalizomers are molecules which appear to be mirror images of each other </span></li>
+    <li><span class="segment a-seg" data-start="269.36" data-end="274.36" title="4:29">and could not be superimposed. They will contain at least one chiral center. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="278.36" onclick="seekTo(278.36)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="278.36" data-end="280.36" title="4:38">What is a chiral center? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="283.36" data-end="289.36" title="4:43">A chiral center is a carbon atom or a quaternary nitrogen surrounded by four different chemical </span></li>
+    <li><span class="segment a-seg" data-start="290.36" data-end="297.36" title="4:50">groups. The different groups are arranged around the central carbon. One group extends vertically </span></li>
+    <li><span class="segment a-seg" data-start="297.36" data-end="304.36" title="4:57">from carbon atom, while the other three groups point to the vertices of the tetrahedron. </span></li>
+    <li><span class="segment a-seg" data-start="305.36" data-end="310.36" title="5:05">This arrangement means that there are two possible arrangements of the atoms, which are mirror </span></li>
+    <li><span class="segment a-seg" data-start="310.36" data-end="315.36" title="5:10">images of each other and therefore cannot be superimposed. </span></li>
+    <li><span class="segment a-seg" data-start="315.36" data-end="321.36" title="5:15">This is often described as the property of handedness, and in fact the word chiral originates </span></li>
+    <li><span class="segment a-seg" data-start="321.36" data-end="328.36" title="5:21">from the Greek word for hand. The right hand is a mirror image of the left hand, yet they </span></li>
+    <li><span class="segment a-seg" data-start="328.36" data-end="335.36" title="5:28">cannot be superimposed. All optical stereoisomers are optically active, which means that they </span></li>
+    <li><span class="segment a-seg" data-start="335.36" data-end="342.36" title="5:35">will rotate the plane of polarized light. One isomer will rotate the light to the left, </span></li>
+    <li><span class="segment a-seg" data-start="342.36" data-end="349.36" title="5:42">and the other will rotate it to the right. Another name for optical stereoisomers is enantiomers. </span></li>
+    <li><span class="segment a-seg" data-start="352.36" data-end="361.36" title="5:52">Optical stereoisomers have the same pharmacochemical properties, such as the boiling point, density, </span></li>
+    <li><span class="segment a-seg" data-start="361.36" data-end="367.36" title="6:01">and color. So if the drag action depends on these pharmacochemical properties, then all </span></li>
+    <li><span class="segment a-seg" data-start="367.36" data-end="374.36" title="6:07">the enantiomers can be expected to have similar actions. However, if the action of the drug </span></li>
+    <li><span class="segment a-seg" data-start="374.36" data-end="380.36" title="6:14">depends on binding to a receptor, then the conformational differences of the enantiomers </span></li>
+    <li><span class="segment a-seg" data-start="380.36" data-end="387.36" title="6:20">will lead to marked differences in the activity of the different optical isomers. </span></li>
+    <li><span class="segment a-seg" data-start="393.36" data-end="398.36" title="6:33">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="398.36" onclick="seekTo(398.36)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="398.36" data-end="404.36" title="6:38">How are different optical stereoisomers named? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="404.36" data-end="411.36" title="6:44">Optical stereoisomers were previously named according to which way they rotated plane </span></li>
+    <li><span class="segment a-seg" data-start="411.36" data-end="418.36" title="6:51">polarized light. Dextro-rotatory to the right and levo-rotatory to the left. </span></li>
+    <li><span class="segment a-seg" data-start="419.36" data-end="425.36" title="6:59">This naming system has now been replaced by the absolute arrangement of the atoms of the four groups </span></li>
+    <li><span class="segment a-seg" data-start="425.36" data-end="431.36" title="7:05">surrounding the carbon atom. It requires knowledge about the atomic numbers for the atoms. </span></li>
+    <li><span class="segment a-seg" data-start="431.36" data-end="437.36" title="7:11">Firstly, the atom of the lowest atomic number is identified, and the observer imagines </span></li>
+    <li><span class="segment a-seg" data-start="437.36" data-end="444.36" title="7:17">this lies behind the plane of the page. The other three atoms now line on this plane </span></li>
+    <li><span class="segment a-seg" data-start="444.36" data-end="450.36" title="7:24">and their atomic number identified. If their atomic numbers descend in a clockwise fashion, </span></li>
+    <li><span class="segment a-seg" data-start="450.36" data-end="457.36" title="7:30">then they are labelled R or rectus. If they descend in an anti-clockwise manner, </span></li>
+    <li><span class="segment a-seg" data-start="457.36" data-end="461.36" title="7:37">then they are labelled S for sinister. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="461.36" onclick="seekTo(461.36)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="461.36" data-end="465.36" title="7:41">What is a racemic mixture? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="465.36" data-end="471.36" title="7:45">A racemic solution is one that contains equal proportions of different enantiomers. </span></li>
+    <li><span class="segment a-seg" data-start="471.36" data-end="478.36" title="7:51">Examples of racemic mixtures that we use frequently in anesthesia include the volatile agents </span></li>
+    <li><span class="segment a-seg" data-start="478.36" data-end="485.36" title="7:58">with the exception of cevo-flurane, the local anesthetic bupivacane and atropine. </span></li>
+    <li><span class="segment a-seg" data-start="485.36" data-end="491.36" title="8:05">In racemic mixtures, even though there are equal proportions of two different enantiomers, </span></li>
+    <li><span class="segment a-seg" data-start="491.36" data-end="495.36" title="8:11">one of the enantiomers may be responsible for all the side effects, </span></li>
+    <li><span class="segment a-seg" data-start="495.36" data-end="501.36" title="8:15">whilst the other enantiomers may confer the majority of the activity of the drug. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="501.36" onclick="seekTo(501.36)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="501.36" data-end="506.36" title="8:21">What is an enantiopure preparation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="506.36" data-end="511.36" title="8:26">This is a preparation of a drug which only contains one enantiomer. </span></li>
+    <li><span class="segment a-seg" data-start="511.36" data-end="518.36" title="8:31">In general, the sinister or S form has a better pharmacokinetic and pharmacodynamic profile </span></li>
+    <li><span class="segment a-seg" data-start="518.36" data-end="521.36" title="8:38">than the rectus or R form. </span></li>
+    <li><span class="segment a-seg" data-start="521.36" data-end="527.36" title="8:41">Recently, S bupivacane, S-ropivacane and S ketamine have become widely available </span></li>
+    <li><span class="segment a-seg" data-start="527.36" data-end="535.36" title="8:47">and have a much better side effect profile than the forms which contain the R isomer as well. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="535.36" onclick="seekTo(535.36)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="535.36" data-end="539.36" title="8:55">What are diastereoisomers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="539.36" data-end="544.36" title="8:59">Diastereoisomers are compounds which contain more than one chiral center, </span></li>
+    <li><span class="segment a-seg" data-start="544.36" data-end="548.36" title="9:04">so there are multiple stereoisomers. </span></li>
+    <li><span class="segment a-seg" data-start="548.36" data-end="554.36" title="9:08">These isomers are not mirror images of each other, therefore cannot be called enantiomers. </span></li>
+    <li><span class="segment a-seg" data-start="554.36" data-end="561.36" title="9:14">Atracurium contains four chiral centers, two of which are carbon atoms, </span></li>
+    <li><span class="segment a-seg" data-start="561.36" data-end="565.36" title="9:21">whilst the other two are quaternary nitrogen atoms. </span></li>
+    <li><span class="segment a-seg" data-start="565.36" data-end="571.36" title="9:25">As a result, atracurium contains ten different three-dimensional structures, </span></li>
+    <li><span class="segment a-seg" data-start="571.36" data-end="575.36" title="9:31">one of which is cis-atracurium. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="575.36" onclick="seekTo(575.36)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="575.36" data-end="579.36" title="9:35">Do physiological enantiomers exist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="579.36" data-end="585.36" title="9:39">In the body, compounds with a chiral center normally exist as single isomers. </span></li>
+    <li><span class="segment a-seg" data-start="585.36" data-end="592.36" title="9:45">This is because the enzymes involved in their production normally only produce one conformation. </span></li>
+    <li><span class="segment a-seg" data-start="592.36" data-end="598.36" title="9:52">For example, naturally occurring carbohydrates are dextrorotatory, </span></li>
+    <li><span class="segment a-seg" data-start="598.36" data-end="601.36" title="9:58">so they rotate light to the right. </span></li>
+    <li><span class="segment a-seg" data-start="601.36" data-end="606.36" title="10:01">For example, glucose exists naturally in the body as D-glucose, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="606.36" onclick="seekTo(606.36)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="606.36" data-end="609.36" title="10:06">which is the dextrorotatory enantiomer. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="609.36" data-end="614.36" title="10:09">Interestingly, this is why it is often called dextrose. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

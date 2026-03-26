@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Resonance and Damping</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Resonance and Damping</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Resonance_and_Damping.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">8 questions &nbsp;|&nbsp; 84 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="11.48" title="0:00">This is a popular topic that is often asked in both the Oscar and Viva. The key to any </span><span class="segment" data-start="11.48" data-end="16.64" title="0:11">questions on this subject is a solid understanding of the basic principle and applying this to </span><span class="segment" data-start="16.64" data-end="22.12" title="0:16">examples in practice. This topic is usually asked as part of a discussion on invasive </span><span class="segment" data-start="22.12" data-end="28.88" title="0:22">pressure monitoring. With any question, think before you speak though not for too long </span><span class="segment" data-start="28.88" data-end="33.96" title="0:28">about the best way to structure your answer. Often questions will be asked in such a way </span><span class="segment" data-start="33.96" data-end="39.4" title="0:33">that this will be obvious. However if this isn't the case, start with a simple structure. </span><span class="segment" data-start="39.4" data-end="44.24" title="0:39">This gives you time to think and compose yourself and allows room for expanding your answers </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="44.24" onclick="seekTo(44.24)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="44.24" data-end="50.68" title="0:44">when asked. Often the examiners will start with a nice gentle introduction question to </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="50.68" data-end="56.72" title="0:50">get things going. This will usually involve asking you to give a definition of something. </span></li>
+    <li><span class="segment a-seg" data-start="56.72" data-end="62.4" title="0:56">If not, they usually will want you to start with a simple answer. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="62.4" onclick="seekTo(62.4)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="62.4" data-end="69.4" title="1:02">What is natural or resonant frequency? This is the frequency that a system will oscillate </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="69.4" data-end="75.76" title="1:09">at if disturbed and left alone. Imagine a jelly on a plate. If you disturb the plate </span></li>
+    <li><span class="segment a-seg" data-start="75.76" data-end="83.56" title="1:15">the jelly will wobble or oscillate at a unique frequency. This is its natural frequency. If </span></li>
+    <li><span class="segment a-seg" data-start="83.56" data-end="90.92" title="1:23">damping is low it will also be close to its resonant frequency. An invasive pressure </span></li>
+    <li><span class="segment a-seg" data-start="90.92" data-end="97.6" title="1:30">monitoring system has a resonant frequency too. This is an important feature as it can influence </span></li>
+    <li><span class="segment a-seg" data-start="97.6" data-end="103.96" title="1:37">its response as a monitoring system. Its natural frequency can amplify pressure signals by </span></li>
+    <li><span class="segment a-seg" data-start="103.96" data-end="111.8" title="1:43">up to 40%. By designing the system with a natural frequency 10 times that of the fundamental </span></li>
+    <li><span class="segment a-seg" data-start="111.8" data-end="117.92" title="1:51">frequency to be measured, i.e. the heart rate, you can avoid the unwanted amplification </span></li>
+    <li><span class="segment a-seg" data-start="117.92" data-end="124.04" title="1:57">and distortion of the signals associated with them coinciding. If the natural frequency </span></li>
+    <li><span class="segment a-seg" data-start="124.04" data-end="130.04" title="2:04">of the measuring system falls below 40 hertz then it will start to coincide with the harmonics </span></li>
+    <li><span class="segment a-seg" data-start="130.04" data-end="136.0" title="2:10">within the arterial waveform. This will cause distortion of the pressure waveform and affect </span></li>
+    <li><span class="segment a-seg" data-start="136.0" data-end="145.52" title="2:16">the reading. What affects the natural frequency of an invasive monitoring system? In this question </span></li>
+    <li><span class="segment a-seg" data-start="145.52" data-end="149.44" title="2:25">you must demonstrate that you know the key features in the design of invasive monitoring </span></li>
+    <li><span class="segment a-seg" data-start="149.44" data-end="156.56" title="2:29">equipment. The natural frequency increases with the diameter of the catheter lumen. They </span></li>
+    <li><span class="segment a-seg" data-start="156.56" data-end="163.52" title="2:36">are directly proportional. In addition the natural frequency is inversely proportional to the </span></li>
+    <li><span class="segment a-seg" data-start="163.56" data-end="170.6" title="2:43">square root of the length of the tubing. Compliance and fluid density. That is why the </span></li>
+    <li><span class="segment a-seg" data-start="170.6" data-end="177.8" title="2:50">arterial line setup is relatively short, wide and stiff. This ensures the natural frequency </span></li>
+    <li><span class="segment a-seg" data-start="177.8" data-end="184.8" title="2:57">is maintained about 10 times the fundamental frequency and avoids distortion of signals. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="184.8" onclick="seekTo(184.8)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="184.8" data-end="192.44" title="3:04">What do we mean by resonance and damping? This appears a difficult question at first </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="192.44" data-end="197.16" title="3:12">but by keeping it simple and providing definitions you can demonstrate a basic understanding that </span></li>
+    <li><span class="segment a-seg" data-start="197.16" data-end="203.6" title="3:17">can be developed if asked and they may not ask. </span></li>
+    <li><span class="segment a-seg" data-start="203.6" data-end="208.92" title="3:23">Resonance is the tendency of a system to oscillate at maximum amplitude whereas damping </span></li>
+    <li><span class="segment a-seg" data-start="208.92" data-end="215.4" title="3:28">is the tendency to resist oscillations. A system that is resonating will see an increase </span></li>
+    <li><span class="segment a-seg" data-start="215.4" data-end="220.88" title="3:35">in the amplitude of its oscillations whereas in a damped system the stored energy in the </span></li>
+    <li><span class="segment a-seg" data-start="220.88" data-end="228.36" title="3:40">system is dissipated resulting in a reduction in the amplitude of its oscillations. For example, </span></li>
+    <li><span class="segment a-seg" data-start="228.36" data-end="234.0" title="3:48">if you shake the jelly at a frequency that coincides with its natural frequency the jelly </span></li>
+    <li><span class="segment a-seg" data-start="234.0" data-end="241.4" title="3:54">will start to resonate and the oscillation amplitude or wobble factor will increase. </span></li>
+    <li><span class="segment a-seg" data-start="241.4" data-end="245.32" title="4:01">If you leave the jelly alone it will settle and the oscillations will eventually return </span></li>
+    <li><span class="segment a-seg" data-start="245.32" data-end="252.04" title="4:05">to their starting point. The time taken for this is determined by damping. </span></li>
+    <li><span class="segment a-seg" data-start="252.04" data-end="257.56" title="4:12">Steadying the plate with your hand reduces the amplitude of the oscillations and the jelly </span></li>
+    <li><span class="segment a-seg" data-start="257.56" data-end="265.4" title="4:17">quickly returns to its resting state. Your hand is resisting or damping the oscillations </span></li>
+    <li><span class="segment a-seg" data-start="265.4" data-end="271.8" title="4:25">by dissipating the energy in the system. An overdamped system will stop very quickly with </span></li>
+    <li><span class="segment a-seg" data-start="271.84" data-end="279.96" title="4:31">minimal oscillations. An underdamped system will stop more slowly. </span></li>
+    <li><span class="segment a-seg" data-start="292.28" data-end="299.8" title="4:52">occur in your practice? Invasive pressure monitoring is a good example of damping and resonance </span></li>
+    <li><span class="segment a-seg" data-start="299.8" data-end="307.0" title="4:59">in practice. Both arterial and central venous pressure monitoring have a diaphragm transducer </span></li>
+    <li><span class="segment a-seg" data-start="307.0" data-end="314.28" title="5:07">that is disturbed by the pressure waves oscillating in a column of fluid. The oscillations are converted </span></li>
+    <li><span class="segment a-seg" data-start="314.28" data-end="320.76" title="5:14">to an electrical signal that is displayed as a pressure trace on a screen. The accuracy </span></li>
+    <li><span class="segment a-seg" data-start="320.76" data-end="327.36" title="5:20">of the monitoring signal is affected by both resonance and damping. The effects of resonance </span></li>
+    <li><span class="segment a-seg" data-start="327.36" data-end="333.04" title="5:27">should hopefully be removed by ensuring the natural frequency of both the hydraulic and </span></li>
+    <li><span class="segment a-seg" data-start="333.04" data-end="339.68" title="5:33">electronic systems is 10 times that of the fundamental frequency being measured. If the </span></li>
+    <li><span class="segment a-seg" data-start="339.68" data-end="344.48" title="5:39">natural frequency of the measurement system and the frequency of the fundamental harmonic of </span></li>
+    <li><span class="segment a-seg" data-start="344.48" data-end="351.76" title="5:44">the waveform being measured approach one another, the pressure waves coincide and amplify the waveform </span></li>
+    <li><span class="segment a-seg" data-start="351.84" data-end="358.56" title="5:51">amplitude. Damping will smooth out the trace displayed on the monitor as the oscillation </span></li>
+    <li><span class="segment a-seg" data-start="358.56" data-end="364.08" title="5:58">amplitude is reduced. This can be caused by anything that affects transmission of arterial </span></li>
+    <li><span class="segment a-seg" data-start="364.08" data-end="371.44" title="6:04">pressure to the transducer. Common causes include blood clots, air bubbles and kinked cannuli. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="373.44" onclick="seekTo(373.44)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="373.44" data-end="376.08" title="6:13">What are some of the main causes of damping in a system? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="376.88" data-end="383.52" title="6:16">The main causes of damping include cannuli that are kinked or contain blood clots, as well as </span></li>
+    <li><span class="segment a-seg" data-start="383.52" data-end="390.4" title="6:23">air bubbles in the tubing. Excessively compliant or long tubing and a soft diaphragm can also </span></li>
+    <li><span class="segment a-seg" data-start="390.4" data-end="397.04" title="6:30">damp a monitoring system. Standard tubing length should not exceed 120 centimeters, </span></li>
+    <li><span class="segment a-seg" data-start="397.84" data-end="405.12" title="6:37">whilst diameter should be 1.5 to 3 millimeters. All these factors will dissipate the energy </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="405.2" onclick="seekTo(405.2)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="405.2" data-end="412.4" title="6:45">of the oscillations and smooth out the trace. What would you see in a system that was overdamped? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="414.56" data-end="420.32" title="6:54">In overdamped pressure monitoring systems, a disturbance due to a pressure wave will have its </span></li>
+    <li><span class="segment a-seg" data-start="420.32" data-end="427.52" title="7:00">energy dissipated and the extent of the oscillations will be reduced. The trace will appear smooth and </span></li>
+    <li><span class="segment a-seg" data-start="427.52" data-end="436.16" title="7:07">flat. An overdamped pressure trace will underestimate systolic blood pressure and overestimate diastolic </span></li>
+    <li><span class="segment a-seg" data-start="436.16" data-end="440.48" title="7:16">pressure. Mean arterial pressure, however, will be unaffected. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="442.72" onclick="seekTo(442.72)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="442.72" data-end="445.04" title="7:22">What would you see in a system that was undidamped? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="446.24" data-end="451.84" title="7:26">In an undidamped pressure monitoring system, the disturbance by the pressure wave will take a long </span></li>
+    <li><span class="segment a-seg" data-start="451.84" data-end="458.4" title="7:31">time to return to steady state because the oscillations will have resonated, creating large </span></li>
+    <li><span class="segment a-seg" data-start="458.4" data-end="466.16" title="7:38">amplitude waves displaying extremes of pressure. An underdamped pressure trace will overestimate </span></li>
+    <li><span class="segment a-seg" data-start="466.16" data-end="472.4" title="7:46">systolic blood pressure and underestimate diastolic pressure. Mean arterial pressure will be unaffected. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="474.4" onclick="seekTo(474.4)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="474.4" data-end="477.76" title="7:54">What is optimal damping? How would you check for this? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="477.76" data-end="484.4" title="7:57">A balance needs to be established between excessive resonance and excessive damping. </span></li>
+    <li><span class="segment a-seg" data-start="485.12" data-end="490.56" title="8:05">If a system is undidamped, the time taken for the system to respond to a disturbance will be prolonged. </span></li>
+    <li><span class="segment a-seg" data-start="491.68" data-end="497.92" title="8:11">It will be affected by resonance. If you flush an arterial line, it should oscillate for two to </span></li>
+    <li><span class="segment a-seg" data-start="497.92" data-end="504.72" title="8:17">three cycles before settling. These cycles are seen as transduced pressure sine waves on the monitor. </span></li>
+    <li><span class="segment a-seg" data-start="505.6" data-end="512.72" title="8:25">This is optimal damping and has a value of 0.64. An underdamped system will oscillate for greater </span></li>
+    <li><span class="segment a-seg" data-start="512.72" data-end="518.32" title="8:32">than three cycles before settling, whereas an overdamped system may not oscillate at all. </span></li>
+    <li><span class="segment a-seg" data-start="518.32" data-end="523.52" title="8:38">A flush should be with normal saline at 300 millimetres of mercury. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="525.52" onclick="seekTo(525.52)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="525.52" data-end="526.88" title="8:45">What is critical damping? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="528.72" data-end="533.2" title="8:48">Critical damping occurs when there are no oscillations in response to a disturbance. </span></li>
+    <li><span class="segment a-seg" data-start="533.2" data-end="535.84" title="8:53">Disturbance. It is given a value of 1. </span></li>
+    <li><span class="segment a-seg" data-start="537.36" data-end="542.96" title="8:57">This is the extreme extent of overdampling. It is seen when the arterial line is flushed </span></li>
+    <li><span class="segment a-seg" data-start="542.96" data-end="548.56" title="9:02">or the connector is switched off. That's all the energy of the arterial pressure oscillations </span></li>
+    <li><span class="segment a-seg" data-start="548.56" data-end="558.48" title="9:08">is dissipated. There is no pressure waveform displayed. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

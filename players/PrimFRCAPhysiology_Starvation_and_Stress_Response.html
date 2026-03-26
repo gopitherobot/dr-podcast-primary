@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Starvation and Stress Response</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Starvation and Stress Response</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Starvation_and_Stress_Response.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">13 questions &nbsp;|&nbsp; 135 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="5.0" title="0:00">Starvation and the Stress Response </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="5.0" onclick="seekTo(5.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="5.0" data-end="10.0" title="0:05">What happens during starvation? </span><span class="segment q-seg" data-start="10.0" data-end="15.0" title="0:10">Define and classify </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="15.0" data-end="21.0" title="0:15">Starvation is an absence or inadequacy of exogenous intake. </span></li>
+    <li><span class="segment a-seg" data-start="21.0" data-end="28.0" title="0:21">It can be partial or complete, and so the body has to survive totally or in part on its endogenous stores. </span></li>
+    <li><span class="segment a-seg" data-start="28.0" data-end="35.0" title="0:28">The body's response to starvation can be divided into behavioral and biochemical responses. </span></li>
+    <li><span class="segment a-seg" data-start="35.0" data-end="40.0" title="0:35">Behavioral responses involve reduction of the body's energy expenditure, </span></li>
+    <li><span class="segment a-seg" data-start="40.0" data-end="46.0" title="0:40">this is achieved by reduction in spontaneous activity and unnecessary movement being eliminated. </span></li>
+    <li><span class="segment a-seg" data-start="46.0" data-end="52.0" title="0:46">In severe starvation, all but critical life-saving movements will cease. </span></li>
+    <li><span class="segment a-seg" data-start="52.0" data-end="56.0" title="0:52">Biochemical responses can be subdivided into three phases. </span></li>
+    <li><span class="segment a-seg" data-start="56.0" data-end="69.0" title="0:56">Glyco-genolysis, gluconeogenesis and ketogenesis, which occur as major pathways at different durations of starvation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="69.0" onclick="seekTo(69.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="69.0" data-end="75.0" title="1:09">What happens in the first 24 to 48 hours of starvation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="75.0" data-end="85.0" title="1:15">Initially during starvation, when food intake ceases, blood glucose levels fall resulting in a decrease in insulin and an increase in glucagon. </span></li>
+    <li><span class="segment a-seg" data-start="85.0" data-end="92.0" title="1:25">This hormonal change is not only triggered by the blood glucose levels, but by the autonomic nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="92.0" data-end="102.0" title="1:32">Alpha stimulation results in inhibition of insulin and glucagon, whereas beta stimulation results in stimulation of the two hormones. </span></li>
+    <li><span class="segment a-seg" data-start="102.0" data-end="109.0" title="1:42">These changes result in mobilization of glycogen stores, glycogenolysis. </span></li>
+    <li><span class="segment a-seg" data-start="109.0" data-end="112.0" title="1:49">The body stores glycogen in the liver and muscle. </span></li>
+    <li><span class="segment a-seg" data-start="112.0" data-end="123.0" title="1:52">Liver glycogen, about 50 to 120 grams in total, is broken down to glucose 6-phosphate and then to glucose, which enters the blood. </span></li>
+    <li><span class="segment a-seg" data-start="123.0" data-end="137.0" title="2:03">Muscle stores of glycogen, totalling 350 to 400 grams, undergo glycolysis and pyruvate is produced, which is converted to lactate and released into the circulation. </span></li>
+    <li><span class="segment a-seg" data-start="137.0" data-end="144.0" title="2:17">Lactate is a substrate for gluconeogenesis and is converted to glucose in the liver. </span></li>
+    <li><span class="segment a-seg" data-start="144.0" data-end="157.0" title="2:24">The liver and muscle stores of glycogen are exhausted after 24 to 48 hours of starvation, and other pathways take over if starvation continues. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="157.0" onclick="seekTo(157.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="157.0" data-end="162.0" title="2:37">What happens after several days starvation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="163.0" data-end="176.0" title="2:43">During the first 48 hours of starvation, when the major source of energy is from glycogenolysis, gluconeogenesis is increasing, providing another source of glucose for the body. </span></li>
+    <li><span class="segment a-seg" data-start="176.0" data-end="190.0" title="2:56">After this initial increase in gluconeogenesis, over the following one to two weeks it slowly declines, as tissues adapt to metabolize ketone bodies and the basic metabolic rate decreases. </span></li>
+    <li><span class="segment a-seg" data-start="190.0" data-end="196.0" title="3:10">Gluconeogenesis is the synthesis of glucose from amino acids, glycerol and lactate. </span></li>
+    <li><span class="segment a-seg" data-start="196.0" data-end="202.0" title="3:16">It is stimulated by the fall in insulin levels and increase in glucagon. </span></li>
+    <li><span class="segment a-seg" data-start="202.0" data-end="207.0" title="3:22">These hormonal changes stimulate peripheral tissues to release amino acids. </span></li>
+    <li><span class="segment a-seg" data-start="207.0" data-end="213.0" title="3:27">Over 50% of these amino acids are alanine and glutamine. </span></li>
+    <li><span class="segment a-seg" data-start="213.0" data-end="221.0" title="3:33">Alanine is converted to glucose in the liver and glutamine is converted to glucose to a lesser degree in the kidney. </span></li>
+    <li><span class="segment a-seg" data-start="221.0" data-end="228.0" title="3:41">This process produces only about half the amount of glucose compared to the amount of protein it requires. </span></li>
+    <li><span class="segment a-seg" data-start="228.0" data-end="234.0" title="3:48">1.75 grams of protein makes 1 gram of glucose. </span></li>
+    <li><span class="segment a-seg" data-start="235.0" data-end="247.0" title="3:55">As the brain alone needs 100 to 120 grams of glucose per day, if gluconeogenesis was the main process involved, the body would very rapidly lose protein. </span></li>
+    <li><span class="segment a-seg" data-start="247.0" data-end="259.0" title="4:07">Scolatal muscle is the largest protein store and therefore the main source of the precursors for gluconeogenesis which are lactate and amino acids. </span></li>
+    <li><span class="segment a-seg" data-start="259.0" data-end="263.0" title="4:19">This causes muscle wasting and weakness. </span></li>
+    <li><span class="segment a-seg" data-start="263.0" data-end="267.0" title="4:23">Another precursor for gluconeogenesis is glycerol. </span></li>
+    <li><span class="segment a-seg" data-start="267.0" data-end="278.0" title="4:27">Glycerol comes from fat stores and is mobilized by lipolysis when triglycerides are converted to free fatty acids in glycerol. </span></li>
+    <li><span class="segment a-seg" data-start="278.0" data-end="284.0" title="4:38">The glycerol is released into the blood and then converted to glucose in the liver. </span></li>
+    <li><span class="segment a-seg" data-start="284.0" data-end="290.0" title="4:44">Ketogenesis is the final adaptive process in starvation. </span></li>
+    <li><span class="segment a-seg" data-start="290.0" data-end="299.0" title="4:50">Under normal conditions, free fatty acids are esterified in the liver to triglycerides under the influence of insulin. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="299.0" onclick="seekTo(299.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="299.0" data-end="310.0" title="4:59">When there are low insulin levels, free fatty acids are converted to ketone bodies, acetoacetate and beta-hydroxybutyrate. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="310.0" data-end="317.0" title="5:10">Most tissues in the body, including the brain, are able to metabolize these ketones instead of glucose. </span></li>
+    <li><span class="segment a-seg" data-start="318.0" data-end="331.0" title="5:18">Normal levels of ketones are about 0.2 millimoles per liter and in starvation, these may rise to 6 to 7 millimoles per liter. </span></li>
+    <li><span class="segment a-seg" data-start="331.0" data-end="336.0" title="5:31">Summarize the hormonal changes in starvation. </span></li>
+    <li><span class="segment a-seg" data-start="337.0" data-end="347.0" title="5:37">In response to decreased blood glucose levels and autonomic activation, insulin levels decrease and glucocone levels increase. </span></li>
+    <li><span class="segment a-seg" data-start="347.0" data-end="357.0" title="5:47">The net result is glycogenolytic and lipolytic pathways being activated and free fatty acids produced. </span></li>
+    <li><span class="segment a-seg" data-start="357.0" data-end="362.0" title="5:57">Glucagon also promotes gluconeogenesis. </span></li>
+    <li><span class="segment a-seg" data-start="362.0" data-end="373.0" title="6:02">T3 levels fall and reverse T3 levels rise, which decreases the basal metabolic rate and has a protein sparing effect. </span></li>
+    <li><span class="segment a-seg" data-start="373.0" data-end="382.0" title="6:13">Sympathetic activity is reduced over a long period of starvation, resulting in problems with blood pressure and temperature control. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="383.0" onclick="seekTo(383.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="383.0" data-end="390.0" title="6:23">What are the total body reserves of carbohydrate, fat and protein? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="390.0" data-end="401.0" title="6:30">Carbohydrate is stored as liver and muscle glycogen with a total quantity of about 0.5 kilograms, which is exhausted in 24 hours. </span></li>
+    <li><span class="segment a-seg" data-start="401.0" data-end="407.0" title="6:41">Fat is stored as adipose tissue at about 12 to 15 kilograms. </span></li>
+    <li><span class="segment a-seg" data-start="407.0" data-end="411.0" title="6:47">This will last up to about 25 days. </span></li>
+    <li><span class="segment a-seg" data-start="411.0" data-end="420.0" title="6:51">Protein is mostly in muscle and there's 4 to 6 kilograms, which last up to 12 days. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="420.0" onclick="seekTo(420.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="420.0" data-end="426.0" title="7:00">What is meant by the protein sparing effect of glucose? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="426.0" data-end="430.0" title="7:06">Small amounts of glucose reduce protein breakdown. </span></li>
+    <li><span class="segment a-seg" data-start="430.0" data-end="438.0" title="7:10">This is thought to be due to the effects of insulin preventing protein catabolism. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="438.0" onclick="seekTo(438.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="438.0" data-end="444.0" title="7:18">How long can someone survive complete starvation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="444.0" data-end="448.0" title="7:24">Death would normally occur between 60 and 70 days. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="448.0" onclick="seekTo(448.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="448.0" data-end="453.0" title="7:28">When fat stores run out, body protein is oxidized for fuel. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="453.0" data-end="465.0" title="7:33">Once half the muscle mass is lost, there is such weakness, respiratory secretions cannot be adequately cleared and pneumonia ensues. </span></li>
+    <li><span class="segment a-seg" data-start="469.0" data-end="477.0" title="7:49">and if you copy it to sell it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="477.0" onclick="seekTo(477.0)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="477.0" data-end="482.0" title="7:57">What markers of nutritional state do you know? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="482.0" data-end="487.0" title="8:02">The nutritional state of patients may be assessed in a number of ways. </span></li>
+    <li><span class="segment a-seg" data-start="487.0" data-end="494.0" title="8:07">The assessments can be a clinical history, examination or biochemical examination. </span></li>
+    <li><span class="segment a-seg" data-start="494.0" data-end="504.0" title="8:14">A clinical history may yield information about diet, bowel habit, previous surgery or other factors that may influence the patient's nutritional status. </span></li>
+    <li><span class="segment a-seg" data-start="504.0" data-end="512.0" title="8:24">Examination and assessment of BMI and general appearance can also give useful information. </span></li>
+    <li><span class="segment a-seg" data-start="512.0" data-end="524.0" title="8:32">Skinful thickness known as anthropometric measurements may be used to assess malnutrition and also monitor progress following intervention. </span></li>
+    <li><span class="segment a-seg" data-start="524.0" data-end="532.0" title="8:44">Biochemical markers may be used and albumin, transferin and pre-albumin can be very useful. </span></li>
+    <li><span class="segment a-seg" data-start="532.0" data-end="540.0" title="8:52">However, albumin may fall as part of the acute phase response so is not a reliable marker. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="542.0" onclick="seekTo(542.0)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="542.0" data-end="546.0" title="9:02">Describe the stress response. </span><span class="segment q-seg" data-start="546.0" data-end="549.0" title="9:06">Classify your answer. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="549.0" data-end="559.0" title="9:09">The stress response is the term used to describe the widespread metabolic and hormonal changes which occur in response to trauma, including surgical trauma. </span></li>
+    <li><span class="segment a-seg" data-start="559.0" data-end="571.0" title="9:19">It is a complex neuroendocrine response with the net effect of substrate mobilisation, muscle protein loss and sodium and water retention. </span></li>
+    <li><span class="segment a-seg" data-start="571.0" data-end="578.0" title="9:31">The magnitude of this response is proportional to the severity of the trauma. </span></li>
+    <li><span class="segment a-seg" data-start="578.0" data-end="588.0" title="9:38">The stress response may be considered in three phases, the ebb phase, the catabolic flow phase and the anabolic flow phase. </span></li>
+    <li><span class="segment a-seg" data-start="588.0" data-end="595.0" title="9:48">The ebb phase defines the initial period of shock following trauma and lasts up to 24 hours. </span></li>
+    <li><span class="segment a-seg" data-start="595.0" data-end="605.0" title="9:55">It is the time period when substrate is mobilised but the body remains in shock and does not make use of the substrate that has become available. </span></li>
+    <li><span class="segment a-seg" data-start="605.0" data-end="613.0" title="10:05">It is therefore a period of hypometabolism with a reduced basal metabolic rate and reduced body temperature. </span></li>
+    <li><span class="segment a-seg" data-start="613.0" data-end="618.0" title="10:13">Cardiac output is reduced and alactic acidosis accumulates. </span></li>
+    <li><span class="segment a-seg" data-start="618.0" data-end="630.0" title="10:18">The catabolic flow phase defines the period after this, associated with fat and protein metabolism, increased nitrogen excretion and weight loss. </span></li>
+    <li><span class="segment a-seg" data-start="630.0" data-end="637.0" title="10:30">The anabolic flow phase is restoration of fat and protein stores and weight gain. </span></li>
+    <li><span class="segment a-seg" data-start="637.0" data-end="649.0" title="10:37">In the flow phase, the body makes use of the substrate available and goes into a period of regeneration and repair with an increased basal metabolic rate and an increased body temperature. </span></li>
+    <li><span class="segment a-seg" data-start="649.0" data-end="654.0" title="10:49">Cardiac output is high and the lactic acidosis resolves. </span></li>
+    <li><span class="segment a-seg" data-start="654.0" data-end="664.0" title="10:54">The hormones mediating these response are those involved in the fight or flight response, associated with activation of the sympathetic nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="664.0" data-end="671.0" title="11:04">Adrenal secretion of catecholamines increase resulting in tachycardia and hypertension. </span></li>
+    <li><span class="segment a-seg" data-start="671.0" data-end="680.0" title="11:11">Alpha adrenocepter stimulation predominates and therefore decreased insulin release and increased glucagon results. </span></li>
+    <li><span class="segment a-seg" data-start="680.0" data-end="685.0" title="11:20">Glycogen is broken down and glucose is mobilised from the liver. </span></li>
+    <li><span class="segment a-seg" data-start="685.0" data-end="691.0" title="11:25">Lipolysis is stimulated and free fatty acids are released from adipose tissue. </span></li>
+    <li><span class="segment a-seg" data-start="691.0" data-end="701.0" title="11:31">Reaning is released from the kidney due to sympathetic stimulation and promotes angiotensin I conversion to angiotensin II. </span></li>
+    <li><span class="segment a-seg" data-start="701.0" data-end="709.0" title="11:41">This stimulates aldosterone release from the adrenal cortex and results in water and sodium retention. </span></li>
+    <li><span class="segment a-seg" data-start="709.0" data-end="715.0" title="11:49">Cortisol increases as part of the stress response, but this is a more gradual rise. </span></li>
+    <li><span class="segment a-seg" data-start="715.0" data-end="721.0" title="11:55">Cortisol stimulates protein metabolism, gluconeogenesis and lipolysis. </span></li>
+    <li><span class="segment a-seg" data-start="721.0" data-end="730.0" title="12:01">It also has an anti insulin effect by inhibiting peripheral glucose utilisation and anti-inflammatory effects. </span></li>
+    <li><span class="segment a-seg" data-start="730.0" data-end="739.0" title="12:10">Hypothalamic releasing factors increase in response to trauma, which stimulates the anterior pituitary. </span></li>
+    <li><span class="segment a-seg" data-start="739.0" data-end="745.0" title="12:19">ACTH is released and this stimulates the glucocorticoid release from the adrenal glands. </span></li>
+    <li><span class="segment a-seg" data-start="745.0" data-end="748.0" title="12:25">Also, growth hormone increases. </span></li>
+    <li><span class="segment a-seg" data-start="748.0" data-end="752.0" title="12:28">Growth hormone has protein anabolic effects. </span></li>
+    <li><span class="segment a-seg" data-start="752.0" data-end="757.0" title="12:32">It also promotes lipolysis and has an anti insulin effect. </span></li>
+    <li><span class="segment a-seg" data-start="757.0" data-end="762.0" title="12:37">Prolactin rises but there is no clear reason for this. </span></li>
+    <li><span class="segment a-seg" data-start="762.0" data-end="766.0" title="12:42">Other anterior pituitary hormones change little. </span></li>
+    <li><span class="segment a-seg" data-start="766.0" data-end="777.0" title="12:46">The posterior pituitary secretes increased ADH, which has an anti diuretic effect and acts as a vasopressor. </span></li>
+    <li><span class="segment a-seg" data-start="777.0" data-end="782.0" title="12:57">The body also mounts an inflammatory response as part of the stress response. </span></li>
+    <li><span class="segment a-seg" data-start="782.0" data-end="790.0" title="13:02">This involves the release of cytokines, including interleukins, interferons and tumour necrosis factor. </span></li>
+    <li><span class="segment a-seg" data-start="790.0" data-end="795.0" title="13:10">Interleukin 6 is the main cytokone released in response to surgery. </span></li>
+    <li><span class="segment a-seg" data-start="795.0" data-end="805.0" title="13:15">It induces acute phase protein synthesis, including CRP, fibrinogen, complement proteins and many others. </span></li>
+    <li><span class="segment a-seg" data-start="805.0" data-end="815.0" title="13:25">The function of these proteins is to limit tissue damage and promote hemostasis and recovery of tissues. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="815.0" onclick="seekTo(815.0)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="815.0" data-end="821.0" title="13:35">Can you summarise the metabolic component to the stress response? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="821.0" data-end="829.0" title="13:41">The metabolic component of the stress response can be considered with respect to carbohydrate, protein and fat metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="829.0" data-end="839.0" title="13:49">Carbohydrate metabolism is affected by reduced insulin levels, decreased tissue sensitivity to insulin and increased glucagon. </span></li>
+    <li><span class="segment a-seg" data-start="839.0" data-end="844.0" title="13:59">The blood glucose rises in proportion to the severity of the injury. </span></li>
+    <li><span class="segment a-seg" data-start="845.0" data-end="851.0" title="14:05">Protein metabolism is increased with the overall effect being loss of protein and muscle mass. </span></li>
+    <li><span class="segment a-seg" data-start="851.0" data-end="858.0" title="14:11">Released amino acids are used for gluconeogenesis and acute phase protein synthesis. </span></li>
+    <li><span class="segment a-seg" data-start="858.0" data-end="862.0" title="14:18">Lipid metabolism following trauma undergoes few changes. </span></li>
+    <li><span class="segment a-seg" data-start="862.0" data-end="868.0" title="14:22">Lypolysis is promoted and ketone production increases. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="868.0" onclick="seekTo(868.0)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="868.0" data-end="873.0" title="14:28">What is the relevance of the stress response to the anesthetist? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="874.0" data-end="880.0" title="14:34">It is suggested that attenuation of the stress response may improve patient outcomes. </span></li>
+    <li><span class="segment a-seg" data-start="880.0" data-end="888.0" title="14:40">Clear evidence on this subject is lacking, but the stress response can have obvious harmful effects in susceptible patients. </span></li>
+    <li><span class="segment a-seg" data-start="888.0" data-end="899.0" title="14:48">For example, the sympathetic activation causing hypertension and tachycardia should be prevented in patients with ischemic heart disease. </span></li>
+    <li><span class="segment a-seg" data-start="900.0" data-end="905.0" title="15:00">Abolishing the stress response could have logical benefits for all patients. </span></li>
+    <li><span class="segment a-seg" data-start="905.0" data-end="915.0" title="15:05">Reducing the hypoglycemic response may be beneficial as hypoglycemia is associated with poor wound healing, increased infection risk, </span></li>
+    <li><span class="segment a-seg" data-start="915.0" data-end="921.0" title="15:15">water and electrolyte loss and damage to the nervous system and myocardium. </span></li>
+    <li><span class="segment a-seg" data-start="921.0" data-end="927.0" title="15:21">Other benefits include reducing the water retention and electrolyte imbalance, </span></li>
+    <li><span class="segment a-seg" data-start="927.0" data-end="939.0" title="15:27">reducing the protein catabolism and nitrogen loss and reducing the hypercoagulable state and thrombo-genesis. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="939.0" onclick="seekTo(939.0)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="939.0" data-end="944.0" title="15:39">What factors do you know that influence the stress response? </span><span class="segment q-seg" data-start="944.0" data-end="948.0" title="15:44">Define and classify. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="948.0" data-end="954.0" title="15:48">The stress response may be modified by regional anesthetics and analgesics. </span></li>
+    <li><span class="segment a-seg" data-start="954.0" data-end="959.0" title="15:54">Abolition of the stress response can be achieved by epidural anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="959.0" data-end="969.0" title="15:59">Lumber epidurals, when used for lower abdominal, pelvic or lower limb surgery, have been shown to be most effective at attenuating the stress response. </span></li>
+    <li><span class="segment a-seg" data-start="969.0" data-end="977.0" title="16:09">The rasic epidurals are less effective as they achieve a less complete block of the lumber autonomic nerves. </span></li>
+    <li><span class="segment a-seg" data-start="978.0" data-end="988.0" title="16:18">Although regional techniques prevent afferent input and inhibit the neuroendocrine responses, they do not affect the cytokine mediated responses. </span></li>
+    <li><span class="segment a-seg" data-start="988.0" data-end="1000.0" title="16:28">Morphine does inhibit the hypothalamic, pituitary, adrenal axis, but no evidence has demonstrated any difference in outcomes from surgery, </span></li>
+    <li><span class="segment a-seg" data-start="1000.0" data-end="1004.0" title="16:40">despite good analgesia and patient satisfaction. </span></li>
+    <li><span class="segment a-seg" data-start="1004.0" data-end="1008.0" title="16:44">General anestheticsia does not alter the stress response. </span></li>
+    <li><span class="segment a-seg" data-start="1008.0" data-end="1014.0" title="16:48">However, the induction agent-etomidate is a potent inhibitor of steroidogenesis </span></li>
+    <li><span class="segment a-seg" data-start="1014.0" data-end="1019.0" title="16:54">and is therefore not licensed for use in critically ill patients. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Vaporisers</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Vaporisers</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Vaporisers.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 157 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="17.48" title="0:00">A vaporizer is a device which allows controlled vaporization of anesthetic agents from a liquid </span><span class="segment" data-start="17.48" data-end="23.68" title="0:17">to a vapor. A carefully controlled proportion of this anesthetic vapor is then added to </span><span class="segment" data-start="23.68" data-end="35.4" title="0:23">the fresh gas flow at a concentration suitable to produce anasthesia. </span><span class="segment" data-start="35.4" data-end="40.24" title="0:35">Try and think about basic principles. The key phrase about volatile agents that they </span><span class="segment" data-start="40.24" data-end="45.68" title="0:40">are hoping you'll mention is saturated vapor pressure. If you do know the saturated vapor </span><span class="segment" data-start="45.68" data-end="50.44" title="0:45">pressure of the common volatiles do mention them, but if you can't remember them don't </span><span class="segment" data-start="50.44" data-end="57.8" title="0:50">worry just explain the principles. It is necessary to use a vaporizer because </span><span class="segment" data-start="57.8" data-end="63.8" title="0:57">the saturated vapor pressure of volatile agents at room temperature is much higher than that </span><span class="segment" data-start="63.8" data-end="69.8" title="1:03">required to produce anasthesia. The saturated vapor pressure is the partial pressure that </span><span class="segment" data-start="69.8" data-end="76.28" title="1:09">the vapor of a liquid will exert if the liquid and the vapor of the liquid are in equilibrium. </span><span class="segment" data-start="76.28" data-end="82.76" title="1:16">For example, the saturated vapor pressure of siva fluorine at 20 degrees celsius is </span><span class="segment" data-start="82.76" data-end="93.68" title="1:22">22.7 kilopascals. This means that it is able to reach a maximum concentration of 22.4%. </span><span class="segment" data-start="93.68" data-end="99.28" title="1:33">This is determined by dividing the saturated vapor pressure by the atmospheric pressure </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="99.28" onclick="seekTo(99.28)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="99.28" data-end="107.64" title="1:39">which we know is 101.3 kilopascals. Desfluorine has an even higher saturated vapor pressure </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="107.64" data-end="116.64" title="1:47">of 88.2 kilopascals which means it has a maximum achievable concentration of 88%. </span></li>
+    <li><span class="segment a-seg" data-start="116.64" data-end="122.68" title="1:56">At these concentrations these anesthetic agents would obviously be dangerous so it is crucial </span></li>
+    <li><span class="segment a-seg" data-start="122.68" data-end="128.2" title="2:02">we use a vaporizer which only allows a controlled amount of the anesthetic agent into the fresh </span></li>
+    <li><span class="segment a-seg" data-start="128.2" data-end="137.8" title="2:08">gas flow. How would you classify vaporizers? Vaporizers can be classified according to </span></li>
+    <li><span class="segment a-seg" data-start="137.8" data-end="143.56" title="2:17">their location whether they are located within the circle or outside the circle breathing </span></li>
+    <li><span class="segment a-seg" data-start="143.56" data-end="150.24" title="2:23">system. In order for a vaporizer to be used within the breathing system it must offer very </span></li>
+    <li><span class="segment a-seg" data-start="150.24" data-end="156.0" title="2:30">little resistance to the flow of gas such as the draw over vaporizers which relies on </span></li>
+    <li><span class="segment a-seg" data-start="156.0" data-end="161.64" title="2:36">sub-up mospheric pressure which is generated either mechanically or by the patient's respiratory </span></li>
+    <li><span class="segment a-seg" data-start="161.64" data-end="168.84" title="2:41">effort to pull the gas through the vaporizer. Examples of a draw over vaporizer include </span></li>
+    <li><span class="segment a-seg" data-start="168.84" data-end="176.96" title="2:48">the Goldman vaporizer and the Oxford miniature vaporizer. Vaporizers located outside the </span></li>
+    <li><span class="segment a-seg" data-start="176.96" data-end="182.36" title="2:56">circle breathing system are located on the back bar of the anesthetic machine and the </span></li>
+    <li><span class="segment a-seg" data-start="182.4" data-end="189.04" title="3:02">gas is forced through the vaporizer due to the positive pressure created by the gas supply. </span></li>
+    <li><span class="segment a-seg" data-start="189.04" data-end="196.2" title="3:09">These vaporizers are called planum vaporizers and examples include the homemade attack Mark </span></li>
+    <li><span class="segment a-seg" data-start="196.2" data-end="205.64" title="3:16">2, 3, 4 and 5. When using planum vaporizers at low gas flows changes in the dialled concentration </span></li>
+    <li><span class="segment a-seg" data-start="205.64" data-end="212.04" title="3:25">of the anesthetic agent are reflected very slowly within the circle system. For this reason </span></li>
+    <li><span class="segment a-seg" data-start="212.04" data-end="217.2" title="3:32">it is often necessary to increase the fresh gas flow rate in order to rapidly increase </span></li>
+    <li><span class="segment a-seg" data-start="217.2" data-end="222.08" title="3:37">the depth of anesthenesia when using a planum outside circle vaporizer. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="222.08" onclick="seekTo(222.08)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="222.08" data-end="234.0" title="3:42">How do planum vaporizers work? Keep this simple if they want more details they can ask you. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="234.0" data-end="240.68" title="3:54">The carrier gas is split into two streams as it enters the vaporizer. One stream enters </span></li>
+    <li><span class="segment a-seg" data-start="240.68" data-end="246.96" title="4:00">the vaporizing chamber whilst the remainder passes through a bypass chamber. The exact </span></li>
+    <li><span class="segment a-seg" data-start="246.96" data-end="252.92" title="4:06">amount that bypasses the vaporizing chamber depends on the dialled concentration. The </span></li>
+    <li><span class="segment a-seg" data-start="252.92" data-end="259.44" title="4:12">gas entering the vaporizing chamber becomes fully saturated with vapor. The two different </span></li>
+    <li><span class="segment a-seg" data-start="259.44" data-end="265.52" title="4:19">streams then rejoin as they leave the vaporizer and a gas with only a small concentration </span></li>
+    <li><span class="segment a-seg" data-start="265.52" data-end="271.2" title="4:25">of anesthetic vapor is produced and passes to the patient. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="271.2" onclick="seekTo(271.2)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="271.2" data-end="275.68" title="4:31">How do we ensure that all the gas entering the vaporizing chamber becomes fully saturated </span><span class="segment q-seg" data-start="275.68" data-end="280.52" title="4:35">with vapor and why is this important? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="280.52" data-end="285.6" title="4:40">We use a number of different techniques to ensure the gas in the vaporizing chamber becomes </span></li>
+    <li><span class="segment a-seg" data-start="285.6" data-end="293.52" title="4:45">fully saturated. These include the use of wicks, baffles and in the past bubbling the gas </span></li>
+    <li><span class="segment a-seg" data-start="293.52" data-end="300.16" title="4:53">through the liquid anesthetic agent. Wicks are either metal or fabric and one end of </span></li>
+    <li><span class="segment a-seg" data-start="300.16" data-end="305.88" title="5:00">the wick dips into the liquid anesthetic agent. Due to the surface tension of the anesthetic </span></li>
+    <li><span class="segment a-seg" data-start="305.88" data-end="313.68" title="5:05">agent it is drawn up the wick, increasing the surface area for vaporization. Baffles act </span></li>
+    <li><span class="segment a-seg" data-start="313.68" data-end="319.72" title="5:13">by repeatedly directing the gas flow onto the surface of the liquid anesthetic agent. </span></li>
+    <li><span class="segment a-seg" data-start="319.72" data-end="324.8" title="5:19">It is important that the gas leaving the vaporizing chamber is fully saturated with </span></li>
+    <li><span class="segment a-seg" data-start="324.8" data-end="332.12" title="5:24">volatile so that we are able to administer an accurate concentration of anesthetic. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="332.12" onclick="seekTo(332.12)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="332.12" data-end="337.44" title="5:32">What do you understand by the term temperature compensation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="337.44" data-end="344.28" title="5:37">First describe the principle then describe how we overcome the problem in clinical practice. </span></li>
+    <li><span class="segment a-seg" data-start="344.28" data-end="350.08" title="5:44">In order for a substance to change from a liquid into a vapor heat is required. This </span></li>
+    <li><span class="segment a-seg" data-start="350.08" data-end="357.0" title="5:50">is called the latent heat of vaporization. The heat is supplied by either the liquid </span></li>
+    <li><span class="segment a-seg" data-start="357.0" data-end="363.84" title="5:57">or from the container. If there is no temperature compensation in a vaporizer the remaining liquid </span></li>
+    <li><span class="segment a-seg" data-start="363.84" data-end="371.36" title="6:03">anesthetic would get colder as some vaporizes. This causes a fall in the saturated vapor pressure </span></li>
+    <li><span class="segment a-seg" data-start="371.36" data-end="376.16" title="6:11">and the concentration of anesthetic vapor delivered to the patient would consequently </span></li>
+    <li><span class="segment a-seg" data-start="376.16" data-end="380.04" title="6:16">fall. In order to make sure the patient continues </span></li>
+    <li><span class="segment a-seg" data-start="380.04" data-end="386.04" title="6:20">to receive the same concentration of volatile agent the splitting ratio must be adjusted </span></li>
+    <li><span class="segment a-seg" data-start="386.04" data-end="391.6" title="6:26">so that more of the fresh gas flow enters the vaporizing chamber and consequently less </span></li>
+    <li><span class="segment a-seg" data-start="391.6" data-end="398.96" title="6:31">bypasses it. In modern vaporizers this adjustment happens automatically by a temperature controlled </span></li>
+    <li><span class="segment a-seg" data-start="398.96" data-end="406.12" title="6:38">valve which adjusts the splitting ratio. The temperature controlled valve most commonly </span></li>
+    <li><span class="segment a-seg" data-start="406.12" data-end="413.88" title="6:46">utilized is the bimetallic strip. This consists of two dissimilar metals which have different </span></li>
+    <li><span class="segment a-seg" data-start="413.88" data-end="421.84" title="6:53">coefficients of thermal expansion. This means that if the temperature changes one of the metals </span></li>
+    <li><span class="segment a-seg" data-start="421.84" data-end="428.04" title="7:01">expands or contracts more than the other so the shape of the metal strip alters and it </span></li>
+    <li><span class="segment a-seg" data-start="428.04" data-end="434.44" title="7:08">allows more gas into the vaporizing chamber for a given dial setting. </span></li>
+    <li><span class="segment a-seg" data-start="434.44" data-end="440.04" title="7:14">A different type of temperature controlled valve uses small flexible bellows which are </span></li>
+    <li><span class="segment a-seg" data-start="440.04" data-end="446.16" title="7:20">filled with a liquid which has a high coefficient of thermal expansion. As a result when the </span></li>
+    <li><span class="segment a-seg" data-start="446.16" data-end="452.16" title="7:26">temperature changes the bellows contract or expand and alter the amount of gas entering </span></li>
+    <li><span class="segment a-seg" data-start="452.16" data-end="458.92" title="7:32">the vaporizing chamber. In addition to automatic temperature controlled </span></li>
+    <li><span class="segment a-seg" data-start="458.92" data-end="465.56" title="7:38">valves vaporizers are made of a metal with a good thermal conductivity. This allows heat </span></li>
+    <li><span class="segment a-seg" data-start="465.56" data-end="471.32" title="7:45">to be transferred from the surroundings into the vaporizing chamber maintaining the temperature </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="471.32" onclick="seekTo(471.32)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="471.32" data-end="480.76" title="7:51">of the liquid anesthetic. What is the actual definition of latent heat of vaporization? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="480.76" data-end="485.0" title="8:00">If you have just mentioned a term don't be surprised if they then ask more details about </span></li>
+    <li><span class="segment a-seg" data-start="485.0" data-end="487.92" title="8:05">this. </span></li>
+    <li><span class="segment a-seg" data-start="487.92" data-end="493.6" title="8:07">Latent heat of vaporization is the amount of heat energy needed to convert one kilogram </span></li>
+    <li><span class="segment a-seg" data-start="493.6" data-end="501.32" title="8:13">of a substance from a liquid to a vapor at any given temperature. The SI unit for latent </span></li>
+    <li><span class="segment a-seg" data-start="501.32" data-end="507.2" title="8:21">heat of vaporization is joules per kilogram. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="507.2" onclick="seekTo(507.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="507.2" data-end="512.96" title="8:27">When you put isofluorane in a vaporizer designed for hallophane. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="512.96" data-end="519.88" title="8:32">Vaporizers are carefully calibrated for individual agents depending on their saturated vapor pressure. </span></li>
+    <li><span class="segment a-seg" data-start="519.88" data-end="525.64" title="8:39">If an anesthetic agent is accidentally put into the wrong vaporizer then it will deliver </span></li>
+    <li><span class="segment a-seg" data-start="525.64" data-end="533.72" title="8:45">either a very high or a very low concentration of anesthetic. For example if desfluorane with </span></li>
+    <li><span class="segment a-seg" data-start="533.72" data-end="539.28" title="8:53">its very high saturated vapor pressure is put in a cevafluorane vaporizer which has </span></li>
+    <li><span class="segment a-seg" data-start="539.28" data-end="544.56" title="8:59">a much lower saturated vapor pressure then it will deliver an extremely high concentration </span></li>
+    <li><span class="segment a-seg" data-start="544.56" data-end="550.8" title="9:04">of anesthetic. Even a very small difference in saturated vapor pressure between agents </span></li>
+    <li><span class="segment a-seg" data-start="550.8" data-end="556.36" title="9:10">could make a significant difference to the concentration of anesthetic administered. </span></li>
+    <li><span class="segment a-seg" data-start="556.36" data-end="565.0" title="9:16">The saturated vapor pressures of isofluorane and halothane are different by only .4 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="565.0" data-end="573.0" title="9:25">The saturated vapor pressures of isofluorane and halothane are different by only .4 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="573.0" data-end="579.2" title="9:33">But this can cause a difference in concentration of anesthetic administered of up to 50% if </span></li>
+    <li><span class="segment a-seg" data-start="579.2" data-end="585.84" title="9:39">isofluorane is used in a halothane vaporizer. So it is therefore advisable that anesthetic </span></li>
+    <li><span class="segment a-seg" data-start="585.84" data-end="593.2" title="9:45">agents are only put in vaporizers designed specifically for that agent. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="602.96" onclick="seekTo(602.96)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="602.96" data-end="608.0" title="10:02">What are the potential problems of a plenum vaporizer? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="608.0" data-end="613.8" title="10:08">The original vaporizers were extremely flow dependent and the concentration of the anesthetic </span></li>
+    <li><span class="segment a-seg" data-start="613.8" data-end="621.68" title="10:13">agent depended on the gas flow. At high flows the gas concentration became much lower. </span></li>
+    <li><span class="segment a-seg" data-start="621.68" data-end="627.6" title="10:21">Flow dependence has been overcome by ensuring that all the gas entering the vaporizing channel </span></li>
+    <li><span class="segment a-seg" data-start="627.6" data-end="634.28" title="10:27">becomes fully saturated with volatile and newer vaporizers are now independent of gas flow </span></li>
+    <li><span class="segment a-seg" data-start="634.28" data-end="640.2" title="10:34">at rates of between .5 and 15 litres a minute. </span></li>
+    <li><span class="segment a-seg" data-start="640.2" data-end="646.84" title="10:40">With these limits they will deliver less volatile than the dialled concentration. </span></li>
+    <li><span class="segment a-seg" data-start="646.84" data-end="652.2" title="10:46">Another potential problem with the plenum vaporizer is that overfilling the vaporizer </span></li>
+    <li><span class="segment a-seg" data-start="652.2" data-end="657.96" title="10:52">may lead to the liquid volatile agent passing directly into the bypass chamber leading to </span></li>
+    <li><span class="segment a-seg" data-start="657.96" data-end="663.12" title="10:57">dangerously high anesthetic concentrations. </span></li>
+    <li><span class="segment a-seg" data-start="663.12" data-end="668.24" title="11:03">If intermittent positive pressure ventilation is used with a plenum vaporizer then it can </span></li>
+    <li><span class="segment a-seg" data-start="668.24" data-end="674.16" title="11:08">increase the pressure and force air back into the vaporizing chamber and saturated gas </span></li>
+    <li><span class="segment a-seg" data-start="674.16" data-end="679.36" title="11:14">back into the bypass channel. This is called the pumping effect. </span></li>
+    <li><span class="segment a-seg" data-start="679.36" data-end="684.8" title="11:19">The forward flow of the gas when the ventilator cycles then increases the concentration of </span></li>
+    <li><span class="segment a-seg" data-start="684.8" data-end="687.88" title="11:24">delivered vapor. </span></li>
+    <li><span class="segment a-seg" data-start="687.88" data-end="693.56" title="11:27">In addition, if the pressure increases in the vaporizing channel, for example when high gas </span></li>
+    <li><span class="segment a-seg" data-start="693.6" data-end="700.24" title="11:33">flows are used with large vaporizing chambers then this may cause the gas to expand and then </span></li>
+    <li><span class="segment a-seg" data-start="700.24" data-end="705.8" title="11:40">be forced both out of the inlet and outlet of the vaporizing channel when the pressure </span></li>
+    <li><span class="segment a-seg" data-start="705.8" data-end="713.28" title="11:45">again drops. This would result in fully saturated gas then passing through the bypass channel </span></li>
+    <li><span class="segment a-seg" data-start="713.28" data-end="718.76" title="11:53">combining with the normal splitting ratio of saturated gas and the vapor concentration </span></li>
+    <li><span class="segment a-seg" data-start="718.76" data-end="725.8" title="11:58">being much higher than desired. This is described as the pressuring effect. </span></li>
+    <li><span class="segment a-seg" data-start="725.8" data-end="731.48" title="12:05">If the plenum vaporizers were not temperature compensated then as the temperature dropped </span></li>
+    <li><span class="segment a-seg" data-start="731.48" data-end="739.12" title="12:11">due to the latent heat of vaporization the concentration of the volatile would drop. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="739.12" onclick="seekTo(739.12)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="739.12" data-end="745.04" title="12:19">You mentioned the pumping effect. How is this overcome? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="745.04" data-end="750.96" title="12:25">The pumping effect is overcome by ensuring that there is a pressureizing valve downstream </span></li>
+    <li><span class="segment a-seg" data-start="750.96" data-end="757.2" title="12:30">of the vaporizer. To ensure that the pressure in the vaporizer is constant and always greater </span></li>
+    <li><span class="segment a-seg" data-start="757.2" data-end="763.28" title="12:37">than the ventilator. The bypass chamber and the vaporizing chamber are also designed </span></li>
+    <li><span class="segment a-seg" data-start="763.28" data-end="769.48" title="12:43">to be the same size. So that if gas expansion does occur the expansion occurs equally in </span></li>
+    <li><span class="segment a-seg" data-start="769.48" data-end="777.84" title="12:49">both routes so no retrograde flow can take place. Also a long inlet tube into the vaporizer </span></li>
+    <li><span class="segment a-seg" data-start="777.84" data-end="785.16" title="12:57">ensures that if there is retrograde flow then it will never reach the bypass chamber. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="785.16" onclick="seekTo(785.16)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="785.16" data-end="791.24" title="13:05">What other safety features are incorporated into the modern vaporizers? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="791.24" data-end="797.16" title="13:11">Modern vaporizers have an anti spill mechanism so that even if they are turned upside down </span></li>
+    <li><span class="segment a-seg" data-start="797.16" data-end="801.72" title="13:17">liquid anesthetic will not pass into the bypass chamber. </span></li>
+    <li><span class="segment a-seg" data-start="801.72" data-end="807.08" title="13:21">There is also an interlocking system between the vaporizers on the back bar so that only </span></li>
+    <li><span class="segment a-seg" data-start="807.08" data-end="814.12" title="13:27">one vaporizer can be used at a time. The devices that are used for filling vaporizers are geometrically </span></li>
+    <li><span class="segment a-seg" data-start="814.12" data-end="819.68" title="13:34">coded to only fit into the filling port of the correct vaporizer. They are also colour </span></li>
+    <li><span class="segment a-seg" data-start="819.68" data-end="827.92" title="13:39">coded. For example, see the fluorane vaporizers and filling devices are always yellow, isofluorane </span></li>
+    <li><span class="segment a-seg" data-start="827.92" data-end="835.44" title="13:47">always purple and desfluorane always blue. The filling devices also prevent the vaporizers </span></li>
+    <li><span class="segment a-seg" data-start="835.44" data-end="840.88" title="13:55">from being overfilled which could potentially result in volatile entering the bypass chamber. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="842.96" onclick="seekTo(842.96)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="842.96" data-end="845.6" title="14:02">How does a desfluorane vaporizer differ from the rest? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="846.4" data-end="854.32" title="14:06">Although the TEC Mark VI vaporizers look similar to the TEC vaporizers, it is completely </span></li>
+    <li><span class="segment a-seg" data-start="854.32" data-end="857.84" title="14:14">different and is specifically designed for desfluorane. </span></li>
+    <li><span class="segment a-seg" data-start="859.28" data-end="865.12" title="14:19">Desfluorane has a much lower boiling point than the other volatile agents and has a very </span></li>
+    <li><span class="segment a-seg" data-start="865.12" data-end="870.16" title="14:25">high saturated vapor pressure of 88 kilopascals at room temperature. </span></li>
+    <li><span class="segment a-seg" data-start="870.96" data-end="878.16" title="14:30">Because the boiling point of desfluorane is 23.5 degrees celsius and near room temperature, </span></li>
+    <li><span class="segment a-seg" data-start="878.72" data-end="884.64" title="14:38">small changes in the operating theatre temperature could lead to very large changes in the saturated </span></li>
+    <li><span class="segment a-seg" data-start="884.64" data-end="892.32" title="14:44">vapor pressure with an increase in depth of anesthesia. To overcome this, desfluorane vaporizers </span></li>
+    <li><span class="segment a-seg" data-start="892.32" data-end="898.32" title="14:52">contain a heating element which heats desfluorane to a temperature of 39 degrees celsius. </span></li>
+    <li><span class="segment a-seg" data-start="898.96" data-end="906.8" title="14:58">An increase in temperature increases the saturated vapor pressure and when heated to 39 degrees celsius, </span></li>
+    <li><span class="segment a-seg" data-start="906.8" data-end="912.0" title="15:06">desfluorane has a saturated vapor pressure of 200 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="913.76" data-end="920.08" title="15:13">As the gas is now under pressure, a pressure reducing valve is incorporated to reduce the pressure. </span></li>
+    <li><span class="segment a-seg" data-start="921.28" data-end="927.92" title="15:21">Unlike in plenum vaporizers, the fresh gas flow does not enter the vaporizing channel. Instead, </span></li>
+    <li><span class="segment a-seg" data-start="927.92" data-end="933.92" title="15:27">the desfluorane is injected into the fresh gas flow and the amount injected reflects </span></li>
+    <li><span class="segment a-seg" data-start="933.92" data-end="937.44" title="15:33">the concentration of anesthetic volatile delivered to the patient. </span></li>
+    <li><span class="segment a-seg" data-start="939.04" data-end="945.52" title="15:39">A percentage control dial with a rotary valve controls the flow of desfluorane vapor into the </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="945.52" onclick="seekTo(945.52)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="945.52" data-end="951.76" title="15:45">fresh gas flow. What adjustments need to be made to vaporize as used at altitude? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="952.4" data-end="960.56" title="15:52">Remember, the saturated vapor pressure does not change with altitude so the partial pressure </span></li>
+    <li><span class="segment a-seg" data-start="960.56" data-end="967.44" title="16:00">of the vapor leaving the channel will not change. However, the concentration of the gas that leaves </span></li>
+    <li><span class="segment a-seg" data-start="967.44" data-end="973.6" title="16:07">the chamber will be dependent on the ratio of that pressure to the total pressure. So if the </span></li>
+    <li><span class="segment a-seg" data-start="973.6" data-end="980.0" title="16:13">atmospheric pressure drops as it does at higher altitudes, the saturated vapor pressure is a </span></li>
+    <li><span class="segment a-seg" data-start="980.0" data-end="984.64" title="16:20">greater proportion of the atmospheric pressure so the concentration increases. </span></li>
+    <li><span class="segment a-seg" data-start="985.52" data-end="993.84" title="16:25">Imagine that the atmospheric pressure drops from 760 mm of mercury to 380 mm of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="994.8" data-end="1002.8" title="16:34">A vaporizer set to deliver 1% concentration at sea level will therefore deliver 2% at 380 </span></li>
+    <li><span class="segment a-seg" data-start="1002.88" data-end="1013.36" title="16:42">mm of mercury. 1% at sea level will produce a partial pressure of 0.1 multiplied by 760 millimeters </span></li>
+    <li><span class="segment a-seg" data-start="1013.36" data-end="1026.4" title="16:53">of mercury so 7.6 mm of mercury. This is the same as 2% at 380 mm of mercury. 0.2 times 380 </span></li>
+    <li><span class="segment a-seg" data-start="1026.48" data-end="1035.28" title="17:06">is equal to 7.6 mm of mercury. So, although the output of the vapor in volume increases, </span></li>
+    <li><span class="segment a-seg" data-start="1035.28" data-end="1042.4" title="17:15">the partial pressure remains the same. Therefore, vaporizers calibrated for sea level can be used </span></li>
+    <li><span class="segment a-seg" data-start="1042.4" data-end="1046.72" title="17:22">normally at altitude or in hyperbaric conditions. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

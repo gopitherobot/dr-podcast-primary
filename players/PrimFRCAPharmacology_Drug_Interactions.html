@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Drug Interactions</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Drug Interactions</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Drug_Interactions.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">10 questions &nbsp;|&nbsp; 85 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="5.0" title="0:00">Drug Interactions </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="5.0" onclick="seekTo(5.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="5.0" data-end="9.0" title="0:05">Tell me about drug interactions. </span><span class="segment q-seg" data-start="9.0" data-end="12.0" title="0:09">Define and classify. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="12.0" data-end="19.0" title="0:12">Drug interactions occur when the patient's response to a drug is modified by the action of another drug. </span></li>
+    <li><span class="segment a-seg" data-start="19.0" data-end="27.0" title="0:19">For example, the action of one drug may be increased or decreased by the action of a second drug. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="28.0" onclick="seekTo(28.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="28.0" data-end="34.0" title="0:28">Tell me more about the different types of drug interactions, giving examples of each type. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="34.0" data-end="37.0" title="0:34">Classify, classify, classify. </span></li>
+    <li><span class="segment a-seg" data-start="37.0" data-end="46.0" title="0:37">Categorize the answer into physical or pharmaceutical, pharmacokinetic and pharmacodynamic properties. </span></li>
+    <li><span class="segment a-seg" data-start="46.0" data-end="54.0" title="0:46">Drug interactions can be classified into pharmaceutical incompatibility between drugs, </span></li>
+    <li><span class="segment a-seg" data-start="54.0" data-end="61.0" title="0:54">pharmacokinetic interactions and pharmacodynamic interactions. </span></li>
+    <li><span class="segment a-seg" data-start="61.0" data-end="67.0" title="1:01">Pharmaceutical incompatibility is when two drugs are chemically or physically incompatible. </span></li>
+    <li><span class="segment a-seg" data-start="67.0" data-end="74.0" title="1:07">For example, if two drugs are mixed and one complexes with the other in activating it. </span></li>
+    <li><span class="segment a-seg" data-start="74.0" data-end="78.0" title="1:14">These types of interactions can occur outside the body. </span></li>
+    <li><span class="segment a-seg" data-start="78.0" data-end="85.0" title="1:18">For example, if thiopentone and succimethonium are mixed in the same syringe, they form a complex. </span></li>
+    <li><span class="segment a-seg" data-start="85.0" data-end="92.0" title="1:25">Pharmaceutical incompatibilities can also occur inside the body and can be used to benefit the patient. </span></li>
+    <li><span class="segment a-seg" data-start="92.0" data-end="102.0" title="1:32">For example, in heavy metal poisoning, the metals can be chelated by chemicals and removed from the GI tract or the circulation. </span></li>
+    <li><span class="segment a-seg" data-start="103.0" data-end="112.0" title="1:43">An example of this would be penicillamine used in heavy metal poisoning or Wilson's disease, where copper is deposited in the body. </span></li>
+    <li><span class="segment a-seg" data-start="112.0" data-end="119.0" title="1:52">Drugs can also react with plastic syringes and may therefore require special administration sets. </span></li>
+    <li><span class="segment a-seg" data-start="119.0" data-end="126.0" title="1:59">An example is paraaldehyde, which requires a glass syringe for administration. </span></li>
+    <li><span class="segment a-seg" data-start="127.0" data-end="139.0" title="2:07">Pharmacokinetic interactions occur when the absorption, distribution, metabolism or excretion of a drug is modified by the presence of another drug. </span></li>
+    <li><span class="segment a-seg" data-start="139.0" data-end="153.0" title="2:19">Examples of interactions involving drug absorption are activated charcoal being given to absorb certain toxic compounds in the stomach in poisoning cases, hence preventing absorption. </span></li>
+    <li><span class="segment a-seg" data-start="153.0" data-end="157.0" title="2:33">Also, the whole gastrointestinal tract function may be altered. </span></li>
+    <li><span class="segment a-seg" data-start="157.0" data-end="168.0" title="2:37">For example, giving the prokinetic metaclopramide leads to the absorption of co-administered oral analgesics being accelerated. </span></li>
+    <li><span class="segment a-seg" data-start="168.0" data-end="180.0" title="2:48">Giving agents such as muscarinic antagonists to inhibit gastric emptying can have the opposite effect, slowing the absorption of orally administered drugs. </span></li>
+    <li><span class="segment a-seg" data-start="181.0" data-end="190.0" title="3:01">Drug distribution can be altered in many ways. Any agent reducing cardiac output can reduce the speed of an absorbed drug reaching its size of action. </span></li>
+    <li><span class="segment a-seg" data-start="190.0" data-end="202.0" title="3:10">For example, beta blockers reduce cardiac output and therefore succymethonium will take longer to reach the neuromuscular junctions and hence take its effect. </span></li>
+    <li><span class="segment a-seg" data-start="202.0" data-end="213.0" title="3:22">Many drugs compete for plasma protein binding sites. This causes problems only when highly protein-bound drugs and their enzyme systems are close to saturation. </span></li>
+    <li><span class="segment a-seg" data-start="213.0" data-end="228.0" title="3:33">An example is fenetone, which is 90% protein-bound. When a co-administered drug, such as a sulfonamide, displaces fenetone from the plasma proteins, its free level rises. </span></li>
+    <li><span class="segment a-seg" data-start="228.0" data-end="239.0" title="3:48">Due to its readily saturated enzyme system, its metabolism cannot increase accordingly, so levels of the active drug increase. </span></li>
+    <li><span class="segment a-seg" data-start="239.0" data-end="256.0" title="3:59">Metabolism terminates the actions of many drugs and commonly occurs in the liver. Phase 1 reactions, oxidation, reduction or hydrolysis often involve the cytochrome P450 enzyme system. </span></li>
+    <li><span class="segment a-seg" data-start="256.0" data-end="264.0" title="4:16">Many drugs induce or inhibit the enzymes in this system and therefore influence the metabolism of other drugs. </span></li>
+    <li><span class="segment a-seg" data-start="264.0" data-end="278.0" title="4:24">For example, induction of these enzymes by rifampicin can result in failure of oral contraceptives or increased metabolism and failure of anticoagulants. </span></li>
+    <li><span class="segment a-seg" data-start="278.0" data-end="289.0" title="4:38">Inhibition of these enzymes by simetidine can result in reduced metabolism and increased activity of many drugs, for example, warfarin. </span></li>
+    <li><span class="segment a-seg" data-start="289.0" data-end="299.0" title="4:49">Exgression can be modified by changing urinary pH. Elimination of weak acids and bases can thus be influenced. </span></li>
+    <li><span class="segment a-seg" data-start="299.0" data-end="307.0" title="4:59">Sodium bicarmate will increase urinary pH, enhancing excretion of aspirin, a weak acid. </span></li>
+    <li><span class="segment a-seg" data-start="307.0" data-end="314.0" title="5:07">Pharmacodynamic interactions occur when two drugs interact at or near the site of action. </span></li>
+    <li><span class="segment a-seg" data-start="314.0" data-end="322.0" title="5:14">They can be direct if the two drugs have the same receptor mechanism or indirect if they have different receptor mechanisms. </span></li>
+    <li><span class="segment a-seg" data-start="322.0" data-end="330.0" title="5:22">An example of a direct interaction would be flumazenil, reversing the effect of benzodiazepines. </span></li>
+    <li><span class="segment a-seg" data-start="330.0" data-end="341.0" title="5:30">It is a competitive antagonist and therefore competes for and occupies the same receptor, displacing the agonist but not causing the same effect. </span></li>
+    <li><span class="segment a-seg" data-start="341.0" data-end="347.0" title="5:41">Another example is naloxone, reversing the effects of opioids. </span></li>
+    <li><span class="segment a-seg" data-start="347.0" data-end="355.0" title="5:47">An example of an indirect interaction is the use of nyostigmine in the reversal of non-depolarizing muscle relaxants. </span></li>
+    <li><span class="segment a-seg" data-start="355.0" data-end="363.0" title="5:55">Nyostigmine inhibits acetylcholineesterase, so there is more acetylcholine present in the synaptic cleft. </span></li>
+    <li><span class="segment a-seg" data-start="363.0" data-end="370.0" title="6:03">This competes with the non-depolarizing muscle relaxant for the binding site on the nicotinic receptor. </span></li>
+    <li><span class="segment a-seg" data-start="370.0" data-end="377.0" title="6:10">Another example are the two inotropic agents adrenaline and enoximone. </span></li>
+    <li><span class="segment a-seg" data-start="377.0" data-end="384.0" title="6:17">Adrenaline acts via a G protein coupled receptor to increase levels of cyclic AMP </span></li>
+    <li><span class="segment a-seg" data-start="384.0" data-end="393.0" title="6:24">and enoximone acts by inhibiting phosphodiesterase intracellularly which also increases levels of cyclic AMP. </span></li>
+    <li><span class="segment a-seg" data-start="393.0" data-end="403.0" title="6:33">Therefore these two agents interact indirectly to increase cyclic AMP and improve contractility. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="403.0" onclick="seekTo(403.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="403.0" data-end="408.0" title="6:43">What is the cytochrome P450 system? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="409.0" data-end="414.0" title="6:49">Questions about cytochrome P450 often come up in MCQs and Vivers. </span></li>
+    <li><span class="segment a-seg" data-start="414.0" data-end="422.0" title="6:54">It is a topic you will need to know well and you should be able to list the enducers and inhibitors of the enzyme. </span></li>
+    <li><span class="segment a-seg" data-start="422.0" data-end="431.0" title="7:02">Cytochrome P450 is a family of proteins in the smooth endoplasmic reticulum of hepatocytes. </span></li>
+    <li><span class="segment a-seg" data-start="431.0" data-end="437.0" title="7:11">There are enzymes that mediate oxidation and reduction of many drugs. </span></li>
+    <li><span class="segment a-seg" data-start="437.0" data-end="445.0" title="7:17">There are many isoforms of the enzyme, seven of which are the most important in human drug metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="445.0" data-end="454.0" title="7:25">The isoform often involved in drug interactions is CYP3 α4. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="454.0" onclick="seekTo(454.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="454.0" data-end="459.0" title="7:34">What factors induce the cytochrome P450 enzyme system? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="459.0" data-end="468.0" title="7:39">Several factors can induce cytochrome P450, resulting in the increased metabolism of drugs and decreasing their actions. </span></li>
+    <li><span class="segment a-seg" data-start="468.0" data-end="478.0" title="7:48">Drugs inducing the system are barbiturates, phenytoin, carbamazepine, grisiofulvin and rifampicin. </span></li>
+    <li><span class="segment a-seg" data-start="478.0" data-end="482.0" title="7:58">Chronic alcohol consumption induces the enzymes. </span></li>
+    <li><span class="segment a-seg" data-start="483.0" data-end="491.0" title="8:03">Polycyclic hydrocarbons from tobacco and grilled meats induce some isoforms of the enzymes. </span></li>
+    <li><span class="segment a-seg" data-start="491.0" data-end="496.0" title="8:11">Broccoli induces one isoform of the enzyme. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="496.0" onclick="seekTo(496.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="496.0" data-end="502.0" title="8:16">What factors inhibit the cytochrome P450 enzyme system? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="502.0" data-end="511.0" title="8:22">Many drugs inhibit cytochrome P450, resulting in decreased metabolism and increased plasma concentrations of concurrently used drugs. </span></li>
+    <li><span class="segment a-seg" data-start="512.0" data-end="527.0" title="8:32">Imidase-old derivatives, including keto conazole, itra conazole, ametrazole, simetidine and ditomidate, all inhibit by combining with heme. </span></li>
+    <li><span class="segment a-seg" data-start="527.0" data-end="540.0" title="8:47">Other drugs inhibiting the system are macrolide antibiotics, most antidepressants, HIV protease inhibitors, psychosporin and amiodarone. </span></li>
+    <li><span class="segment a-seg" data-start="541.0" data-end="548.0" title="9:01">Great fruit juice also inhibits an isoform of the enzyme. </span></li>
+    <li><span class="segment a-seg" data-start="552.0" data-end="560.0" title="9:12">and if you copy it to sell it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="560.0" onclick="seekTo(560.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="560.0" data-end="565.0" title="9:20">Define summation and give an example. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="565.0" data-end="569.0" title="9:25">Summation is when the action of two drugs is additive. </span></li>
+    <li><span class="segment a-seg" data-start="569.0" data-end="575.0" title="9:29">An example is the effect of midazolam and propofol at induction of anesthesia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="575.0" onclick="seekTo(575.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="575.0" data-end="583.0" title="9:35">When used together, the dose of propofol required to achieve the same level of anesthesia is lower. </span><span class="segment q-seg" data-start="583.0" data-end="588.0" title="9:43">Define synergism and give an example. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="588.0" data-end="596.0" title="9:48">Synergism is when the combined action of two drugs is greater than would be expected from a purely additive effect. </span></li>
+    <li><span class="segment a-seg" data-start="596.0" data-end="602.0" title="9:56">An example is propofol and remifentanyl used together to maintain anesthesia. </span></li>
+    <li><span class="segment a-seg" data-start="602.0" data-end="608.0" title="10:02">Another example is the combination of sulfonamide antibiotics and trimethoprine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="608.0" onclick="seekTo(608.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="608.0" data-end="617.0" title="10:08">When given alone, both drugs are bacteria static, but are given together, they are bacteria-cidal. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="617.0" data-end="623.0" title="10:17">Clonidine and opiates is a further example of synergism. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="623.0" onclick="seekTo(623.0)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="623.0" data-end="627.0" title="10:23">Define potentiation and give an example. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="627.0" data-end="641.0" title="10:27">Potentiation is when an interaction between an inactive drug and an active drug results in the active drug's action being greater than it would be if the active drug were administered alone. </span></li>
+    <li><span class="segment a-seg" data-start="642.0" data-end="652.0" title="10:42">An example is probenicid reducing the renal excretion of penicillin, therefore enhancing its antibiotic activity. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="652.0" onclick="seekTo(652.0)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="652.0" data-end="656.0" title="10:52">What is an isobologram? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="656.0" data-end="664.0" title="10:56">You could be shown an isobologram in an Oscar-viva situation and asked to interpret it. </span></li>
+    <li><span class="segment a-seg" data-start="664.0" data-end="670.0" title="11:04">An isobologram is a graph describing the combined effect of two drugs. </span></li>
+    <li><span class="segment a-seg" data-start="670.0" data-end="675.0" title="11:10">It can be used to study the interaction between two drugs. </span></li>
+    <li><span class="segment a-seg" data-start="675.0" data-end="690.0" title="11:15">The fractional concentrations of each drug would be represented on the X and Y axis and a straight line showing an inversely proportional relationship represents a purely additive effect between the drugs. </span></li>
+    <li><span class="segment a-seg" data-start="690.0" data-end="703.0" title="11:30">A nonlinear relationship represents some form of interaction with a concave curve representing synergism and a convex curve representing antagonism. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

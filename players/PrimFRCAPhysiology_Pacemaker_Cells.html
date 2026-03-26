@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Pacemaker Cells</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Pacemaker Cells</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Pacemaker_Cells.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">8 questions &nbsp;|&nbsp; 83 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="6.0" title="0:00">What are pacemaker cells? </span><span class="segment q-seg" data-start="6.0" data-end="11.0" title="0:06">What are pacemaker cells? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="11.0" data-end="19.0" title="0:11">Pacemaker cells are specialist cardiac muscle cells that underglow slow depolarization, </span></li>
+    <li><span class="segment a-seg" data-start="19.0" data-end="23.0" title="0:19">leading to the initiation of an action potential. </span></li>
+    <li><span class="segment a-seg" data-start="23.0" data-end="27.0" title="0:23">This property is known as automaticity. </span></li>
+    <li><span class="segment a-seg" data-start="27.0" data-end="36.0" title="0:27">Spontaneous depolarization results from a slow increase in the permeability of the pacemaker cell membrane to sodium ions, </span></li>
+    <li><span class="segment a-seg" data-start="36.0" data-end="41.0" title="0:36">accompanied by a reduction in potassium permeability. </span></li>
+    <li><span class="segment a-seg" data-start="41.0" data-end="47.0" title="0:41">As a result, the intracellular concentration of sodium ions gradually increases, </span></li>
+    <li><span class="segment a-seg" data-start="47.0" data-end="53.0" title="0:47">bringing the membrane potential towards the threshold potential for depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="53.0" data-end="58.0" title="0:53">Pacemaker cells also exhibit a property known as rhythmicity, </span></li>
+    <li><span class="segment a-seg" data-start="58.0" data-end="65.0" title="0:58">the ability to maintain a regular discharge rate of action potentials. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="65.0" onclick="seekTo(65.0)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="65.0" data-end="70.0" title="1:05">Where are pacemaker cells found? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="70.0" data-end="74.0" title="1:10">Pacemaker cells are found in the conducting system of the heart. </span></li>
+    <li><span class="segment a-seg" data-start="74.0" data-end="79.0" title="1:14">This is composed of the sino-atrial node, the atio-ventricular node, </span></li>
+    <li><span class="segment a-seg" data-start="79.0" data-end="86.0" title="1:19">the bundle of hiss, and the bundle branch system of pekinje fibers. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="86.0" onclick="seekTo(86.0)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="86.0" data-end="92.0" title="1:26">Describe the anatomy of the conducting system of the heart. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="92.0" data-end="95.0" title="1:32">It will be really helpful if you can draw a diagram here. </span></li>
+    <li><span class="segment a-seg" data-start="95.0" data-end="99.0" title="1:35">This will convey lots of information in a short space of time, </span></li>
+    <li><span class="segment a-seg" data-start="99.0" data-end="104.0" title="1:39">and it demonstrates a really good understanding. </span></li>
+    <li><span class="segment a-seg" data-start="104.0" data-end="111.0" title="1:44">The sino-atrial node is situated at the junction of the superior vena cava and the right atrium. </span></li>
+    <li><span class="segment a-seg" data-start="111.0" data-end="116.0" title="1:51">Pacemaker cells in this area normally discharge more rapidly than the rest of the heart, </span></li>
+    <li><span class="segment a-seg" data-start="116.0" data-end="120.0" title="1:56">thus setting the rate of contraction. </span></li>
+    <li><span class="segment a-seg" data-start="120.0" data-end="129.0" title="2:00">From here, action potentials are conducted to the atio-ventricular node via three bundles of atrial fibers. </span></li>
+    <li><span class="segment a-seg" data-start="129.0" data-end="139.0" title="2:09">The anterior, or barkman bundle, the middle, the wanker bark bundle, and the posterior, the thoral tracts. </span></li>
+    <li><span class="segment a-seg" data-start="139.0" data-end="146.0" title="2:19">The atio-ventricular node lies in the atrial septum, just above the opening of the coronary sinus. </span></li>
+    <li><span class="segment a-seg" data-start="146.0" data-end="152.0" title="2:26">Normally, it is the only means of conduction between the atia and the ventricles. </span></li>
+    <li><span class="segment a-seg" data-start="152.0" data-end="160.0" title="2:32">The atio-ventricular node also gives rise to the bundle of hiss, which descends across the interventricular septum </span></li>
+    <li><span class="segment a-seg" data-start="160.0" data-end="164.0" title="2:40">and then divides into right and left bundle branches. </span></li>
+    <li><span class="segment a-seg" data-start="164.0" data-end="171.0" title="2:44">Perkinje fibers spread from the ends of the bundle branches to the rest of the ventricles. </span></li>
+    <li><span class="segment a-seg" data-start="171.0" data-end="179.0" title="2:51">The action potential is conducted from the atio-ventricular node down the root described. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="189.0" onclick="seekTo(189.0)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="189.0" data-end="194.0" title="3:09">Discuss the autonomic innovation of the heart. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="194.0" data-end="201.0" title="3:14">The autonomic innovation of the heart arises from the vagus nerve, providing parasympathetic fibers, </span></li>
+    <li><span class="segment a-seg" data-start="201.0" data-end="207.0" title="3:21">and sympathetic nerves from the cervical and upper thoracic sympathetic ganglia. </span></li>
+    <li><span class="segment a-seg" data-start="207.0" data-end="216.0" title="3:27">These autonomic nerve fibers are arranged in the superficial and deep cardiac plexi. </span></li>
+    <li><span class="segment a-seg" data-start="216.0" data-end="223.0" title="3:36">The sino atrial and atio-ventricular nodes receive both vagal and sympathetic innovation. </span></li>
+    <li><span class="segment a-seg" data-start="223.0" data-end="233.0" title="3:43">Vagal fibers are cardio inhibitory, slowing the rate of conduction of action potentials through the atio-ventricular node. </span></li>
+    <li><span class="segment a-seg" data-start="233.0" data-end="245.0" title="3:53">Sympathetic fibers are cardio-acceleratory, increasing the rate of conduction of action potentials through the atio-ventricular node. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="245.0" onclick="seekTo(245.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="245.0" data-end="250.0" title="4:05">Can you describe the pacemaker action potential? </span><span class="segment q-seg" data-start="250.0" data-end="256.0" title="4:10">Draw a diagram as this will help you convey lots of information in a short space of time. </span><span class="segment q-seg" data-start="256.0" data-end="262.0" title="4:16">When drawing a graph, as in this case, remember to label the axes and include units. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="262.0" data-end="268.0" title="4:22">As you talk around the diagram, start in a logical place so that events follow through. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="268.0" onclick="seekTo(268.0)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="268.0" data-end="275.0" title="4:28">When describing the pacemaker action potential, a logical place to start is Phase 4. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="275.0" data-end="281.0" title="4:35">The pacemaker action potential can be described as a slow response action potential. </span></li>
+    <li><span class="segment a-seg" data-start="281.0" data-end="285.0" title="4:41">It has three distinct phases. </span></li>
+    <li><span class="segment a-seg" data-start="285.0" data-end="288.0" title="4:45">Phase 4, the resting phase. </span></li>
+    <li><span class="segment a-seg" data-start="288.0" data-end="297.0" title="4:48">Phase 0, rapid depolarization, and phase 3, repolarization. </span></li>
+    <li><span class="segment a-seg" data-start="297.0" data-end="305.0" title="4:57">Unlike neurons and the rest of the markardium, pacemaker cells do not have a stable resting membrane potential. </span></li>
+    <li><span class="segment a-seg" data-start="305.0" data-end="315.0" title="5:05">Rather, they have a slowly decaying membrane potential and demonstrate spontaneous diastolic depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="315.0" data-end="327.0" title="5:15">This is due to the fact that during Phase 4, the resting phase of the action potential, there is an increased permeability of the pacemaker cell membrane to sodium and calcium ions. </span></li>
+    <li><span class="segment a-seg" data-start="327.0" data-end="338.0" title="5:27">Sodium ions, and to a lesser extent, calcium ions therefore diffuse across the cell membrane and into the cell along a concentration gradient. </span></li>
+    <li><span class="segment a-seg" data-start="338.0" data-end="343.0" title="5:38">This has been called the inward sodium funny current. </span></li>
+    <li><span class="segment a-seg" data-start="343.0" data-end="355.0" title="5:43">As a result, the pacemaker cell membrane potential slowly increases, the inside of the cell becoming more positive with respect to the outside. </span></li>
+    <li><span class="segment a-seg" data-start="355.0" data-end="366.0" title="5:55">The membrane potential is most negative at minus 60 millivolts at maximum diastolic depolarization at the beginning of Phase 4. </span></li>
+    <li><span class="segment a-seg" data-start="366.0" data-end="379.0" title="6:06">From this point, the membrane potential slowly increases to reach a threshold potential of minus 40 millivolts when depolarization is triggered and Phase 0 begins. </span></li>
+    <li><span class="segment a-seg" data-start="379.0" data-end="386.0" title="6:19">At threshold potential, T-type calcium channels open in the pacemaker cell membrane. </span></li>
+    <li><span class="segment a-seg" data-start="386.0" data-end="393.0" title="6:26">This leads to a rapid influx of calcium ions into the cell, resulting in depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="393.0" data-end="400.0" title="6:33">The membrane potential rises to reach a peak of plus 20 millivolts. </span></li>
+    <li><span class="segment a-seg" data-start="400.0" data-end="413.0" title="6:40">Repolarization, Phase 3, then occurs due to potassium ion efflux, slowly returning the membrane potential down towards minus 60 millivolts. </span></li>
+    <li><span class="segment a-seg" data-start="413.0" data-end="424.0" title="6:53">At the beginning of Phase 4, membrane pumps exchange sodium and calcium ions for potassium ions, which move back into the cell. </span></li>
+    <li><span class="segment a-seg" data-start="424.0" data-end="433.0" title="7:04">The distribution of ions across the cell membrane is hence reset so that the whole process can begin again. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="433.0" onclick="seekTo(433.0)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="433.0" data-end="440.0" title="7:13">How does the pacemaker action potential differ from that in cardiac myocytes? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="441.0" data-end="448.0" title="7:21">In order to answer this question, you should draw one graph with both action potentials on it. </span></li>
+    <li><span class="segment a-seg" data-start="448.0" data-end="453.0" title="7:28">There are a number of differences between the pacemaker and the cardiac action potential. </span></li>
+    <li><span class="segment a-seg" data-start="453.0" data-end="461.0" title="7:33">Pacemaker cells demonstrate spontaneous diastolic depolarization, whereas cardiac myocytes do not. </span></li>
+    <li><span class="segment a-seg" data-start="461.0" data-end="473.0" title="7:41">In Phase 4, the membrane potential is less negative in a pacemaker cell compared with cardiac myocytes, which have a resting membrane potential of minus 90 millivolts. </span></li>
+    <li><span class="segment a-seg" data-start="473.0" data-end="477.0" title="7:53">The pacemaker cell has one of minus 60 millivolts. </span></li>
+    <li><span class="segment a-seg" data-start="477.0" data-end="483.0" title="7:57">The threshold potential is also less negative in pacemaker cells. </span></li>
+    <li><span class="segment a-seg" data-start="483.0" data-end="490.0" title="8:03">The slope of Phase 0 depolarization is less steep in pacemaker cells than in cardiac myocytes. </span></li>
+    <li><span class="segment a-seg" data-start="490.0" data-end="500.0" title="8:10">Depolarization in cardiac myocytes results from the opening of fast sodium channels, and rapid influx of sodium ions into the cell. </span></li>
+    <li><span class="segment a-seg" data-start="500.0" data-end="513.0" title="8:20">The influx of sodium ions and hence depolarization is more rapid than that observed with the influx of calcium ions through T-type calcium channels in pacemaker cells. </span></li>
+    <li><span class="segment a-seg" data-start="513.0" data-end="518.0" title="8:33">Pacemaker action potential repolarization is a single phase, Phase 3. </span></li>
+    <li><span class="segment a-seg" data-start="518.0" data-end="531.0" title="8:38">Cardiac myocytes display early rapid repolarization, Phase 1, a plateau phase, Phase 2, and final rapid depolarization, Phase 3. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="531.0" onclick="seekTo(531.0)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="531.0" data-end="537.0" title="8:51">What factors affect the discharge rate of pacemaker cells? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="537.0" data-end="543.0" title="8:57">The discharge rate of pacemaker cells is predominantly controlled by the autonomic nervous system. </span></li>
+    <li><span class="segment a-seg" data-start="543.0" data-end="548.0" title="9:03">This control is affected by changes in the characteristics of the action potential. </span></li>
+    <li><span class="segment a-seg" data-start="548.0" data-end="557.0" title="9:08">An increase in the slope of Phase 4 will reduce the time taken to reach threshold potential and hence depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="557.0" data-end="562.0" title="9:17">This will therefore increase the discharge rate from the pacemaker cell. </span></li>
+    <li><span class="segment a-seg" data-start="562.0" data-end="575.0" title="9:22">Likewise, a decrease in the slope of Phase 4 will increase the time taken to reach threshold potential depolarization and hence reduce the discharge rate from the pacemaker cell. </span></li>
+    <li><span class="segment a-seg" data-start="575.0" data-end="580.0" title="9:35">Threshold potential may also affect the discharge rate of pacemaker cells. </span></li>
+    <li><span class="segment a-seg" data-start="580.0" data-end="591.0" title="9:40">If it becomes less negative, the time taken to reach threshold and hence depolarization will increase, thereby therefore slowing the rate of discharge. </span></li>
+    <li><span class="segment a-seg" data-start="592.0" data-end="600.0" title="9:52">In addition, if the pacemaker cell membrane becomes hyperpolarized, the membrane potential becomes more negative. </span></li>
+    <li><span class="segment a-seg" data-start="600.0" data-end="606.0" title="10:00">The time taken to reach threshold potential will be longer and the discharge rate will decrease. </span></li>
+    <li><span class="segment a-seg" data-start="606.0" data-end="614.0" title="10:06">The vagus nerve is cardio-inhibitry by this method through the actions of a star choline. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

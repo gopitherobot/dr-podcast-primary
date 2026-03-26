@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Suxamethonium</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Suxamethonium</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Suxamethonium.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">15 questions &nbsp;|&nbsp; 108 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="11.04" title="0:00">Succimaphonium is a very common viva topic and the examiners will expect good knowledge </span><span class="segment" data-start="11.04" data-end="15.6" title="0:11">of this drug and will be very unforgiving if you cannot provide it. </span><span class="segment" data-start="15.6" data-end="20.06" title="0:15">We recommend you listen to the podcasts on the neuromuscular junction and neuromuscular </span><span class="segment" data-start="20.06" data-end="24.2" title="0:20">monitoring prior to this podcast. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="24.2" onclick="seekTo(24.2)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="24.2" data-end="28.88" title="0:24">What class of drug is succimaphonium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="28.88" data-end="33.6" title="0:28">A depolarizing neuromuscular blocker. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="33.6" onclick="seekTo(33.6)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="33.6" data-end="38.48" title="0:33">What is the structure of succimaphonium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="38.48" data-end="43.44" title="0:38">Succimaphonium is made up of two molecules of acetylcholine joined by an acetyl group </span></li>
+    <li><span class="segment a-seg" data-start="43.44" data-end="50.28" title="0:43">bond. Each acetylcholine molecule contains an ester bond. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="50.28" onclick="seekTo(50.28)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="50.28" data-end="56.04" title="0:50">Tell me about the presentation and uses a succimaphonium. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="56.04" data-end="62.16" title="0:56">It is an odourless colourless solution which should be stored at 4 degrees C. In the UK </span></li>
+    <li><span class="segment a-seg" data-start="62.16" data-end="69.56" title="1:02">it is available as a chloride in 2mm ampoules of 50mg per mil. The dosage is 1-2mg per </span></li>
+    <li><span class="segment a-seg" data-start="69.56" data-end="76.0" title="1:09">kilogram intravenously. It is used predominantly in rapid sequence induction and for short surgical </span></li>
+    <li><span class="segment a-seg" data-start="76.0" data-end="79.08" title="1:16">procedures. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="79.08" onclick="seekTo(79.08)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="79.08" data-end="85.36" title="1:19">What is the mechanism of action and kinetics of succimaphonium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="85.36" data-end="90.8" title="1:25">Succimaphonium acts on the nicotinic astylcholine receptor present on the post-synaptic membrane </span></li>
+    <li><span class="segment a-seg" data-start="90.8" data-end="98.04" title="1:30">of the neuromuscular junction. It causes depolarization and subsequent prevention of transmission </span></li>
+    <li><span class="segment a-seg" data-start="98.04" data-end="103.9" title="1:38">of further action potentials. It has a short duration of action of 3-5 minutes and is </span></li>
+    <li><span class="segment a-seg" data-start="103.9" data-end="111.0" title="1:43">hydrolyzed by plasmacholine esterase to succinic acid and choline. Only 10% is excreted in </span></li>
+    <li><span class="segment a-seg" data-start="111.0" data-end="114.0" title="1:51">the urine. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="114.0" onclick="seekTo(114.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="114.0" data-end="119.44" title="1:54">What are the characteristics of a partial depolarizing block? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="119.44" data-end="125.88" title="1:59">A depolarizing block is also described as a phase 1 block. It is characterised by equal </span></li>
+    <li><span class="segment a-seg" data-start="125.88" data-end="132.2" title="2:05">but reduced twitch height with train of 4 count and a single pulse stimulation and it causes </span></li>
+    <li><span class="segment a-seg" data-start="132.2" data-end="140.24" title="2:12">a sustained but reduced tatanic contraction with no fade or post-tatanic potentiation. </span></li>
+    <li><span class="segment a-seg" data-start="140.24" data-end="146.16" title="2:20">Following administration of large doses of succimaphonium, a phase 2 block may occur whereby </span></li>
+    <li><span class="segment a-seg" data-start="146.16" data-end="152.76" title="2:26">features of non-depolarizing block aid gradually replace that of depolarizing block aid. The mechanism </span></li>
+    <li><span class="segment a-seg" data-start="152.76" data-end="159.68" title="2:32">of phase 2 block is uncertain but may involve pre or post-junctional receptor modulation. </span></li>
+    <li><span class="segment a-seg" data-start="159.68" data-end="165.28" title="2:39">The mechanism of phase 2 block is uncertain but may involve pre or post-junctional receptor </span></li>
+    <li><span class="segment a-seg" data-start="165.28" data-end="167.28" title="2:45">modulation. </span></li>
+    <li><span class="segment a-seg" data-start="167.28" data-end="172.28" title="2:47">Please list the side effects of succimaphonium. </span></li>
+    <li><span class="segment a-seg" data-start="172.28" data-end="179.44" title="2:52">Remember, the magic number here is 8 so make sure you start with the commonest first. Whatever </span></li>
+    <li><span class="segment a-seg" data-start="179.44" data-end="184.2" title="2:59">you do, don't jump in with MH or the examiner may stop you and take you down a path you would </span></li>
+    <li><span class="segment a-seg" data-start="184.2" data-end="187.2" title="3:04">rather avoid. </span></li>
+    <li><span class="segment a-seg" data-start="187.2" data-end="192.2" title="3:07">Number 1. Myalgia. This is most common in young females. </span></li>
+    <li><span class="segment a-seg" data-start="192.2" data-end="200.2" title="3:12">Number 2. Cardiacarithmias. These can be sinus or nodal bradycardia or ventricular in origin. </span></li>
+    <li><span class="segment a-seg" data-start="200.2" data-end="205.2" title="3:20">Bradycardia occurs most commonly in pediatrics and with a second dose. </span></li>
+    <li><span class="segment a-seg" data-start="205.2" data-end="213.2" title="3:25">3. Hyperkalemia. In normal individuals a transient increase of 0.5 millimoles per litre occurs. </span></li>
+    <li><span class="segment a-seg" data-start="213.2" data-end="218.2" title="3:33">This however may be enough to cause a cardiac arrest in patients with high levels to start </span></li>
+    <li><span class="segment a-seg" data-start="218.2" data-end="220.2" title="3:38">with and renal failure. </span></li>
+    <li><span class="segment a-seg" data-start="220.2" data-end="227.2" title="3:40">4. Increased intraocular pressure. This can be increased by about 10-15 millimeters of mercury </span></li>
+    <li><span class="segment a-seg" data-start="227.2" data-end="229.2" title="3:47">but only transiently. </span></li>
+    <li><span class="segment a-seg" data-start="229.2" data-end="234.2" title="3:49">Suximaphonium should therefore be used cautiously in open eye injuries. </span></li>
+    <li><span class="segment a-seg" data-start="234.2" data-end="238.2" title="3:54">Concurrent administration of thiopentone offsets this rise. </span></li>
+    <li><span class="segment a-seg" data-start="239.2" data-end="246.2" title="3:59">5. Introgastric pressure. This rises by about 10 centimeters of water but is offset by an increase </span></li>
+    <li><span class="segment a-seg" data-start="246.2" data-end="249.2" title="4:06">in the lower esophageal sphincter tone. </span></li>
+    <li><span class="segment a-seg" data-start="249.2" data-end="252.2" title="4:09">6. Anaphylaxis. </span></li>
+    <li><span class="segment a-seg" data-start="252.2" data-end="255.2" title="4:12">7. Suximaphonium apnea. </span></li>
+    <li><span class="segment a-seg" data-start="255.2" data-end="260.2" title="4:15">8. Melignant hyperpirexia. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="260.2" onclick="seekTo(260.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="260.2" data-end="265.2" title="4:20">What are the contraindications of succimaphonium? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="265.2" data-end="272.2" title="4:25">If you know the side effects of succimaphonium you can more or less work out the contraindications. </span></li>
+    <li><span class="segment a-seg" data-start="272.2" data-end="276.2" title="4:32">It is contraindicated in patients with raised potassium levels. </span></li>
+    <li><span class="segment a-seg" data-start="276.2" data-end="283.2" title="4:36">Severe muscle trauma. A history of malignant hyperpirexia or succimaphonium apnea. </span></li>
+    <li><span class="segment a-seg" data-start="283.2" data-end="293.2" title="4:43">In burns of more than 10% or spinal cord trauma it should be avoided from about 24 hours to 18 months after the injury. </span></li>
+    <li><span class="segment a-seg" data-start="293.2" data-end="299.2" title="4:53">Its use should also be avoided in patients with muscle disease if at all possible. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="299.2" onclick="seekTo(299.2)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="299.2" data-end="305.2" title="4:59">What is malignant hyperthermia or MH? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="305.2" data-end="310.2" title="5:05">This is an open question which might tempt you to tell the examiner everything you know about MH. </span></li>
+    <li><span class="segment a-seg" data-start="310.2" data-end="320.2" title="5:10">Try to resist listing lots of random facts and keep to the basics if the examiner wants more details they can ask for it. </span></li>
+    <li><span class="segment a-seg" data-start="320.2" data-end="331.2" title="5:20">MH is a life threatening, autosomal dominant condition which occurs only in susceptible individuals and is triggered by volatile anesthetics or succimaphonium. </span></li>
+    <li><span class="segment a-seg" data-start="331.2" data-end="336.2" title="5:31">It results from uncontrolled skeletal muscle metabolism. </span></li>
+    <li><span class="segment a-seg" data-start="336.2" data-end="345.2" title="5:36">It is important to be able to recognise promptly as if left untreated it can quickly progress to circulatory collapse and to death. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="345.2" onclick="seekTo(345.2)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="345.2" data-end="349.2" title="5:45">What are the features of MH? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="349.2" data-end="354.2" title="5:49">The classic features of MH are massatospasm and muscle rigidity. </span></li>
+    <li><span class="segment a-seg" data-start="354.2" data-end="360.2" title="5:54">A rising temperature of more than 2 degrees centigrade per hour and a rising end tidal carbon dioxide. </span></li>
+    <li><span class="segment a-seg" data-start="360.2" data-end="369.2" title="6:00">However, the first symptom of MH may just be an unexplained tachycardia so it is important to have a high index of suspicion. </span></li>
+    <li><span class="segment a-seg" data-start="369.2" data-end="376.2" title="6:09">As oxygen demand outstrips supply the oxygen saturations will start to fall. </span></li>
+    <li><span class="segment a-seg" data-start="377.2" data-end="385.2" title="6:17">Blood results typically show elevated levels of serum calcium, potassium, creatinine kinase and myoglobin </span></li>
+    <li><span class="segment a-seg" data-start="385.2" data-end="393.2" title="6:25">and as the disease progresses a metabolic acidosis develops often followed by acute renal failure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="393.2" onclick="seekTo(393.2)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="393.2" data-end="396.2" title="6:33">How is MH managed? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="396.2" data-end="400.2" title="6:36">The triggering agent should be withdrawn immediately. </span></li>
+    <li><span class="segment a-seg" data-start="400.2" data-end="405.2" title="6:40">Dantrelene is the only definitive treatment and should be given as soon as possible. </span></li>
+    <li><span class="segment a-seg" data-start="405.2" data-end="417.2" title="6:45">Supportive treatment should include correction of acidosis, aggressive cooling, respiratory support with 100% oxygen and hyperventilation and inotropic support. </span></li>
+    <li><span class="segment a-seg" data-start="417.2" data-end="420.2" title="6:57">Hyperkalemia should be corrected. </span></li>
+    <li><span class="segment a-seg" data-start="420.2" data-end="425.2" title="7:00">Acute renal failure and disseminated intravascular coagulation should be treated as necessary. </span></li>
+    <li><span class="segment a-seg" data-start="425.2" data-end="431.2" title="7:05">The patient should be transferred to intensive care and treated until complete resolution of symptoms. </span></li>
+    <li><span class="segment a-seg" data-start="431.2" data-end="435.2" title="7:11">Anesthesia should be maintained throughout. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="444.2" onclick="seekTo(444.2)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="444.2" data-end="448.2" title="7:24">What is dantrelene and how does it work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="448.2" data-end="454.2" title="7:28">Dantrelene is a muscle relaxant which works by uncoupling the excitation contraction process, </span></li>
+    <li><span class="segment a-seg" data-start="454.2" data-end="459.2" title="7:34">preventing calcium release from the sarcoplasmic reticulum in skeletal muscle. </span></li>
+    <li><span class="segment a-seg" data-start="460.2" data-end="466.2" title="7:40">The dosing MH is 2 to 3 milligrams per kilogram, repeated up to 10 milligrams per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="466.2" data-end="474.2" title="7:46">It is available in 20 milligram vials containing manatol and sodium hydroxide, which are dissolved in 60ml of water for use. </span></li>
+    <li><span class="segment a-seg" data-start="474.2" data-end="479.2" title="7:54">It is laborious to reconstitute, therefore many helpers will be needed. </span></li>
+    <li><span class="segment a-seg" data-start="479.2" data-end="486.2" title="7:59">Since its introduction, the mortality of MH has reduced from 90% to 10%. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="486.2" onclick="seekTo(486.2)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="486.2" data-end="490.2" title="8:06">What is the pathophysiology of MH? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="490.2" data-end="501.2" title="8:10">MH is caused by a mutation on the ryanodine receptor, which is located on the sarcoplasmic reticulum and plays a crucial role in calcium control. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="501.2" onclick="seekTo(501.2)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="501.2" data-end="506.2" title="8:21">What tests are available to confirm MH? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="506.2" data-end="510.2" title="8:26">The caffeine-halothane contracture is the diagnostic of choice. </span></li>
+    <li><span class="segment a-seg" data-start="510.2" data-end="517.2" title="8:30">A biopsied piece of muscle is subjected to 2% halothane and caffeine, and detention in the muscle is measured. </span></li>
+    <li><span class="segment a-seg" data-start="517.2" data-end="520.2" title="8:37">Contracture occurs in susceptible muscle. </span></li>
+    <li><span class="segment a-seg" data-start="520.2" data-end="526.2" title="8:40">Patients are labelled susceptible, equivocal or non-susceptible. </span></li>
+    <li><span class="segment a-seg" data-start="526.2" data-end="532.2" title="8:46">Tests should be carried out in all suspected cases and immediate relatives. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="532.2" onclick="seekTo(532.2)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="532.2" data-end="536.2" title="8:52">What is succimethonium apnea? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="536.2" data-end="546.2" title="8:56">Suximethonium apnea is prolonged blockade following succimethonium administration, in a patient with decreased plasma colonasterase activity. </span></li>
+    <li><span class="segment a-seg" data-start="546.2" data-end="551.2" title="9:06">It can result from genetic variability or required conditions. </span></li>
+    <li><span class="segment a-seg" data-start="551.2" data-end="562.2" title="9:11">Acquired deficiency results from liver or cardiac failure, renal disease, pregnancy, thyrotoxicosis, malnutrition, burns, </span></li>
+    <li><span class="segment a-seg" data-start="562.2" data-end="568.2" title="9:22">following plasmaphoresis, or drugs which inhibit colonasterases. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="568.2" onclick="seekTo(568.2)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="568.2" data-end="573.2" title="9:28">Tell me more about genetic causes of succes apnea. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="573.2" data-end="579.2" title="9:33">Enzymatic activity is altered by single amino acid substitutions. </span></li>
+    <li><span class="segment a-seg" data-start="579.2" data-end="590.2" title="9:39">Several autosomal recessive genes have been identified, and the degree of enzymatic inhibition by a debutcane and fluoride has been used to describe the genetic variations. </span></li>
+    <li><span class="segment a-seg" data-start="590.2" data-end="602.2" title="9:50">There are four alleles described, usual, also known as normal, atypical, also known as debutcane resistant, fluoride resistant, and silent. </span></li>
+    <li><span class="segment a-seg" data-start="602.2" data-end="608.2" title="10:02">96% of the population are homozygote for the normal gene, with full enzyme function. </span></li>
+    <li><span class="segment a-seg" data-start="608.2" data-end="615.2" title="10:08">0.001% are homozygote for the silent gene, with no enzyme function. </span></li>
+    <li><span class="segment a-seg" data-start="615.2" data-end="623.2" title="10:15">Dibucane and fluoride numbers denote the percentage of inhibition, the higher the number, the better the enzyme function. </span></li>
+    <li><span class="segment a-seg" data-start="623.2" data-end="630.2" title="10:23">In homozygotes for the silent and atypical gene, paralysis can last up to 4 hours. </span></li>
+    <li><span class="segment a-seg" data-start="630.2" data-end="636.2" title="10:30">In homozygotes for the fluoride resistant gene, paralysis can last up to 2 hours. </span></li>
+    <li><span class="segment a-seg" data-start="636.2" data-end="647.2" title="10:36">Hetrazigotes with abnormal genes make approximately 4% of the population, and exhibit mildly prolonged paralysis of up to 10 minutes. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="647.2" onclick="seekTo(647.2)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="647.2" data-end="654.2" title="10:47">How would you manage a patient that may have a prolonged block following succimethonium administration? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="654.2" data-end="662.2" title="10:54">Anasthesia and ventilatory support should be continued until the block wears off. This is usually done in intensive care. </span></li>
+    <li><span class="segment a-seg" data-start="662.2" data-end="668.2" title="11:02">Alternatively, fresh frozen plasma can be given, as it contains plasma colon esterase. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

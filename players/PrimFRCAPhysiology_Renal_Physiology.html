@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physiology —  Renal Physiology</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physiology —  Renal Physiology</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysiology_Renal_Physiology.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">15 questions &nbsp;|&nbsp; 212 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="qa-pair">
+  <div class="q-block" data-start="0.0" onclick="seekTo(0.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="0.0" data-end="13.68" title="0:00">What is the normal renal blood flow? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="13.68" data-end="16.96" title="0:13">You must know the regional blood flows to the main organs. </span></li>
+    <li><span class="segment a-seg" data-start="16.96" data-end="21.4" title="0:16">Take a few minutes to learn them. </span></li>
+    <li><span class="segment a-seg" data-start="21.4" data-end="30.08" title="0:21">The kidneys receive 20-25% of the cardiac output, which equates to 1,000 mLs to 1,250 mLs </span></li>
+    <li><span class="segment a-seg" data-start="30.08" data-end="31.84" title="0:30">per minute. </span></li>
+    <li><span class="segment a-seg" data-start="31.84" data-end="38.44" title="0:31">The kidneys only weigh the equivalent of 1% of total body weight. </span></li>
+    <li><span class="segment a-seg" data-start="38.44" data-end="43.16" title="0:38">Although the kidneys have a high metabolic rate, the renal blood flow is still 10 times </span></li>
+    <li><span class="segment a-seg" data-start="43.16" data-end="46.2" title="0:43">more than that which is needed. </span></li>
+    <li><span class="segment a-seg" data-start="46.2" data-end="51.08" title="0:46">The very high renal blood flow is required for the production of large amounts of renal </span></li>
+    <li><span class="segment a-seg" data-start="51.08" data-end="57.24" title="0:51">filtrate, which is necessary for urinary excretion of waste products. </span></li>
+    <li><span class="segment a-seg" data-start="57.24" data-end="64.36" title="0:57">The renal cortex receives 500 mLs per minute per 100 grams weight of tissue. </span></li>
+    <li><span class="segment a-seg" data-start="64.36" data-end="71.96" title="1:04">The outer medulla receives 100 mLs per minute per kilogram, and the inner medulla receives </span></li>
+    <li><span class="segment a-seg" data-start="71.96" data-end="77.92" title="1:11">only 20 mLs per minute per kilogram. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="77.92" onclick="seekTo(77.92)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="77.92" data-end="82.92" title="1:17">What is auto-regulation? </span><span class="segment q-seg" data-start="82.92" data-end="89.4" title="1:22">Give a short, precise definition to demonstrate your understanding. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="89.4" data-end="94.64" title="1:29">Auto-regulation is the protective mechanism of the body organs to maintain blood flow over </span></li>
+    <li><span class="segment a-seg" data-start="94.64" data-end="97.52" title="1:34">a wide range of blood pressures. </span></li>
+    <li><span class="segment a-seg" data-start="97.52" data-end="104.08" title="1:37">In the kidneys, the blood flow remains constant over a mean arterial pressure of between 75 </span></li>
+    <li><span class="segment a-seg" data-start="104.08" data-end="109.24" title="1:44">and 170 millimeters of mercury. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="109.24" onclick="seekTo(109.24)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="109.24" data-end="115.76" title="1:49">What mechanisms are responsible for auto-regulation of renal blood flow? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="115.76" data-end="122.04" title="1:55">The auto-regulation of the renal blood flow is by two mechanisms, myogenic control and </span></li>
+    <li><span class="segment a-seg" data-start="122.04" data-end="125.56" title="2:02">tubular glomerular feedback. </span></li>
+    <li><span class="segment a-seg" data-start="125.56" data-end="132.12" title="2:05">Myogenic control is where the afferent arterials dilate or constrict as a response to transmural </span></li>
+    <li><span class="segment a-seg" data-start="132.12" data-end="134.12" title="2:12">pressure. </span></li>
+    <li><span class="segment a-seg" data-start="134.12" data-end="140.88" title="2:14">For example, if the renal perfusion pressure increases, the transmural pressure will increase, </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="140.88" onclick="seekTo(140.88)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="140.88" data-end="147.56" title="2:20">which causes a reflex action on the smooth muscle of the arterials to constrict. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="147.56" data-end="153.12" title="2:27">The constriction of the arterials causes an increase in the resistance and returns blood </span></li>
+    <li><span class="segment a-seg" data-start="153.12" data-end="156.44" title="2:33">flow back to normal. </span></li>
+    <li><span class="segment a-seg" data-start="156.44" data-end="161.8" title="2:36">The macular denser is situated in the wall of the ascending loop of Henle, and is the </span></li>
+    <li><span class="segment a-seg" data-start="161.8" data-end="167.48" title="2:41">sensing unit for the tubular glomerular feedback mechanism. </span></li>
+    <li><span class="segment a-seg" data-start="167.48" data-end="175.0" title="2:47">If the renal perfusion pressure increases, then the glomerular capillary pressure increases, </span></li>
+    <li><span class="segment a-seg" data-start="175.0" data-end="180.72" title="2:55">and therefore the glomerular filtration increases, this results in a larger concentration of </span></li>
+    <li><span class="segment a-seg" data-start="180.72" data-end="184.08" title="3:00">sodium in the loop of Henle. </span></li>
+    <li><span class="segment a-seg" data-start="184.08" data-end="191.6" title="3:04">This is sensed by the macular denser cells, and results in a release of adenosine, which </span></li>
+    <li><span class="segment a-seg" data-start="191.6" data-end="198.36" title="3:11">acts as a vasoconstrictor at the afferent arterials, reducing glomerular capillary pressure and </span></li>
+    <li><span class="segment a-seg" data-start="198.36" data-end="203.6" title="3:18">therefore GFR. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="203.6" onclick="seekTo(203.6)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="203.6" data-end="211.32" title="3:23">This is the normal glomerular filtration rate, and what factors determine the filtration? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="211.32" data-end="218.2" title="3:31">Remember to classify as this will help to give a good structure to your answer. </span></li>
+    <li><span class="segment a-seg" data-start="218.2" data-end="225.56" title="3:38">The glomerular filtration rate is normally 125 mms per minute, which is equivalent to 180 </span></li>
+    <li><span class="segment a-seg" data-start="225.56" data-end="228.4" title="3:45">litres per day. </span></li>
+    <li><span class="segment a-seg" data-start="228.4" data-end="232.88" title="3:48">There are two main factors which determine the filtration at the glomerulus. </span></li>
+    <li><span class="segment a-seg" data-start="232.88" data-end="238.72" title="3:52">The balance of filtration forces such as hydrostatic and oncotic pressures, and the type </span></li>
+    <li><span class="segment a-seg" data-start="238.72" data-end="241.92" title="3:58">of molecules involved. </span></li>
+    <li><span class="segment a-seg" data-start="241.92" data-end="247.0" title="4:01">The glomerular filtration rate is dependent on the difference between the hydrostatic and </span></li>
+    <li><span class="segment a-seg" data-start="247.0" data-end="253.36" title="4:07">colloid oncotic pressures within the glomerular capillaries and Bowman's capsule, as determined </span></li>
+    <li><span class="segment a-seg" data-start="253.36" data-end="255.56" title="4:13">by Stalin's equation. </span></li>
+    <li><span class="segment a-seg" data-start="255.56" data-end="260.72" title="4:15">The glomerular capillary hydrostatic pressure is greater than elsewhere in the body because </span></li>
+    <li><span class="segment a-seg" data-start="260.76" data-end="267.4" title="4:20">of the unique arrangement of afferent and efferent arterials, and is approximately 48 millimetres </span></li>
+    <li><span class="segment a-seg" data-start="267.4" data-end="269.4" title="4:27">of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="269.4" data-end="274.56" title="4:29">The hydrostatic pressure in Bowman's capsule, which is responsible for moving fluid from Bowman's </span></li>
+    <li><span class="segment a-seg" data-start="274.56" data-end="280.2" title="4:34">capsule back into the glomerular capillaries, is roughly 10 millimetres of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="280.2" data-end="288.92" title="4:40">Therefore, the net hydrostatic force driving filtration is about 38 millimetres of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="288.92" data-end="293.92" title="4:48">This is opposed by the oncotic pressure of the capillary plasma, trying to hold fluid </span></li>
+    <li><span class="segment a-seg" data-start="293.92" data-end="295.96" title="4:53">in the capillaries. </span></li>
+    <li><span class="segment a-seg" data-start="295.96" data-end="299.92" title="4:55">This is approximately 25 millimetres of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="299.92" data-end="305.72" title="4:59">The filtrate oncotic pressure in Bowman's capsule is essentially zero, and can be disregarded </span></li>
+    <li><span class="segment a-seg" data-start="305.72" data-end="307.92" title="5:05">in the calculation. </span></li>
+    <li><span class="segment a-seg" data-start="307.92" data-end="314.16" title="5:07">Therefore, glomerular filtration pressure is equal to the plasma hydrostatic pressure </span></li>
+    <li><span class="segment a-seg" data-start="314.16" data-end="321.16" title="5:14">of 48 millimetres of mercury, minus the hydrostatic pressure in Bowman's capsule of 10 millimetres </span></li>
+    <li><span class="segment a-seg" data-start="321.16" data-end="328.88" title="5:21">of mercury, minus plasma oncotic pressure, which is 25 millimetres of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="328.88" data-end="337.36" title="5:28">So the glomerular filtration pressure is equal to approximately 13 millimetres of mercury. </span></li>
+    <li><span class="segment a-seg" data-start="337.36" data-end="342.72" title="5:37">The molecular size and charge is also another important determinant of the glomerular filtration </span></li>
+    <li><span class="segment a-seg" data-start="342.72" data-end="344.84" title="5:42">rate. </span></li>
+    <li><span class="segment a-seg" data-start="344.84" data-end="351.4" title="5:44">Molecules which are smaller than 7,000 daltons are freely filtered by the glomerulus. </span></li>
+    <li><span class="segment a-seg" data-start="351.4" data-end="357.4" title="5:51">Molecules which are less than 70,000 daltons are partially filtered, and particles larger </span></li>
+    <li><span class="segment a-seg" data-start="357.4" data-end="362.04" title="5:57">than 70,000 of daltons are not filtered. </span></li>
+    <li><span class="segment a-seg" data-start="362.04" data-end="364.4" title="6:02">The charge is also important. </span></li>
+    <li><span class="segment a-seg" data-start="364.4" data-end="370.8" title="6:04">The basement membrane contains heparin sulfate proteoglycan, and the foot processes contain </span></li>
+    <li><span class="segment a-seg" data-start="370.8" data-end="374.2" title="6:10">sialoglycoproteins. </span></li>
+    <li><span class="segment a-seg" data-start="374.2" data-end="379.6" title="6:14">These are both negatively charged, so repel negatively charged molecules and prevent their </span></li>
+    <li><span class="segment a-seg" data-start="379.6" data-end="383.2" title="6:19">filtration. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="383.2" onclick="seekTo(383.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="383.2" data-end="388.28" title="6:23">How can you measure glomerular filtration rate? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="388.28" data-end="391.84" title="6:28">Try to write down the equations as you are describing the principles. </span></li>
+    <li><span class="segment a-seg" data-start="391.84" data-end="395.6" title="6:31">You will look much more knowledgeable if you are able to explain the principles behind </span></li>
+    <li><span class="segment a-seg" data-start="395.6" data-end="401.92" title="6:35">GFR measurements instead of just reproducing the formula. </span></li>
+    <li><span class="segment a-seg" data-start="401.92" data-end="406.44" title="6:41">The glomerular filtration rate is measured indirectly by measuring the renal clearances </span></li>
+    <li><span class="segment a-seg" data-start="406.44" data-end="409.24" title="6:46">of certain substances. </span></li>
+    <li><span class="segment a-seg" data-start="409.24" data-end="416.6" title="6:49">If substance X is freely filtered at the glomerulus, but neither excreted nor reabsorbed, the amount </span></li>
+    <li><span class="segment a-seg" data-start="416.6" data-end="420.16" title="6:56">in the urine must equal the amount filtered per minute. </span></li>
+    <li><span class="segment a-seg" data-start="420.36" data-end="428.0" title="7:00">Thus, the plasma concentration multiplied by the glomerular filtration rate must be equal </span></li>
+    <li><span class="segment a-seg" data-start="428.0" data-end="433.2" title="7:08">to the urine concentration times by the volume of urine. </span></li>
+    <li><span class="segment a-seg" data-start="433.2" data-end="440.16" title="7:13">If this is rearranged, it can be seen that GFR equals urine concentration multiplied </span></li>
+    <li><span class="segment a-seg" data-start="440.16" data-end="447.28" title="7:20">by urine volume per minute, divided by plasma concentration. </span></li>
+    <li><span class="segment a-seg" data-start="447.28" data-end="452.68" title="7:27">Inulin is most commonly used for the measurement of glomerular filtration rate. </span></li>
+    <li><span class="segment a-seg" data-start="452.68" data-end="460.32" title="7:32">This is because it has a small molecular weight at 5,500 daltons, so is freely filtered. </span></li>
+    <li><span class="segment a-seg" data-start="460.32" data-end="466.96" title="7:40">In addition, it is not reabsorbed, secreted, metabolized or synthesized in any way in </span></li>
+    <li><span class="segment a-seg" data-start="466.96" data-end="467.96" title="7:46">the kidney. </span></li>
+    <li><span class="segment a-seg" data-start="467.96" data-end="474.68" title="7:47">Therefore, its clearance represents the glomerular filtration rate. </span></li>
+    <li><span class="segment a-seg" data-start="474.68" data-end="480.32" title="7:54">Chryotenine is often used to approximate the glomerular filtration rate. </span></li>
+    <li><span class="segment a-seg" data-start="480.32" data-end="486.0" title="8:00">Chryotenine is released at a steady state from skeletal muscle cells. </span></li>
+    <li><span class="segment a-seg" data-start="486.0" data-end="489.92" title="8:06">Chryotenine is freely filtered and not reabsorbed. </span></li>
+    <li><span class="segment a-seg" data-start="489.92" data-end="496.48" title="8:09">A small amount is secreted into the tubules, however, this only introduces a small error </span></li>
+    <li><span class="segment a-seg" data-start="496.48" data-end="499.24" title="8:16">and the error is constant. </span></li>
+    <li><span class="segment a-seg" data-start="499.24" data-end="507.6" title="8:19">Or using Chryotenine will overestimate the glomerular filtration rate slightly. </span></li>
+    <li><span class="segment a-seg" data-start="507.6" data-end="512.44" title="8:27">Note that if a substance is reabsorbed from the tubule and it was used to measure clearance, </span></li>
+    <li><span class="segment a-seg" data-start="512.44" data-end="515.68" title="8:32">then the result would be lower than the true clearance. </span></li>
+    <li><span class="segment a-seg" data-start="515.68" data-end="521.28" title="8:35">Conversely, if a substance is secreted into the tubule, then it would give a falsely high </span></li>
+    <li><span class="segment a-seg" data-start="521.28" data-end="525.92" title="8:41">glomerular filtration rate. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="525.92" onclick="seekTo(525.92)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="525.92" data-end="532.44" title="8:45">Would it be sensible to use urea or glucose to measure GFR? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="532.44" data-end="533.64" title="8:52">Do not panic. </span></li>
+    <li><span class="segment a-seg" data-start="533.64" data-end="538.24" title="8:53">You may not have thought about this before, but by using basic principles, it is easy to </span></li>
+    <li><span class="segment a-seg" data-start="538.24" data-end="540.6" title="8:58">work out the answer. </span></li>
+    <li><span class="segment a-seg" data-start="540.6" data-end="547.96" title="9:00">No, neither urea nor glucose would give accurate results for measuring the glomerular filtration </span></li>
+    <li><span class="segment a-seg" data-start="547.96" data-end="549.88" title="9:07">rate. </span></li>
+    <li><span class="segment a-seg" data-start="549.88" data-end="554.56" title="9:09">Urea would not be suitable because it is not only reabsorbed in the proximal tubule, but </span></li>
+    <li><span class="segment a-seg" data-start="554.56" data-end="560.68" title="9:14">variable amounts are also reabsorbed in the medullary collecting ducts. </span></li>
+    <li><span class="segment a-seg" data-start="560.68" data-end="565.72" title="9:20">This will underestimate the glomerular filtration rate. </span></li>
+    <li><span class="segment a-seg" data-start="565.72" data-end="570.2" title="9:25">Glucose is freely filtered, but in health is totally reabsorbed in the proximal convoluted </span></li>
+    <li><span class="segment a-seg" data-start="570.2" data-end="571.84" title="9:30">tubule. </span></li>
+    <li><span class="segment a-seg" data-start="571.84" data-end="576.52" title="9:31">This means it would be impossible to measure the glomerular filtration rate using glucose, </span></li>
+    <li><span class="segment a-seg" data-start="576.52" data-end="581.52" title="9:36">and in health would give a value of zero. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="581.52" onclick="seekTo(581.52)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="581.52" data-end="586.88" title="9:41">What is meant by the term filtration fraction? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="586.88" data-end="592.48" title="9:46">The filtration fraction is the fraction of plasma, not blood, which is filtered by the </span></li>
+    <li><span class="segment a-seg" data-start="592.48" data-end="594.56" title="9:52">glomerulus. </span></li>
+    <li><span class="segment a-seg" data-start="594.56" data-end="601.0" title="9:54">Renal plasma flow is 600 mLs per minute, and glomerular filtration rate is normally about </span></li>
+    <li><span class="segment a-seg" data-start="601.0" data-end="604.0" title="10:01">125 mLs per minute. </span></li>
+    <li><span class="segment a-seg" data-start="604.16" data-end="616.4" title="10:04">Therefore, the filtration fraction is 125 divided by 600, which is approximately 20%. </span></li>
+    <li><span class="segment a-seg" data-start="621.8" data-end="629.6" title="10:21">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="629.6" onclick="seekTo(629.6)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="629.6" data-end="631.32" title="10:29">How do you measure renal blood flow? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="634.08" data-end="640.0" title="10:34">To measure renal blood flow, para aminohipuric acid is used. </span></li>
+    <li><span class="segment a-seg" data-start="640.0" data-end="648.6" title="10:40">At low concentrations, para aminohipuric acid, or PAH, is completely filtered at the glomerulus </span></li>
+    <li><span class="segment a-seg" data-start="648.6" data-end="654.2" title="10:48">and is also secreted into the proximal convoluted tubules. </span></li>
+    <li><span class="segment a-seg" data-start="654.2" data-end="660.96" title="10:54">As a result, no para aminohipuric remains in the venous outflow. </span></li>
+    <li><span class="segment a-seg" data-start="660.96" data-end="667.28" title="11:00">The amount appearing in the urine must therefore equal the amount entering the kidney, and thus </span></li>
+    <li><span class="segment a-seg" data-start="667.28" data-end="674.84" title="11:07">the clearance of PAH is equal to renal plasma flow. </span></li>
+    <li><span class="segment a-seg" data-start="674.84" data-end="680.84" title="11:14">It is important to remember that this will give you renal plasma flow and not blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="680.84" data-end="688.08" title="11:20">Blood is composed of approximately 45%, hematocrit and 55% plasma. </span></li>
+    <li><span class="segment a-seg" data-start="688.08" data-end="698.12" title="11:28">To calculate renal blood flow, divide the renal plasma flow by 1 minus the hematocrit. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="698.12" onclick="seekTo(698.12)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="698.12" data-end="703.44" title="11:38">What happens to the concentration of sodium, glucose and inulin as the filtrate passes </span><span class="segment q-seg" data-start="703.44" data-end="708.68" title="11:43">down the proximal convoluted tubule? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="708.68" data-end="715.16" title="11:48">As the sodium passes down the proximal convoluted tubule, the concentration remains unchanged. </span></li>
+    <li><span class="segment a-seg" data-start="715.16" data-end="721.36" title="11:55">This is because when sodium is reabsorbed, water is also reabsorbed. </span></li>
+    <li><span class="segment a-seg" data-start="721.36" data-end="726.44" title="12:01">In health, glucose is completely reabsorbed by the proximal convoluted tubule, therefore </span></li>
+    <li><span class="segment a-seg" data-start="726.44" data-end="734.0" title="12:06">by the end of the proximal convoluted tubule, the concentration of glucose should be zero. </span></li>
+    <li><span class="segment a-seg" data-start="734.0" data-end="739.44" title="12:14">Inulin is filtered at the glomerulus and neither reabsorbed or secreted as a result, its concentration </span></li>
+    <li><span class="segment a-seg" data-start="739.44" data-end="746.16" title="12:19">increases as it progresses along the proximal convoluted tubule. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="746.16" onclick="seekTo(746.16)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="746.16" data-end="752.0" title="12:26">Can you describe the counter-current mechanism of the kidney? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="752.0" data-end="756.0" title="12:32">This is a tough question, but the examiners know this too. </span></li>
+    <li><span class="segment a-seg" data-start="756.0" data-end="759.44" title="12:36">Start by drawing a simple diagram of the loop of Henley. </span></li>
+    <li><span class="segment a-seg" data-start="759.44" data-end="764.12" title="12:39">As you are describing the different permeabilities, add these onto the diagrams so the principles </span></li>
+    <li><span class="segment a-seg" data-start="764.12" data-end="765.68" title="12:44">are very clear. </span></li>
+    <li><span class="segment a-seg" data-start="765.68" data-end="772.32" title="12:45">If possible, add on the key osmolarities as you describe the mechanism. </span></li>
+    <li><span class="segment a-seg" data-start="772.32" data-end="778.0" title="12:52">Fluid entering the loop of Henley is isotonic with the plasma, with an osmolarity of approximately </span></li>
+    <li><span class="segment a-seg" data-start="778.0" data-end="782.22" title="12:58">290 million osmoles per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="782.22" data-end="789.52" title="13:02">The thin descending loop is permeable to water, but impermeable to urea, whereas the </span></li>
+    <li><span class="segment a-seg" data-start="789.52" data-end="796.36" title="13:09">ascending loop is permeable to urea, but impermeable to water. </span></li>
+    <li><span class="segment a-seg" data-start="796.36" data-end="805.16" title="13:16">In addition, the thick ascending limb is also incredibly permeable to sodium and chloride. </span></li>
+    <li><span class="segment a-seg" data-start="805.16" data-end="809.36" title="13:25">Sodium and chloride are actively reabsorbed from the thick ascending loop of Henley into </span></li>
+    <li><span class="segment a-seg" data-start="809.36" data-end="817.6" title="13:29">the tubular cells by means of an apical sodium-potassium chloride co-transporter. </span></li>
+    <li><span class="segment a-seg" data-start="817.6" data-end="822.36" title="13:37">The sodium is then transported out of the tubular cell into the interstitial fluid by </span></li>
+    <li><span class="segment a-seg" data-start="822.36" data-end="824.4" title="13:42">three mechanisms. </span></li>
+    <li><span class="segment a-seg" data-start="824.4" data-end="831.68" title="13:44">The sodium potassium ATPase pump, the sodium bicarbonate co-transporter and by diffusion </span></li>
+    <li><span class="segment a-seg" data-start="831.68" data-end="834.56" title="13:51">with chloride ions. </span></li>
+    <li><span class="segment a-seg" data-start="834.56" data-end="840.24" title="13:54">Because the thick ascending loop of Henley is impermeable to water, the osmolarity in the </span></li>
+    <li><span class="segment a-seg" data-start="840.24" data-end="843.08" title="14:00">tubule drops. </span></li>
+    <li><span class="segment a-seg" data-start="843.08" data-end="850.4" title="14:03">Plus the osmolarity in the interstitium rises, creating an osmotic difference of about 200 </span></li>
+    <li><span class="segment a-seg" data-start="850.4" data-end="853.84" title="14:10">million osmoles per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="853.84" data-end="859.48" title="14:13">The increased interstitial osmolarity causes fluid to move out of the water permeable descending </span></li>
+    <li><span class="segment a-seg" data-start="859.48" data-end="866.88" title="14:19">loop of Henley, and sodium and chloride ions to diffuse into the descending loop, concentrating </span></li>
+    <li><span class="segment a-seg" data-start="866.88" data-end="869.84" title="14:26">the tubular fluid. </span></li>
+    <li><span class="segment a-seg" data-start="869.84" data-end="876.64" title="14:29">As this concentrated fluid descends, more tubular water is reabsorbed into the still high osmotic </span></li>
+    <li><span class="segment a-seg" data-start="876.64" data-end="880.52" title="14:36">areas deep in the medulla. </span></li>
+    <li><span class="segment a-seg" data-start="880.52" data-end="885.8" title="14:40">This counter-current arrangement creates an osmotic gradient causing sodium and chloride </span></li>
+    <li><span class="segment a-seg" data-start="885.8" data-end="891.8" title="14:45">to diffuse out of the ascending loop and water to diffuse out of the descending loop. </span></li>
+    <li><span class="segment a-seg" data-start="891.8" data-end="899.64" title="14:51">This effect is potentiated by the recycling of urea from the medullary collecting ducts. </span></li>
+    <li><span class="segment a-seg" data-start="899.64" data-end="906.44" title="14:59">The osmolarity at the tip of the loop of Henley can reach as high as 1,400 million osmoles </span></li>
+    <li><span class="segment a-seg" data-start="906.44" data-end="908.6" title="15:06">per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="908.6" data-end="914.52" title="15:08">This is due in equal parts to sodium chloride and urea. </span></li>
+    <li><span class="segment a-seg" data-start="914.52" data-end="919.6" title="15:14">As this fluid then passes through the ascending loop of Henley, which is impermeable to water </span></li>
+    <li><span class="segment a-seg" data-start="919.6" data-end="925.52" title="15:19">but permeable to sodium chloride, so the osmolarity starts to drop. </span></li>
+    <li><span class="segment a-seg" data-start="925.52" data-end="930.58" title="15:25">By the time the fluid leaves the loop of Henley, the osmolarity is approximately 90 years </span></li>
+    <li><span class="segment a-seg" data-start="930.58" data-end="934.64" title="15:30">million osmoles. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="934.64" onclick="seekTo(934.64)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="934.64" data-end="940.6" title="15:34">What do we mean by the recycling of urea in the kidneys? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="940.6" data-end="944.36" title="15:40">The medullary collecting tubules are permeable to urea. </span></li>
+    <li><span class="segment a-seg" data-start="944.36" data-end="949.24" title="15:44">As a result, it diffuses down its concentration gradient into the medulla. </span></li>
+    <li><span class="segment a-seg" data-start="949.24" data-end="953.88" title="15:49">It then continues to move down its concentration gradient into the ascending loop of the loop </span></li>
+    <li><span class="segment a-seg" data-start="953.88" data-end="955.44" title="15:53">of Henley. </span></li>
+    <li><span class="segment a-seg" data-start="955.44" data-end="964.6" title="15:55">Urea is therefore partially recycled and provides 50% of the osmolarity of the medulla. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="964.6" onclick="seekTo(964.6)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="964.6" data-end="970.72" title="16:04">What role does the vasorectar play in the counter-current mechanism? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="970.72" data-end="976.16" title="16:10">The vasorectar, which are the blood vessels to the loops of Henley and collecting ducts, </span></li>
+    <li><span class="segment a-seg" data-start="976.16" data-end="979.88" title="16:16">are also arranged with hairpin loops. </span></li>
+    <li><span class="segment a-seg" data-start="979.88" data-end="985.2" title="16:19">Like the loop of Henley, as they descend into the medulla, water is lost and salt is absorbed </span></li>
+    <li><span class="segment a-seg" data-start="985.2" data-end="986.52" title="16:25">into the vessels. </span></li>
+    <li><span class="segment a-seg" data-start="986.52" data-end="993.2" title="16:26">However, in the ascending vasorectar, fluid is absorbed and solutes lost, so the plasma </span></li>
+    <li><span class="segment a-seg" data-start="993.2" data-end="1001.72" title="16:33">osmolarity as it leaves is back to the normal of about 320 million osmoles per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="1001.72" data-end="1007.68" title="16:41">This counter-current exchange between the descending and ascending vessels ensures that blood flow </span></li>
+    <li><span class="segment a-seg" data-start="1007.68" data-end="1013.28" title="16:47">to the medulla does not wash away the interstitial medullary gradient and it removes the water </span></li>
+    <li><span class="segment a-seg" data-start="1013.36" data-end="1020.12" title="16:53">reabsorbed from the loop of Henley and the medullary collecting ducts. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1020.12" onclick="seekTo(1020.12)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1020.12" data-end="1024.8" title="17:00">How is the dilute urine produced? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1024.8" data-end="1030.16" title="17:04">The distal convoluted tubule is impermeable to water but permeable to sodium and chloride </span></li>
+    <li><span class="segment a-seg" data-start="1030.16" data-end="1031.88" title="17:10">ions. </span></li>
+    <li><span class="segment a-seg" data-start="1031.88" data-end="1037.4" title="17:11">In states of an excess of water, the urine is diluted by the reabsorption of more sodium </span></li>
+    <li><span class="segment a-seg" data-start="1037.48" data-end="1044.08" title="17:17">and chloride ions in the distal convoluted tubule without the reabsorption of water. </span></li>
+    <li><span class="segment a-seg" data-start="1044.08" data-end="1050.32" title="17:24">Similarly, the collecting ducts are relatively impermeable to water as they need antidiuretic </span></li>
+    <li><span class="segment a-seg" data-start="1050.32" data-end="1054.64" title="17:30">hormone to open the aqua pores or water channels. </span></li>
+    <li><span class="segment a-seg" data-start="1054.64" data-end="1061.04" title="17:34">However, sodium and chloride is still reabsorbed and leaves the urine. </span></li>
+    <li><span class="segment a-seg" data-start="1061.04" data-end="1067.76" title="17:41">In this way, large quantities of dilute urine are produced. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1067.76" onclick="seekTo(1067.76)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1067.76" data-end="1073.24" title="17:47">How is the concentrated urine produced? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1073.24" data-end="1079.32" title="17:53">The distal convoluted tubule, in a normal way, still reabsorbs sodium chloride and remains </span></li>
+    <li><span class="segment a-seg" data-start="1079.32" data-end="1081.2" title="17:59">impermeable to water. </span></li>
+    <li><span class="segment a-seg" data-start="1081.2" data-end="1087.12" title="18:01">Therefore, fluid leaving the distal convoluted tubule is dilute with an osmolarity of less </span></li>
+    <li><span class="segment a-seg" data-start="1087.12" data-end="1090.04" title="18:07">than 100 million osmoles per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="1090.68" data-end="1095.6" title="18:10">However, antidiuretic hormone is released from the hypothalamus when baroreceptors and </span></li>
+    <li><span class="segment a-seg" data-start="1095.6" data-end="1102.4" title="18:15">osmoreceptors detect reduced plasma volume or increased osmolality. </span></li>
+    <li><span class="segment a-seg" data-start="1102.4" data-end="1106.76" title="18:22">Antidiuretic hormone acts on the collecting tubules in both the cortex and the medulla </span></li>
+    <li><span class="segment a-seg" data-start="1106.76" data-end="1110.0" title="18:26">to allow reabsorption of water. </span></li>
+    <li><span class="segment a-seg" data-start="1110.0" data-end="1116.04" title="18:30">In the medulla, a lot of water can be reabsorbed because of the high interstitial fluid osmolality </span></li>
+    <li><span class="segment a-seg" data-start="1116.04" data-end="1118.92" title="18:36">produced by the loop of Henley. </span></li>
+    <li><span class="segment a-seg" data-start="1118.92" data-end="1124.8" title="18:38">This allows the production of a small quantity of very concentrated urine to be excreted. </span></li>
+    <li><span class="segment a-seg" data-start="1124.8" data-end="1134.24" title="18:44">The maximum urine osmolarity the kidneys can produce is 1400 milli osmoles per kilogram. </span></li>
+    <li><span class="segment a-seg" data-start="1134.24" data-end="1140.12" title="18:54">Urea accounts for half of the osmolarity of this concentrated urine and sodium, chloride, </span></li>
+    <li><span class="segment a-seg" data-start="1140.12" data-end="1143.12" title="19:00">potassium and creatinine, the remainder. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

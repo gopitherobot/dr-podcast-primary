@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacology —  Local Anaesthetics</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Pharmacology —  Local Anaesthetics</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPharmacology_Local_Anaesthetics.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">21 questions &nbsp;|&nbsp; 269 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="6.8" title="0:00">Local Anesthetics </span><span class="segment" data-start="6.8" data-end="10.44" title="0:06">This topic is common in the exam and you will be expected to have a thorough knowledge </span><span class="segment" data-start="10.44" data-end="15.52" title="0:10">of the main local anesthetic agents, their mode of action, pharmacological properties </span><span class="segment" data-start="15.52" data-end="19.0" title="0:15">and side effects. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="19.0" onclick="seekTo(19.0)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="19.0" data-end="23.72" title="0:19">What are the main classes of local anesthetics? </span><span class="segment q-seg" data-start="23.72" data-end="27.52" title="0:23">Define and Classify </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="27.52" data-end="32.48" title="0:27">Anesthetic drugs are compounds which produce temporary blockade of neuronal transmission </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="32.48" onclick="seekTo(32.48)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="32.48" data-end="35.68" title="0:32">when applied to a nerve fibre. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="35.68" data-end="41.72" title="0:35">They are classified in two main groups, the amides and the esters. </span></li>
+    <li><span class="segment a-seg" data-start="41.72" data-end="49.24" title="0:41">Both groups consist of a lipophilic aromatic ring, a link and a hydrophilic amine. </span></li>
+    <li><span class="segment a-seg" data-start="49.24" data-end="55.32" title="0:49">You should be able to draw the basic structure of esters and amides and explain the difference. </span></li>
+    <li><span class="segment a-seg" data-start="55.32" data-end="59.4" title="0:55">It would be advisable to be able to draw the basic structures of the commonly used local </span></li>
+    <li><span class="segment a-seg" data-start="59.4" data-end="64.4" title="0:59">anesthetic agents as this could also be asked. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="64.4" onclick="seekTo(64.4)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="64.4" data-end="69.24" title="1:04">Give examples of each class of local anesthetic. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="69.24" data-end="77.92" title="1:09">Amides include lidocaine, prylocaine, bupivocaine, levobupivocaine and rupivocaine. </span></li>
+    <li><span class="segment a-seg" data-start="77.92" data-end="81.0" title="1:17">This is the most commonly used group. </span></li>
+    <li><span class="segment a-seg" data-start="81.0" data-end="86.32" title="1:21">These include cocaine, prokaine and amethicane. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="86.32" onclick="seekTo(86.32)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="86.32" data-end="91.64" title="1:26">What are the differences between esters and amides? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="91.64" data-end="96.56" title="1:31">The differences between esters and amides can be divided into structural and functional </span></li>
+    <li><span class="segment a-seg" data-start="96.56" data-end="97.92" title="1:36">differences. </span></li>
+    <li><span class="segment a-seg" data-start="97.92" data-end="102.88" title="1:37">The structural differences are the chemistry of the link between the aromatic ring and </span></li>
+    <li><span class="segment a-seg" data-start="102.88" data-end="105.0" title="1:42">the amine. </span></li>
+    <li><span class="segment a-seg" data-start="105.0" data-end="115.96" title="1:45">Amides have an O, single bond CO link or amides have an NH, single bond CO link. </span></li>
+    <li><span class="segment a-seg" data-start="115.96" data-end="121.04" title="1:55">The functional differences include their stability and solution, esters are relatively unstable </span></li>
+    <li><span class="segment a-seg" data-start="121.04" data-end="126.24" title="2:01">in solution whereas amides remain stable for up to two years. </span></li>
+    <li><span class="segment a-seg" data-start="126.24" data-end="129.72" title="2:06">They have different pharmacokinetic properties. </span></li>
+    <li><span class="segment a-seg" data-start="129.72" data-end="134.52" title="2:09">Distribution varies as esters are minimally protein bound whereas amides are more extensively </span></li>
+    <li><span class="segment a-seg" data-start="134.52" data-end="137.4" title="2:14">bound in the plasma. </span></li>
+    <li><span class="segment a-seg" data-start="137.4" data-end="142.88" title="2:17">Metabolism differs as esters are rapidly hydrolyzed by plasma colon esterases to inactive compounds </span></li>
+    <li><span class="segment a-seg" data-start="142.88" data-end="148.12" title="2:22">resulting in a short elimination half-life. </span></li>
+    <li><span class="segment a-seg" data-start="148.12" data-end="152.68" title="2:28">Amides are metabolized more slowly in the liver by amideases. </span></li>
+    <li><span class="segment a-seg" data-start="152.68" data-end="157.16" title="2:32">Therefore, they may accumulate in hepatic dysfunction. </span></li>
+    <li><span class="segment a-seg" data-start="157.16" data-end="162.0" title="2:37">Esters have a higher incidence of allergy which is associated with one of the metabolites </span></li>
+    <li><span class="segment a-seg" data-start="162.0" data-end="166.0" title="2:42">para amino benzoate. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="166.0" onclick="seekTo(166.0)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="166.0" data-end="170.32" title="2:46">How do local anesthetics work? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="170.32" data-end="175.64" title="2:50">Local anesthetics work by entering the neuron and blocking inward sodium current at the voltage </span></li>
+    <li><span class="segment a-seg" data-start="175.64" data-end="179.58" title="2:55">gated sodium channels in the cell membrane. </span></li>
+    <li><span class="segment a-seg" data-start="179.58" data-end="185.2" title="2:59">This prevents depolarization and therefore stops action potential propagation. </span></li>
+    <li><span class="segment a-seg" data-start="185.2" data-end="190.72" title="3:05">They have higher affinity for sodium channels in the open or inactivated state as opposed </span></li>
+    <li><span class="segment a-seg" data-start="190.72" data-end="192.6" title="3:10">to the resting state. </span></li>
+    <li><span class="segment a-seg" data-start="192.6" data-end="197.32" title="3:12">They block the sodium channels from inside of the neuron. </span></li>
+    <li><span class="segment a-seg" data-start="197.32" data-end="202.28" title="3:17">Local anesthetics are weak bases and are mostly ionized at neutral pH because their pKa is </span></li>
+    <li><span class="segment a-seg" data-start="202.28" data-end="204.32" title="3:22">above 7.4. </span></li>
+    <li><span class="segment a-seg" data-start="204.32" data-end="209.96" title="3:24">The unionized proportion depends upon the pKa of the particular agent. </span></li>
+    <li><span class="segment a-seg" data-start="209.96" data-end="213.96" title="3:29">The unionized portion of the local anesthetic is lipid soluble. </span></li>
+    <li><span class="segment a-seg" data-start="213.96" data-end="218.36" title="3:33">This means the unionized portion is free to diffuse through the phospholipid membrane </span></li>
+    <li><span class="segment a-seg" data-start="218.36" data-end="219.88" title="3:38">of the neuron. </span></li>
+    <li><span class="segment a-seg" data-start="219.88" data-end="224.6" title="3:39">As in the axoplasm of the neuron, they are protonated and are preferentially attracted </span></li>
+    <li><span class="segment a-seg" data-start="224.6" data-end="226.96" title="3:44">to open sodium channels. </span></li>
+    <li><span class="segment a-seg" data-start="226.96" data-end="231.52" title="3:46">It is in the ionized form they bind to the internal aspect of the sodium channel and </span></li>
+    <li><span class="segment a-seg" data-start="231.52" data-end="233.08" title="3:51">block it. </span></li>
+    <li><span class="segment a-seg" data-start="233.08" data-end="239.0" title="3:53">It is also postulated that the unionized drug injected into the body dissolves in the phospholipid </span></li>
+    <li><span class="segment a-seg" data-start="239.0" data-end="241.88" title="3:59">membrane causing the membrane to swell. </span></li>
+    <li><span class="segment a-seg" data-start="241.88" data-end="247.52" title="4:01">This then results in inactivation of the sodium channel. </span></li>
+    <li><span class="segment a-seg" data-start="247.52" data-end="251.36" title="4:07">Notice his pKa. </span></li>
+    <li><span class="segment a-seg" data-start="251.36" data-end="256.08" title="4:11">It is almost inevitable you will be asked about pKa if the topic of local anesthetics </span></li>
+    <li><span class="segment a-seg" data-start="256.08" data-end="257.48" title="4:16">is asked. </span></li>
+    <li><span class="segment a-seg" data-start="257.48" data-end="263.44" title="4:17">Make sure you understand it well and you are able to explain it clearly. </span></li>
+    <li><span class="segment a-seg" data-start="263.44" data-end="266.76" title="4:23">pKa is the disassociation constant. </span></li>
+    <li><span class="segment a-seg" data-start="266.76" data-end="273.88" title="4:26">It is the pH at which 50% of molecules are ionized and 50% are unionized. </span></li>
+    <li><span class="segment a-seg" data-start="273.88" data-end="280.84" title="4:33">In other words, there is equilibrium between the ionized and unionized drug molecules. </span></li>
+    <li><span class="segment a-seg" data-start="280.84" data-end="286.12" title="4:40">The pKa is not related to whether the drug itself is an acid or a base but is simply </span></li>
+    <li><span class="segment a-seg" data-start="286.12" data-end="290.0" title="4:46">determined by the molecular structure of that drug. </span></li>
+    <li><span class="segment a-seg" data-start="290.0" data-end="296.68" title="4:50">The Henderson-Hasselbalch equation allows us to calculate the ratio of the two states. </span></li>
+    <li><span class="segment a-seg" data-start="296.68" data-end="302.08" title="4:56">Although the pKa isn't related to whether a drug is an acid or a base, it is important </span></li>
+    <li><span class="segment a-seg" data-start="302.08" data-end="306.24" title="5:02">to know which drugs are acids and which are bases. </span></li>
+    <li><span class="segment a-seg" data-start="306.24" data-end="313.32" title="5:06">This is because an acid is more unionized at pH below its pKa and more ionized at pH </span></li>
+    <li><span class="segment a-seg" data-start="313.32" data-end="316.4" title="5:13">above its pKa. </span></li>
+    <li><span class="segment a-seg" data-start="316.4" data-end="323.32" title="5:16">Bases on the other hand are more ionized at pH below their pKa and more unionized at pH </span></li>
+    <li><span class="segment a-seg" data-start="323.32" data-end="327.2" title="5:23">above their pKa. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="327.2" onclick="seekTo(327.2)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="327.2" data-end="332.08" title="5:27">What is the Henderson-Hasselbalch equation? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="332.08" data-end="339.76" title="5:32">The Henderson-Hasselbalch equation describes the relationship between pH, pKa and the concentration </span></li>
+    <li><span class="segment a-seg" data-start="339.76" data-end="344.52" title="5:39">of ionized or unionized acid or base. </span></li>
+    <li><span class="segment a-seg" data-start="344.52" data-end="352.32" title="5:44">The Henderson-Hasselbalch equation can be written by saying pH is equal to pKa plus the log of </span></li>
+    <li><span class="segment a-seg" data-start="352.32" data-end="357.72" title="5:52">acid concentration over base concentration. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="357.72" onclick="seekTo(357.72)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="357.72" data-end="363.2" title="5:57">Why is it important to know the pKa of drugs? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="363.2" data-end="368.36" title="6:03">Depending on the individual drug, they need to be in either their ionized or their unionized </span></li>
+    <li><span class="segment a-seg" data-start="368.36" data-end="371.24" title="6:08">form to execute their action. </span></li>
+    <li><span class="segment a-seg" data-start="371.24" data-end="376.88" title="6:11">By knowing the pKa of the drug, it is possible to know how ionized it will be at physiological </span></li>
+    <li><span class="segment a-seg" data-start="376.88" data-end="381.8" title="6:16">pH and hence how quickly it will be able to work. </span></li>
+    <li><span class="segment a-seg" data-start="381.8" data-end="388.36" title="6:21">For example, aspirin is an acid and has a pKa of 3.0. </span></li>
+    <li><span class="segment a-seg" data-start="388.36" data-end="394.3" title="6:28">It is almost entirely unionized in the stomach where the pH is very acidic and therefore </span></li>
+    <li><span class="segment a-seg" data-start="394.3" data-end="396.36" title="6:34">it is absorbed quickly. </span></li>
+    <li><span class="segment a-seg" data-start="396.36" data-end="401.72" title="6:36">However, once it enters the bloodstream where the pH is much higher, it quickly becomes </span></li>
+    <li><span class="segment a-seg" data-start="401.72" data-end="405.0" title="6:41">almost entirely ionized. </span></li>
+    <li><span class="segment a-seg" data-start="405.0" data-end="408.4" title="6:45">We need to know the pKa of local anesthetic agents. </span></li>
+    <li><span class="segment a-seg" data-start="408.4" data-end="414.44" title="6:48">Lidocaine has a pKa of 7.9 and bupivocaine 8.1. </span></li>
+    <li><span class="segment a-seg" data-start="414.44" data-end="417.2" title="6:54">Both are bases. </span></li>
+    <li><span class="segment a-seg" data-start="417.2" data-end="425.2" title="6:57">Lidocaine is 75% ionized at physiological pH, while bupivocaine is 86% ionized. </span></li>
+    <li><span class="segment a-seg" data-start="425.2" data-end="430.46" title="7:05">Since it is the unionized portion of the drug which enters the cells, lidocaine is more </span></li>
+    <li><span class="segment a-seg" data-start="430.46" data-end="435.14" title="7:10">able to get into the nerve cells, which explains why lidocaine has a faster onset </span></li>
+    <li><span class="segment a-seg" data-start="435.14" data-end="437.18" title="7:15">of action than bupivocaine. </span></li>
+    <li><span class="segment a-seg" data-start="437.18" data-end="444.06" title="7:17">It is also why local anesthetics are not effective when locally infiltrated around abscesses. </span></li>
+    <li><span class="segment a-seg" data-start="444.06" data-end="449.58" title="7:24">Abscesses contain acidic matter and the local anesthetic is therefore almost completely ionized </span></li>
+    <li><span class="segment a-seg" data-start="449.58" data-end="451.54" title="7:29">in this fluid. </span></li>
+    <li><span class="segment a-seg" data-start="451.54" data-end="456.94" title="7:31">Another example which is relevant to anesthetic practice is thiopentone. </span></li>
+    <li><span class="segment a-seg" data-start="456.94" data-end="462.1" title="7:36">Thiopentone is an acidic drug and has a pKa of 7.6. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="462.1" onclick="seekTo(462.1)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="462.1" data-end="469.58" title="7:42">When a patient is acidotic, the proportion of anionized drug in the bloodstream increases. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="469.58" data-end="474.34" title="7:49">Since it is the unionized portion which enters the brain, the amount of thiopentone needed </span></li>
+    <li><span class="segment a-seg" data-start="474.34" data-end="478.66" title="7:54">to induce anesthesia is reduced. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="478.66" onclick="seekTo(478.66)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="478.66" data-end="482.9" title="7:58">What is ion trapping? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="482.9" data-end="489.78" title="8:02">Ion trapping can occur during forced diuresis, which is sometimes used to treat overdoses. </span></li>
+    <li><span class="segment a-seg" data-start="489.78" data-end="495.62" title="8:09">Urinary pH is manipulated to make the drug that you are trying to excrete become more ionized. </span></li>
+    <li><span class="segment a-seg" data-start="495.62" data-end="499.22" title="8:15">This stops it from diffusing back into the bloodstream. </span></li>
+    <li><span class="segment a-seg" data-start="499.22" data-end="505.22" title="8:19">An example of this is the forced alkaline diuresis used in salicylate poisoning. </span></li>
+    <li><span class="segment a-seg" data-start="505.22" data-end="511.58" title="8:25">Urin is alkalinized by giving an intravenous sodium bicarbonate solution. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="511.58" onclick="seekTo(511.58)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="511.58" data-end="516.22" title="8:31">What is the significance of lipid solubility? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="516.22" data-end="519.82" title="8:36">Lipid solubility is closely related to potency. </span></li>
+    <li><span class="segment a-seg" data-start="519.82" data-end="523.62" title="8:39">The more lipid soluble, the more potent the agent. </span></li>
+    <li><span class="segment a-seg" data-start="523.62" data-end="530.18" title="8:43">However, in vivo, there are many other factors influencing potency, such as tissue distribution </span></li>
+    <li><span class="segment a-seg" data-start="530.18" data-end="535.54" title="8:50">and vasodilatation, which influence the amount of local anesthetic available for action at </span></li>
+    <li><span class="segment a-seg" data-start="535.54" data-end="538.98" title="8:55">the nerve cell membrane. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="538.98" onclick="seekTo(538.98)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="538.98" data-end="544.1" title="8:58">What is the significance of protein binding? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="544.1" data-end="548.7" title="9:04">Protein binding is associated with the duration of action of local anesthetics. </span></li>
+    <li><span class="segment a-seg" data-start="548.7" data-end="553.3" title="9:08">Highly protein-bound agents have a longer duration of action than those with limited </span></li>
+    <li><span class="segment a-seg" data-start="553.3" data-end="555.62" title="9:13">protein binding. </span></li>
+    <li><span class="segment a-seg" data-start="555.62" data-end="561.26" title="9:15">Duration of action is also influenced by vasodilatation, as is the drug's potency. </span></li>
+    <li><span class="segment a-seg" data-start="561.26" data-end="567.7" title="9:21">Generally, local anesthetics cause vasodilatation in low concentrations and vasoconstriction </span></li>
+    <li><span class="segment a-seg" data-start="567.7" data-end="570.46" title="9:27">in high concentrations. </span></li>
+    <li><span class="segment a-seg" data-start="570.46" data-end="578.42" title="9:30">Cocaine is the exception to this rule, as it produces vasoconstriction in all concentrations. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="578.42" onclick="seekTo(578.42)">
+    <div class="q-label">Q12</div>
+    <div class="q-body"><span class="segment q-seg" data-start="578.42" data-end="581.98" title="9:38">Compare and contrast bupivacane and lidocaine. </span><span class="segment q-seg" data-start="581.98" data-end="586.02" title="9:41">How does repivacane compare? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="586.02" data-end="590.74" title="9:46">If you can draw the chemical structures of the agents in question, then do so to help describe </span></li>
+    <li><span class="segment a-seg" data-start="590.74" data-end="596.26" title="9:50">the structural differences between the agents. </span></li>
+    <li><span class="segment a-seg" data-start="596.26" data-end="600.38" title="9:56">Bupivacane and lidocaine are both amide local anesthetics. </span></li>
+    <li><span class="segment a-seg" data-start="600.38" data-end="602.58" title="10:00">bupivacane is more potent than lidocaine. </span></li>
+    <li><span class="segment a-seg" data-start="602.58" data-end="609.38" title="10:02">The relative lipid solubility of bupivacane is 1000, compared to 150 for lidocaine. </span></li>
+    <li><span class="segment a-seg" data-start="609.38" data-end="612.1" title="10:09">This represents its greater potency. </span></li>
+    <li><span class="segment a-seg" data-start="612.1" data-end="618.18" title="10:12">The toxic dose of bupivacane is 2mg per kilogram, with or without adrenaline. </span></li>
+    <li><span class="segment a-seg" data-start="618.18" data-end="625.02" title="10:18">And the toxic plasma concentration is anything greater than 1.5mg per mil. </span></li>
+    <li><span class="segment a-seg" data-start="625.02" data-end="631.26" title="10:25">The toxic dose of lidocaine is 3mg per kilogram without adrenaline, and 7mg per kilogram </span></li>
+    <li><span class="segment a-seg" data-start="631.26" data-end="632.86" title="10:31">with adrenaline. </span></li>
+    <li><span class="segment a-seg" data-start="632.86" data-end="637.34" title="10:32">And the toxic plasma levels are greater than 5mg per mil. </span></li>
+    <li><span class="segment a-seg" data-start="637.34" data-end="641.46" title="10:37">The duration of action of bupivacane is longer than that of lidocaine. </span></li>
+    <li><span class="segment a-seg" data-start="641.46" data-end="646.58" title="10:41">This is explained by the difference in plasma protein binding between the drugs. </span></li>
+    <li><span class="segment a-seg" data-start="646.58" data-end="651.14" title="10:46">The higher the protein binding, the longer the duration of action. </span></li>
+    <li><span class="segment a-seg" data-start="651.14" data-end="657.66" title="10:51">Bupivacane is 95% protein bound, compared to lidocaine which is 70% protein bound. </span></li>
+    <li><span class="segment a-seg" data-start="657.66" data-end="663.82" title="10:57">The elimination half life is also shorter in lidocaine, at 100 minutes, compared to 160 </span></li>
+    <li><span class="segment a-seg" data-start="663.82" data-end="666.58" title="11:03">minutes for bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="666.58" data-end="670.02" title="11:06">The onset of action is quicker for lidocaine than bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="670.02" data-end="672.94" title="11:10">This property is reflected by the pKa. </span></li>
+    <li><span class="segment a-seg" data-start="672.94" data-end="680.34" title="11:12">The pKa of lidocaine is 7.9, leaving 25% unionized at physiological pH. </span></li>
+    <li><span class="segment a-seg" data-start="680.34" data-end="687.1" title="11:20">Compared to bupivacane, which has a pKa of 8.1, leaving only 15% unionized at physiological </span></li>
+    <li><span class="segment a-seg" data-start="687.1" data-end="688.86" title="11:27">pH. </span></li>
+    <li><span class="segment a-seg" data-start="688.86" data-end="693.86" title="11:28">This means more lidocaine is unionized to diffuse into the neuron and block the sodium </span></li>
+    <li><span class="segment a-seg" data-start="693.86" data-end="696.42" title="11:33">channels. </span></li>
+    <li><span class="segment a-seg" data-start="696.42" data-end="699.66" title="11:36">Ropivacane is another amide local anesthetic. </span></li>
+    <li><span class="segment a-seg" data-start="699.66" data-end="704.46" title="11:39">It is structurally different with a propyl group on its piperidine nitrogen, instead </span></li>
+    <li><span class="segment a-seg" data-start="704.46" data-end="707.06" title="11:44">of the butyl group in bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="707.06" data-end="712.22" title="11:47">It is present as the pure S enantiomer, compared to bupivacane, which is a racemic mixture </span></li>
+    <li><span class="segment a-seg" data-start="712.22" data-end="715.78" title="11:52">of the S and R enantiomer. </span></li>
+    <li><span class="segment a-seg" data-start="715.78" data-end="720.1" title="11:55">Ropivacane has a slightly reduced potency when compared to that of bupivacane, as its </span></li>
+    <li><span class="segment a-seg" data-start="720.1" data-end="725.7" title="12:00">lipid solubility is lower than that of bupivacane, but higher than that of lidocaine. </span></li>
+    <li><span class="segment a-seg" data-start="725.7" data-end="730.5" title="12:05">It has a slower onset of action than lidocaine, similar to that of bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="730.5" data-end="735.86" title="12:10">The lower lipid solubility of ropivacane, compared to bupivacane, results in slower penetration </span></li>
+    <li><span class="segment a-seg" data-start="735.86" data-end="742.7" title="12:15">of larger myelinated motor nerve fibres, producing a more discriminative block. </span></li>
+    <li><span class="segment a-seg" data-start="742.7" data-end="748.98" title="12:22">This means ropivacane should produce a slower onset, shorter duration and less dense motor </span></li>
+    <li><span class="segment a-seg" data-start="748.98" data-end="751.5" title="12:28">block, compared to bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="751.5" data-end="756.5" title="12:31">All other pharmacological properties of ropivacane, as similar to those of bupivacane, except </span></li>
+    <li><span class="segment a-seg" data-start="756.5" data-end="759.9" title="12:36">its toxic plasma concentration. </span></li>
+    <li><span class="segment a-seg" data-start="759.9" data-end="764.94" title="12:39">Ropivacane is much less cardiotoxic and has a toxic plasma concentration of greater than </span></li>
+    <li><span class="segment a-seg" data-start="764.94" data-end="771.02" title="12:44">4 micrograms per mil, compared with 1.5 micrograms per mil for bupivacane. </span></li>
+    <li><span class="segment a-seg" data-start="771.02" data-end="775.9" title="12:51">The dose of ropivacane is 3 milligrams per kilogram, compared to 2 milligrams per kilogram </span></li>
+    <li><span class="segment a-seg" data-start="775.9" data-end="779.22" title="12:55">for bupivacane. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="779.22" onclick="seekTo(779.22)">
+    <div class="q-label">Q13</div>
+    <div class="q-body"><span class="segment q-seg" data-start="779.22" data-end="786.46" title="12:59">Tell me more about the cardiac effects of lidocaine, bupivacane and ropivacane. </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="786.46" data-end="791.74" title="13:06">Both bupivacane and lidocaine block sodium channels and cause phase naught of the cardiac </span></li>
+    <li><span class="segment a-seg" data-start="791.74" data-end="797.02" title="13:11">action potential to increase more slowly, delaying the arrival at the threshold potential </span></li>
+    <li><span class="segment a-seg" data-start="797.02" data-end="799.54" title="13:17">for spontaneous depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="799.54" data-end="802.9" title="13:19">They also prolong the refractory period. </span></li>
+    <li><span class="segment a-seg" data-start="802.9" data-end="807.78" title="13:22">Both drugs also depress the myocardium, bupivacane more so. </span></li>
+    <li><span class="segment a-seg" data-start="807.78" data-end="812.38" title="13:27">They increase PR and QRS intervals. </span></li>
+    <li><span class="segment a-seg" data-start="812.38" data-end="817.42" title="13:32">Bupivacane causes persistent depression of the myocardium and pacemaker cells, as it takes </span></li>
+    <li><span class="segment a-seg" data-start="817.42" data-end="823.3" title="13:37">roughly 10 times longer to diffuse away from the sodium channels, compared with lidocaine. </span></li>
+    <li><span class="segment a-seg" data-start="823.3" data-end="827.5" title="13:43">This can lead to arrhythmias and ventricular fibrillation. </span></li>
+    <li><span class="segment a-seg" data-start="827.5" data-end="833.02" title="13:47">Calcium and potassium channel disruption may also occur, leading to arrhythmias. </span></li>
+    <li><span class="segment a-seg" data-start="833.02" data-end="837.78" title="13:53">Ropivacane differs structurally to bupivacane, and it dissociates more rapidly from the cardiac </span></li>
+    <li><span class="segment a-seg" data-start="837.78" data-end="845.7" title="13:57">sodium channels, producing less myocardial depression, therefore less toxicity than bupivacane. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="845.7" onclick="seekTo(845.7)">
+    <div class="q-label">Q14</div>
+    <div class="q-body"><span class="segment q-seg" data-start="845.7" data-end="851.5" title="14:05">Why do local anesthetics not work in infected tissues? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="851.5" data-end="857.5" title="14:11">Local anesthetics are relatively ineffective in infected tissues because of the acid environment. </span></li>
+    <li><span class="segment a-seg" data-start="857.5" data-end="863.02" title="14:17">The low pH of infected tissues further reduces the unionized fragment of local anesthetics </span></li>
+    <li><span class="segment a-seg" data-start="863.02" data-end="866.34" title="14:23">available to diffuse across the lipid membrane. </span></li>
+    <li><span class="segment a-seg" data-start="866.34" data-end="872.22" title="14:26">In addition, the inflammation in infected tissue causes vasodilatation, and the increased </span></li>
+    <li><span class="segment a-seg" data-start="872.22" data-end="878.38" title="14:32">blood supply results in faster removal of local anesthetic from the site. </span></li>
+    <li><span class="segment a-seg" data-start="883.78" data-end="890.66" title="14:43">or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="890.66" onclick="seekTo(890.66)">
+    <div class="q-label">Q15</div>
+    <div class="q-body"><span class="segment q-seg" data-start="890.66" data-end="898.02" title="14:50">What are the concentrations of local anesthetics used in spinal and epidural anesthetics? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="898.02" data-end="903.22" title="14:58">Epidural anesthetic concentrations used in spinal and epidural anesthesia vary. </span></li>
+    <li><span class="segment a-seg" data-start="903.22" data-end="910.5" title="15:03">Generally, in spinal anesthetics, 0.5% bupivacane is used as a dense block is required. </span></li>
+    <li><span class="segment a-seg" data-start="910.5" data-end="915.42" title="15:10">Epidural anesthetics, particularly in labour, require analgesia, but motor block is not </span></li>
+    <li><span class="segment a-seg" data-start="915.42" data-end="920.7" title="15:15">required or wanted, therefore the concentrations used are lower. </span></li>
+    <li><span class="segment a-seg" data-start="920.7" data-end="926.22" title="15:20">Common practice is to use a 0.1% bupivacane infusion to achieve this. </span></li>
+    <li><span class="segment a-seg" data-start="926.22" data-end="932.78" title="15:26">Prior concentrations can be used if analgesia is inadequate, for example 0.25% bupivacane, </span></li>
+    <li><span class="segment a-seg" data-start="932.78" data-end="938.62" title="15:32">or if epidural top-up is required for cesarean section, a dense block is needed, and 0.5% </span></li>
+    <li><span class="segment a-seg" data-start="938.62" data-end="945.5" title="15:38">bupivacane, or 1% lignicane, are commonly used in doses up to 20 mils. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="945.5" onclick="seekTo(945.5)">
+    <div class="q-label">Q16</div>
+    <div class="q-body"><span class="segment q-seg" data-start="945.5" data-end="949.42" title="15:45">What is heavy marcane? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="949.42" data-end="954.7" title="15:49">Heavy marcane is bupivacane in solution with glucose 80mg per mil. </span></li>
+    <li><span class="segment a-seg" data-start="954.7" data-end="960.42" title="15:54">The glucose is added for subarachnoid blocks to increase the predictability of the blocks. </span></li>
+    <li><span class="segment a-seg" data-start="960.42" data-end="965.98" title="16:00">The glucose increases the density of the solution, above that of CSF, so gravity can be used </span></li>
+    <li><span class="segment a-seg" data-start="965.98" data-end="970.74" title="16:05">to reliably manipulate the level of the block. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="970.74" onclick="seekTo(970.74)">
+    <div class="q-label">Q17</div>
+    <div class="q-body"><span class="segment q-seg" data-start="970.74" data-end="978.78" title="16:10">What are the maximum doses of the commonly used local anesthetics with and without adrenaline? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="978.78" data-end="983.7" title="16:18">Maximum or toxic doses should be used as a guide to the maximum amount of local anesthetic </span></li>
+    <li><span class="segment a-seg" data-start="983.7" data-end="986.02" title="16:23">you can administer to a patient. </span></li>
+    <li><span class="segment a-seg" data-start="986.02" data-end="991.54" title="16:26">However, because the absorption of local anesthetic varies depending on the site of injection, </span></li>
+    <li><span class="segment a-seg" data-start="991.54" data-end="998.62" title="16:31">the agent used and the presence of vasoconstrictors, the toxic dose is unhelpful without regard </span></li>
+    <li><span class="segment a-seg" data-start="998.62" data-end="1000.82" title="16:38">to the site of administration. </span></li>
+    <li><span class="segment a-seg" data-start="1000.82" data-end="1007.18" title="16:40">For example, the maximum dose for lignicane is 3mg per kilogram without adrenaline. </span></li>
+    <li><span class="segment a-seg" data-start="1007.18" data-end="1013.94" title="16:47">So for a 70kg person using a 1% solution which contains 10mg per mil, you could use </span></li>
+    <li><span class="segment a-seg" data-start="1013.94" data-end="1016.42" title="16:53">a maximum of 28 mils. </span></li>
+    <li><span class="segment a-seg" data-start="1016.42" data-end="1022.42" title="16:56">However, if less than 10mg or 1 mil of the solution was to be inadvertently injected </span></li>
+    <li><span class="segment a-seg" data-start="1022.42" data-end="1028.62" title="17:02">into the carotid or vertebral artery, it could cause high levels in the brain and coma, apnea </span></li>
+    <li><span class="segment a-seg" data-start="1028.62" data-end="1031.18" title="17:08">and cardiac arrest. </span></li>
+    <li><span class="segment a-seg" data-start="1031.18" data-end="1036.1" title="17:11">Nevertheless, in practice we use the maximum doses as a guide. </span></li>
+    <li><span class="segment a-seg" data-start="1036.1" data-end="1041.82" title="17:16">For lignicane, they are 3mg per kilogram without adrenaline and 7mg per kilogram with </span></li>
+    <li><span class="segment a-seg" data-start="1041.82" data-end="1042.82" title="17:21">adrenaline. </span></li>
+    <li><span class="segment a-seg" data-start="1042.82" data-end="1050.78" title="17:22">Be a pivacane, 2mg per kilogram with or without adrenaline, repivacane, 3mg per kilogram with </span></li>
+    <li><span class="segment a-seg" data-start="1050.78" data-end="1057.9" title="17:30">or without adrenaline, prylocane, 6mg per kilogram without adrenaline and 9mg per kilogram with </span></li>
+    <li><span class="segment a-seg" data-start="1057.9" data-end="1060.5" title="17:37">adrenaline. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1060.5" onclick="seekTo(1060.5)">
+    <div class="q-label">Q18</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1060.5" data-end="1065.26" title="17:40">What are the features of local anesthetic toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1065.26" data-end="1069.22" title="17:45">The features are dependent on the plasma levels of the local anesthetic. </span></li>
+    <li><span class="segment a-seg" data-start="1069.22" data-end="1074.06" title="17:49">They are divided into neurological and cardiac features. </span></li>
+    <li><span class="segment a-seg" data-start="1074.06" data-end="1076.7" title="17:54">Neurological features generally occur first. </span></li>
+    <li><span class="segment a-seg" data-start="1076.7" data-end="1082.82" title="17:56">Initially, the patient may complain of tingling around the lips and parasthesia, light-headedness </span></li>
+    <li><span class="segment a-seg" data-start="1082.82" data-end="1084.3" title="18:02">and dizziness. </span></li>
+    <li><span class="segment a-seg" data-start="1084.3" data-end="1089.46" title="18:04">They may have visual or auditory disturbances such as blurred vision or tinnitus. </span></li>
+    <li><span class="segment a-seg" data-start="1089.46" data-end="1094.94" title="18:09">They may become disorientated and confused, shivering, twitching and tremors may occur </span></li>
+    <li><span class="segment a-seg" data-start="1094.94" data-end="1101.82" title="18:14">and as CNS levels increase, grand mal convulsions and coma may develop. </span></li>
+    <li><span class="segment a-seg" data-start="1101.82" data-end="1107.74" title="18:21">Cardiac dysrhythmias occur and may culminate in ventricular fibrillation. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1107.74" onclick="seekTo(1107.74)">
+    <div class="q-label">Q19</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1107.74" data-end="1113.9" title="18:27">What factors can predispose the patient to local anesthetic toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1113.9" data-end="1118.94" title="18:33">Many factors can predispose to toxicity and these should always be considered. </span></li>
+    <li><span class="segment a-seg" data-start="1118.94" data-end="1122.78" title="18:38">The vascularity of the area of injection should be considered. </span></li>
+    <li><span class="segment a-seg" data-start="1122.78" data-end="1127.42" title="18:42">All vascular areas will result in a higher absorption of drug into the circulation, so </span></li>
+    <li><span class="segment a-seg" data-start="1127.42" data-end="1130.14" title="18:47">higher risk of toxicity. </span></li>
+    <li><span class="segment a-seg" data-start="1130.14" data-end="1136.3" title="18:50">Blocks such as intercostals, pariservical, cordals and epidurals are higher risk. </span></li>
+    <li><span class="segment a-seg" data-start="1136.3" data-end="1141.82" title="18:56">The presence of other tissues such as adipose tissue, which may bind to the local anesthetic, </span></li>
+    <li><span class="segment a-seg" data-start="1141.82" data-end="1145.46" title="19:01">will reduce the risk of systemic absorption. </span></li>
+    <li><span class="segment a-seg" data-start="1145.46" data-end="1151.72" title="19:05">The drug used and its dose have obvious implications on the likelihood of toxicity. </span></li>
+    <li><span class="segment a-seg" data-start="1151.72" data-end="1157.32" title="19:11">It is shown that the peak level and rate of rise are important factors in causing toxicity, </span></li>
+    <li><span class="segment a-seg" data-start="1157.32" data-end="1162.06" title="19:17">so not only the total dose administered, but the more concentrated solutions have a higher </span></li>
+    <li><span class="segment a-seg" data-start="1162.06" data-end="1167.4" title="19:22">rate of risk and higher peak levels than a more dilute solution containing the same total </span></li>
+    <li><span class="segment a-seg" data-start="1167.4" data-end="1169.12" title="19:27">dose. </span></li>
+    <li><span class="segment a-seg" data-start="1169.12" data-end="1173.74" title="19:29">The concurrent use of vasoconstrictors can reduce the systemic absorption and maximum </span></li>
+    <li><span class="segment a-seg" data-start="1173.74" data-end="1178.92" title="19:33">blood concentrations and therefore the risk of toxicity. </span></li>
+    <li><span class="segment a-seg" data-start="1178.92" data-end="1183.88" title="19:38">Exidosis and hypoxia causing a low pH can increase the chance of toxicity as the protein </span></li>
+    <li><span class="segment a-seg" data-start="1183.88" data-end="1188.32" title="19:43">binding decreases in such situations. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1188.32" onclick="seekTo(1188.32)">
+    <div class="q-label">Q20</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1188.32" data-end="1192.76" title="19:48">How would you manage local anesthetic toxicity? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1192.76" data-end="1198.0" title="19:52">The initial management of local anesthetic toxicity would be the standard approach of airway, </span></li>
+    <li><span class="segment a-seg" data-start="1198.0" data-end="1204.0" title="19:58">breathing and circulatory management appropriate to the state of the patient. </span></li>
+    <li><span class="segment a-seg" data-start="1204.0" data-end="1210.12" title="20:04">Anti-arithmic management of cardiac dysrhythmias includes anti-arithmic drugs as appropriate. </span></li>
+    <li><span class="segment a-seg" data-start="1210.12" data-end="1215.48" title="20:10">Amiodarone is the drug of choice unless the patient is in VF when a DC shock is used in </span></li>
+    <li><span class="segment a-seg" data-start="1215.48" data-end="1218.84" title="20:15">accordance with ALS protocol. </span></li>
+    <li><span class="segment a-seg" data-start="1218.84" data-end="1223.96" title="20:18">If bupivacane was the agent used, then resuscitation may be prolonged. </span></li>
+    <li><span class="segment a-seg" data-start="1223.96" data-end="1229.0" title="20:23">Grand mal convulsions should be treated with an anti-convulsant such as diazepam, phenitone </span></li>
+    <li><span class="segment a-seg" data-start="1229.0" data-end="1230.88" title="20:29">or thiopentone. </span></li>
+    <li><span class="segment a-seg" data-start="1230.88" data-end="1236.44" title="20:30">Intralipid, a lipid emulsion has been used successfully in case reports of local anesthetic toxicity </span></li>
+    <li><span class="segment a-seg" data-start="1236.44" data-end="1241.8" title="20:36">and should be administered early in all severe cases. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="1241.8" onclick="seekTo(1241.8)">
+    <div class="q-label">Q21</div>
+    <div class="q-body"><span class="segment q-seg" data-start="1241.8" data-end="1245.0" title="20:41">What is EMLA? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="1245.0" data-end="1248.36" title="20:45">EMLA stands for eutectic mixture of local anesthetic. </span></li>
+    <li><span class="segment a-seg" data-start="1248.36" data-end="1253.4" title="20:48">A eutectic mixture is when two compounds mix to produce a substance that behaves with </span></li>
+    <li><span class="segment a-seg" data-start="1253.4" data-end="1256.28" title="20:53">a single set of characteristics. </span></li>
+    <li><span class="segment a-seg" data-start="1256.28" data-end="1265.8" title="20:56">EMLA contains crystalline bases of 2.5% lidocaine and 2.5% prilocaine in a white oil water emulsion. </span></li>
+    <li><span class="segment a-seg" data-start="1265.8" data-end="1271.0" title="21:05">It is presented as an emulsion containing 5 or 30 grams and applied to skin under a clear </span></li>
+    <li><span class="segment a-seg" data-start="1271.0" data-end="1275.32" title="21:11">plastic dressing for at least 60 minutes. </span></li>
+    <li><span class="segment a-seg" data-start="1275.32" data-end="1281.2" title="21:15">It is used to anesthetize skin prior to cannulating, usually in pediatric practice and prior to harvesting </span></li>
+    <li><span class="segment a-seg" data-start="1281.2" data-end="1283.72" title="21:21">skin grafts. </span></li>
+    <li><span class="segment a-seg" data-start="1283.72" data-end="1289.72" title="21:23">Intralipid should be avoided in methemoglobinemia or patients taking drugs that can induce methemoglobinemia </span></li>
+    <li><span class="segment a-seg" data-start="1289.72" data-end="1292.84" title="21:29">such as sulfonomides or phenitone. </span></li>
+    <li><span class="segment a-seg" data-start="1292.84" data-end="1299.4" title="21:32">One of the metabolites of prilocaine is otoliodine which can cause methemoglobinemia. </span></li>
+    <li><span class="segment a-seg" data-start="1299.4" data-end="1303.88" title="21:39">It should not be applied to mucous membranes because of rapid systemic absorption. </span></li>
+    <li><span class="segment a-seg" data-start="1303.88" data-end="1309.04" title="21:43">Care is required when it is used in patients taking class 1 anti-arithmic drugs as toxic </span></li>
+    <li><span class="segment a-seg" data-start="1309.04" data-end="1311.76" title="21:49">effects can be additive and synergistic. </span></li>
+    </ul>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics —  Intracranial Pressure Measurement</title>
+<style>
+  :root {
+    --q-bg:       #1e3a5f;
+    --q-text:     #ffffff;
+    --q-label:    #60a5fa;
+    --a-bg:       #ffffff;
+    --a-border:   #e2e8f0;
+    --a-label:    #059669;
+    --active-q:   #2563eb;
+    --active-a:   #dbeafe;
+    --hover-a:    #f0fdf4;
+    --accent:     #2563eb;
+    --body-bg:    #f1f5f9;
+    --pre-bg:     #fef9c3;
+    --pre-border: #fcd34d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--body-bg);
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #0f172a;
+    border-bottom: 3px solid var(--accent);
+    padding: 12px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header-left { flex: 1; min-width: 200px; }
+  .header h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 4px;
+    letter-spacing: 0.01em;
+  }
+  .header-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+  audio {
+    height: 36px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .back-link {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .back-link:hover { color: #60a5fa; }
+
+  /* ── Toolbar ── */
+  .toolbar {
+    background: #1e293b;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    border-bottom: 1px solid #334155;
+  }
+  .toolbar input {
+    flex: 1;
+    max-width: 380px;
+    padding: 5px 11px;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-size: 0.83rem;
+    outline: none;
+  }
+  .toolbar input:focus { border-color: var(--accent); }
+  .toolbar input::placeholder { color: #64748b; }
+  .stats {
+    font-size: 0.72rem;
+    color: #64748b;
+    white-space: nowrap;
+  }
+
+  /* ── Scroll area ── */
+  .scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+  }
+  .scroll-area::-webkit-scrollbar { width: 6px; }
+  .scroll-area::-webkit-scrollbar-track { background: transparent; }
+  .scroll-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+  /* ── Preamble ── */
+  .preamble-block {
+    background: var(--pre-bg);
+    border-left: 4px solid var(--pre-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    color: #78350f;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ── Q&A pair ── */
+  .qa-pair {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  /* Question block */
+  .q-block {
+    background: var(--q-bg);
+    padding: 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .q-block:hover { background: #1d4ed8; }
+  .q-block.q-active { background: var(--active-q); }
+  .q-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--q-label);
+    background: rgba(96,165,250,0.15);
+    border: 1px solid rgba(96,165,250,0.3);
+    border-radius: 5px;
+    padding: 3px 7px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .q-body {
+    flex: 1;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--q-text);
+    line-height: 1.55;
+  }
+
+  /* Answer block */
+  .a-block {
+    background: var(--a-bg);
+    border: 1px solid var(--a-border);
+    border-top: none;
+    padding: 14px 18px 14px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .a-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a-label);
+    background: #d1fae5;
+    border: 1px solid #6ee7b7;
+    border-radius: 5px;
+    padding: 3px 9px;
+    white-space: nowrap;
+    margin-top: 2px;
+    letter-spacing: 0.05em;
+  }
+  .a-body {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+  }
+  .a-body li {
+    padding: 4px 0 4px 14px;
+    border-left: 3px solid transparent;
+    line-height: 1.7;
+    font-size: 0.92rem;
+    color: #1e293b;
+    border-radius: 0 4px 4px 0;
+    transition: background 0.15s;
+  }
+  .a-body li:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  /* ── Segments (clickable spans) ── */
+  .segment { cursor: pointer; border-radius: 3px; }
+  .q-seg:hover { background: rgba(255,255,255,0.15); border-radius: 3px; }
+  .a-seg:hover { background: #eff6ff; }
+  .segment.active {
+    background: #bfdbfe;
+    outline: 2px solid #3b82f6;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .a-body li.li-active {
+    background: var(--active-a);
+    border-left-color: var(--accent);
+  }
+  .segment.search-match { background: #fef9c3; }
+  .segment.search-current { background: #fde047; outline: 2px solid #ca8a04; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <h1>Physics —  Intracranial Pressure Measurement</h1>
+    <div class="header-sub">Primary FRCA &mdash; Exam Viva Simulation &mdash; Click any phrase to seek</div>
+  </div>
+  <audio id="audio" src="../PrimFRCAPhysics_Intracranial_Pressure_Measurement.mp3" controls preload="metadata"></audio>
+  <a class="back-link" href="index.html">&#8592; All Topics</a>
+</div>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search transcript… (Enter = next match)">
+  <span class="stats" id="stats">11 questions &nbsp;|&nbsp; 153 segments &nbsp;|&nbsp; <span id="dur">loading…</span></span>
+</div>
+
+<div class="scroll-area" id="scroll-area">
+<div class="preamble-block"><span class="segment" data-start="0.0" data-end="5.48" title="0:00">Intracranial pressure measurement. </span><span class="segment" data-start="5.48" data-end="11.36" title="0:05">This podcast is complemented by listening to the cerebral circulation, the blood brain barrier </span><span class="segment" data-start="11.36" data-end="14.92" title="0:11">and CSF production. </span></div>
+<div class="qa-pair">
+  <div class="q-block" data-start="14.92" onclick="seekTo(14.92)">
+    <div class="q-label">Q1</div>
+    <div class="q-body"><span class="segment q-seg" data-start="14.92" data-end="19.36" title="0:14">What is the Monroe-Kelly doctrine? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="19.36" data-end="24.6" title="0:19">The Monroe-Kelly doctrine states that the skull is a closed box, therefore any increase </span></li>
+    <li><span class="segment a-seg" data-start="24.6" data-end="30.28" title="0:24">in one of the components within it must result in a decrease in one of the other components </span></li>
+    <li><span class="segment a-seg" data-start="30.28" data-end="33.04" title="0:30">for the pressure to remain constant. </span></li>
+    <li><span class="segment a-seg" data-start="33.04" data-end="38.68" title="0:33">A small increase in one of the components, without compensation, can produce large changes in </span></li>
+    <li><span class="segment a-seg" data-start="38.68" data-end="45.8" title="0:38">intracranial pressure, resulting in reduced blood flow to the brain and then hypoxia. </span></li>
+    <li><span class="segment a-seg" data-start="45.8" data-end="51.36" title="0:45">The three components within the skull include 1.5 kilograms of brain tissue, which makes </span></li>
+    <li><span class="segment a-seg" data-start="51.36" data-end="60.92" title="0:51">up 80 to 85 percent, 50 to 120 mils of cerebral spinal fluid, CSF, which makes up 5 to 12 </span></li>
+    <li><span class="segment a-seg" data-start="60.92" data-end="69.04" title="1:00">percent and 50 to 70 mils of blood, which makes up the remaining 5 to 7 percent. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="69.04" onclick="seekTo(69.04)">
+    <div class="q-label">Q2</div>
+    <div class="q-body"><span class="segment q-seg" data-start="69.04" data-end="74.62" title="1:09">What is normal intracranial pressure, ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="74.62" data-end="80.0" title="1:14">Normal intracranial pressure is 8 to 12 millimeters of mercury when supine. </span></li>
+    <li><span class="segment a-seg" data-start="80.0" data-end="85.32" title="1:20">Intra-cranial pressure is related directly to intratheracic pressure and has a normal </span></li>
+    <li><span class="segment a-seg" data-start="85.32" data-end="87.56" title="1:25">respiratory swing. </span></li>
+    <li><span class="segment a-seg" data-start="87.56" data-end="95.12" title="1:27">It is increased by coughing, straining and positive end expiratory pressure. </span></li>
+    <li><span class="segment a-seg" data-start="95.12" data-end="102.04" title="1:35">Please do a graph of the relationship between ICP and intracranial volume. </span></li>
+    <li><span class="segment a-seg" data-start="102.04" data-end="105.28" title="1:42">Make sure you begin all graphs by labelling the axis. </span></li>
+    <li><span class="segment a-seg" data-start="105.28" data-end="111.32" title="1:45">For this graph it will be ICP in millimeters of mercury on the y-axis and intracranial volume </span></li>
+    <li><span class="segment a-seg" data-start="111.32" data-end="112.84" title="1:51">on the x-axis. </span></li>
+    <li><span class="segment a-seg" data-start="112.84" data-end="117.84" title="1:52">The graph should show a slow rise in pressure at first as the volume increases reflecting </span></li>
+    <li><span class="segment a-seg" data-start="117.84" data-end="120.52" title="1:57">initial intracranial compliance. </span></li>
+    <li><span class="segment a-seg" data-start="120.52" data-end="125.56" title="2:00">The pressure then suddenly rises exponentially with a small increase in volume as the skull </span></li>
+    <li><span class="segment a-seg" data-start="125.56" data-end="129.24" title="2:05">can no longer accommodate it. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="129.24" onclick="seekTo(129.24)">
+    <div class="q-label">Q3</div>
+    <div class="q-body"><span class="segment q-seg" data-start="129.24" data-end="134.96" title="2:09">What happens initially to compensate for a rise in ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="134.96" data-end="141.68" title="2:14">The principal buffers for increased volumes include both CSF and to a lesser extent blood </span></li>
+    <li><span class="segment a-seg" data-start="141.68" data-end="143.76" title="2:21">volume. </span></li>
+    <li><span class="segment a-seg" data-start="143.76" data-end="147.36" title="2:23">Initially there is movement of CSF into the spinal canal. </span></li>
+    <li><span class="segment a-seg" data-start="147.36" data-end="152.0" title="2:27">There is also an increase in the venous absorption of CSF. </span></li>
+    <li><span class="segment a-seg" data-start="152.0" data-end="158.16" title="2:32">Venus sinuses are then compressed, reducing the total amount of blood present. </span></li>
+    <li><span class="segment a-seg" data-start="158.16" data-end="162.76" title="2:38">Eventually these compensatory mechanisms will be overwhelmed. </span></li>
+    <li><span class="segment a-seg" data-start="162.76" data-end="168.92" title="2:42">The rise in intracranial pressure will start to exceed cerebral perfusion pressure, CPP, </span></li>
+    <li><span class="segment a-seg" data-start="168.92" data-end="172.72" title="2:48">and impede cerebral blood flow. </span></li>
+    <li><span class="segment a-seg" data-start="172.72" data-end="179.44" title="2:52">Unless cerebral perfusion pressure is increased or intracranial pressure reduced, this will </span></li>
+    <li><span class="segment a-seg" data-start="179.44" data-end="181.68" title="2:59">cause ischemia. </span></li>
+    <li><span class="segment a-seg" data-start="181.68" data-end="183.76" title="3:01">Remember the equation. </span></li>
+    <li><span class="segment a-seg" data-start="183.76" data-end="192.52" title="3:03">Cerebral perfusion pressure equals mean arterial pressure minus intracranial pressure. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="192.52" onclick="seekTo(192.52)">
+    <div class="q-label">Q4</div>
+    <div class="q-body"><span class="segment q-seg" data-start="192.52" data-end="197.56" title="3:12">What are the clinical features of a raised ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="197.56" data-end="203.68" title="3:17">The signs and symptoms of raised intracranial pressure include headache, nausea and vomiting, </span></li>
+    <li><span class="segment a-seg" data-start="203.68" data-end="207.36" title="3:23">papilladema and reduced consciousness. </span></li>
+    <li><span class="segment a-seg" data-start="207.36" data-end="212.12" title="3:27">In addition, infants may have a bulging fontanelle. </span></li>
+    <li><span class="segment a-seg" data-start="212.12" data-end="216.52" title="3:32">Symptoms are usually worse first thing in the morning and exacerbated by bending down </span></li>
+    <li><span class="segment a-seg" data-start="216.52" data-end="218.92" title="3:36">or straining. </span></li>
+    <li><span class="segment a-seg" data-start="218.92" data-end="224.08" title="3:38">In severe cases, raised intracranial pressure causes cerebral herniation. </span></li>
+    <li><span class="segment a-seg" data-start="224.08" data-end="229.96" title="3:44">This most commonly affects the brainstem which is forced out through the frame and magnum. </span></li>
+    <li><span class="segment a-seg" data-start="229.96" data-end="234.08" title="3:49">This stretches the cranial nerves and coning occurs. </span></li>
+    <li><span class="segment a-seg" data-start="234.08" data-end="239.68" title="3:54">This causes hypertension and bradycardia, referred to as the cushing reflex, and is </span></li>
+    <li><span class="segment a-seg" data-start="239.68" data-end="242.68" title="3:59">a pre-terminal sign. </span></li>
+    <li><span class="segment a-seg" data-start="242.68" data-end="248.16" title="4:02">Once the body is no longer able to maintain the cushing reflex, hypotension, apnea and </span></li>
+    <li><span class="segment a-seg" data-start="248.16" data-end="254.4" title="4:08">fixed dilated pupils will follow inevitably, resulting in death. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="254.4" onclick="seekTo(254.4)">
+    <div class="q-label">Q5</div>
+    <div class="q-body"><span class="segment q-seg" data-start="254.4" data-end="258.64" title="4:14">What are the causes of raised ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="258.64" data-end="264.08" title="4:18">This can be caused by an increase in the amount of one or more of the three components. </span></li>
+    <li><span class="segment a-seg" data-start="264.08" data-end="270.44" title="4:24">It can be due to an increase in CSF resulting from blockage, obstruction to absorption or </span></li>
+    <li><span class="segment a-seg" data-start="270.44" data-end="272.32" title="4:30">overproduction. </span></li>
+    <li><span class="segment a-seg" data-start="272.32" data-end="274.96" title="4:32">This is termed hydrocephalus. </span></li>
+    <li><span class="segment a-seg" data-start="274.96" data-end="278.44" title="4:34">The brain tissue itself can swell and cause mass effect. </span></li>
+    <li><span class="segment a-seg" data-start="278.44" data-end="284.8" title="4:38">This can be caused by a tumour, edema, contusions or abscesses. </span></li>
+    <li><span class="segment a-seg" data-start="284.8" data-end="289.72" title="4:44">It can be due to an increase in blood from hemorrhage or venous obstruction. </span></li>
+    <li><span class="segment a-seg" data-start="289.72" data-end="296.64" title="4:49">Hemorrhage can be extra-dural, sub-dural, subarachnoid or intracereable in location. </span></li>
+    <li><span class="segment a-seg" data-start="296.64" data-end="301.8" title="4:56">Venous obstruction can be caused by venous sinus thrombrosis. </span></li>
+    <li><span class="segment a-seg" data-start="301.8" data-end="307.16" title="5:01">There is also a condition called benign intracranial hypertension, which causes raised intracranial </span></li>
+    <li><span class="segment a-seg" data-start="307.16" data-end="311.12" title="5:07">pressure of unknown cause. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="311.12" onclick="seekTo(311.12)">
+    <div class="q-label">Q6</div>
+    <div class="q-body"><span class="segment q-seg" data-start="311.12" data-end="317.12" title="5:11">What non-pharmacological methods are used to reduce ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="317.12" data-end="319.04" title="5:17">This is a key question. </span></li>
+    <li><span class="segment a-seg" data-start="319.04" data-end="323.8" title="5:19">Try to work through your management logically so that you don't miss anything else. </span></li>
+    <li><span class="segment a-seg" data-start="323.8" data-end="330.28" title="5:23">It may help to think about what you do when you get ready to transfer a head injury patient. </span></li>
+    <li><span class="segment a-seg" data-start="330.28" data-end="335.0" title="5:30">The principles of treating raised intracranial pressure are to maintain oxygenation to the </span></li>
+    <li><span class="segment a-seg" data-start="335.0" data-end="339.48" title="5:35">brain tissue and prevent secondary brain injury. </span></li>
+    <li><span class="segment a-seg" data-start="339.48" data-end="343.52" title="5:39">Treatment should therefore be aimed at both decreasing intracranial pressure and optimizing </span></li>
+    <li><span class="segment a-seg" data-start="343.52" data-end="346.12" title="5:43">cerebral perfusion pressure. </span></li>
+    <li><span class="segment a-seg" data-start="346.12" data-end="351.64" title="5:46">A raised intracranial pressure can be reduced with careful attention to ventilation, drainage </span></li>
+    <li><span class="segment a-seg" data-start="351.64" data-end="353.6" title="5:51">and posture. </span></li>
+    <li><span class="segment a-seg" data-start="353.6" data-end="360.28" title="5:53">In certain cases, immediate neurosurgery may be the only definite treatment, so prompt </span></li>
+    <li><span class="segment a-seg" data-start="360.28" data-end="365.68" title="6:00">diagnosis is crucial in all neurological emergencies. </span></li>
+    <li><span class="segment a-seg" data-start="365.68" data-end="374.0" title="6:05">Ventilation should aim to maintain PCO2 at low to normal levels between 4.5 to 5 kilopascals. </span></li>
+    <li><span class="segment a-seg" data-start="374.0" data-end="379.2" title="6:14">This causes vasoconstriction, thus reducing intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="379.2" data-end="382.6" title="6:19">This is best achieved by increasing the respiratory rate. </span></li>
+    <li><span class="segment a-seg" data-start="382.6" data-end="388.88" title="6:22">However, hypocapnea should be avoided as it can result in inadequate oxygen delivery </span></li>
+    <li><span class="segment a-seg" data-start="388.88" data-end="390.72" title="6:28">to the brain. </span></li>
+    <li><span class="segment a-seg" data-start="390.72" data-end="397.12" title="6:30">This is because hypotension causes cerebral vasoconstriction. </span></li>
+    <li><span class="segment a-seg" data-start="397.12" data-end="401.16" title="6:37">Optimum venous drainage should be ensured by keeping the head in the midline position, </span></li>
+    <li><span class="segment a-seg" data-start="401.16" data-end="408.48" title="6:41">nursing the patient at 30 degrees head up and removing tight-fitting tube ties and net collars. </span></li>
+    <li><span class="segment a-seg" data-start="408.48" data-end="413.88" title="6:48">Prevent respiratory pressure should only be used when absolutely necessary for improving </span></li>
+    <li><span class="segment a-seg" data-start="413.88" data-end="418.8" title="6:53">oxygenation as it can impede venous drainage. </span></li>
+    <li><span class="segment a-seg" data-start="418.8" data-end="424.16" title="6:58">Cooling has been advocated in order to reduce cerebral metabolic rate but has not been </span></li>
+    <li><span class="segment a-seg" data-start="424.16" data-end="429.4" title="7:04">shown to improve mortality in patients with raised intracranial pressure and is therefore </span></li>
+    <li><span class="segment a-seg" data-start="429.4" data-end="434.72" title="7:09">not recommended unless patients are pyrexial. </span></li>
+    <li><span class="segment a-seg" data-start="434.72" data-end="438.28" title="7:14">Cerebral perfusion pressure should be maintained at all times. </span></li>
+    <li><span class="segment a-seg" data-start="438.28" data-end="443.44" title="7:18">In some cases of raised intracranial pressure, the patient's autonomic system will stimulate </span></li>
+    <li><span class="segment a-seg" data-start="443.44" data-end="447.52" title="7:23">the cardiovascular system and increase the mean arterial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="447.52" data-end="454.28" title="7:27">However, in most cases, the mean arterial pressure needs to be maintained by the use of vasoactive </span></li>
+    <li><span class="segment a-seg" data-start="454.28" data-end="457.56" title="7:34">substances and adequate hydration. </span></li>
+    <li><span class="segment a-seg" data-start="457.56" data-end="462.04" title="7:37">The most commonly used agent is noradrenaline. </span></li>
+    <li><span class="segment a-seg" data-start="462.04" data-end="467.28" title="7:42">Surgery should always be considered when there is a rise in intracranial pressure, even where </span></li>
+    <li><span class="segment a-seg" data-start="467.28" data-end="472.28" title="7:47">this surgery has previously not been deemed appropriate, as new problems such as hydrocephalus </span></li>
+    <li><span class="segment a-seg" data-start="472.28" data-end="474.12" title="7:52">can develop. </span></li>
+    <li><span class="segment a-seg" data-start="474.12" data-end="480.52" title="7:54">The main surgical interventions include surgical decompression of hematomas or abscesses, debulking </span></li>
+    <li><span class="segment a-seg" data-start="480.52" data-end="488.72" title="8:00">of tumours, drainage of CSF, and in extreme cases, craniectomy. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="498.16" onclick="seekTo(498.16)">
+    <div class="q-label">Q7</div>
+    <div class="q-body"><span class="segment q-seg" data-start="498.16" data-end="503.52" title="8:18">What are the effects of anesthetic agents on ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="503.52" data-end="507.64" title="8:23">Many anesthetic drugs are used to control intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="507.64" data-end="512.92" title="8:27">Intravenous induction agents such as propofol, itomidate, and thiopentone cause a dose-dependent </span></li>
+    <li><span class="segment a-seg" data-start="512.92" data-end="520.56" title="8:32">decrease in intracereable pressure, cerebral blood flow, and cerebral metabolic rate. </span></li>
+    <li><span class="segment a-seg" data-start="520.56" data-end="525.48" title="8:40">Intravenal is the most commonly used with thiopentone only being used in refractory </span></li>
+    <li><span class="segment a-seg" data-start="525.48" data-end="528.96" title="8:45">rises in intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="528.96" data-end="535.04" title="8:48">Bentodiazepines decrease cerebral metabolic rate and blood flow, but do not markedly </span></li>
+    <li><span class="segment a-seg" data-start="535.04" data-end="538.08" title="8:55">alter intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="538.08" data-end="544.08" title="8:58">Opiates do not decrease intracranial pressure, but in large doses decrease cerebral metabolic </span></li>
+    <li><span class="segment a-seg" data-start="544.08" data-end="546.64" title="9:04">rate. </span></li>
+    <li><span class="segment a-seg" data-start="546.64" data-end="551.4" title="9:06">Remuscular blockers do not alter intracranial pressure, but are useful when intracranial </span></li>
+    <li><span class="segment a-seg" data-start="551.4" data-end="556.04" title="9:11">pressure is exacerbated by coughing or straining. </span></li>
+    <li><span class="segment a-seg" data-start="556.04" data-end="561.08" title="9:16">Sucksimethonium causes a transient increase in intracranial pressure which can be attenuated </span></li>
+    <li><span class="segment a-seg" data-start="561.08" data-end="564.64" title="9:21">by intravenous anesthetic drugs. </span></li>
+    <li><span class="segment a-seg" data-start="564.64" data-end="571.0" title="9:24">Volatile anesthetics increase intracranial pressure due to cerebral vasodilatation, although this </span></li>
+    <li><span class="segment a-seg" data-start="571.0" data-end="575.8" title="9:31">is slightly offset by a reduction in cerebral metabolic rate. </span></li>
+    <li><span class="segment a-seg" data-start="575.8" data-end="582.06" title="9:35">They are therefore best avoided in neurosurgery, however they can be used at very low doses </span></li>
+    <li><span class="segment a-seg" data-start="582.06" data-end="585.48" title="9:42">with a mac of less than one. </span></li>
+    <li><span class="segment a-seg" data-start="585.48" data-end="592.12" title="9:45">Nitrous oxide causes both vasodilatation and increases cerebral metabolic rate and therefore </span></li>
+    <li><span class="segment a-seg" data-start="592.12" data-end="595.4" title="9:52">increases intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="595.4" data-end="603.56" title="9:55">Ketamine also increases cerebral metabolic rate and intracranial pressure and is not used. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="603.56" onclick="seekTo(603.56)">
+    <div class="q-label">Q8</div>
+    <div class="q-body"><span class="segment q-seg" data-start="603.56" data-end="608.84" title="10:03">How does manitol help reduce ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="608.84" data-end="611.12" title="10:08">Manitol is an osmotic diuretic. </span></li>
+    <li><span class="segment a-seg" data-start="611.12" data-end="617.2" title="10:11">It is filtered and not reabsorbed by the kidney and therefore causes a diuresis. </span></li>
+    <li><span class="segment a-seg" data-start="617.2" data-end="622.12" title="10:17">This has the knock effect of withdrawing water from the intracellular fluid and interstitial </span></li>
+    <li><span class="segment a-seg" data-start="622.12" data-end="625.8" title="10:22">spaces, thus reducing brain volume. </span></li>
+    <li><span class="segment a-seg" data-start="625.8" data-end="633.68" title="10:25">It also acts as a free radical scavenger and reduces cerebospinal fluid production. </span></li>
+    <li><span class="segment a-seg" data-start="633.68" data-end="642.64" title="10:33">The recommended dose of manitol is 0.5 to 1 ml per kilogram of a 20% solution. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="642.64" onclick="seekTo(642.64)">
+    <div class="q-label">Q9</div>
+    <div class="q-body"><span class="segment q-seg" data-start="642.64" data-end="648.68" title="10:42">What anti-convulsive is commonly used in patients with raised ICP? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="648.68" data-end="651.96" title="10:48">Fenetone is often used to prevent convulsions. </span></li>
+    <li><span class="segment a-seg" data-start="651.96" data-end="656.44" title="10:51">It is a membrane stabilizer which acts by decreasing sodium and calcium influx during </span></li>
+    <li><span class="segment a-seg" data-start="656.44" data-end="658.32" title="10:56">depolarization. </span></li>
+    <li><span class="segment a-seg" data-start="658.32" data-end="662.92" title="10:58">It has a narrow therapeutic window and levels need to be checked regularly. </span></li>
+    <li><span class="segment a-seg" data-start="662.92" data-end="668.84" title="11:02">It is an enzyme inducer and has many side effects which can be divided into idiosyncratic </span></li>
+    <li><span class="segment a-seg" data-start="668.84" data-end="671.6" title="11:08">and dose-related. </span></li>
+    <li><span class="segment a-seg" data-start="671.6" data-end="678.44" title="11:11">Idiocentric side effects include gum hyperplasia, herseutism, acne, blood dyscrasias and dose-related </span></li>
+    <li><span class="segment a-seg" data-start="678.44" data-end="687.52" title="11:18">side effects include hypotension, nausea and vomiting, headache, confusion and drowsiness. </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="687.52" onclick="seekTo(687.52)">
+    <div class="q-label">Q10</div>
+    <div class="q-body"><span class="segment q-seg" data-start="687.52" data-end="691.64" title="11:27">How can ICP be monitored? </span></div>
+  </div>
+  <div class="a-block">
+    <div class="a-label">A</div>
+    <ul class="a-body">
+    <li><span class="segment a-seg" data-start="691.64" data-end="694.8" title="11:31">Intracranial pressure is usually measured continuously. </span></li>
+    <li><span class="segment a-seg" data-start="694.8" data-end="699.84" title="11:34">Ideally this is done in conjunction with mean arterial pressure so that a derived reading </span></li>
+    <li><span class="segment a-seg" data-start="699.84" data-end="704.44" title="11:39">of several perfusion pressure can be continuously displayed. </span></li>
+    <li><span class="segment a-seg" data-start="704.44" data-end="707.32" title="11:44">It may be measured in a number of ways. </span></li>
+    <li><span class="segment a-seg" data-start="707.32" data-end="715.16" title="11:47">An extra-dural fiber-optic probe can be inserted between the dura and the skull via a burhole. </span></li>
+    <li><span class="segment a-seg" data-start="715.16" data-end="721.12" title="11:55">The advantages of this method is that it is easy to position and has a low infection rate. </span></li>
+    <li><span class="segment a-seg" data-start="721.12" data-end="727.8" title="12:01">However, CSF drainage is not possible and it is liable to drift. </span></li>
+    <li><span class="segment a-seg" data-start="727.8" data-end="730.48" title="12:07">A subarachnoid bolt can be used. </span></li>
+    <li><span class="segment a-seg" data-start="730.48" data-end="736.32" title="12:10">This is also inserted via a burhole, it is easy to position and is more accurate but </span></li>
+    <li><span class="segment a-seg" data-start="736.32" data-end="739.92" title="12:16">it has high infection rates. </span></li>
+    <li><span class="segment a-seg" data-start="739.92" data-end="745.0" title="12:19">An external ventricular drain can be inserted during craniotomy. </span></li>
+    <li><span class="segment a-seg" data-start="745.0" data-end="752.08" title="12:25">This allows both the drainage of CSF and can be transduced to measure intracranial pressure. </span></li>
+    <li><span class="segment a-seg" data-start="752.08" data-end="759.44" title="12:32">It is associated with infection rates in the range of 3 to 5 percent which is considerably </span></li>
+    <li><span class="segment a-seg" data-start="759.44" data-end="762.88" title="12:39">higher than other measures. </span></li>
+    <li><span class="segment a-seg" data-start="762.88" data-end="770.0" title="12:42">The most commonly used device is the fiber-optic probe except where drainage of CSF is required </span></li>
+    </ul>
+  </div>
+</div>
+<div class="qa-pair">
+  <div class="q-block" data-start="770.0" onclick="seekTo(770.0)">
+    <div class="q-label">Q11</div>
+    <div class="q-body"><span class="segment q-seg" data-start="770.0" data-end="773.48" title="12:50">when an external ventricular drain is inserted. </span></div>
+  </div>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById('audio');
+const allSegs = Array.from(document.querySelectorAll('.segment'));
+let activeSegEl = null;
+let searchMatches = [];
+let searchIdx = 0;
+
+// Duration
+audio.addEventListener('loadedmetadata', () => {
+  const m = Math.floor(audio.duration / 60);
+  const s = Math.floor(audio.duration % 60).toString().padStart(2,'0');
+  document.getElementById('dur').textContent = m + ':' + s;
+});
+
+// Seek
+function seekTo(t) {
+  audio.currentTime = t;
+  audio.play();
+}
+
+// Q block click (whole card)
+document.querySelectorAll('.q-block').forEach(q => {
+  q.addEventListener('click', e => {
+    if (!e.target.classList.contains('segment')) {
+      seekTo(parseFloat(q.dataset.start));
+    }
+  });
+});
+
+// Segment click
+allSegs.forEach(s => {
+  s.addEventListener('click', e => {
+    e.stopPropagation();
+    seekTo(parseFloat(s.dataset.start));
+  });
+});
+
+// Highlight active segment during playback
+audio.addEventListener('timeupdate', () => {
+  const t = audio.currentTime;
+  let found = null;
+  for (let i = allSegs.length - 1; i >= 0; i--) {
+    if (parseFloat(allSegs[i].dataset.start) <= t) {
+      found = allSegs[i];
+      break;
+    }
+  }
+  if (found && found !== activeSegEl) {
+    if (activeSegEl) {
+      activeSegEl.classList.remove('active');
+      const pli = activeSegEl.closest('li');
+      if (pli) pli.classList.remove('li-active');
+      const pq = activeSegEl.closest('.q-block');
+      if (pq) pq.classList.remove('q-active');
+    }
+    found.classList.add('active');
+    const li = found.closest('li');
+    if (li) li.classList.add('li-active');
+    const qb = found.closest('.q-block');
+    if (qb) qb.classList.add('q-active');
+    activeSegEl = found;
+    if (!document.getElementById('search').value) {
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+});
+
+// Search
+const searchInput = document.getElementById('search');
+searchInput.addEventListener('input', runSearch);
+searchInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && searchMatches.length) {
+    searchMatches[searchIdx].classList.remove('search-current');
+    searchIdx = (searchIdx + 1) % searchMatches.length;
+    const el = searchMatches[searchIdx];
+    el.classList.add('search-current');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+function runSearch() {
+  const q = searchInput.value.trim().toLowerCase();
+  allSegs.forEach(s => s.classList.remove('search-match', 'search-current'));
+  searchMatches = [];
+  if (!q) return;
+  allSegs.forEach(s => {
+    if (s.textContent.toLowerCase().includes(q)) {
+      s.classList.add('search-match');
+      searchMatches.push(s);
+    }
+  });
+  if (!searchMatches.length) return;
+  searchIdx = 0;
+  searchMatches[0].classList.add('search-current');
+  searchMatches[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+</script>
+</body>
+</html>
