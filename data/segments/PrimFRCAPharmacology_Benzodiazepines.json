@@ -1,0 +1,707 @@
+[
+{
+"start": 0.0,
+"end": 14.32,
+"text": "Don't over-complicate this, keep it short, you will soon be guided towards a specific"
+},
+{
+"start": 14.32,
+"end": 18.08,
+"text": "area of questioning."
+},
+{
+"start": 18.08,
+"end": 25.96,
+"text": "The benzodiazepines are a class of psychoactive drugs with varying hypnotic, sedative, anxiolytic,"
+},
+{
+"start": 25.96,
+"end": 32.16,
+"text": "anti-convulsant, muscle-relaxant and amnesic properties."
+},
+{
+"start": 32.16,
+"end": 37.24,
+"text": "Classify the benzodiazepines, giving examples."
+},
+{
+"start": 37.24,
+"end": 43.64,
+"text": "This is most simply done based on their pharmacokinetic parameters."
+},
+{
+"start": 43.64,
+"end": 48.76,
+"text": "Benzodiazepines are commonly divided into three groups by their half-lives."
+},
+{
+"start": 48.76,
+"end": 54.76,
+"text": "Short-acting compounds have a half-life of less than 12 hours, for example, medazalam."
+},
+{
+"start": 54.76,
+"end": 62.76,
+"text": "Intermediate-acting compounds have a half-life of 12 to 24 hours, for example, lorazepam."
+},
+{
+"start": 62.76,
+"end": 70.04,
+"text": "Long-acting compounds have a half-life greater than 24 hours, for example, diazepam."
+},
+{
+"start": 70.04,
+"end": 75.4,
+"text": "Describe the various effects of benzodiazepines."
+},
+{
+"start": 75.4,
+"end": 83.08,
+"text": "The main actions of the benzodiazepines include hypnosis, sedation, anxiolisis, anterior-grade"
+},
+{
+"start": 83.08,
+"end": 89.24,
+"text": "amnesia, anti-convulsant activity and muscular relaxation."
+},
+{
+"start": 89.24,
+"end": 94.0,
+"text": "Benzodiazepines reduce the lack of co-administered anesthetic agents."
+},
+{
+"start": 94.0,
+"end": 99.2,
+"text": "Other effects of the benzodiazepines include a varying degree of cardiorespiratory depression,"
+},
+{
+"start": 99.2,
+"end": 105.08,
+"text": "particularly impairing the ventilatory response to hypercapnia."
+},
+{
+"start": 105.08,
+"end": 110.08,
+"text": "Describe the mechanism of action of benzodiazepines."
+},
+{
+"start": 110.08,
+"end": 115.2,
+"text": "Benzodiazepines are thought to act via specific benzodiazepine receptors found throughout"
+},
+{
+"start": 115.2,
+"end": 121.2,
+"text": "the central nervous system, but especially concentrated in the cortex and midbrain."
+},
+{
+"start": 121.2,
+"end": 125.92,
+"text": "Benzodiazepine receptors are closely linked with GABA receptors and appear to facilitate"
+},
+{
+"start": 125.92,
+"end": 127.76,
+"text": "the activity of the latter."
+},
+{
+"start": 127.76,
+"end": 133.88,
+"text": "Activated GABA receptors open chloride ion channels, which either hyperpolarize or short-circuit"
+},
+{
+"start": 133.88,
+"end": 138.0,
+"text": "the synaptic membrane."
+},
+{
+"start": 148.24,
+"end": 154.8,
+"text": "Describe the subtypes of GABA receptors and the mechanisms associated with them."
+},
+{
+"start": 154.8,
+"end": 159.32,
+"text": "Gamma-amino butyric acid is the main inhibitory neurotransmitter within the central nervous"
+},
+{
+"start": 159.32,
+"end": 160.32,
+"text": "system."
+},
+{
+"start": 160.32,
+"end": 166.12,
+"text": "It acts via two different receptor subtypes, GABA A and GABA B."
+},
+{
+"start": 166.12,
+"end": 170.4,
+"text": "The GABA A receptor is a ligand-gated chloride ion channel."
+},
+{
+"start": 170.4,
+"end": 177.24,
+"text": "It consists of five subunits, two alpha, a beta, a delta and gamma."
+},
+{
+"start": 177.24,
+"end": 180.2,
+"text": "These are arranged to form a central ion channel."
+},
+{
+"start": 180.2,
+"end": 185.52,
+"text": "GABA binds to and activates GABA A receptors, increasing the frequency of opening of the"
+},
+{
+"start": 185.52,
+"end": 191.0,
+"text": "associated chloride ion channel and hyperpolarizing the membrane."
+},
+{
+"start": 191.0,
+"end": 195.62,
+"text": "The associated ion conductance is potentiated by binding of benzodiazepines to the alpha"
+},
+{
+"start": 195.62,
+"end": 198.92,
+"text": "subunit of the activated receptor complex."
+},
+{
+"start": 198.92,
+"end": 204.4,
+"text": "This is because the benzodiazepine locks the GABA A receptor into a conformation where the"
+},
+{
+"start": 204.4,
+"end": 209.28,
+"text": "neurotransmitter GABA has much higher affinity for the GABA A receptor."
+},
+{
+"start": 209.28,
+"end": 215.24,
+"text": "GABA A receptors are mainly located post-synaptically, widely distributed throughout the central nervous"
+},
+{
+"start": 215.24,
+"end": 216.24,
+"text": "system."
+},
+{
+"start": 216.24,
+"end": 220.84,
+"text": "The GABA A receptor can be further subclassified depending on the type of alpha subunit it"
+},
+{
+"start": 220.84,
+"end": 222.64,
+"text": "contains."
+},
+{
+"start": 222.64,
+"end": 228.36,
+"text": "Two different receptor subtypes have been identified and the specific alpha subunits these receptors"
+},
+{
+"start": 228.36,
+"end": 235.84,
+"text": "contain determine the predominant benzodiazepine pharmacology, anxiolytic or sedative."
+},
+{
+"start": 235.84,
+"end": 240.8,
+"text": "Benzodiazepine 1 receptor subtypes are found in the spinal cord and cerebellum and are"
+},
+{
+"start": 240.8,
+"end": 243.56,
+"text": "responsible for anxiolysis."
+},
+{
+"start": 243.56,
+"end": 249.16,
+"text": "Benzodiazepine 2 receptor subtypes are found in the spinal cord, hippocampus and cerebral"
+},
+{
+"start": 249.16,
+"end": 254.2,
+"text": "cortex and are responsible for sedative and anti-convulsant activity."
+},
+{
+"start": 254.2,
+"end": 260.44,
+"text": "The GABA B receptor is metabotrophic, therefore it acts via a G protein and second messenger"
+},
+{
+"start": 260.44,
+"end": 261.64,
+"text": "system."
+},
+{
+"start": 261.64,
+"end": 267.48,
+"text": "When stimulated, it increases potassium conductance and thereby acts to hyperpolarize the neuronal"
+},
+{
+"start": 267.48,
+"end": 268.48,
+"text": "membrane."
+},
+{
+"start": 268.48,
+"end": 273.12,
+"text": "GABA B receptors are located pre and post-synaptically."
+},
+{
+"start": 273.12,
+"end": 277.72,
+"text": "Aclufen acts via GABA B receptors."
+},
+{
+"start": 277.72,
+"end": 282.16,
+"text": "How are the benzodiazepines metabolized?"
+},
+{
+"start": 282.16,
+"end": 285.84,
+"text": "A diagram may help here."
+},
+{
+"start": 285.84,
+"end": 293.88,
+"text": "Diazepam is metabolized in the liver by oxidation to desmythal diazepam, oxazepam and temazepam,"
+},
+{
+"start": 293.88,
+"end": 296.04,
+"text": "all of which are active."
+},
+{
+"start": 296.04,
+"end": 301.6,
+"text": "Medazalam is metabolized by hydroxylation to the active compound 1 alpha hydroxymedazalam"
+},
+{
+"start": 301.6,
+"end": 306.2,
+"text": "which is conjugated with glucuronic acid prior to excretion."
+},
+{
+"start": 306.2,
+"end": 309.72,
+"text": "Less than 5% is metabolized to oxazepam."
+},
+{
+"start": 309.72,
+"end": 315.72,
+"text": "Oxazepam and larazepam are conjugated with glucuronic acid to produce inactive metabolites"
+},
+{
+"start": 315.72,
+"end": 319.36,
+"text": "that are excreted reenally."
+},
+{
+"start": 319.36,
+"end": 323.88,
+"text": "What are the advantages of mydazalam?"
+},
+{
+"start": 323.88,
+"end": 327.92,
+"text": "Medazalam is presented as a clear solution at pH 3.5."
+},
+{
+"start": 327.92,
+"end": 332.24,
+"text": "It is unique amongst the benzodiazepine group that its structure is dependent on the"
+},
+{
+"start": 332.24,
+"end": 333.88,
+"text": "surrounding pH."
+},
+{
+"start": 333.88,
+"end": 340.6,
+"text": "At pH 3.5, its ring structure is open, resulting in an ionized molecule, which is therefore"
+},
+{
+"start": 340.6,
+"end": 342.12,
+"text": "water soluble."
+},
+{
+"start": 342.12,
+"end": 344.88,
+"text": "It therefore causes less pain on injection."
+},
+{
+"start": 344.88,
+"end": 349.92,
+"text": "However, when the surrounding pH is greater than 4, the ring structure closes."
+},
+{
+"start": 349.92,
+"end": 353.96,
+"text": "It is no longer ionized and therefore becomes lipid soluble."
+},
+{
+"start": 353.96,
+"end": 357.2,
+"text": "The pKa of medazalam is 6.5."
+},
+{
+"start": 357.2,
+"end": 364.92,
+"text": "Therefore, at physiological pH, it is 90% unionized and able to cross lipid membranes."
+},
+{
+"start": 364.92,
+"end": 370.16,
+"text": "Other advantages include the fact that it is available in a wide range of preparations,"
+},
+{
+"start": 370.16,
+"end": 377.32,
+"text": "including orally, bioavailability 40%, intranasally, intramusculi, or intravenously."
+},
+{
+"start": 377.32,
+"end": 383.68,
+"text": "Also, compared to other benzodiazepines, it has a short elimination half-life of 1-4 hours"
+},
+{
+"start": 383.68,
+"end": 389.64,
+"text": "and a large clearance of approximately 6-10 mils per kilo per minute, making it more suitable"
+},
+{
+"start": 389.64,
+"end": 391.56,
+"text": "for infusion."
+},
+{
+"start": 391.56,
+"end": 395.56,
+"text": "Medazalam, in combination with fentanyl, has been shown to reduce the press or response"
+},
+{
+"start": 395.56,
+"end": 400.16,
+"text": "to intubation, to a greater extent than thiopentone with fentanyl."
+},
+{
+"start": 400.16,
+"end": 407.56,
+"text": "The use of medazalam as a pre-medication may decrease MAC requirements by 15%."
+},
+{
+"start": 407.56,
+"end": 411.2,
+"text": "What are the principles of treating benzodiazepine poisoning?"
+},
+{
+"start": 411.2,
+"end": 417.32,
+"text": "And can you name a specific antidote for benzodiazepine overdose?"
+},
+{
+"start": 417.32,
+"end": 421.28,
+"text": "Don't rush into complex management with a question like this."
+},
+{
+"start": 421.28,
+"end": 427.12,
+"text": "Always start simply with recognition of the problem involving a senior and basic resuscitation"
+},
+{
+"start": 427.12,
+"end": 432.72,
+"text": "before mentioning any specific antidotes, etc."
+},
+{
+"start": 432.72,
+"end": 438.88,
+"text": "The principles of managing a benzodiazepine overdose involve recognition, assessment, resuscitation"
+},
+{
+"start": 438.88,
+"end": 443.64,
+"text": "and treatment, including specific antidotes as appropriate."
+},
+{
+"start": 443.64,
+"end": 448.0,
+"text": "Benzodiazepine overdose should be recognised as an anaesthetic emergency."
+},
+{
+"start": 448.0,
+"end": 453.56,
+"text": "100% oxygen should be administered and you should call for senior help."
+},
+{
+"start": 453.56,
+"end": 458.64,
+"text": "The management strategy should involve a thorough but rapid initial assessment and commencement"
+},
+{
+"start": 458.64,
+"end": 462.8,
+"text": "of resuscitation using the A, B, C, D, E approach."
+},
+{
+"start": 462.8,
+"end": 467.88,
+"text": "The most important aspect of the management of benzodiazepine overdoses is good supportive"
+},
+{
+"start": 467.88,
+"end": 468.88,
+"text": "air."
+},
+{
+"start": 468.88,
+"end": 474.92,
+"text": "ECG, non-invasive blood pressure and pulse oximetry monitoring are required for all patients."
+},
+{
+"start": 474.92,
+"end": 479.48,
+"text": "The airway must be controlled in any patient with significantly decreased level of consciousness"
+},
+{
+"start": 479.48,
+"end": 482.12,
+"text": "or respiratory insufficiency."
+},
+{
+"start": 482.12,
+"end": 486.12,
+"text": "Endoducleal intubation and ventilation may be required."
+},
+{
+"start": 486.12,
+"end": 488.6,
+"text": "Intravenous access is always required."
+},
+{
+"start": 488.6,
+"end": 494.52,
+"text": "In addition, significant cardiovascular instability may warrant invasive blood pressure monitoring"
+},
+{
+"start": 494.52,
+"end": 496.8,
+"text": "and central venous access."
+},
+{
+"start": 496.8,
+"end": 502.48,
+"text": "As with any overdose, an attempt to minimise toxicologic effects is warranted."
+},
+{
+"start": 502.48,
+"end": 507.76,
+"text": "Agents that have been orally ingested may be absorbed by activated charcoal."
+},
+{
+"start": 507.76,
+"end": 512.82,
+"text": "Activated charcoal is beneficial if it can be administered within 2-4 hours of ingestion"
+},
+{
+"start": 512.82,
+"end": 515.56,
+"text": "and if the risk of aspiration is minimal."
+},
+{
+"start": 515.56,
+"end": 520.24,
+"text": "In addition to stabilising the patient, it is necessary to identify the likely substance"
+},
+{
+"start": 520.24,
+"end": 526.2,
+"text": "involved, particularly details of specific amounts administered and any other likely co-administered"
+},
+{
+"start": 526.2,
+"end": 527.52,
+"text": "substances."
+},
+{
+"start": 527.52,
+"end": 532.64,
+"text": "Background information is also important, including pre-existing medical conditions and"
+},
+{
+"start": 532.64,
+"end": 534.56,
+"text": "other regular medications."
+},
+{
+"start": 534.56,
+"end": 538.76,
+"text": "Specifically, you would like to know whether this patient has anything that would suggest"
+},
+{
+"start": 538.76,
+"end": 542.28,
+"text": "there would be of a pro-convulsant state."
+},
+{
+"start": 542.28,
+"end": 547.04,
+"text": "Specific management in benzodiazepine overdose includes consideration of a benzodiazepine"
+},
+{
+"start": 547.04,
+"end": 549.68,
+"text": "antagonist such as flumazenil."
+},
+{
+"start": 549.68,
+"end": 554.36,
+"text": "This is a competitive antagonist of the GABA receptor and therefore is a specific antidote"
+},
+{
+"start": 554.36,
+"end": 556.64,
+"text": "for benzodiazepine overdoses."
+},
+{
+"start": 556.64,
+"end": 562.32,
+"text": "However, use of flumazenil for benzodiazepine overdoses is controversial."
+},
+{
+"start": 562.32,
+"end": 566.68,
+"text": "Significant adverse effects such as seizures and acute benzodiazepine withdrawal have"
+},
+{
+"start": 566.68,
+"end": 569.6,
+"text": "been reported."
+},
+{
+"start": 569.6,
+"end": 575.0,
+"text": "What is the mechanism of action and half-life of flumazenil?"
+},
+{
+"start": 575.0,
+"end": 581.48,
+"text": "Flumazenil, an imido-azobenzodiazepine derivative, antagonises the actions of benzodiazepines"
+},
+{
+"start": 581.48,
+"end": 583.88,
+"text": "on the central nervous system."
+},
+{
+"start": 583.88,
+"end": 588.36,
+"text": "Flumazenil competitively inhibits the activity of the benzodiazepine recognition site on"
+},
+{
+"start": 588.36,
+"end": 591.36,
+"text": "the GABA benzodiazepine receptor complex."
+},
+{
+"start": 591.36,
+"end": 597.8,
+"text": "Generally, doses of approximately 0.1 to 0.2 milligrams produce partial antagonism."
+},
+{
+"start": 597.8,
+"end": 603.08,
+"text": "Higher doses of 0.4 to 1 milligram usually produce complete antagonism in patients who"
+},
+{
+"start": 603.08,
+"end": 606.88,
+"text": "have received the usual sedating dose of benzodiazepines."
+},
+{
+"start": 606.88,
+"end": 612.88,
+"text": "The onset of reversal is usually evident within 1 to 2 minutes after the injection is completed."
+},
+{
+"start": 612.96,
+"end": 619.48,
+"text": "80% response will be reached within 3 minutes, with a peak effect occurring at 6 to 10 minutes."
+},
+{
+"start": 619.48,
+"end": 624.28,
+"text": "The duration and degree of reversal are related to the plasma concentration of the sedating"
+},
+{
+"start": 624.28,
+"end": 629.2,
+"text": "benzodiazepine, as well as the dose of flumazenil injection given."
+},
+{
+"start": 629.2,
+"end": 634.4,
+"text": "Flumazenil should be used with caution in patients suspected of taking proconvulsant drugs,"
+},
+{
+"start": 634.4,
+"end": 639.52,
+"text": "for example tricyclic antidepressants, those who have taken mixed overdoses and patients"
+},
+{
+"start": 639.52,
+"end": 641.44,
+"text": "with a history of epilepsy."
+},
+{
+"start": 641.44,
+"end": 646.32,
+"text": "This is because it also has inverse agonist activity and may precipitate seizures in"
+},
+{
+"start": 646.32,
+"end": 648.96,
+"text": "susceptible individuals."
+},
+{
+"start": 648.96,
+"end": 654.4,
+"text": "Flumazenil is extensively distributed in the extravascular space, with an initial distribution"
+},
+{
+"start": 654.4,
+"end": 660.0,
+"text": "half-life of 4 to 11 minutes and a terminal half-life of 40 to 80 minutes."
+},
+{
+"start": 660.0,
+"end": 665.16,
+"text": "Importantly, it has a relatively short half-life compared to the benzodiazepines, meaning"
+},
+{
+"start": 665.16,
+"end": 669.36,
+"text": "that further doses or an infusion may be required."
+},
+{
+"start": 669.36,
+"end": 675.44,
+"text": "Flumazenil is 50% protein-bound and undergo significant hepatic metabolism to inactive"
+},
+{
+"start": 675.44,
+"end": 677.28,
+"text": "compounds that are renal excreted."
+}
+]

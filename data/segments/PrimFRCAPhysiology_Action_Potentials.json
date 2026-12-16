@@ -1,0 +1,767 @@
+[
+{
+"start": 0.0,
+"end": 13.72,
+"text": "What do you understand by the term resting membrane potential?"
+},
+{
+"start": 13.72,
+"end": 19.04,
+"text": "Cell membranes have an electrical charge across them, with the inside being negative compared"
+},
+{
+"start": 19.04,
+"end": 21.04,
+"text": "to the outside."
+},
+{
+"start": 21.04,
+"end": 23.88,
+"text": "This is called the membrane potential."
+},
+{
+"start": 23.88,
+"end": 30.24,
+"text": "The membrane potential depends on the selective membrane permeability to various ions, and"
+},
+{
+"start": 30.24,
+"end": 36.16,
+"text": "the different ionic concentrations on the inside and the outside of the cell."
+},
+{
+"start": 36.16,
+"end": 42.28,
+"text": "The membranes can be described as semi-permeable, as they let some ions through, but will not"
+},
+{
+"start": 42.28,
+"end": 44.56,
+"text": "let others pass."
+},
+{
+"start": 44.56,
+"end": 51.72,
+"text": "For example, in a resting cell, most membranes are permeable to potassium, but impermeable"
+},
+{
+"start": 51.72,
+"end": 54.32,
+"text": "to sodium."
+},
+{
+"start": 54.32,
+"end": 60.8,
+"text": "The concentration of potassium inside the cell is 150 millimoles per liter, and is much"
+},
+{
+"start": 60.8,
+"end": 68.66,
+"text": "higher than outside the cells, where its concentration is 5 millimoles per liter."
+},
+{
+"start": 68.66,
+"end": 73.56,
+"text": "Potassium diffuses down this concentration gradient, but only to the point at which the"
+},
+{
+"start": 73.56,
+"end": 80.48,
+"text": "negative potential, attracting the ions into the cell, is balanced by the chemical gradient"
+},
+{
+"start": 80.48,
+"end": 82.88,
+"text": "pushing them out of the cell."
+},
+{
+"start": 82.88,
+"end": 89.04,
+"text": "For example, there are negatively charged proteins, phosphates and sulfates that are"
+},
+{
+"start": 89.04,
+"end": 94.16,
+"text": "trying to draw in the positively charged potassium ions."
+},
+{
+"start": 94.16,
+"end": 101.72,
+"text": "At the resting membrane potential of around minus 70 millivolts, the electrical and chemical"
+},
+{
+"start": 101.72,
+"end": 106.2,
+"text": "gradients acting on potassium balance."
+},
+{
+"start": 106.2,
+"end": 112.28,
+"text": "Once the cell membranes are relatively impermeable to cations, including sodium, these ions contribute"
+},
+{
+"start": 112.28,
+"end": 116.8,
+"text": "little to the resting potential."
+},
+{
+"start": 116.8,
+"end": 120.8,
+"text": "What is the Nernst equation?"
+},
+{
+"start": 120.8,
+"end": 126.88,
+"text": "This is a hard question, but one you should anticipate coming up in the exam."
+},
+{
+"start": 126.88,
+"end": 132.04,
+"text": "The Nernst equation is used to calculate the potential difference that any ion would produce"
+},
+{
+"start": 132.04,
+"end": 136.36,
+"text": "if the membrane was fully permeable to it."
+},
+{
+"start": 136.36,
+"end": 141.44,
+"text": "In the resting state, the cell membranes are almost fully permeable to potassium."
+},
+{
+"start": 141.44,
+"end": 148.24,
+"text": "Therefore, the Nernst potential for potassium is similar to resting membrane potentials at"
+},
+{
+"start": 148.24,
+"end": 151.72,
+"text": "minus 94 millivolts."
+},
+{
+"start": 151.72,
+"end": 157.72,
+"text": "This is not true for sodium, because the membranes are relatively impermeable to this ion, and"
+},
+{
+"start": 157.72,
+"end": 162.68,
+"text": "the Nernst potential for sodium is plus 80 millivolts."
+},
+{
+"start": 162.68,
+"end": 168.84,
+"text": "So, if the situation is reversed and sodium channels open, and all potassium channels"
+},
+{
+"start": 168.84,
+"end": 175.52,
+"text": "are closed, which is the situation in excitable cells, the membrane's potential equals the"
+},
+{
+"start": 175.52,
+"end": 181.24,
+"text": "Nernst potential of sodium, positive 80 millivolts."
+},
+{
+"start": 181.24,
+"end": 185.88,
+"text": "If different numbers of sodium and potassium channels are opened, then the membrane potential"
+},
+{
+"start": 185.96,
+"end": 189.64,
+"text": "is between these two extremes."
+},
+{
+"start": 189.64,
+"end": 195.72,
+"text": "The Nernst equation states that the equilibrium potential for a particular ion equals the"
+},
+{
+"start": 195.72,
+"end": 203.56,
+"text": "gas constant times by the absolute temperature, divided by the ionic valency times by the"
+},
+{
+"start": 203.56,
+"end": 209.76,
+"text": "Faraday's constant, and then multiplied by the natural logarithm of the concentration"
+},
+{
+"start": 209.76,
+"end": 216.92,
+"text": "of the ion outside the cell, divided by the concentration of the ion inside the cell."
+},
+{
+"start": 216.92,
+"end": 229.12,
+"text": "In summary, this would be equilibrium potential equals RT over ZF times log E of the ion concentration"
+},
+{
+"start": 229.12,
+"end": 235.92,
+"text": "outside the cell, divided by the ion concentration inside the cell."
+},
+{
+"start": 235.92,
+"end": 242.92,
+"text": "The normal resting potential of minus 70 millivolts, both chemical, that's the concentration"
+},
+{
+"start": 242.92,
+"end": 250.04,
+"text": "gradient, and electrical, the relative negative charge inside the cell, the gradients are tending"
+},
+{
+"start": 250.04,
+"end": 253.76,
+"text": "to move sodium into the cell."
+},
+{
+"start": 253.76,
+"end": 258.24,
+"text": "Although the cell membranes are relatively impermeable to sodium, some sodium does manage"
+},
+{
+"start": 258.24,
+"end": 263.68,
+"text": "to pass through the cell into the interior."
+},
+{
+"start": 263.68,
+"end": 270.56,
+"text": "If this sodium were not removed from the cell by the sodium-potassium ATPA's requiring"
+},
+{
+"start": 270.56,
+"end": 276.0,
+"text": "pump, then the membrane potential would gradually diminish."
+},
+{
+"start": 276.0,
+"end": 284.84,
+"text": "The sodium-potassium ATP pump extrudes three sodium ions in exchange for two potassium ions"
+},
+{
+"start": 284.84,
+"end": 294.04,
+"text": "passing into the cell, and it utilises a denosine triphosphate as an energy source."
+},
+{
+"start": 294.04,
+"end": 299.88,
+"text": "This inequality in sodium-potassium contributes to the negative membrane potential within"
+},
+{
+"start": 299.88,
+"end": 303.56,
+"text": "the cell."
+},
+{
+"start": 303.56,
+"end": 309.4,
+"text": "Describe the action potential as it passes along a nerve cell."
+},
+{
+"start": 309.4,
+"end": 314.92,
+"text": "It will be helpful to draw a diagram whilst answering this question."
+},
+{
+"start": 314.92,
+"end": 319.72,
+"text": "Nerve cells have a low threshold for excitation."
+},
+{
+"start": 319.72,
+"end": 325.16,
+"text": "During the action potential, the resting membrane polarity reverses so that it becomes positive"
+},
+{
+"start": 325.16,
+"end": 329.92,
+"text": "inside the cell relative to the outside."
+},
+{
+"start": 329.92,
+"end": 335.16,
+"text": "When the nerve is stimulated, it initiates the opening of ligand-gated ion channels that"
+},
+{
+"start": 335.16,
+"end": 339.48,
+"text": "increase the permeability of the membrane to sodium."
+},
+{
+"start": 339.48,
+"end": 346.76,
+"text": "As a result, sodium ions move into the cell, initiating depolarization."
+},
+{
+"start": 346.76,
+"end": 353.64,
+"text": "When the depolarization reaches a threshold potential of about negative 55 mV, the change"
+},
+{
+"start": 353.64,
+"end": 360.12,
+"text": "in membrane potential opens voltage-gated through our sodium channels, allowing sodium"
+},
+{
+"start": 360.12,
+"end": 363.36,
+"text": "to flood into the cell."
+},
+{
+"start": 363.36,
+"end": 368.32,
+"text": "With the movement of sodium, the potential of the cell rapidly overshoots the isopotential"
+},
+{
+"start": 368.32,
+"end": 375.08,
+"text": "line to approximately positive 35 mV."
+},
+{
+"start": 375.08,
+"end": 378.48,
+"text": "This is called the positive spike of the action potential."
+},
+{
+"start": 378.48,
+"end": 386.44,
+"text": "It could be expected from the Nernst equation that the membrane potential would reach 80 mV."
+},
+{
+"start": 386.44,
+"end": 390.92,
+"text": "This is because the Nernst potential for sodium ions and hence the potential difference"
+},
+{
+"start": 391.0,
+"end": 397.08,
+"text": "which will develop across the cell wall if sodium is freely permeable to it is positive"
+},
+{
+"start": 397.08,
+"end": 399.28,
+"text": "80 mV."
+},
+{
+"start": 399.28,
+"end": 404.92,
+"text": "However, the action potential never quite reaches the Nernst potential for sodium because"
+},
+{
+"start": 404.92,
+"end": 413.88,
+"text": "at peak depolarization the sodium channels inactivate and the permeability to sodium plummets."
+},
+{
+"start": 413.88,
+"end": 420.16,
+"text": "At the same time, slowly activating potassium channels open, causing potassium to move out"
+},
+{
+"start": 420.16,
+"end": 425.84,
+"text": "of the cell in the process called repolarization and this returns the membrane to its resting"
+},
+{
+"start": 425.84,
+"end": 428.32,
+"text": "potential."
+},
+{
+"start": 428.32,
+"end": 434.28,
+"text": "When repolarization is about 70% complete, the process slows down in a phase called after"
+},
+{
+"start": 434.28,
+"end": 438.96,
+"text": "depolarization and the resting potential is reached."
+},
+{
+"start": 438.96,
+"end": 444.2,
+"text": "During the final stage in the action potential, the depolarization continues past the resting"
+},
+{
+"start": 444.2,
+"end": 445.68,
+"text": "potential."
+},
+{
+"start": 445.68,
+"end": 454.68,
+"text": "This is due to a continued potassium in efflux and this is known as after hyperpolarization."
+},
+{
+"start": 454.68,
+"end": 459.16,
+"text": "What is the absolute refractory period?"
+},
+{
+"start": 459.16,
+"end": 466.76,
+"text": "The absolute refractory period starts as the voltage gated fast sodium channels open when"
+},
+{
+"start": 466.76,
+"end": 474.8,
+"text": "the threshold potential is met and it continues until the repolarization is one-third complete."
+},
+{
+"start": 474.8,
+"end": 480.84,
+"text": "This period is about one millisecond long and during this time the nerve cell cannot"
+},
+{
+"start": 480.84,
+"end": 489.36,
+"text": "be excited by any stimulus despite how strong it might be."
+},
+{
+"start": 499.4,
+"end": 504.2,
+"text": "How does this differ from the relative refractory period?"
+},
+{
+"start": 504.2,
+"end": 509.12,
+"text": "The absolute refractory period is followed by a period of two to three milliseconds which"
+},
+{
+"start": 509.12,
+"end": 514.96,
+"text": "because of the hypermyability of potassium ions, an action potential can be initiated"
+},
+{
+"start": 514.96,
+"end": 518.6,
+"text": "but only with a supermaximal stimulus."
+},
+{
+"start": 518.6,
+"end": 524.28,
+"text": "These refractory periods mean that action potentials are only propagated in one direction"
+},
+{
+"start": 524.28,
+"end": 531.56,
+"text": "and they also limit the frequency of the conduction of nerve impulses."
+},
+{
+"start": 531.56,
+"end": 536.8,
+"text": "How is the action potential different in cardiac muscle?"
+},
+{
+"start": 536.8,
+"end": 542.88,
+"text": "The ventricular muscle action potential differs from those in nerves as they are significantly"
+},
+{
+"start": 542.88,
+"end": 550.48,
+"text": "longer in duration and have a distinct plateau phase during which the depolarization is maintained."
+},
+{
+"start": 550.48,
+"end": 558.0,
+"text": "The resting potential for cardiac muscle is more negative at negative 90 millivolts"
+},
+{
+"start": 558.08,
+"end": 565.72,
+"text": "compared to the negative 70 to 80 millivolts in ordinary nerve cells."
+},
+{
+"start": 565.72,
+"end": 570.6,
+"text": "Describe the action potential in cardiac muscle."
+},
+{
+"start": 570.6,
+"end": 574.48,
+"text": "Again, you must draw a diagram."
+},
+{
+"start": 574.48,
+"end": 579.48,
+"text": "There are five distinct phases in the cardiac muscle action potential."
+},
+{
+"start": 579.48,
+"end": 584.88,
+"text": "Phase four is the resting potential which is mainly governed by potassium ions and it"
+},
+{
+"start": 584.96,
+"end": 589.0,
+"text": "is at about minus 90 millivolts."
+},
+{
+"start": 589.0,
+"end": 594.8,
+"text": "An action potential is initiated when the myocyte is depolarized to a threshold potential"
+},
+{
+"start": 594.8,
+"end": 598.36,
+"text": "of minus 65 millivolts."
+},
+{
+"start": 598.36,
+"end": 603.2,
+"text": "This is normally caused by a transmission from an adjacent myocyte."
+},
+{
+"start": 603.2,
+"end": 608.68,
+"text": "At the threshold potential, fast voltage gated sodium channels open leading to an inward"
+},
+{
+"start": 608.68,
+"end": 613.92,
+"text": "current which depolarizes the membrane."
+},
+{
+"start": 614.48,
+"end": 620.92,
+"text": "This initial upstroke is called phase zero and is similar to that of a normal nerve cell."
+},
+{
+"start": 620.92,
+"end": 627.92,
+"text": "The sodium permeability rapidly inactivates when the sodium channels open and phase one"
+},
+{
+"start": 629.92,
+"end": 636.92,
+"text": "is partial repolarization caused by this rapid decrease in sodium permeability."
+},
+{
+"start": 637.92,
+"end": 644.92,
+"text": "However, during the initial depolarization at a threshold of minus 40 millivolts, voltage"
+},
+{
+"start": 644.92,
+"end": 649.92,
+"text": "gated L-type calcium channels are activated through which the positively charged calcium"
+},
+{
+"start": 649.92,
+"end": 654.92,
+"text": "ions flood into the cell."
+},
+{
+"start": 654.92,
+"end": 659.92,
+"text": "This positive influx of ions prevents the cell from repolarizing and causing the plateau"
+},
+{
+"start": 659.92,
+"end": 664.92,
+"text": "phase, also called phase two."
+},
+{
+"start": 665.92,
+"end": 672.92,
+"text": "This is maintained for about 200 milliseconds until the L-type channels close."
+},
+{
+"start": 672.92,
+"end": 677.92,
+"text": "At this point, repolarization occurs due to outward movement of potassium ions."
+},
+{
+"start": 677.92,
+"end": 684.92,
+"text": "The absolute refractory period starts when the sodium channels open at the beginning"
+},
+{
+"start": 684.92,
+"end": 689.92,
+"text": "of phase zero and lasts for 250 milliseconds."
+},
+{
+"start": 689.92,
+"end": 694.92,
+"text": "The relative refractory period then lasts for a further 50 milliseconds."
+},
+{
+"start": 694.92,
+"end": 701.92,
+"text": "As the action potential of a cardiac muscle cell lasts almost as long as muscle contraction,"
+},
+{
+"start": 701.92,
+"end": 708.92,
+"text": "its refractory period prevents another axon potential being initiated until the muscle relaxes."
+},
+{
+"start": 708.92,
+"end": 715.92,
+"text": "This is important as it prevents cardiac muscle exhibiting tetanus."
+},
+{
+"start": 715.92,
+"end": 721.92,
+"text": "Can you tell me about the origin and conduction of the cardiac impulse?"
+},
+{
+"start": 721.92,
+"end": 725.92,
+"text": "The cardiac impulse originates in the sinoatrial node."
+},
+{
+"start": 725.92,
+"end": 731.92,
+"text": "From there, it passes through three bundles of fibers to the atroventricular node."
+},
+{
+"start": 731.92,
+"end": 737.92,
+"text": "These fibers are sometimes called the barkman bundles."
+},
+{
+"start": 737.92,
+"end": 743.92,
+"text": "From the atroventricular node, it spreads to the myocardium, through the bundle of hiss,"
+},
+{
+"start": 743.92,
+"end": 749.92,
+"text": "the bundle branches, and then perkinji fibers."
+},
+{
+"start": 749.92,
+"end": 755.92,
+"text": "Describe the action potential of the pacemaker cells of the heart."
+},
+{
+"start": 755.92,
+"end": 761.92,
+"text": "Phase four of the pacemaker action potential starts at a more positive value,"
+},
+{
+"start": 761.92,
+"end": 767.92,
+"text": "approximately negative 60 millivolts, and it decays spontaneously with time due to the"
+},
+{
+"start": 767.92,
+"end": 770.92,
+"text": "passage of sodium into the cell."
+},
+{
+"start": 770.92,
+"end": 778.92,
+"text": "At a threshold potential of about negative 40 millivolts, an action potential is initiated."
+},
+{
+"start": 778.92,
+"end": 784.92,
+"text": "Unlike cardiac muscle, the upstroke phase zero of the action potential is slow,"
+},
+{
+"start": 784.92,
+"end": 790.92,
+"text": "and this is due to the opening of slow voltage-gated T-type calcium channels."
+},
+{
+"start": 790.92,
+"end": 796.92,
+"text": "The sinoatrial node does not contain any fast sodium channels, so depolarization"
+},
+{
+"start": 796.92,
+"end": 801.92,
+"text": "is due to the movement of calcium ions into the cell rather than sodium."
+},
+{
+"start": 801.92,
+"end": 808.92,
+"text": "Repolarization is accomplished by increased potassium permeability out of the cell."
+},
+{
+"start": 808.92,
+"end": 812.92,
+"text": "The pacemaker cells do not have a stable resting state."
+},
+{
+"start": 812.92,
+"end": 818.92,
+"text": "Instead, these sinoatrial node has a special property called the pacemaker potential,"
+},
+{
+"start": 818.92,
+"end": 825.92,
+"text": "where during the repolarization phase, the membrane potential gradually declines to a threshold potential."
+},
+{
+"start": 825.92,
+"end": 829.92,
+"text": "And spontaneously triggers the next impulse."
+},
+{
+"start": 829.92,
+"end": 835.92,
+"text": "This is called auto-maticity, and is caused by the leakage of sodium into the cell"
+},
+{
+"start": 835.92,
+"end": 838.92,
+"text": "during the phase four of the action potential."
+},
+{
+"start": 838.92,
+"end": 846.92,
+"text": "Pacemaker cells also maintain a regular discharge rate, a property described as rhythmicity."
+},
+{
+"start": 846.92,
+"end": 853.92,
+"text": "The rate of decay of the resting potential determines the time it will take to reach the threshold potential"
+},
+{
+"start": 853.92,
+"end": 856.92,
+"text": "and generate another action potential."
+},
+{
+"start": 856.92,
+"end": 864.92,
+"text": "The pacemaker spontaneously decays because sodium permeability into the cell slowly increases."
+},
+{
+"start": 864.92,
+"end": 873.92,
+"text": "Factors with effect this rate of decay are effect the heart rate and are called chronotropic agents."
+},
+{
+"start": 873.92,
+"end": 881.92,
+"text": "Parasympathetic nervous stimulation by the neurotransmitter acetylcholine increases potassium permeability,"
+},
+{
+"start": 881.92,
+"end": 887.92,
+"text": "causing a hypopolarization of the membrane potential, slowing the heart."
+},
+{
+"start": 887.92,
+"end": 894.92,
+"text": "Noradrenaline causes sympathetic stimulation by opening calcium channels"
+},
+{
+"start": 894.92,
+"end": 899.92,
+"text": "and increasing the speed of the membrane to reach its threshold potential."
+}
+]

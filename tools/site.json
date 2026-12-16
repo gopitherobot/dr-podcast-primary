@@ -1,0 +1,22 @@
+{
+ "name": "Primary FRCA — Viva Podcast Player",
+ "key": "pfp",
+ "exam": "Primary FRCA",
+ "titles": {
+  "PrimFRCAPharmacology_Agonists_and_Antogonists": "Agonists and Antagonists",
+  "PrimFRCAPharmacology_Anti_convulsant_Agents": "Anticonvulsant Agents",
+  "PrimFRCAPharmacology_Anti_emetic_Agents": "Antiemetic Agents",
+  "PrimFRCAPharmacology_Anti_hypertensive_Agents": "Antihypertensive Agents",
+  "PrimFRCAPharmacology_Antiarhthymics_Agents": "Antiarrhythmic Agents",
+  "PrimFRCAPhysics_Defibrilators": "Defibrillators",
+  "PrimFRCAPhysics_Cylinders_and_Gas Supply": "Cylinders and Gas Supply",
+  "PrimFRCAPharmacology_Statistical_Analysis": "Statistical Analysis",
+  "PrimFRCAPharmacology_Statistical_Data": "Statistical Data",
+  "PrimFRCAPharmacology_MAC": "MAC"
+ },
+ "colors": {
+  "Pharmacology": "#8b5cf6",
+  "Physics": "#0ea5e9",
+  "Physiology": "#f43f5e"
+ }
+}

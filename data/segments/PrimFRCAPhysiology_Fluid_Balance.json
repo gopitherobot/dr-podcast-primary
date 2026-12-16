@@ -1,0 +1,617 @@
+[
+{
+"start": 0.0,
+"end": 10.0,
+"text": "What is your total body water?"
+},
+{
+"start": 10.0,
+"end": 15.0,
+"text": "Don't just quote a figure, you must first explain what it is."
+},
+{
+"start": 15.0,
+"end": 20.0,
+"text": "A large proportion of body weight comprises water."
+},
+{
+"start": 20.0,
+"end": 27.0,
+"text": "In young male adults, water comprises approximately 60% of total body weight."
+},
+{
+"start": 27.0,
+"end": 31.0,
+"text": "This percentage varies with build, sex and age."
+},
+{
+"start": 31.0,
+"end": 41.0,
+"text": "Addipose tissue contains very little water, therefore total body water will vary with individuals and their amount of adipose tissue."
+},
+{
+"start": 41.0,
+"end": 46.0,
+"text": "Total body water in females is much lower than that in males."
+},
+{
+"start": 46.0,
+"end": 52.0,
+"text": "Neonates have a relatively high total body water, it can be up to 80%."
+},
+{
+"start": 52.0,
+"end": 60.0,
+"text": "A rough formula to determine total body water is 600 milliliters of water per kilogram of body weight."
+},
+{
+"start": 60.0,
+"end": 67.0,
+"text": "Thus a 70 kilogram man will contain 42 liters of water."
+},
+{
+"start": 67.0,
+"end": 71.0,
+"text": "What are body fluid compartments?"
+},
+{
+"start": 71.0,
+"end": 79.0,
+"text": "The total body water is considered to exist in physiological conditions which are known as compartments."
+},
+{
+"start": 79.0,
+"end": 87.0,
+"text": "The main division of fluid compartments is between intracellular and extracellular spaces."
+},
+{
+"start": 87.0,
+"end": 92.0,
+"text": "What are the sizes of the body's fluid compartments?"
+},
+{
+"start": 92.0,
+"end": 100.0,
+"text": "Intracellular fluid is approximately two thirds of total body water, whilst extracellular fluid makes up the remaining one third."
+},
+{
+"start": 100.0,
+"end": 110.0,
+"text": "Therefore a 70 kilogram man will contain approximately 28 liters of intracellular water and 14 liters of extracellular water."
+},
+{
+"start": 110.0,
+"end": 119.0,
+"text": "Extracellular fluid can be further divided into interstitial fluid, intravascular and transcellular fluid."
+},
+{
+"start": 119.0,
+"end": 126.0,
+"text": "The intravascular compartment equates to plasma volume and makes up 5% of body weight."
+},
+{
+"start": 126.0,
+"end": 134.0,
+"text": "Transcellular fluid is a term used to refer to a compartment consisting of a diverse group of fluid collections."
+},
+{
+"start": 134.0,
+"end": 143.0,
+"text": "All these fluid collections are formed from the transport activities of cells and are found in epithelial lined spaces."
+},
+{
+"start": 143.0,
+"end": 154.0,
+"text": "The composition of transcellular fluid differs from both plasma and interstitial fluid because it is controlled by secretory cells."
+},
+{
+"start": 155.0,
+"end": 160.0,
+"text": "Give me some examples of transcellular fluids."
+},
+{
+"start": 160.0,
+"end": 177.0,
+"text": "Examples of transcellular fluid include cerebrospinal fluid, joint fluid, intraocular fluid, gastrointestinal fluid, bile, plural fluid, peritoneal fluid and pericardial fluid."
+},
+{
+"start": 177.0,
+"end": 185.0,
+"text": "What controls the distribution of fluid between the intracellular and extracellular fluid compartments?"
+},
+{
+"start": 185.0,
+"end": 193.0,
+"text": "A biphospholipid cell membrane separates the intracellular fluid compartment from the extracellular fluid compartment."
+},
+{
+"start": 193.0,
+"end": 197.0,
+"text": "Water is free to cross the cell membrane, but solutes cannot."
+},
+{
+"start": 197.0,
+"end": 204.0,
+"text": "Water will move across the cell membrane until the osmolality is the same on both sides of this membrane."
+},
+{
+"start": 204.0,
+"end": 208.0,
+"text": "This will produce a process known as osmosis."
+},
+{
+"start": 208.0,
+"end": 218.0,
+"text": "Therefore, the osmolality of the intracellular fluid compartment is the same as the osmolality of the extracellular fluid compartment."
+},
+{
+"start": 218.0,
+"end": 233.0,
+"text": "If the osmolality of the extracellular fluid is increased, then it will draw fluid from the cells into the extracellular fluid until the osmolality within the intracellular and extracellular fluid compartments are equal."
+},
+{
+"start": 233.0,
+"end": 247.0,
+"text": "This means that whatever determines the extracellular fluid osmolality will effectively be controlling the distribution of total body water between the intracellular and extracellular fluid compartments."
+},
+{
+"start": 247.0,
+"end": 255.0,
+"text": "What is the definition of osmolality, and what is the normal osmolality of extracellular fluid?"
+},
+{
+"start": 256.0,
+"end": 262.0,
+"text": "Osmolality is the number of osmols of solute per kilogram of solvent."
+},
+{
+"start": 262.0,
+"end": 272.0,
+"text": "The normal osmolality of extracellular fluid and therefore plasma is 285 to 290 milli osmols per kilogram."
+},
+{
+"start": 274.0,
+"end": 277.0,
+"text": "How is the osmolality different from the osmolality?"
+},
+{
+"start": 278.0,
+"end": 290.0,
+"text": "The osmolality is the number of osmols of solute per liter of solution, whilst the osmolality is the number of osmols of solute per kilogram of solvent."
+},
+{
+"start": 291.0,
+"end": 294.0,
+"text": "What is the osmotic pressure?"
+},
+{
+"start": 295.0,
+"end": 308.0,
+"text": "The osmotic activity of solute particles in an aqueous solution can be thought of as exerting an osmotic pressure, which is the potential to draw water the solvent into the solution."
+},
+{
+"start": 308.0,
+"end": 316.0,
+"text": "Imagine two aqueous solutions separated by a semi-permeable membrane through which only water can pass."
+},
+{
+"start": 316.0,
+"end": 321.0,
+"text": "One of the solutions is pure water whilst the other contains dissolved particles."
+},
+{
+"start": 322.0,
+"end": 326.0,
+"text": "Water will move across the membrane from the pure water into the solution."
+},
+{
+"start": 326.0,
+"end": 332.0,
+"text": "The osmotic pressure is a measure of the osmotic tendency for water to cross the membrane."
+},
+{
+"start": 333.0,
+"end": 337.0,
+"text": "How is total body water controlled?"
+},
+{
+"start": 338.0,
+"end": 342.0,
+"text": "Total body water is kept fairly constant on a day-to-day basis."
+},
+{
+"start": 342.0,
+"end": 350.0,
+"text": "It is easy to think of water control as a simple model with three compartments, sensors, a central integrator and effectors."
+},
+{
+"start": 351.0,
+"end": 361.0,
+"text": "Osmo receptors, volume receptors and high pressure baroreceptors sense changes in fluid, osmolality and total body fluid volume."
+},
+{
+"start": 362.0,
+"end": 374.0,
+"text": "These messages are sent to the hypothalamus, which then stimulates or decreases the sensation of thirst and causes a release or inhibition of ADH, anti-diuretic hormone."
+},
+{
+"start": 375.0,
+"end": 380.0,
+"text": "Thirst regulates fluid intake and ADH regulates fluid output."
+},
+{
+"start": 382.0,
+"end": 385.0,
+"text": "How does ADH increase water reabsorption?"
+},
+{
+"start": 387.0,
+"end": 397.0,
+"text": "Anti-diuretic hormone is a non-peptide, which is produced in the hypothalamus and secreted from the posterior pituitary in response to hypovolemia."
+},
+{
+"start": 398.0,
+"end": 405.0,
+"text": "Hypotension, increased plasma tonicity, angiotensin II and stress."
+},
+{
+"start": 406.0,
+"end": 412.0,
+"text": "ADH acts in the kidney, more specifically on the vasolateral membrane of cells in the collecting duct."
+},
+{
+"start": 413.0,
+"end": 421.0,
+"text": "Through a second messenger system, aquaporins or water channels are then integrated into the luminal surface of the cell membrane."
+},
+{
+"start": 422.0,
+"end": 426.0,
+"text": "This allows water to be reabsorbed down its osmotic gradient."
+},
+{
+"start": 426.0,
+"end": 431.0,
+"text": "If ADH is not present, then the luminal membrane is impermeable to water."
+},
+{
+"start": 434.0,
+"end": 437.0,
+"text": "Which other cell membranes are impermeable to water?"
+},
+{
+"start": 440.0,
+"end": 449.0,
+"text": "Most cell membranes allow water to pass through easily. However, there are a few cell membranes which, because of functional requirements, have a very low water solubility."
+},
+{
+"start": 450.0,
+"end": 458.0,
+"text": "Examples include the bladder epithelium, which does not allow water to pass through to prevent the urine becoming iso osmotic."
+},
+{
+"start": 459.0,
+"end": 467.0,
+"text": "The ascending loop of Henley, which is impermeable to water, so that the urine can become hypotonic as it enters the distal convoluted tubule."
+},
+{
+"start": 468.0,
+"end": 476.0,
+"text": "As we mentioned earlier, the cortical and the dullery collecting ducts in the absence of anti-diuretic hormone."
+},
+{
+"start": 490.0,
+"end": 493.0,
+"text": "How is fluid lost from the body compartments?"
+},
+{
+"start": 495.0,
+"end": 499.0,
+"text": "Fluid will be depleted from all body compartments if a patient is dehydrated."
+},
+{
+"start": 500.0,
+"end": 508.0,
+"text": "Pure dehydration implies loss of water alone, with no lack of electrolytes. However, in reality, there is always some electrolyte loss."
+},
+{
+"start": 509.0,
+"end": 519.0,
+"text": "Dehydration occurs as a result of prolonged lack of fluid intake, protracted pre-optive fasting or in conditions where the patients become unable to swallow."
+},
+{
+"start": 520.0,
+"end": 535.0,
+"text": "Other causes of fluid depletion include conditions where electrolytes and water are lost, together, such as vomiting, diarrhea, inappropriate diuretic therapy, intestinal obstruction and pre-operative bowel preparation."
+},
+{
+"start": 536.0,
+"end": 543.0,
+"text": "The intravascular compartment will be depleted by blood loss as a result of trauma or during surgery."
+},
+{
+"start": 544.0,
+"end": 548.0,
+"text": "What is the definition of a crystalloid and a colloid?"
+},
+{
+"start": 551.0,
+"end": 564.0,
+"text": "A crystalloid is a solution which contains relatively small molecules that dissociate into ions and form a true solution, which is able to easily pass through semi permeable membranes, such as capillary and glomerular membranes."
+},
+{
+"start": 565.0,
+"end": 572.0,
+"text": "Examples of crystalloid solutions include 0.9% saline, heartlands and 5% dextrose."
+},
+{
+"start": 573.0,
+"end": 580.0,
+"text": "Colloids are larger molecules that are dispersed throughout a solvent rather than forming true solutions."
+},
+{
+"start": 581.0,
+"end": 587.0,
+"text": "The particles tend to arrange as groups of molecules and so they do not really pass through semi permeable membranes."
+},
+{
+"start": 588.0,
+"end": 596.0,
+"text": "Gelatin, such as gelafusin and hemoxel and starches, such as heterstarch, are examples of colloids."
+},
+{
+"start": 597.0,
+"end": 602.0,
+"text": "What are the advantages and disadvantages of crystalloids?"
+},
+{
+"start": 603.0,
+"end": 608.0,
+"text": "Crystalloids are cheap, readily available, can be rapidly infused in large volumes."
+},
+{
+"start": 609.0,
+"end": 616.0,
+"text": "The main disadvantage of crystalloids is that they only remain in the intravascular compartment for a very short period of time after infusion."
+},
+{
+"start": 617.0,
+"end": 624.0,
+"text": "This results in an increased potential for over-infusion, with possible circulatory overload and pulmonary edema."
+},
+{
+"start": 624.0,
+"end": 633.0,
+"text": "What happens when you rapidly infuse 1,000 milliliters of 0.9% saline?"
+},
+{
+"start": 634.0,
+"end": 638.0,
+"text": "This is a commonly asked question that you must know the answer to."
+},
+{
+"start": 639.0,
+"end": 643.0,
+"text": "It can be difficult to explain clearly so be sure to prepare an answer in advance."
+},
+{
+"start": 645.0,
+"end": 650.0,
+"text": "When you rapidly infuse 1,000 mils of 0.9% saline,"
+},
+{
+"start": 651.0,
+"end": 655.0,
+"text": "Initially the intravascular compartment will be expanded."
+},
+{
+"start": 656.0,
+"end": 664.0,
+"text": "This will lead to an increase in the venous return to the heart, which in turn will increase the cardiac output and thus the mean arterial pressure."
+},
+{
+"start": 665.0,
+"end": 670.0,
+"text": "The body has several mechanisms which sense the increased blood volume and act to help return it to normal."
+},
+{
+"start": 671.0,
+"end": 682.0,
+"text": "These mechanisms include an immediate neural response and later humoral responses by ADH, Aldosterone and Atrial Naturitic peptide."
+},
+{
+"start": 684.0,
+"end": 695.0,
+"text": "The body's baroreceptors in the Crotic sinus will detect this increase in blood pressure and will lead to a reflex systemic vasodilation to return the mean arterial blood pressure back to normal."
+},
+{
+"start": 696.0,
+"end": 707.0,
+"text": "This reflex occurs quickly. A more delayed reflex also occurs as a result of stimulation of low pressure volume receptors by the increased mean arterial pressure."
+},
+{
+"start": 708.0,
+"end": 717.0,
+"text": "Activation of low pressure volume receptors will lead to an inhibition of the release of anti-diuretic hormone from the posterior pituitary."
+},
+{
+"start": 718.0,
+"end": 724.0,
+"text": "This will prevent water from being reabsorbed in the collecting ducts of the kidney and a diuresis will ensue."
+},
+{
+"start": 725.0,
+"end": 733.0,
+"text": "The increased blood volume will also lead to an reduction in renin angiotensin activity, which will reduce the amount of aldosterone circulating."
+},
+{
+"start": 734.0,
+"end": 743.0,
+"text": "This leads to a reduction in the amount of sodium and water which are reabsorbed, so in due course this reflex will help to return blood volume back to normal."
+},
+{
+"start": 744.0,
+"end": 750.0,
+"text": "Atrial Naturitic peptide is released in response to stretching of the atrium by fluid overload."
+},
+{
+"start": 751.0,
+"end": 759.0,
+"text": "ANP increases glomerular filtration rate and the urinary sodium and water excretion."
+},
+{
+"start": 760.0,
+"end": 768.0,
+"text": "How much of 1,000 milliliters of 0.9% saline will eventually remain in a vascular compartment?"
+},
+{
+"start": 769.0,
+"end": 775.0,
+"text": "0.9% saline is isotonic, therefore it will tend to distribute within the extracellular compartment."
+},
+{
+"start": 776.0,
+"end": 788.0,
+"text": "The intravascular compartment makes up approximately 25% of the extracellular fluid compartment, so roughly 250 mLs of 0.9% saline will remain in the intravascular compartment."
+},
+{
+"start": 789.0,
+"end": 796.0,
+"text": "The remaining 750 mLs will distribute between the interstitial compartment and the transcellular compartments."
+},
+{
+"start": 798.0,
+"end": 803.0,
+"text": "How will this differ if 1,000 milliliters of 5% dextrose was administered?"
+},
+{
+"start": 805.0,
+"end": 811.0,
+"text": "When 5% dextrose is administered, the glucose is metabolized, leaving 1,000 mLs of water."
+},
+{
+"start": 812.0,
+"end": 815.0,
+"text": "As we've already mentioned, water will distribute equally into the total body water."
+},
+{
+"start": 816.0,
+"end": 824.0,
+"text": "The intracellular fluid compartment contains 2 thirds of total body water, whilst the extracellular fluid compartment contains only 1 third of total body water."
+},
+{
+"start": 825.0,
+"end": 832.0,
+"text": "This means that only 333 mLs of 5% dextrose when administered will enter the extracellular fluid compartment."
+},
+{
+"start": 832.0,
+"end": 839.0,
+"text": "And of this, only 25% will remain in the intravascular compartment, which is approximately 84 mLs."
+},
+{
+"start": 840.0,
+"end": 845.0,
+"text": "Therefore, 5% dextrose should not be used for acute fluid replacement."
+},
+{
+"start": 847.0,
+"end": 850.0,
+"text": "Tell me about the different types of colloids you know about."
+},
+{
+"start": 852.0,
+"end": 858.0,
+"text": "Don't be scared by this question, just describe the colloids that you have used in your anaesthetic and intensive care practice."
+},
+{
+"start": 858.0,
+"end": 866.0,
+"text": "There are several different types of colloids, gelatin, starches, dextrans, human albumin solutions and blood."
+},
+{
+"start": 867.0,
+"end": 877.0,
+"text": "Gelatins, such as gelafusin and hemoxel, contain modified gelatin of a molecular weight of between 30,000 and 35,000 daltons."
+},
+{
+"start": 878.0,
+"end": 887.0,
+"text": "They tend to stay in the intravascular compartment significantly longer than crystalloids and have an effective half-life within the circulation of approximately 3 hours."
+},
+{
+"start": 889.0,
+"end": 898.0,
+"text": "Gelatins carry a risk of allergic reactions, which the instance of severe anaphylactic reactions is about 1 in 13,000."
+},
+{
+"start": 899.0,
+"end": 908.0,
+"text": "Starches are composed of at least 90% amylopeptin, that is etherified with hydroxyethyl groups."
+},
+{
+"start": 909.0,
+"end": 918.0,
+"text": "The degree of etherification is indicated by the prefix which hexastarch being more etherified than pentastarch."
+},
+{
+"start": 919.0,
+"end": 926.0,
+"text": "The starch solutions have a wide range of molecular weights and remain within the circulation for much longer than gelatins."
+},
+{
+"start": 927.0,
+"end": 929.0,
+"text": "They have an effective half-life of 24 hours."
+},
+{
+"start": 930.0,
+"end": 935.0,
+"text": "The smaller molecular weight particles of less than 50,000 daltons are excreted really."
+},
+{
+"start": 935.0,
+"end": 943.0,
+"text": "But the average molecular weight of hexastarch is 450,000 daltons, so much of it remains within the body."
+},
+{
+"start": 944.0,
+"end": 949.0,
+"text": "Dextrans are glucose polymers that are classified according to their molecular weight."
+},
+{
+"start": 950.0,
+"end": 959.0,
+"text": "Dextrans 40 has an average molecular weight of 40,000 daltons, while Dextrans 70 has an average molecular weight of 70,000 daltons."
+},
+{
+"start": 960.0,
+"end": 967.0,
+"text": "Dextrans 70 is no longer used in the UK, because it can produce allergic reactions and may interfere with blood cross-matching."
+},
+{
+"start": 968.0,
+"end": 971.0,
+"text": "Dextrans 40 can also cause renal problems."
+},
+{
+"start": 972.0,
+"end": 980.0,
+"text": "Human albumin solutions are derived from human plasma, but it is heat sterilized, so the risk of infection is incredibly low."
+},
+{
+"start": 981.0,
+"end": 987.0,
+"text": "It can be supplied as 4.5% solution to reflect normal plasma, or as a 20% solution."
+},
+{
+"start": 988.0,
+"end": 994.0,
+"text": "HES is used as a colloid, especially if high albumin loss has been a problem, such as in burns patients."
+},
+{
+"start": 995.0,
+"end": 1006.0,
+"text": "Blood can be considered a colloid, and in acute blood loss it is arguably the best replacement fluid, because it expands the intravascular compartment and has oxygen carrying capabilities."
+}
+]

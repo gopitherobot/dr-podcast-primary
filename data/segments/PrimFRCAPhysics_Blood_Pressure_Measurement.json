@@ -1,0 +1,602 @@
+[
+{
+"start": 0.0,
+"end": 11.0,
+"text": "This podcast will be complemented by the podcast, Damping and Resonance."
+},
+{
+"start": 11.0,
+"end": 15.0,
+"text": "How do we measure blood pressure?"
+},
+{
+"start": 15.0,
+"end": 19.0,
+"text": "Remember, always classify your answer."
+},
+{
+"start": 19.0,
+"end": 23.0,
+"text": "Blood pressure measurement can be invasive or noninvasive."
+},
+{
+"start": 23.0,
+"end": 29.0,
+"text": "Noninvasive methods for measuring blood pressure consist of a simple cuff and"
+},
+{
+"start": 29.0,
+"end": 35.0,
+"text": "thermometer, the von Reklinghausen oscillatorometer, the automated oscillometric"
+},
+{
+"start": 35.0,
+"end": 41.0,
+"text": "technique, Doppler ultrasound techniques and the volumetric clamp technique,"
+},
+{
+"start": 41.0,
+"end": 44.0,
+"text": "also called the Penaise technique."
+},
+{
+"start": 44.0,
+"end": 50.0,
+"text": "Invasive blood pressure measurement involves arterial cannulation."
+},
+{
+"start": 50.0,
+"end": 56.0,
+"text": "If you were using a cuff and a manometer, how would you measure the blood pressure?"
+},
+{
+"start": 56.0,
+"end": 65.0,
+"text": "I would place an appropriately sized cuff on the patient's upper arm with the center of the cuff over the brachial artery."
+},
+{
+"start": 65.0,
+"end": 71.0,
+"text": "I would then pump the cuff up to a pressure higher than that you would expect the systolic blood pressure to be."
+},
+{
+"start": 71.0,
+"end": 76.0,
+"text": "Then I would digitally estimate the systolic blood pressure."
+},
+{
+"start": 76.0,
+"end": 84.0,
+"text": "Having estimated the systolic blood pressure, I would then inflate the cuff to approximately 30 millimeters of mercury above my estimate."
+},
+{
+"start": 84.0,
+"end": 96.0,
+"text": "And then, listening over the brachial artery with my stethoscope, I would slowly release the pressure by about two to three millimeters per second, listening for the crock-off sounds."
+},
+{
+"start": 96.0,
+"end": 101.0,
+"text": "What are the sounds you are listening for called?"
+},
+{
+"start": 101.0,
+"end": 105.0,
+"text": "They are called crock-off sounds after a Russian physician."
+},
+{
+"start": 105.0,
+"end": 109.0,
+"text": "The sound has five different phases."
+},
+{
+"start": 109.0,
+"end": 115.0,
+"text": "The first phase is the onset of the sound, and is when blood starts to flow through the artery."
+},
+{
+"start": 115.0,
+"end": 119.0,
+"text": "The first phase correlates with the systolic blood pressure."
+},
+{
+"start": 119.0,
+"end": 126.0,
+"text": "The second phase is a slight muffling, whilst the third phase is an increase in the volume of the sound."
+},
+{
+"start": 126.0,
+"end": 132.0,
+"text": "Next, there is a further dramatic fall in the sound level, representing phase four."
+},
+{
+"start": 132.0,
+"end": 136.0,
+"text": "Phase five is the loss of any sound whatsoever."
+},
+{
+"start": 136.0,
+"end": 140.0,
+"text": "There's some controversy as to what indicates the diastolic pressure."
+},
+{
+"start": 140.0,
+"end": 145.0,
+"text": "Some believe it's phase four, although it's more widely accepted as being phase five."
+},
+{
+"start": 145.0,
+"end": 149.0,
+"text": "And of course, phase five is much easier to hear."
+},
+{
+"start": 149.0,
+"end": 155.0,
+"text": "You said you would use an appropriately sized cuff. What do you mean by this?"
+},
+{
+"start": 155.0,
+"end": 161.0,
+"text": "The width of the cuff should be approximately 20% greater than the diameter of the patient's arm."
+},
+{
+"start": 161.0,
+"end": 166.0,
+"text": "A cuff that is not the right size will give an inaccurate blood pressure reading."
+},
+{
+"start": 166.0,
+"end": 170.0,
+"text": "If the cuff is too small, for the patient the blood pressure over reads,"
+},
+{
+"start": 170.0,
+"end": 174.0,
+"text": "and if the cuff is too large, the reading will be falsely low."
+},
+{
+"start": 174.0,
+"end": 179.0,
+"text": "What is a von Reklinghaus and Ocellotonometer?"
+},
+{
+"start": 179.0,
+"end": 186.0,
+"text": "This method for measuring blood pressure uses two different cuffs, a proximal and a distal cuff."
+},
+{
+"start": 186.0,
+"end": 192.0,
+"text": "The proximal cuff is the occlusion cuff, and the distal cuff is used for detecting the pulsations."
+},
+{
+"start": 192.0,
+"end": 196.0,
+"text": "Each cuff is connected to a different anoroid barometer."
+},
+{
+"start": 196.0,
+"end": 200.0,
+"text": "The cuffs are pumped up to a pressure exceeding the expected systolic blood pressure."
+},
+{
+"start": 200.0,
+"end": 204.0,
+"text": "The pressure in the proximal cuff is then slowly released."
+},
+{
+"start": 204.0,
+"end": 210.0,
+"text": "When this systolic pressure is reached, the pulsations in the brachial artery cause oscillations in the distal cuff,"
+},
+{
+"start": 210.0,
+"end": 213.0,
+"text": "to which the anoroid is connected."
+},
+{
+"start": 213.0,
+"end": 219.0,
+"text": "These oscillations are transferred through a mechanical amplification system to needle on a gauge."
+},
+{
+"start": 219.0,
+"end": 223.0,
+"text": "The onset of the oscillations indicate the systolic blood pressure."
+},
+{
+"start": 223.0,
+"end": 228.0,
+"text": "The point of maximum oscillations indicates the mean arterial pressure,"
+},
+{
+"start": 228.0,
+"end": 233.0,
+"text": "and the diastolic pressure is indicated when the oscillations diminish."
+},
+{
+"start": 233.0,
+"end": 239.0,
+"text": "How does a dina map differ from a von Reklinghaus and Ocellotonometer?"
+},
+{
+"start": 240.0,
+"end": 244.0,
+"text": "First define what dina map is, then describe the difference."
+},
+{
+"start": 246.0,
+"end": 253.0,
+"text": "Dina map stands for device for indirect, non-invasive automated mean arterial pressure."
+},
+{
+"start": 253.0,
+"end": 258.0,
+"text": "It works on a similar principle to the von Reklinghaus and Ocellotonometer,"
+},
+{
+"start": 258.0,
+"end": 266.0,
+"text": "except it only has one cuff, and instead of an anoroid barometer has a pressure transducer to measure the oscillations."
+},
+{
+"start": 266.0,
+"end": 269.0,
+"text": "It's therefore known as an oscillometer."
+},
+{
+"start": 269.0,
+"end": 274.0,
+"text": "The system contains a microprocessor to interpret the pressure changes"
+},
+{
+"start": 274.0,
+"end": 279.0,
+"text": "and to control the timing of the inflation and deflations of the cuff."
+},
+{
+"start": 279.0,
+"end": 284.0,
+"text": "The dina map also contains a timing mechanism to adjust the frequency of measurements"
+},
+{
+"start": 284.0,
+"end": 289.0,
+"text": "and a display to show the blood pressure result."
+},
+{
+"start": 289.0,
+"end": 292.0,
+"text": "Initially the cuff is inflated to a suitably high pressure,"
+},
+{
+"start": 292.0,
+"end": 296.0,
+"text": "normally around 160mm of mercury."
+},
+{
+"start": 296.0,
+"end": 300.0,
+"text": "This pressure is then decreased in small increments."
+},
+{
+"start": 300.0,
+"end": 307.0,
+"text": "Similar to the von Reklinghaus and Ocellotonometer, the return of blood flow causes oscillations in the cuff pressure."
+},
+{
+"start": 307.0,
+"end": 312.0,
+"text": "This is sensed by the pressure transducer and interpreted by the microprocessor."
+},
+{
+"start": 312.0,
+"end": 317.0,
+"text": "The mean arterial pressure corresponds to the maximal oscillation,"
+},
+{
+"start": 317.0,
+"end": 323.0,
+"text": "and the diastolic blood pressure corresponds to the rapid decline in the oscillations."
+},
+{
+"start": 323.0,
+"end": 332.0,
+"text": "For subsequent blood pressure readings, the cuff is only inflated to 25mm of mercury higher than the previous histolic pressure."
+},
+{
+"start": 332.0,
+"end": 337.0,
+"text": "What are the problems with using automated oscillometric techniques?"
+},
+{
+"start": 337.0,
+"end": 344.0,
+"text": "One of the main problems with the dina map is that it is not accurate in dysrhythmias, such as atrial fibrillation,"
+},
+{
+"start": 344.0,
+"end": 347.0,
+"text": "or at the extremes of blood pressure."
+},
+{
+"start": 347.0,
+"end": 350.0,
+"text": "It will under estimate the blood pressure when it is extremely high,"
+},
+{
+"start": 350.0,
+"end": 355.0,
+"text": "and it will overestimate the blood pressure when it is too low."
+},
+{
+"start": 355.0,
+"end": 362.0,
+"text": "Similar to the simple monometer methods that are erroneous readings if the wrong sized cuff is used."
+},
+{
+"start": 362.0,
+"end": 368.0,
+"text": "The maximum frequency of blood pressure measurement using a dina map is approximately once a minute,"
+},
+{
+"start": 368.0,
+"end": 372.0,
+"text": "and there are times during anesthesia when this is not frequent enough."
+},
+{
+"start": 372.0,
+"end": 381.0,
+"text": "There have also been reported cases where infrequent cuff inflations can cause nerve pulses and particular hemorrhages under the cuff."
+},
+{
+"start": 381.0,
+"end": 385.0,
+"text": "Tell me about invasive blood pressure measurement."
+},
+{
+"start": 385.0,
+"end": 392.0,
+"text": "The basic system for invasive blood pressure measurement comprises of an intra arterial cannula in continuity"
+},
+{
+"start": 392.0,
+"end": 396.0,
+"text": "with a column of hepranized saline and a transducer."
+},
+{
+"start": 396.0,
+"end": 403.0,
+"text": "The hepranized saline is pressurized to 300 millimeters of mercury and connected to a flushing device."
+},
+{
+"start": 403.0,
+"end": 413.0,
+"text": "The transducer converts mechanical energy from the movement of a diaphragm into an electrical signal that is then amplified and processed."
+},
+{
+"start": 413.0,
+"end": 424.0,
+"text": "The column of fluid which is in continuity with the arterial blood is responsible for moving the diaphragm in the transducer as the arterial pressure changes."
+},
+{
+"start": 424.0,
+"end": 429.0,
+"text": "The diaphragm in the transducer is connected to a strain gauge."
+},
+{
+"start": 429.0,
+"end": 437.0,
+"text": "As the diaphragm moves there is an alteration in the tension of the strain gauge and as a result the resistance changes."
+},
+{
+"start": 437.0,
+"end": 444.0,
+"text": "The changes of current through the resistor wire can be amplified and displayed as a pressure waveform."
+},
+{
+"start": 444.0,
+"end": 451.0,
+"text": "To allow accurate measurement of these small changes in resistance a Wheatstone bridge circuit is often used."
+},
+{
+"start": 451.0,
+"end": 458.0,
+"text": "The Wheatstone bridge consists of four resistors, a galvanometer and a source of energy such as a battery."
+},
+{
+"start": 458.0,
+"end": 462.0,
+"text": "The resistors are arranged in two parallel branches."
+},
+{
+"start": 462.0,
+"end": 473.0,
+"text": "They are two constant resistors, a variable resistor and an unknown resistor which in this case alters according to changes in the pressure transducer diaphragm."
+},
+{
+"start": 474.0,
+"end": 483.0,
+"text": "The Wheatstone bridge circuit uses a null deflection system so no current flows through the galvanometer when the bridge is balanced."
+},
+{
+"start": 483.0,
+"end": 490.0,
+"text": "Changes in resistance are measured and electronically converted and displayed as an arterial pressure waveform."
+},
+{
+"start": 490.0,
+"end": 502.0,
+"text": "In practice most pressure transducers used for arterial pressure measurement include four strain gauges which comprise of four resistors of the Wheatstone bridge."
+},
+{
+"start": 502.0,
+"end": 511.0,
+"text": "It is designed so that the resistance of the two of the strain gauges on opposite sides of the Wheatstone bridge increases as the pressure increases"
+},
+{
+"start": 511.0,
+"end": 517.0,
+"text": "whilst the resistance of the other two strain gauges decrease as the pressure decreases."
+},
+{
+"start": 517.0,
+"end": 525.0,
+"text": "This gives a larger change in potential at the galvanometer which can then be amplified and displayed as pressure."
+},
+{
+"start": 535.0,
+"end": 541.0,
+"text": "What information can be gained from an arterial pressure waveform?"
+},
+{
+"start": 541.0,
+"end": 550.0,
+"text": "In addition to the blood pressure and heart rate other information can be gained from the characteristics of the arterial pressure waveform."
+},
+{
+"start": 550.0,
+"end": 557.0,
+"text": "The slope of the systolic upstroke gives some indication of the contractility of the markardium."
+},
+{
+"start": 557.0,
+"end": 562.0,
+"text": "With a slow rise indicating the need for inotropic support."
+},
+{
+"start": 562.0,
+"end": 568.0,
+"text": "While the position of the dichrotic notch reflects the systemic vascular resistance."
+},
+{
+"start": 568.0,
+"end": 574.0,
+"text": "If the dichrotic notch is high it indicates peripheral vasoconstriction."
+},
+{
+"start": 574.0,
+"end": 580.0,
+"text": "If there is vasodilotation the dichrotic notch moves down the curve."
+},
+{
+"start": 580.0,
+"end": 589.0,
+"text": "The stroke volume can be estimated by measuring the area under the curve from the beginning of the upstroke to the dichrotic notch."
+},
+{
+"start": 589.0,
+"end": 598.0,
+"text": "By looking at the waveform you can also see a respiratory swing which is sometimes known as the poor man swangan's catheter"
+},
+{
+"start": 598.0,
+"end": 611.0,
+"text": "in that it is considered to be an indication of poor right sided filling of the heart and hence hypovolemia."
+},
+{
+"start": 611.0,
+"end": 617.0,
+"text": "What are the indications for an intra arterial blood pressure measurement?"
+},
+{
+"start": 617.0,
+"end": 621.0,
+"text": "Our two airlines may be used in three groups of patients."
+},
+{
+"start": 621.0,
+"end": 625.0,
+"text": "Patients where rapid changes in blood pressure are expected."
+},
+{
+"start": 625.0,
+"end": 629.0,
+"text": "Patients where frequent blood gases are required to be sampled."
+},
+{
+"start": 629.0,
+"end": 634.0,
+"text": "And patients where non-invasive blood pressure measurement may be inaccurate."
+},
+{
+"start": 634.0,
+"end": 646.0,
+"text": "Rapid changes in blood pressure are expected in patients with cardiovascular instability, severe blood loss, hypovolemia and those undergoing intracranial surgery."
+},
+{
+"start": 646.0,
+"end": 654.0,
+"text": "Non-invasive blood pressure measurements are inaccurate in patients with dysrhythmias and of course in the morbidly obese."
+},
+{
+"start": 654.0,
+"end": 664.0,
+"text": "Patients requiring inotropic support also require intra arterial blood pressure monitoring for beat to beat blood pressure measurement."
+},
+{
+"start": 664.0,
+"end": 669.0,
+"text": "What are the complications of arterial cannulation?"
+},
+{
+"start": 669.0,
+"end": 673.0,
+"text": "The complications of arterial cannulation can be early or late."
+},
+{
+"start": 673.0,
+"end": 680.0,
+"text": "Early complications include ischemia, distal to the cannula because of direct occlusion."
+},
+{
+"start": 680.0,
+"end": 686.0,
+"text": "Multiple attempts at insertion and hematoma formation increase the risk of ischemia."
+},
+{
+"start": 686.0,
+"end": 693.0,
+"text": "Late complications include distal ischemia as a result of thrombosis formation and infection."
+},
+{
+"start": 693.0,
+"end": 702.0,
+"text": "Local infection is thought to occur in less than 20% of cases, while systemic cases occur in 5% of cases."
+},
+{
+"start": 703.0,
+"end": 716.0,
+"text": "Other complications of arterial cannulation which can occur at any point include the risk of intra arterial injection and the risk of exanguination if disconnection occurs."
+},
+{
+"start": 716.0,
+"end": 720.0,
+"text": "What is Allen's test?"
+},
+{
+"start": 720.0,
+"end": 730.0,
+"text": "Allen's test is carried out before arterial cannulation to ensure adequate blood supply to the distal limb if the radial artery is occluded."
+},
+{
+"start": 730.0,
+"end": 737.0,
+"text": "The patient clenches their fist and the doctor then includes both the radial and the ulnar artery with their fingers."
+},
+{
+"start": 737.0,
+"end": 743.0,
+"text": "The patient then relaxes their clenched fist which is now white from lack of blood supply."
+},
+{
+"start": 743.0,
+"end": 752.0,
+"text": "The doctor then releases the patient's ulnar artery to ensure that the patient's hand quickly re-perfuses with blood from the ulnar artery."
+},
+{
+"start": 752.0,
+"end": 771.0,
+"text": "If the hand does not flush pink within 5 seconds, then it suggests that collacials from the radial to the ulnar artery would not be adequate to perfuse the hand should the radial artery become occluded and therefore another site for arterial cannulation should be found."
+}
+]

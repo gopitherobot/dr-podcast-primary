@@ -1,0 +1,787 @@
+[
+{
+"start": 0.0,
+"end": 17.48,
+"text": "A vaporizer is a device which allows controlled vaporization of anesthetic agents from a liquid"
+},
+{
+"start": 17.48,
+"end": 23.68,
+"text": "to a vapor. A carefully controlled proportion of this anesthetic vapor is then added to"
+},
+{
+"start": 23.68,
+"end": 35.4,
+"text": "the fresh gas flow at a concentration suitable to produce anasthesia."
+},
+{
+"start": 35.4,
+"end": 40.24,
+"text": "Try and think about basic principles. The key phrase about volatile agents that they"
+},
+{
+"start": 40.24,
+"end": 45.68,
+"text": "are hoping you'll mention is saturated vapor pressure. If you do know the saturated vapor"
+},
+{
+"start": 45.68,
+"end": 50.44,
+"text": "pressure of the common volatiles do mention them, but if you can't remember them don't"
+},
+{
+"start": 50.44,
+"end": 57.8,
+"text": "worry just explain the principles. It is necessary to use a vaporizer because"
+},
+{
+"start": 57.8,
+"end": 63.8,
+"text": "the saturated vapor pressure of volatile agents at room temperature is much higher than that"
+},
+{
+"start": 63.8,
+"end": 69.8,
+"text": "required to produce anasthesia. The saturated vapor pressure is the partial pressure that"
+},
+{
+"start": 69.8,
+"end": 76.28,
+"text": "the vapor of a liquid will exert if the liquid and the vapor of the liquid are in equilibrium."
+},
+{
+"start": 76.28,
+"end": 82.76,
+"text": "For example, the saturated vapor pressure of siva fluorine at 20 degrees celsius is"
+},
+{
+"start": 82.76,
+"end": 93.68,
+"text": "22.7 kilopascals. This means that it is able to reach a maximum concentration of 22.4%."
+},
+{
+"start": 93.68,
+"end": 99.28,
+"text": "This is determined by dividing the saturated vapor pressure by the atmospheric pressure"
+},
+{
+"start": 99.28,
+"end": 107.64,
+"text": "which we know is 101.3 kilopascals. Desfluorine has an even higher saturated vapor pressure"
+},
+{
+"start": 107.64,
+"end": 116.64,
+"text": "of 88.2 kilopascals which means it has a maximum achievable concentration of 88%."
+},
+{
+"start": 116.64,
+"end": 122.68,
+"text": "At these concentrations these anesthetic agents would obviously be dangerous so it is crucial"
+},
+{
+"start": 122.68,
+"end": 128.2,
+"text": "we use a vaporizer which only allows a controlled amount of the anesthetic agent into the fresh"
+},
+{
+"start": 128.2,
+"end": 137.8,
+"text": "gas flow. How would you classify vaporizers? Vaporizers can be classified according to"
+},
+{
+"start": 137.8,
+"end": 143.56,
+"text": "their location whether they are located within the circle or outside the circle breathing"
+},
+{
+"start": 143.56,
+"end": 150.24,
+"text": "system. In order for a vaporizer to be used within the breathing system it must offer very"
+},
+{
+"start": 150.24,
+"end": 156.0,
+"text": "little resistance to the flow of gas such as the draw over vaporizers which relies on"
+},
+{
+"start": 156.0,
+"end": 161.64,
+"text": "sub-up mospheric pressure which is generated either mechanically or by the patient's respiratory"
+},
+{
+"start": 161.64,
+"end": 168.84,
+"text": "effort to pull the gas through the vaporizer. Examples of a draw over vaporizer include"
+},
+{
+"start": 168.84,
+"end": 176.96,
+"text": "the Goldman vaporizer and the Oxford miniature vaporizer. Vaporizers located outside the"
+},
+{
+"start": 176.96,
+"end": 182.36,
+"text": "circle breathing system are located on the back bar of the anesthetic machine and the"
+},
+{
+"start": 182.4,
+"end": 189.04,
+"text": "gas is forced through the vaporizer due to the positive pressure created by the gas supply."
+},
+{
+"start": 189.04,
+"end": 196.2,
+"text": "These vaporizers are called planum vaporizers and examples include the homemade attack Mark"
+},
+{
+"start": 196.2,
+"end": 205.64,
+"text": "2, 3, 4 and 5. When using planum vaporizers at low gas flows changes in the dialled concentration"
+},
+{
+"start": 205.64,
+"end": 212.04,
+"text": "of the anesthetic agent are reflected very slowly within the circle system. For this reason"
+},
+{
+"start": 212.04,
+"end": 217.2,
+"text": "it is often necessary to increase the fresh gas flow rate in order to rapidly increase"
+},
+{
+"start": 217.2,
+"end": 222.08,
+"text": "the depth of anesthenesia when using a planum outside circle vaporizer."
+},
+{
+"start": 222.08,
+"end": 234.0,
+"text": "How do planum vaporizers work? Keep this simple if they want more details they can ask you."
+},
+{
+"start": 234.0,
+"end": 240.68,
+"text": "The carrier gas is split into two streams as it enters the vaporizer. One stream enters"
+},
+{
+"start": 240.68,
+"end": 246.96,
+"text": "the vaporizing chamber whilst the remainder passes through a bypass chamber. The exact"
+},
+{
+"start": 246.96,
+"end": 252.92,
+"text": "amount that bypasses the vaporizing chamber depends on the dialled concentration. The"
+},
+{
+"start": 252.92,
+"end": 259.44,
+"text": "gas entering the vaporizing chamber becomes fully saturated with vapor. The two different"
+},
+{
+"start": 259.44,
+"end": 265.52,
+"text": "streams then rejoin as they leave the vaporizer and a gas with only a small concentration"
+},
+{
+"start": 265.52,
+"end": 271.2,
+"text": "of anesthetic vapor is produced and passes to the patient."
+},
+{
+"start": 271.2,
+"end": 275.68,
+"text": "How do we ensure that all the gas entering the vaporizing chamber becomes fully saturated"
+},
+{
+"start": 275.68,
+"end": 280.52,
+"text": "with vapor and why is this important?"
+},
+{
+"start": 280.52,
+"end": 285.6,
+"text": "We use a number of different techniques to ensure the gas in the vaporizing chamber becomes"
+},
+{
+"start": 285.6,
+"end": 293.52,
+"text": "fully saturated. These include the use of wicks, baffles and in the past bubbling the gas"
+},
+{
+"start": 293.52,
+"end": 300.16,
+"text": "through the liquid anesthetic agent. Wicks are either metal or fabric and one end of"
+},
+{
+"start": 300.16,
+"end": 305.88,
+"text": "the wick dips into the liquid anesthetic agent. Due to the surface tension of the anesthetic"
+},
+{
+"start": 305.88,
+"end": 313.68,
+"text": "agent it is drawn up the wick, increasing the surface area for vaporization. Baffles act"
+},
+{
+"start": 313.68,
+"end": 319.72,
+"text": "by repeatedly directing the gas flow onto the surface of the liquid anesthetic agent."
+},
+{
+"start": 319.72,
+"end": 324.8,
+"text": "It is important that the gas leaving the vaporizing chamber is fully saturated with"
+},
+{
+"start": 324.8,
+"end": 332.12,
+"text": "volatile so that we are able to administer an accurate concentration of anesthetic."
+},
+{
+"start": 332.12,
+"end": 337.44,
+"text": "What do you understand by the term temperature compensation?"
+},
+{
+"start": 337.44,
+"end": 344.28,
+"text": "First describe the principle then describe how we overcome the problem in clinical practice."
+},
+{
+"start": 344.28,
+"end": 350.08,
+"text": "In order for a substance to change from a liquid into a vapor heat is required. This"
+},
+{
+"start": 350.08,
+"end": 357.0,
+"text": "is called the latent heat of vaporization. The heat is supplied by either the liquid"
+},
+{
+"start": 357.0,
+"end": 363.84,
+"text": "or from the container. If there is no temperature compensation in a vaporizer the remaining liquid"
+},
+{
+"start": 363.84,
+"end": 371.36,
+"text": "anesthetic would get colder as some vaporizes. This causes a fall in the saturated vapor pressure"
+},
+{
+"start": 371.36,
+"end": 376.16,
+"text": "and the concentration of anesthetic vapor delivered to the patient would consequently"
+},
+{
+"start": 376.16,
+"end": 380.04,
+"text": "fall. In order to make sure the patient continues"
+},
+{
+"start": 380.04,
+"end": 386.04,
+"text": "to receive the same concentration of volatile agent the splitting ratio must be adjusted"
+},
+{
+"start": 386.04,
+"end": 391.6,
+"text": "so that more of the fresh gas flow enters the vaporizing chamber and consequently less"
+},
+{
+"start": 391.6,
+"end": 398.96,
+"text": "bypasses it. In modern vaporizers this adjustment happens automatically by a temperature controlled"
+},
+{
+"start": 398.96,
+"end": 406.12,
+"text": "valve which adjusts the splitting ratio. The temperature controlled valve most commonly"
+},
+{
+"start": 406.12,
+"end": 413.88,
+"text": "utilized is the bimetallic strip. This consists of two dissimilar metals which have different"
+},
+{
+"start": 413.88,
+"end": 421.84,
+"text": "coefficients of thermal expansion. This means that if the temperature changes one of the metals"
+},
+{
+"start": 421.84,
+"end": 428.04,
+"text": "expands or contracts more than the other so the shape of the metal strip alters and it"
+},
+{
+"start": 428.04,
+"end": 434.44,
+"text": "allows more gas into the vaporizing chamber for a given dial setting."
+},
+{
+"start": 434.44,
+"end": 440.04,
+"text": "A different type of temperature controlled valve uses small flexible bellows which are"
+},
+{
+"start": 440.04,
+"end": 446.16,
+"text": "filled with a liquid which has a high coefficient of thermal expansion. As a result when the"
+},
+{
+"start": 446.16,
+"end": 452.16,
+"text": "temperature changes the bellows contract or expand and alter the amount of gas entering"
+},
+{
+"start": 452.16,
+"end": 458.92,
+"text": "the vaporizing chamber. In addition to automatic temperature controlled"
+},
+{
+"start": 458.92,
+"end": 465.56,
+"text": "valves vaporizers are made of a metal with a good thermal conductivity. This allows heat"
+},
+{
+"start": 465.56,
+"end": 471.32,
+"text": "to be transferred from the surroundings into the vaporizing chamber maintaining the temperature"
+},
+{
+"start": 471.32,
+"end": 480.76,
+"text": "of the liquid anesthetic. What is the actual definition of latent heat of vaporization?"
+},
+{
+"start": 480.76,
+"end": 485.0,
+"text": "If you have just mentioned a term don't be surprised if they then ask more details about"
+},
+{
+"start": 485.0,
+"end": 487.92,
+"text": "this."
+},
+{
+"start": 487.92,
+"end": 493.6,
+"text": "Latent heat of vaporization is the amount of heat energy needed to convert one kilogram"
+},
+{
+"start": 493.6,
+"end": 501.32,
+"text": "of a substance from a liquid to a vapor at any given temperature. The SI unit for latent"
+},
+{
+"start": 501.32,
+"end": 507.2,
+"text": "heat of vaporization is joules per kilogram."
+},
+{
+"start": 507.2,
+"end": 512.96,
+"text": "When you put isofluorane in a vaporizer designed for hallophane."
+},
+{
+"start": 512.96,
+"end": 519.88,
+"text": "Vaporizers are carefully calibrated for individual agents depending on their saturated vapor pressure."
+},
+{
+"start": 519.88,
+"end": 525.64,
+"text": "If an anesthetic agent is accidentally put into the wrong vaporizer then it will deliver"
+},
+{
+"start": 525.64,
+"end": 533.72,
+"text": "either a very high or a very low concentration of anesthetic. For example if desfluorane with"
+},
+{
+"start": 533.72,
+"end": 539.28,
+"text": "its very high saturated vapor pressure is put in a cevafluorane vaporizer which has"
+},
+{
+"start": 539.28,
+"end": 544.56,
+"text": "a much lower saturated vapor pressure then it will deliver an extremely high concentration"
+},
+{
+"start": 544.56,
+"end": 550.8,
+"text": "of anesthetic. Even a very small difference in saturated vapor pressure between agents"
+},
+{
+"start": 550.8,
+"end": 556.36,
+"text": "could make a significant difference to the concentration of anesthetic administered."
+},
+{
+"start": 556.36,
+"end": 565.0,
+"text": "The saturated vapor pressures of isofluorane and halothane are different by only .4 kilopascals."
+},
+{
+"start": 565.0,
+"end": 573.0,
+"text": "The saturated vapor pressures of isofluorane and halothane are different by only .4 kilopascals."
+},
+{
+"start": 573.0,
+"end": 579.2,
+"text": "But this can cause a difference in concentration of anesthetic administered of up to 50% if"
+},
+{
+"start": 579.2,
+"end": 585.84,
+"text": "isofluorane is used in a halothane vaporizer. So it is therefore advisable that anesthetic"
+},
+{
+"start": 585.84,
+"end": 593.2,
+"text": "agents are only put in vaporizers designed specifically for that agent."
+},
+{
+"start": 602.96,
+"end": 608.0,
+"text": "What are the potential problems of a plenum vaporizer?"
+},
+{
+"start": 608.0,
+"end": 613.8,
+"text": "The original vaporizers were extremely flow dependent and the concentration of the anesthetic"
+},
+{
+"start": 613.8,
+"end": 621.68,
+"text": "agent depended on the gas flow. At high flows the gas concentration became much lower."
+},
+{
+"start": 621.68,
+"end": 627.6,
+"text": "Flow dependence has been overcome by ensuring that all the gas entering the vaporizing channel"
+},
+{
+"start": 627.6,
+"end": 634.28,
+"text": "becomes fully saturated with volatile and newer vaporizers are now independent of gas flow"
+},
+{
+"start": 634.28,
+"end": 640.2,
+"text": "at rates of between .5 and 15 litres a minute."
+},
+{
+"start": 640.2,
+"end": 646.84,
+"text": "With these limits they will deliver less volatile than the dialled concentration."
+},
+{
+"start": 646.84,
+"end": 652.2,
+"text": "Another potential problem with the plenum vaporizer is that overfilling the vaporizer"
+},
+{
+"start": 652.2,
+"end": 657.96,
+"text": "may lead to the liquid volatile agent passing directly into the bypass chamber leading to"
+},
+{
+"start": 657.96,
+"end": 663.12,
+"text": "dangerously high anesthetic concentrations."
+},
+{
+"start": 663.12,
+"end": 668.24,
+"text": "If intermittent positive pressure ventilation is used with a plenum vaporizer then it can"
+},
+{
+"start": 668.24,
+"end": 674.16,
+"text": "increase the pressure and force air back into the vaporizing chamber and saturated gas"
+},
+{
+"start": 674.16,
+"end": 679.36,
+"text": "back into the bypass channel. This is called the pumping effect."
+},
+{
+"start": 679.36,
+"end": 684.8,
+"text": "The forward flow of the gas when the ventilator cycles then increases the concentration of"
+},
+{
+"start": 684.8,
+"end": 687.88,
+"text": "delivered vapor."
+},
+{
+"start": 687.88,
+"end": 693.56,
+"text": "In addition, if the pressure increases in the vaporizing channel, for example when high gas"
+},
+{
+"start": 693.6,
+"end": 700.24,
+"text": "flows are used with large vaporizing chambers then this may cause the gas to expand and then"
+},
+{
+"start": 700.24,
+"end": 705.8,
+"text": "be forced both out of the inlet and outlet of the vaporizing channel when the pressure"
+},
+{
+"start": 705.8,
+"end": 713.28,
+"text": "again drops. This would result in fully saturated gas then passing through the bypass channel"
+},
+{
+"start": 713.28,
+"end": 718.76,
+"text": "combining with the normal splitting ratio of saturated gas and the vapor concentration"
+},
+{
+"start": 718.76,
+"end": 725.8,
+"text": "being much higher than desired. This is described as the pressuring effect."
+},
+{
+"start": 725.8,
+"end": 731.48,
+"text": "If the plenum vaporizers were not temperature compensated then as the temperature dropped"
+},
+{
+"start": 731.48,
+"end": 739.12,
+"text": "due to the latent heat of vaporization the concentration of the volatile would drop."
+},
+{
+"start": 739.12,
+"end": 745.04,
+"text": "You mentioned the pumping effect. How is this overcome?"
+},
+{
+"start": 745.04,
+"end": 750.96,
+"text": "The pumping effect is overcome by ensuring that there is a pressureizing valve downstream"
+},
+{
+"start": 750.96,
+"end": 757.2,
+"text": "of the vaporizer. To ensure that the pressure in the vaporizer is constant and always greater"
+},
+{
+"start": 757.2,
+"end": 763.28,
+"text": "than the ventilator. The bypass chamber and the vaporizing chamber are also designed"
+},
+{
+"start": 763.28,
+"end": 769.48,
+"text": "to be the same size. So that if gas expansion does occur the expansion occurs equally in"
+},
+{
+"start": 769.48,
+"end": 777.84,
+"text": "both routes so no retrograde flow can take place. Also a long inlet tube into the vaporizer"
+},
+{
+"start": 777.84,
+"end": 785.16,
+"text": "ensures that if there is retrograde flow then it will never reach the bypass chamber."
+},
+{
+"start": 785.16,
+"end": 791.24,
+"text": "What other safety features are incorporated into the modern vaporizers?"
+},
+{
+"start": 791.24,
+"end": 797.16,
+"text": "Modern vaporizers have an anti spill mechanism so that even if they are turned upside down"
+},
+{
+"start": 797.16,
+"end": 801.72,
+"text": "liquid anesthetic will not pass into the bypass chamber."
+},
+{
+"start": 801.72,
+"end": 807.08,
+"text": "There is also an interlocking system between the vaporizers on the back bar so that only"
+},
+{
+"start": 807.08,
+"end": 814.12,
+"text": "one vaporizer can be used at a time. The devices that are used for filling vaporizers are geometrically"
+},
+{
+"start": 814.12,
+"end": 819.68,
+"text": "coded to only fit into the filling port of the correct vaporizer. They are also colour"
+},
+{
+"start": 819.68,
+"end": 827.92,
+"text": "coded. For example, see the fluorane vaporizers and filling devices are always yellow, isofluorane"
+},
+{
+"start": 827.92,
+"end": 835.44,
+"text": "always purple and desfluorane always blue. The filling devices also prevent the vaporizers"
+},
+{
+"start": 835.44,
+"end": 840.88,
+"text": "from being overfilled which could potentially result in volatile entering the bypass chamber."
+},
+{
+"start": 842.96,
+"end": 845.6,
+"text": "How does a desfluorane vaporizer differ from the rest?"
+},
+{
+"start": 846.4,
+"end": 854.32,
+"text": "Although the TEC Mark VI vaporizers look similar to the TEC vaporizers, it is completely"
+},
+{
+"start": 854.32,
+"end": 857.84,
+"text": "different and is specifically designed for desfluorane."
+},
+{
+"start": 859.28,
+"end": 865.12,
+"text": "Desfluorane has a much lower boiling point than the other volatile agents and has a very"
+},
+{
+"start": 865.12,
+"end": 870.16,
+"text": "high saturated vapor pressure of 88 kilopascals at room temperature."
+},
+{
+"start": 870.96,
+"end": 878.16,
+"text": "Because the boiling point of desfluorane is 23.5 degrees celsius and near room temperature,"
+},
+{
+"start": 878.72,
+"end": 884.64,
+"text": "small changes in the operating theatre temperature could lead to very large changes in the saturated"
+},
+{
+"start": 884.64,
+"end": 892.32,
+"text": "vapor pressure with an increase in depth of anesthesia. To overcome this, desfluorane vaporizers"
+},
+{
+"start": 892.32,
+"end": 898.32,
+"text": "contain a heating element which heats desfluorane to a temperature of 39 degrees celsius."
+},
+{
+"start": 898.96,
+"end": 906.8,
+"text": "An increase in temperature increases the saturated vapor pressure and when heated to 39 degrees celsius,"
+},
+{
+"start": 906.8,
+"end": 912.0,
+"text": "desfluorane has a saturated vapor pressure of 200 kilopascals."
+},
+{
+"start": 913.76,
+"end": 920.08,
+"text": "As the gas is now under pressure, a pressure reducing valve is incorporated to reduce the pressure."
+},
+{
+"start": 921.28,
+"end": 927.92,
+"text": "Unlike in plenum vaporizers, the fresh gas flow does not enter the vaporizing channel. Instead,"
+},
+{
+"start": 927.92,
+"end": 933.92,
+"text": "the desfluorane is injected into the fresh gas flow and the amount injected reflects"
+},
+{
+"start": 933.92,
+"end": 937.44,
+"text": "the concentration of anesthetic volatile delivered to the patient."
+},
+{
+"start": 939.04,
+"end": 945.52,
+"text": "A percentage control dial with a rotary valve controls the flow of desfluorane vapor into the"
+},
+{
+"start": 945.52,
+"end": 951.76,
+"text": "fresh gas flow. What adjustments need to be made to vaporize as used at altitude?"
+},
+{
+"start": 952.4,
+"end": 960.56,
+"text": "Remember, the saturated vapor pressure does not change with altitude so the partial pressure"
+},
+{
+"start": 960.56,
+"end": 967.44,
+"text": "of the vapor leaving the channel will not change. However, the concentration of the gas that leaves"
+},
+{
+"start": 967.44,
+"end": 973.6,
+"text": "the chamber will be dependent on the ratio of that pressure to the total pressure. So if the"
+},
+{
+"start": 973.6,
+"end": 980.0,
+"text": "atmospheric pressure drops as it does at higher altitudes, the saturated vapor pressure is a"
+},
+{
+"start": 980.0,
+"end": 984.64,
+"text": "greater proportion of the atmospheric pressure so the concentration increases."
+},
+{
+"start": 985.52,
+"end": 993.84,
+"text": "Imagine that the atmospheric pressure drops from 760 mm of mercury to 380 mm of mercury."
+},
+{
+"start": 994.8,
+"end": 1002.8,
+"text": "A vaporizer set to deliver 1% concentration at sea level will therefore deliver 2% at 380"
+},
+{
+"start": 1002.88,
+"end": 1013.36,
+"text": "mm of mercury. 1% at sea level will produce a partial pressure of 0.1 multiplied by 760 millimeters"
+},
+{
+"start": 1013.36,
+"end": 1026.4,
+"text": "of mercury so 7.6 mm of mercury. This is the same as 2% at 380 mm of mercury. 0.2 times 380"
+},
+{
+"start": 1026.48,
+"end": 1035.28,
+"text": "is equal to 7.6 mm of mercury. So, although the output of the vapor in volume increases,"
+},
+{
+"start": 1035.28,
+"end": 1042.4,
+"text": "the partial pressure remains the same. Therefore, vaporizers calibrated for sea level can be used"
+},
+{
+"start": 1042.4,
+"end": 1046.72,
+"text": "normally at altitude or in hyperbaric conditions."
+}
+]

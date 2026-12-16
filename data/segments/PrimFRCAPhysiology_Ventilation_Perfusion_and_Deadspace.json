@@ -1,0 +1,1022 @@
+[
+{
+"start": 0.0,
+"end": 8.2,
+"text": "Ventilation, perfusion and dead space."
+},
+{
+"start": 8.2,
+"end": 12.72,
+"text": "How is the blood flow distributed within the lungs?"
+},
+{
+"start": 12.72,
+"end": 17.64,
+"text": "When answering this question, it is a good idea to draw a graph with rib number on the"
+},
+{
+"start": 17.64,
+"end": 22.16,
+"text": "x-axis and blood flow in mills per minute on the y-axis."
+},
+{
+"start": 22.16,
+"end": 29.0,
+"text": "Remember, always label your axes and add on an appropriate scale."
+},
+{
+"start": 29.0,
+"end": 34.56,
+"text": "In the upright lung, the blood flow decreases linearly from the bottom to the top."
+},
+{
+"start": 34.56,
+"end": 38.0,
+"text": "At the apex of the lung, the blood flow is very low."
+},
+{
+"start": 38.0,
+"end": 42.82,
+"text": "This effect is mainly determined by gravity and the hydrostatic pressures within the blood"
+},
+{
+"start": 42.82,
+"end": 44.46,
+"text": "vessels."
+},
+{
+"start": 44.46,
+"end": 49.3,
+"text": "The pressure difference between the bottom and the top of the lung could be as high as"
+},
+{
+"start": 49.3,
+"end": 58.24,
+"text": "30 cm of water, which is a large pressure difference for a low pressure pulmonary circulation."
+},
+{
+"start": 58.24,
+"end": 63.68,
+"text": "What will happen to the blood flow if the patient lies down?"
+},
+{
+"start": 63.68,
+"end": 67.6,
+"text": "The pulmonary blood flow is very dependent on posture."
+},
+{
+"start": 67.6,
+"end": 72.72,
+"text": "If the patient lies down, the blood flow to the posterior regions of the lungs will become"
+},
+{
+"start": 72.72,
+"end": 76.56,
+"text": "greater than the anterior regions of the lung."
+},
+{
+"start": 76.56,
+"end": 84.56,
+"text": "The difference between the apex and base of the lung will diminish in a supine patient."
+},
+{
+"start": 84.56,
+"end": 89.6,
+"text": "Remember folks, this material belongs to Dr. Podkast Ltd and if you copy it to sell"
+},
+{
+"start": 89.6,
+"end": 96.28,
+"text": "it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 96.28,
+"end": 101.76,
+"text": "How can you measure the distribution of blood flow in the lungs?"
+},
+{
+"start": 101.76,
+"end": 108.0,
+"text": "Radioactive xenon can be used to determine the distribution of blood flow in the lungs."
+},
+{
+"start": 108.0,
+"end": 112.96,
+"text": "The radioactive xenon is dissolved in normal saline and then injected into a peripheral"
+},
+{
+"start": 112.96,
+"end": 115.08,
+"text": "vein."
+},
+{
+"start": 115.08,
+"end": 119.4,
+"text": "Xenon has a very low solubility, so when it reaches the pulmonary capillaries, it will"
+},
+{
+"start": 119.4,
+"end": 124.16,
+"text": "quickly move from the blood into the alveolar gas."
+},
+{
+"start": 124.16,
+"end": 129.32,
+"text": "If the patient breath holds, the distribution of the radioactive xenon can be measured by"
+},
+{
+"start": 129.32,
+"end": 133.76,
+"text": "counters over the chest wall."
+},
+{
+"start": 133.76,
+"end": 139.16,
+"text": "Tell me about the distribution of ventilation within the lungs."
+},
+{
+"start": 139.16,
+"end": 142.96,
+"text": "It has been found that there are significant differences in the ventilation of different"
+},
+{
+"start": 142.96,
+"end": 144.96,
+"text": "regions of the lungs."
+},
+{
+"start": 144.96,
+"end": 151.16,
+"text": "The bases of the lung ventilate better than the upper zones."
+},
+{
+"start": 151.16,
+"end": 156.4,
+"text": "How can you demonstrate this difference in ventilation?"
+},
+{
+"start": 156.4,
+"end": 160.4,
+"text": "Remember to keep it simple, this is the sort of question where they are expecting some"
+},
+{
+"start": 160.4,
+"end": 161.84,
+"text": "lateral thinking."
+},
+{
+"start": 161.84,
+"end": 165.72,
+"text": "They won't necessarily have expected you to have learnt this."
+},
+{
+"start": 165.72,
+"end": 169.88,
+"text": "Just think logically about how this could be done and mention principles without worrying"
+},
+{
+"start": 169.88,
+"end": 173.32,
+"text": "about the specifics."
+},
+{
+"start": 173.32,
+"end": 178.88,
+"text": "The regional variations in ventilation may be demonstrated by asking the patient to inhale"
+},
+{
+"start": 178.88,
+"end": 181.32,
+"text": "radioactive xenon gas."
+},
+{
+"start": 181.32,
+"end": 190.36,
+"text": "A radiation camera can then determine the volume of radioactive xenon throughout the chest cavity."
+},
+{
+"start": 190.36,
+"end": 195.12,
+"text": "What causes this variation in ventilation?"
+},
+{
+"start": 195.12,
+"end": 199.64,
+"text": "To explain this concept, it will be beneficial to draw a graph of the lung volume against"
+},
+{
+"start": 199.64,
+"end": 204.72,
+"text": "intraplural pressure, with values becoming more negative to the right."
+},
+{
+"start": 204.72,
+"end": 209.68,
+"text": "This curve is an upward sloping zigmoid curve and helps to explain why more ventilation"
+},
+{
+"start": 209.68,
+"end": 213.44,
+"text": "occurs at the bases of the lungs compared with the top."
+},
+{
+"start": 213.44,
+"end": 221.56,
+"text": "Remember, always label your axes and draw diagrams big enough for the examiners to easily see."
+},
+{
+"start": 221.56,
+"end": 226.16,
+"text": "The intraplural pressure is less negative and therefore greater at the bases of the"
+},
+{
+"start": 226.16,
+"end": 229.16,
+"text": "lung when compared to the apex."
+},
+{
+"start": 229.16,
+"end": 235.24,
+"text": "The reason for this difference in intraplural pressure is to do with the weight of the lung."
+},
+{
+"start": 235.24,
+"end": 240.0,
+"text": "In order to balance out the downward acting force due to the weight of the lung, the pressure"
+},
+{
+"start": 240.0,
+"end": 244.76,
+"text": "below the lung must be greater than the pressure above it."
+},
+{
+"start": 244.76,
+"end": 252.36,
+"text": "As a result, the pressure near the bases is minus 2.5cm of water compared to the pressure"
+},
+{
+"start": 252.36,
+"end": 258.0,
+"text": "at the apex which is 10cm of water."
+},
+{
+"start": 258.0,
+"end": 263.28,
+"text": "If lung volume is plotted on a graph against intraplural pressure, with values becoming"
+},
+{
+"start": 263.28,
+"end": 269.8,
+"text": "more negative towards the right, an upward sloping zigmoid curve is formed."
+},
+{
+"start": 269.8,
+"end": 275.04,
+"text": "Along this curve it is evident that at a resting state, pressures of about 2.5cm of"
+},
+{
+"start": 275.04,
+"end": 281.08,
+"text": "water, like those at the bases of the lung, there is only a small volume of gas."
+},
+{
+"start": 281.08,
+"end": 287.64,
+"text": "However, for a small decrease in intraplural pressure, for example, when a patient takes"
+},
+{
+"start": 287.64,
+"end": 294.28,
+"text": "a breath, there is a large increase in lung volume, indicated by the steep part of the"
+},
+{
+"start": 294.28,
+"end": 296.12,
+"text": "sigmoid curve."
+},
+{
+"start": 297.12,
+"end": 304.64,
+"text": "At the apex of the lung, where pressure at resting state is approximately 10cm of water,"
+},
+{
+"start": 304.64,
+"end": 310.68,
+"text": "from the graph you can see that there is already a large volume of gas in the alveoli."
+},
+{
+"start": 310.68,
+"end": 315.56,
+"text": "When the patient takes a breath and the pressure becomes more negative, there is very little"
+},
+{
+"start": 315.56,
+"end": 323.0,
+"text": "change in volume of gas in this area of lung, because the alveoli are already fully expanded."
+},
+{
+"start": 323.0,
+"end": 327.12,
+"text": "This is why the curve flattens out at this point."
+},
+{
+"start": 327.12,
+"end": 333.02,
+"text": "So in summary, the bases of the lung have a small resting volume, but a large changing"
+},
+{
+"start": 333.02,
+"end": 336.36,
+"text": "volume, so ventilation is good."
+},
+{
+"start": 336.36,
+"end": 342.96,
+"text": "In contrast at the apex, the resting volume is large and the change in pressure results"
+},
+{
+"start": 342.96,
+"end": 346.52,
+"text": "in only a small change in volume with inspiration."
+},
+{
+"start": 346.52,
+"end": 354.76,
+"text": "Therefore, like the blood flow, ventilation decreases from bottom to top of the lung."
+},
+{
+"start": 354.76,
+"end": 359.24,
+"text": "However, it is worth mentioning that the regal differences in blood flow from the bottom to"
+},
+{
+"start": 359.24,
+"end": 366.28,
+"text": "the top of the lungs varies more than the reginal changes in ventilation."
+},
+{
+"start": 366.28,
+"end": 370.64,
+"text": "This can be shown on another graph, with the rib number on the x-axis, starting with the"
+},
+{
+"start": 370.64,
+"end": 374.8,
+"text": "bottom and moving to the top of the lung, and the blood flow in litres per minute and"
+},
+{
+"start": 374.8,
+"end": 378.2,
+"text": "the percentage of lung volume on the y-axis."
+},
+{
+"start": 378.2,
+"end": 382.72,
+"text": "Remember of course that the bottom of the lungs is indicated by rib number 12, and so the numbers"
+},
+{
+"start": 382.72,
+"end": 385.24,
+"text": "will decrease as you move to the right."
+},
+{
+"start": 385.24,
+"end": 389.88,
+"text": "A straight downward sloping line can be drawn for blood flow indicating a better blood flow"
+},
+{
+"start": 389.88,
+"end": 393.78,
+"text": "at the bottom compared with the top of the lungs."
+},
+{
+"start": 393.78,
+"end": 397.76,
+"text": "Another straight downward sloping line can be drawn for the ventilation, however this"
+},
+{
+"start": 397.76,
+"end": 402.64,
+"text": "line has a smaller gradient than for blood flow, showing that although there are regional differences"
+},
+{
+"start": 402.72,
+"end": 408.64,
+"text": "in ventilation, these are less noticeable than for blood flow."
+},
+{
+"start": 408.64,
+"end": 414.52,
+"text": "What happens to the distribution of ventilation at very low lung volumes?"
+},
+{
+"start": 414.52,
+"end": 419.16,
+"text": "The main principle behind this question is that at low lung volumes the intraplural pressure"
+},
+{
+"start": 419.16,
+"end": 422.64,
+"text": "increases, i.e. becomes more positive."
+},
+{
+"start": 422.64,
+"end": 426.52,
+"text": "If you remember this fact, then by using the graph that you drew for the last question,"
+},
+{
+"start": 426.52,
+"end": 431.24,
+"text": "showing intraplural pressure on the x-axis and lung volume on the y-axis, you will be"
+},
+{
+"start": 431.24,
+"end": 435.12,
+"text": "able to work out the answer."
+},
+{
+"start": 435.12,
+"end": 441.32,
+"text": "At low lung volumes, for example at the reserve volume after a maximal expiration, the intraplural"
+},
+{
+"start": 441.32,
+"end": 446.56,
+"text": "pressure becomes more positive because the lung is not so well expanded and the elastic"
+},
+{
+"start": 446.56,
+"end": 450.18,
+"text": "recoil forces us smaller."
+},
+{
+"start": 450.18,
+"end": 455.28,
+"text": "There is still a difference in intraplural pressure between the apex and the base of the lung."
+},
+{
+"start": 455.28,
+"end": 461.24,
+"text": "At reserve volume, the intraplural pressure in the bases is approximately positive 2.5"
+},
+{
+"start": 461.24,
+"end": 467.56,
+"text": "centimetres of water, while the pressure at the apex is approximately 4 centimetres of"
+},
+{
+"start": 467.56,
+"end": 468.56,
+"text": "water."
+},
+{
+"start": 468.56,
+"end": 475.12,
+"text": "A pressure of positive 2.5 centimetres of water at the base of the lung is higher than"
+},
+{
+"start": 475.12,
+"end": 480.12,
+"text": "the airway pressures, which is equal to atmospheric pressure."
+},
+{
+"start": 480.12,
+"end": 486.56,
+"text": "In this situation, the alveoli are not being expanded but compressed and as a result, ventilation"
+},
+{
+"start": 486.56,
+"end": 492.64,
+"text": "is not possible until the intraplural pressure falls below atmospheric pressure."
+},
+{
+"start": 492.64,
+"end": 499.72,
+"text": "By contrast, at the apex of the lung, the pressure is now minus 4 centimetres of water."
+},
+{
+"start": 499.72,
+"end": 503.84,
+"text": "This is on the favourable part of the curve and it ventilates well when the patient"
+},
+{
+"start": 503.84,
+"end": 506.04,
+"text": "takes a breath."
+},
+{
+"start": 506.04,
+"end": 512.08,
+"text": "So at low lung volumes, the normal distribution of ventilation is reversed, with the upper regions"
+},
+{
+"start": 512.08,
+"end": 516.84,
+"text": "ventilating better than the bases."
+},
+{
+"start": 516.84,
+"end": 521.32,
+"text": "Explain the significance of the west zones."
+},
+{
+"start": 521.32,
+"end": 526.0,
+"text": "You must know the difference between the three west zones and it commonly comes up in the"
+},
+{
+"start": 526.0,
+"end": 527.0,
+"text": "exam."
+},
+{
+"start": 527.0,
+"end": 531.92,
+"text": "Draw a quick diagram of one lung, mark on the three west zones and write down the difference"
+},
+{
+"start": 531.92,
+"end": 538.56,
+"text": "between alveolar, arterial and venous partial pressures for each zone."
+},
+{
+"start": 538.56,
+"end": 542.44,
+"text": "There are three west zones described."
+},
+{
+"start": 542.44,
+"end": 545.48,
+"text": "Zone 1 occurs at the apex of the lung."
+},
+{
+"start": 545.48,
+"end": 550.28,
+"text": "It does not occur in health but occurs if there is a reduction in pulmonary artery pressure,"
+},
+{
+"start": 550.28,
+"end": 555.08,
+"text": "for example with severe hemorrhage or if there is an increase in alveolar pressure which can"
+},
+{
+"start": 555.08,
+"end": 558.64,
+"text": "occur with positive pressure ventilation."
+},
+{
+"start": 558.64,
+"end": 565.44,
+"text": "Zone 1 describes a situation where the pulmonary artery pressure falls below alveolar pressure."
+},
+{
+"start": 565.44,
+"end": 570.48,
+"text": "If this occurs, the higher pressure in the alveoli squash the blood vessels flat and"
+},
+{
+"start": 570.48,
+"end": 573.2,
+"text": "no blood flow is possible."
+},
+{
+"start": 573.2,
+"end": 578.28,
+"text": "This zone does not normally occur as pulmonary arterial pressure is normally just sufficient"
+},
+{
+"start": 578.28,
+"end": 581.48,
+"text": "to pump blood to the top of the lungs."
+},
+{
+"start": 581.48,
+"end": 586.98,
+"text": "When zone 1 occurs, the lung is ventilated but not perfused, therefore no gas exchange"
+},
+{
+"start": 586.98,
+"end": 589.02,
+"text": "can take place."
+},
+{
+"start": 589.02,
+"end": 592.18,
+"text": "This is known as alveolar dead space."
+},
+{
+"start": 592.18,
+"end": 598.34,
+"text": "In summary, in zone 1, the alveolar partial pressure exceeds arterial partial pressure which"
+},
+{
+"start": 598.34,
+"end": 603.58,
+"text": "in turn is higher than venous partial pressure."
+},
+{
+"start": 603.58,
+"end": 610.06,
+"text": "Zone 2 describes the situation where there is optimal ventilation perfusion matching."
+},
+{
+"start": 610.06,
+"end": 614.9,
+"text": "The arterial pressure is higher than at the apex due to the effect of gravity and as"
+},
+{
+"start": 614.9,
+"end": 618.5,
+"text": "a result it now exceeds alveolar pressure."
+},
+{
+"start": 618.5,
+"end": 624.22,
+"text": "However, the alveolar pressure is still greater than the venous partial pressure which results"
+},
+{
+"start": 624.22,
+"end": 628.98,
+"text": "in a characteristic pressure flow relationship which is often called starlings resistor"
+},
+{
+"start": 628.98,
+"end": 632.14,
+"text": "or the waterfall effect."
+},
+{
+"start": 632.14,
+"end": 637.9,
+"text": "Under these conditions, blood flow is determined by the difference between arterial and alveolar"
+},
+{
+"start": 637.9,
+"end": 643.54,
+"text": "pressure rather than the normal arterial venous pressure difference."
+},
+{
+"start": 643.54,
+"end": 649.66,
+"text": "So in zone 2, the arterial partial pressure exceeds the alveolar partial pressure which"
+},
+{
+"start": 649.66,
+"end": 653.78,
+"text": "in turn exceeds venous partial pressure."
+},
+{
+"start": 653.78,
+"end": 660.9,
+"text": "In zone 3 at the lung bases, the venous partial pressure now exceeds alveolar partial pressure"
+},
+{
+"start": 660.9,
+"end": 667.26,
+"text": "so blood flow is determined in the normal way by the arterial venous pressure difference."
+},
+{
+"start": 667.26,
+"end": 671.34,
+"text": "The increase in blood flow to this region is thought to be chiefly due to the distention"
+},
+{
+"start": 671.34,
+"end": 673.22,
+"text": "of capillaries."
+},
+{
+"start": 673.22,
+"end": 678.18,
+"text": "The pressure within the capillaries increases down the zone whilst the pressure in the alveoli"
+},
+{
+"start": 678.18,
+"end": 680.94,
+"text": "remains constant."
+},
+{
+"start": 680.94,
+"end": 686.46,
+"text": "Because in this zone perfusion is better than ventilation, there is a degree of shunt present."
+},
+{
+"start": 686.46,
+"end": 692.34,
+"text": "In summary, in zone 3, arterial partial pressure is greater than venous partial pressure which"
+},
+{
+"start": 692.34,
+"end": 697.78,
+"text": "in turn is greater than alveolar partial pressure."
+},
+{
+"start": 697.78,
+"end": 702.02,
+"text": "What is dead space ventilation?"
+},
+{
+"start": 702.02,
+"end": 707.26,
+"text": "Remember, define and then classify."
+},
+{
+"start": 707.26,
+"end": 712.66,
+"text": "It is the volume of fresh inspired gas that does not take part in gas exchange."
+},
+{
+"start": 712.66,
+"end": 717.62,
+"text": "There are two types of dead space, anatomical and alveolar."
+},
+{
+"start": 717.62,
+"end": 722.14,
+"text": "Anatomical dead space corresponds to the volume of the conducting airways."
+},
+{
+"start": 722.14,
+"end": 728.7,
+"text": "The normal value is about 150 milliliters, however it increases with large inspirations"
+},
+{
+"start": 728.7,
+"end": 734.98,
+"text": "because of the traction exerted on the bronchi by the surrounding lung parenchyma."
+},
+{
+"start": 734.98,
+"end": 741.74,
+"text": "The alveolar dead space corresponds to the part of the lung which is ventilated but not perfused."
+},
+{
+"start": 741.74,
+"end": 748.82,
+"text": "Physiological dead space is the sum of anatomical and alveolar dead space."
+},
+{
+"start": 748.82,
+"end": 753.78,
+"text": "How can you measure anatomical dead space?"
+},
+{
+"start": 753.78,
+"end": 757.42,
+"text": "As describing Fowler's technique, draw the two key graphs."
+},
+{
+"start": 757.42,
+"end": 762.18,
+"text": "The first one with nitrogen concentration in percent against time in seconds, showing"
+},
+{
+"start": 762.18,
+"end": 767.94,
+"text": "the three different phases, phase 1, 2 and 3, the plateau phase."
+},
+{
+"start": 767.94,
+"end": 774.3,
+"text": "The second graph shows nitrogen concentration in percent against expired volume in milliliters."
+},
+{
+"start": 774.3,
+"end": 778.94,
+"text": "Remember that the anatomical dead space is normally about 150 mils, so make sure the"
+},
+{
+"start": 778.94,
+"end": 783.22,
+"text": "scale on your graph is appropriate."
+},
+{
+"start": 783.22,
+"end": 787.6,
+"text": "You may measure anatomical dead space using Fowler's method."
+},
+{
+"start": 787.6,
+"end": 793.74,
+"text": "The patient takes a maximal breadth of 100% oxygen at the end of a normal expiration."
+},
+{
+"start": 793.74,
+"end": 798.9,
+"text": "The patient then slowly exhales through a nitrogen analyzer and the nitrogen concentration is"
+},
+{
+"start": 798.9,
+"end": 801.54,
+"text": "plotted against time."
+},
+{
+"start": 801.54,
+"end": 807.9,
+"text": "In the first phase, there is no nitrogen expired as this is the gas from the conducting airways."
+},
+{
+"start": 807.9,
+"end": 813.22,
+"text": "In phase 2, the gas from the alveoli start to mix with the gases in the airways, so"
+},
+{
+"start": 813.22,
+"end": 816.9,
+"text": "the concentration of nitrogen slowly rises."
+},
+{
+"start": 816.9,
+"end": 822.92,
+"text": "A plateau phase is reached by phase 3, which is where the alveolar gas which contains nitrogen"
+},
+{
+"start": 822.92,
+"end": 827.98,
+"text": "present in the alveolar prior to the oxygen breath is exhaled."
+},
+{
+"start": 827.98,
+"end": 830.5,
+"text": "It has a slight upward slope."
+},
+{
+"start": 830.5,
+"end": 835.26,
+"text": "A second graph is then created which plots the nitrogen concentration against the volume"
+},
+{
+"start": 835.26,
+"end": 837.34,
+"text": "of expired gas."
+},
+{
+"start": 837.34,
+"end": 840.02,
+"text": "This curve is sigmoid in shape."
+},
+{
+"start": 840.02,
+"end": 844.42,
+"text": "The anatomical dead space is determined by drawing a vertical line through the curve,"
+},
+{
+"start": 844.42,
+"end": 848.46,
+"text": "so that the area on either side of the line is equal."
+},
+{
+"start": 848.46,
+"end": 854.26,
+"text": "The anatomical dead space is the volume up to this line."
+},
+{
+"start": 854.26,
+"end": 859.14,
+"text": "How can you measure physiological dead space?"
+},
+{
+"start": 859.14,
+"end": 862.26,
+"text": "The Bohr equation is much loved by examiners."
+},
+{
+"start": 862.26,
+"end": 866.5,
+"text": "Do not just learn the formula, you will find it much easier to understand if you take the"
+},
+{
+"start": 866.5,
+"end": 870.94,
+"text": "time to understand the principles behind the equation, expect to be asked to derive"
+},
+{
+"start": 870.94,
+"end": 874.26,
+"text": "the equation."
+},
+{
+"start": 874.26,
+"end": 878.58,
+"text": "To measure physiological dead space, Bohr's method is used."
+},
+{
+"start": 878.58,
+"end": 883.14,
+"text": "This works on the principle that the calm dioxide expired comes from alveolar gas and"
+},
+{
+"start": 883.14,
+"end": 885.78,
+"text": "none from the dead space."
+},
+{
+"start": 885.78,
+"end": 894.26,
+"text": "So expired calm dioxide is equal to inspired calm dioxide plus alveolar calm dioxide."
+},
+{
+"start": 894.26,
+"end": 898.26,
+"text": "This inspired calm dioxide is negligible, it may be ignored."
+},
+{
+"start": 898.26,
+"end": 904.1,
+"text": "Thus, expired calm dioxide is equal to alveolar calm dioxide."
+},
+{
+"start": 904.1,
+"end": 909.22,
+"text": "From this we can say that expired fractional concentration of calm dioxide multiplied by"
+},
+{
+"start": 909.22,
+"end": 915.86,
+"text": "tidal volume is equal to the alveolar fractional concentration of calm dioxide times by the"
+},
+{
+"start": 915.86,
+"end": 918.3,
+"text": "alveolar ventilation."
+},
+{
+"start": 918.3,
+"end": 921.58,
+"text": "Let's call this equation A."
+},
+{
+"start": 921.58,
+"end": 928.1,
+"text": "We also know that tidal volume is equal to the sum of dead space volume and alveolar volume."
+},
+{
+"start": 928.1,
+"end": 934.22,
+"text": "So by rearranging we can say that alveolar volume is equal to tidal volume minus dead space"
+},
+{
+"start": 934.22,
+"end": 936.46,
+"text": "volume."
+},
+{
+"start": 936.46,
+"end": 941.74,
+"text": "We can then substitute alveolar ventilation for tidal volume minus dead space volume in"
+},
+{
+"start": 941.74,
+"end": 943.74,
+"text": "equation A."
+},
+{
+"start": 943.74,
+"end": 951.82,
+"text": "Therefore, expired fractional calm dioxide times tidal volume equals alveolar fractional"
+},
+{
+"start": 951.82,
+"end": 958.94,
+"text": "calm dioxide multiplied by tidal volume minus the dead space volume."
+},
+{
+"start": 958.94,
+"end": 965.42,
+"text": "By yet again rearranging this equation, dead space volume divided by the tidal volume is"
+},
+{
+"start": 965.42,
+"end": 971.62,
+"text": "equal to alveolar fractional concentration of calm dioxide minus the expired fraction"
+},
+{
+"start": 971.7,
+"end": 978.1,
+"text": "nor concentration of calm dioxide divided by the alveolar fractional concentration of"
+},
+{
+"start": 978.1,
+"end": 983.94,
+"text": "calm dioxide because partial pressures are proportional to concentrations, it can be"
+},
+{
+"start": 983.94,
+"end": 990.02,
+"text": "rewritten as dead space volume divided by the tidal volume is equal to the alveolar partial"
+},
+{
+"start": 990.02,
+"end": 995.7,
+"text": "pressure of calm dioxide minus the partial pressure of expired calm dioxide divided by"
+},
+{
+"start": 995.7,
+"end": 998.02,
+"text": "the alveolar partial pressure of calm dioxide."
+},
+{
+"start": 1001.62,
+"end": 1003.62,
+"text": "You"
+}
+]

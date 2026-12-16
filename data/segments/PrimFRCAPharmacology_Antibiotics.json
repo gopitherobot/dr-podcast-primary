@@ -1,0 +1,782 @@
+[
+{
+"start": 0.0,
+"end": 11.22,
+"text": "This is a huge topic that whole textbooks have been dedicated to answer, so don't be"
+},
+{
+"start": 11.22,
+"end": 15.8,
+"text": "disheartened by this question. You will only be expected to know the basics concerning"
+},
+{
+"start": 15.8,
+"end": 21.36,
+"text": "antibiotic use in intensive care and surgical prophylaxis. When answering a question about"
+},
+{
+"start": 21.36,
+"end": 26.68,
+"text": "antibiotic prescribing in a specific condition, it is advisable to begin the answer by referring"
+},
+{
+"start": 26.68,
+"end": 32.08,
+"text": "to local antibiotic guidelines and in complicated cases by stating that you would seek the"
+},
+{
+"start": 32.08,
+"end": 37.4,
+"text": "opinion of a microbiologist. You will, however, still be expected to come up with a sensible"
+},
+{
+"start": 37.4,
+"end": 41.48,
+"text": "suggestion for what could be used."
+},
+{
+"start": 41.48,
+"end": 45.32,
+"text": "What is an antibiotic?"
+},
+{
+"start": 45.32,
+"end": 51.28,
+"text": "Generally speaking, an antibiotic is an agent that is used systemically to treat infection."
+},
+{
+"start": 51.28,
+"end": 56.64,
+"text": "These agents act by inhibiting or abolishing the growth of a microorganisms such as fungi"
+},
+{
+"start": 56.64,
+"end": 65.52,
+"text": "bacteria or protozoa. Such agents include antibacterial, antifungals and antiparasitic agents."
+},
+{
+"start": 65.52,
+"end": 71.96,
+"text": "However, strictly speaking, an antibiotic is a naturally occurring microbial product and"
+},
+{
+"start": 71.96,
+"end": 77.24,
+"text": "we should refer to the above agents as chemotherapeutic agents."
+},
+{
+"start": 77.24,
+"end": 83.6,
+"text": "What do you understand by the terms bactericidal and bacteriostatic?"
+},
+{
+"start": 84.08,
+"end": 91.2,
+"text": "Bactericidal agents kill bacteria directly and bacteriostatic agents prevent them dividing."
+},
+{
+"start": 91.2,
+"end": 95.88,
+"text": "These classifications are based on the behaviour of bacteria in a laboratory and cannot be"
+},
+{
+"start": 95.88,
+"end": 100.6,
+"text": "directly translated to clinical situations."
+},
+{
+"start": 100.6,
+"end": 104.2,
+"text": "How are bacteria classified?"
+},
+{
+"start": 104.2,
+"end": 110.24,
+"text": "True bacteria are best classified using the gram stain. Gram-positive bacteria possess"
+},
+{
+"start": 110.24,
+"end": 116.08,
+"text": "a thick cell wall containing many layers of peptidoglycan and stain purple."
+},
+{
+"start": 116.08,
+"end": 121.16,
+"text": "In contrast, gram-negative bacteria have a relatively thin cell wall consisting of a"
+},
+{
+"start": 121.16,
+"end": 128.6,
+"text": "few layers of peptidoglycan surrounded by a second lipid, these stain pink."
+},
+{
+"start": 128.6,
+"end": 133.2,
+"text": "Bacteria can be further classified according to their morphology, which is either spherical"
+},
+{
+"start": 133.2,
+"end": 140.36,
+"text": "called coci or rod-shaped called bacilli. Therefore, the four main groups of bacteria"
+},
+{
+"start": 140.36,
+"end": 147.92,
+"text": "are gram-positive coci, gram-positive bacilli, gram-negative coci and gram-negative bacilli."
+},
+{
+"start": 147.92,
+"end": 152.48,
+"text": "Gram-positive coci include staphylococci and streptococci."
+},
+{
+"start": 152.48,
+"end": 158.92,
+"text": "And important gram-positive bacilli comprise clostridium and bacillus, amongst others."
+},
+{
+"start": 158.92,
+"end": 164.0,
+"text": "Iniseria is the most common gram-negative coci and the gram-negative bacilli include"
+},
+{
+"start": 164.0,
+"end": 170.24,
+"text": "the enterobacteria, campylobacter and pseudomonas."
+},
+{
+"start": 170.24,
+"end": 175.72,
+"text": "For other types of bacteria, the gram-stain cannot be used as they differ in structure and"
+},
+{
+"start": 175.72,
+"end": 182.16,
+"text": "do not have a peptidoglycan layer in their cell wall. These include filamentous bacteria,"
+},
+{
+"start": 182.16,
+"end": 188.8,
+"text": "spirochetes, mycoplasma, rickettsii and chlamideae. Filamentous bacteria are capable"
+},
+{
+"start": 188.8,
+"end": 195.52,
+"text": "of branching and can produce mycelium. This group includes actinomyces and mycobacteria."
+},
+{
+"start": 195.52,
+"end": 200.8,
+"text": "The latter shows acid fastness on zeolnealson staining."
+},
+{
+"start": 200.8,
+"end": 206.88,
+"text": "Spirochetes differ by being able to multiply by binary fission. Mycoplasma, on the other"
+},
+{
+"start": 206.88,
+"end": 213.28,
+"text": "hand, lack a rigid cell wall and a smaller in size. Rickettsii and chlamideae are strict"
+},
+{
+"start": 213.28,
+"end": 217.24,
+"text": "intracellular parasites."
+},
+{
+"start": 217.24,
+"end": 221.88,
+"text": "What classes of antibacterial drugs exist?"
+},
+{
+"start": 221.88,
+"end": 226.32,
+"text": "At first this question may seem difficult, but just start off simple by explaining the"
+},
+{
+"start": 226.32,
+"end": 231.32,
+"text": "three main ways in which they act and try to remember a couple of examples for each class."
+},
+{
+"start": 231.32,
+"end": 235.48,
+"text": "You will be expected to know the beta-lactam agents well, to spend a bit more time learning"
+},
+{
+"start": 235.48,
+"end": 238.28,
+"text": "these."
+},
+{
+"start": 238.28,
+"end": 243.36,
+"text": "There are many antibacterial agents and they are mostly classified into three main groups"
+},
+{
+"start": 243.36,
+"end": 248.76,
+"text": "according to their site of action. Firstly, there are inhibitors of cell wall synthesis"
+},
+{
+"start": 248.76,
+"end": 255.68,
+"text": "which include beta-lactam agents and glycopaptides. The second group inhibit bacterial protein"
+},
+{
+"start": 255.68,
+"end": 263.36,
+"text": "synthesis which include tetracyclins, amino glycosides, chloramphenical, macrolides,"
+},
+{
+"start": 263.36,
+"end": 270.08,
+"text": "spindamycin and fucidic acid. And thirdly, there are inhibitors of nucleic acid synthesis"
+},
+{
+"start": 270.08,
+"end": 278.84,
+"text": "which include sulfonomides, quinolones, metronidazole, nitrofurantone and rifampicin."
+},
+{
+"start": 278.84,
+"end": 284.96,
+"text": "Another method is to divide antibacterial agents into those that have beta-lactam activity"
+},
+{
+"start": 284.96,
+"end": 292.8,
+"text": "and those that do not. Beta-lactam antibacterials include penicilins, kephalosporins, carbapenins"
+},
+{
+"start": 292.8,
+"end": 296.56,
+"text": "and mono-bactams."
+},
+{
+"start": 296.56,
+"end": 301.16,
+"text": "What is a beta-lactam antibacterial?"
+},
+{
+"start": 301.16,
+"end": 306.24,
+"text": "These are a broad class of antibacterials which contain a beta-lactam nucleus in its molecular"
+},
+{
+"start": 306.24,
+"end": 312.12,
+"text": "structure. They act by inhibiting the synthesis of the peptidoglycan layer of bacterial cell"
+},
+{
+"start": 312.12,
+"end": 318.52,
+"text": "walls. They do this by binding to the active site of penicillin binding proteins which from"
+},
+{
+"start": 318.52,
+"end": 325.26,
+"text": "now on will be referred to as PBPs. This causes irreversible inhibition. This then"
+},
+{
+"start": 325.26,
+"end": 330.6,
+"text": "prevents the final cross-linking of the peptidoglycan layer, disrupting cell wall synthesis"
+},
+{
+"start": 330.6,
+"end": 338.52,
+"text": "and ultimately triggering the digestion of existing peptidoglycan by autolytic hydrolases."
+},
+{
+"start": 338.52,
+"end": 343.44,
+"text": "What antibacterial activity do penicillins have?"
+},
+{
+"start": 343.44,
+"end": 348.96,
+"text": "The penicillin, benzyle penicillin, has almost unrivaled activity against streptococci,"
+},
+{
+"start": 348.96,
+"end": 354.82,
+"text": "staphylococci, spirochetes and nesseria. Although due to resistance, its activity against"
+},
+{
+"start": 354.82,
+"end": 357.68,
+"text": "staphylococci has been reduced."
+},
+{
+"start": 357.68,
+"end": 362.92,
+"text": "Other important penicillins include the anti-staphylococcal flukloxacillin, a moxacillin which"
+},
+{
+"start": 362.92,
+"end": 368.12,
+"text": "has activity against some enterobacteria, and piperacillin which is used in combination with"
+},
+{
+"start": 368.12,
+"end": 373.72,
+"text": "tasevactam to make taseosin. Taseosin has a broad spectrum of activity and is commonly"
+},
+{
+"start": 373.72,
+"end": 379.16,
+"text": "used on intensive care. The biggest problem with penicillin use is increasing bacterial"
+},
+{
+"start": 379.16,
+"end": 382.64,
+"text": "resistance."
+},
+{
+"start": 382.64,
+"end": 387.92,
+"text": "Tell me more about the kephilis borins and carbapenins."
+},
+{
+"start": 387.92,
+"end": 392.68,
+"text": "Kefless borins are similar to penicillins, but differ by having the beta lactam ring fused"
+},
+{
+"start": 392.68,
+"end": 399.32,
+"text": "to a dihydrothiazidine ring instead of a thiazolidine ring. They are stable to staphylococcal"
+},
+{
+"start": 399.32,
+"end": 405.4,
+"text": "penicillinase, exhibit a broader spectrum of activity and are less likely to cause hypersensitivity"
+},
+{
+"start": 405.4,
+"end": 412.52,
+"text": "reactions. They are classified into first, second and third-generation agents. First-generation"
+},
+{
+"start": 412.52,
+"end": 420.08,
+"text": "agents include kephroideen which lacks gram-negative cover. Second-generation agents include kephuroxine"
+},
+{
+"start": 420.16,
+"end": 426.2,
+"text": "which has better gram-negative cover and is sometimes used for surgical prophylaxis. Third-generation"
+},
+{
+"start": 426.2,
+"end": 431.96,
+"text": "agents include keftriaxone which is more broad spectrum and keftazadine which has a better"
+},
+{
+"start": 431.96,
+"end": 437.96,
+"text": "activity against pseudomonas. Third-generation agents also penetrate the meninges better,"
+},
+{
+"start": 437.96,
+"end": 443.08,
+"text": "therefore it is used to treat meningitis. Carbapenins have the broadest activity of the"
+},
+{
+"start": 443.08,
+"end": 449.76,
+"text": "beta lactam agents against gram-positive, gram-negative and anaerobic bacteria. They include the widely"
+},
+{
+"start": 465.56,
+"end": 472.52,
+"text": "do bacteria become resistant to beta lactam antibiotics? The effectiveness of these beta"
+},
+{
+"start": 472.52,
+"end": 477.84,
+"text": "lactam antibiotics relies on their ability to reach the PBP intact and their ability to"
+},
+{
+"start": 477.84,
+"end": 484.52,
+"text": "bind to the PBP. There are two modes of resistance. In the first, the bacteria confers"
+},
+{
+"start": 484.52,
+"end": 490.64,
+"text": "resistance by producing the enzymes beta lactamase or penicillinase which break open the beta"
+},
+{
+"start": 490.64,
+"end": 496.68,
+"text": "lactam ring of the antibiotic, rendering it ineffective. The genes encoding these enzymes"
+},
+{
+"start": 496.68,
+"end": 502.76,
+"text": "may be present on the bacterial chromosome or may be acquired via plasmid transfer. Beta"
+},
+{
+"start": 502.76,
+"end": 508.4,
+"text": "lactamase gene expression may be induced by exposure to beta lactams. The production"
+},
+{
+"start": 508.4,
+"end": 513.36,
+"text": "of a beta lactamase by a bacterium does not necessarily rule out all treatment options"
+},
+{
+"start": 513.36,
+"end": 520.32,
+"text": "with beta lactam antibiotics. In some instances, beta lactam antibiotics may be co-administered"
+},
+{
+"start": 520.32,
+"end": 528.0,
+"text": "with a beta lactamase inhibitor such as clavulanic acid or taseobactam. The second mode of beta"
+},
+{
+"start": 528.0,
+"end": 534.28,
+"text": "lactam resistance is due to possession of altered penicillin binding proteins. Beta"
+},
+{
+"start": 534.28,
+"end": 540.76,
+"text": "lactams cannot bind as effectively to these altered PBPs and as a result, the beta lactams"
+},
+{
+"start": 540.76,
+"end": 546.52,
+"text": "are less effective at disrupting cell wall synthesis. Notable examples of this mode of"
+},
+{
+"start": 546.52,
+"end": 553.36,
+"text": "resistance include methicillin resistance staphylococcus aureus, MRSA and penicillin resistance"
+},
+{
+"start": 553.36,
+"end": 564.88,
+"text": "streptococcus pneumoniae. What is MRSA? MRSA stands for methicillin resistance staphylococcus aureus."
+},
+{
+"start": 564.88,
+"end": 570.28,
+"text": "It is a strain of staphylococcus aureus that has developed resistance not only to penicillins"
+},
+{
+"start": 570.28,
+"end": 577.28,
+"text": "but all beta lactam antibacterials. Glycopectides such as vancomycin which also inhibits cell"
+},
+{
+"start": 577.28,
+"end": 584.0,
+"text": "wall synthesis but are not beta lactams are therefore used to treat MRSA."
+},
+{
+"start": 584.0,
+"end": 590.96,
+"text": "What are the adverse effects of beta lactam antibiotics? Common adverse drug reactions to"
+},
+{
+"start": 590.96,
+"end": 599.44,
+"text": "beta lactam antibiotics include diarrhea, nausea, rash, urticaria and opportunistic infection,"
+},
+{
+"start": 599.44,
+"end": 605.16,
+"text": "especially fungal. Pain and inflammation at the injection site is also common for parenterally"
+},
+{
+"start": 605.16,
+"end": 611.88,
+"text": "administered beta lactam antibiotics. Other reactions include fever, vomiting,"
+},
+{
+"start": 611.88,
+"end": 620.56,
+"text": "erythema, dermatitis, angiodema and pseudomembranous colitis. Immunologically mediated adverse reactions"
+},
+{
+"start": 620.56,
+"end": 626.6,
+"text": "to any beta lactam antibiotic can occur in up to 10% of patients receiving that agent"
+},
+{
+"start": 626.6,
+"end": 633.72,
+"text": "but only a small fraction at IgE mediated. Anaphylaxis occurs in approximately 0.01%"
+},
+{
+"start": 633.72,
+"end": 642.0,
+"text": "of patients. There is a 5-10% cross-sensitivity between penicillins, Kefla sporeins and carbopenems."
+},
+{
+"start": 642.0,
+"end": 647.68,
+"text": "The risk of cross-reactivity warrants the contraindication of all beta lactam antibiotics"
+},
+{
+"start": 647.68,
+"end": 653.52,
+"text": "in patients with a history of severe allergic reactions to any beta lactam antibiotic."
+},
+{
+"start": 653.52,
+"end": 659.6,
+"text": "Some drug-specific side effects include convulsions with benzyl penicillin and imapenem. Abnormal"
+},
+{
+"start": 659.6,
+"end": 667.32,
+"text": "liver function with kef tazadeem and a positive cooms test with kefuroxem and imapenem."
+},
+{
+"start": 667.32,
+"end": 674.32,
+"text": "Tell me more about the remaining group that inhibits cell wall synthesis, the glycopepitides."
+},
+{
+"start": 674.32,
+"end": 680.12,
+"text": "Glycopepitides act by inhibiting the glycopepitides, the inthetase and preventing peptidoglycan"
+},
+{
+"start": 680.12,
+"end": 685.28,
+"text": "formation. They have good activity against gram-positive organisms and are used increasingly"
+},
+{
+"start": 685.36,
+"end": 692.04,
+"text": "in MRSA infection. They are also important in penicillin allergic individuals. Vancomycin"
+},
+{
+"start": 692.04,
+"end": 697.32,
+"text": "and tycoplainin are the most commonly used. They have very variable pharmacokinetics and"
+},
+{
+"start": 697.32,
+"end": 702.8,
+"text": "therefore levels need to be checked regularly. Vancomycin is not absorbed in testinally and"
+},
+{
+"start": 702.8,
+"end": 707.56,
+"text": "for this reason has a role in the treatment of Clostridium difficile infection where"
+},
+{
+"start": 707.56,
+"end": 711.4,
+"text": "it is administered orally."
+},
+{
+"start": 711.4,
+"end": 716.32,
+"text": "Tell me about the antibacterial and inhibit protein synthesis."
+},
+{
+"start": 716.32,
+"end": 722.96,
+"text": "These include tetracyclins, amino glycosides, macrolytes and clindamycin. Tetracyclins"
+},
+{
+"start": 722.96,
+"end": 728.12,
+"text": "prevent the binding of transfer RNA to the ribosome. They have important activity against"
+},
+{
+"start": 728.12,
+"end": 735.04,
+"text": "chlamideae, rickettsii and mycoplasma as well as gram-negative and positive bacteria. Doxycyclin"
+},
+{
+"start": 735.04,
+"end": 741.12,
+"text": "and minicyclin are in most common use but their value has been limited by resistance."
+},
+{
+"start": 741.12,
+"end": 746.84,
+"text": "Aminoglycosides inhibit the 30s ribosomal RNA unit and have activity against a wide"
+},
+{
+"start": 746.84,
+"end": 753.48,
+"text": "range of gram-negative enterobacteria and some gram-positive organisms, namely staphylococci"
+},
+{
+"start": 753.48,
+"end": 759.56,
+"text": "but they have no anaerobic cover. Aminoglycosides have to be given parenterally. They are excreted"
+},
+{
+"start": 759.56,
+"end": 763.4,
+"text": "reenly and have a very narrow therapeutic index."
+},
+{
+"start": 763.4,
+"end": 768.24,
+"text": "Levels therefore need to be monitored, especially in renal impairment. The most commonly used"
+},
+{
+"start": 768.24,
+"end": 776.32,
+"text": "agent is gentamycin but it has many important side effects. These include ototoxicity, nephrotoxicity"
+},
+{
+"start": 776.32,
+"end": 780.0,
+"text": "and muscle weakness."
+},
+{
+"start": 780.0,
+"end": 785.84,
+"text": "Macrolytes act by binding to the 50s ribosomal unit, thus inhibiting translocation. They"
+},
+{
+"start": 785.84,
+"end": 791.12,
+"text": "have similar activity to penicylins and are often used in people who are penicillin allergic."
+},
+{
+"start": 791.12,
+"end": 796.8,
+"text": "The main agents are chlorithromycin and erythromycin. Macrolytes often cause gastrointestinal"
+},
+{
+"start": 796.8,
+"end": 803.8,
+"text": "upset, especially erythromycin. Importantly erythromycin is an enzyme inhibitor and causes"
+},
+{
+"start": 803.8,
+"end": 809.52,
+"text": "increased levels of alfentanyl and medazolam when co-administered."
+},
+{
+"start": 809.52,
+"end": 816.0,
+"text": "Colindamycin is a lincosamide. It is highly active against gram-positive aerobes and anaerobes."
+},
+{
+"start": 816.0,
+"end": 819.82,
+"text": "Its use has been limited by its association with the development of life-threatening"
+},
+{
+"start": 819.82,
+"end": 823.76,
+"text": "pseudomembranous colitis."
+},
+{
+"start": 823.76,
+"end": 831.24,
+"text": "The remaining group of antibacterial inhibit nucleic acid synthesis. Give me some examples."
+},
+{
+"start": 831.24,
+"end": 838.04,
+"text": "Nitro-imidazoles are synthetic antimicrobials, of which the best known is metronidazole. Metronidazole"
+},
+{
+"start": 838.04,
+"end": 843.12,
+"text": "is widely considered the treatment of choice in the treatment of anaerobic infections and"
+},
+{
+"start": 843.12,
+"end": 848.64,
+"text": "is commonly used in surgical prophylaxis. It is also the first line treatment of Clostridium"
+},
+{
+"start": 848.64,
+"end": 851.2,
+"text": "difficile infection."
+},
+{
+"start": 851.2,
+"end": 857.28,
+"text": "The quinolones act by inhibiting the alpha subunit of the DNA gyraze enzyme, which inactivates"
+},
+{
+"start": 857.28,
+"end": 864.48,
+"text": "the supercoiling of the bacterial DNA, resulting in cell death. The main quinolones are siprofloxacin,"
+},
+{
+"start": 864.48,
+"end": 872.12,
+"text": "norfloxacin, levofloxacin and ofloxacin. They have activity against gram-positive organisms,"
+},
+{
+"start": 872.12,
+"end": 879.8,
+"text": "including lead genella, mycoplasma, rickettsii, chlamideii and pseudomonas, although pseudomonas"
+},
+{
+"start": 879.8,
+"end": 887.0,
+"text": "can rapidly acquire resistance. Quinolones are often used for urinary tract infections,"
+},
+{
+"start": 887.0,
+"end": 891.64,
+"text": "although as with other antibaterials, their use has been curtailed by their association"
+},
+{
+"start": 891.64,
+"end": 895.08,
+"text": "with Clostridium difficile colitis."
+},
+{
+"start": 895.08,
+"end": 900.08,
+"text": "Rifampicin is a rifer mycin and is best known for its use in the treatment of tuberculosis"
+},
+{
+"start": 900.08,
+"end": 906.0,
+"text": "and laparacy. It is also used in Legionnaires disease and is given as prophylaxis in contacts"
+},
+{
+"start": 906.0,
+"end": 911.48,
+"text": "of patients with hemophilus influenza B and meningococcal disease. It is well absorbed"
+},
+{
+"start": 911.48,
+"end": 917.24,
+"text": "by the oral root. Hippatotoxicity is a well-recognized side effect, and it is an enzyme"
+},
+{
+"start": 917.24,
+"end": 922.64,
+"text": "inducer, thus altering the efficacy of oral contraceptives."
+},
+{
+"start": 922.64,
+"end": 927.44,
+"text": "Patients should always be warned that rifampicin will cause a strong red pigmentation of urine"
+},
+{
+"start": 927.44,
+"end": 932.28,
+"text": "and other bodily secretions. Resistance is a problem, and the drug is usually given in"
+},
+{
+"start": 932.28,
+"end": 933.72,
+"text": "combination with other agents."
+}
+]

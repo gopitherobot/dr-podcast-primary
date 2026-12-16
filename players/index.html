@@ -1,235 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Primary FRCA — Viva Exam Player</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primary FRCA — Viva Podcast Player</title>
 <style>
-  :root { --accent: #2563eb; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #0f172a;
-    color: #e2e8f0;
-    min-height: 100vh;
-    padding: 32px 24px;
-  }
-  .top-header {
-    text-align: center;
-    margin-bottom: 36px;
-  }
-  .top-header h1 {
-    font-size: 1.6rem;
-    color: #f1f5f9;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    margin-bottom: 6px;
-  }
-  .top-header p {
-    font-size: 0.85rem;
-    color: #64748b;
-  }
-  .filter-wrap {
-    max-width: 480px;
-    margin: 0 auto 32px;
-  }
-  .filter-wrap input {
-    width: 100%;
-    padding: 10px 16px;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    background: #1e293b;
-    color: #e2e8f0;
-    font-size: 0.9rem;
-    outline: none;
-  }
-  .filter-wrap input:focus { border-color: var(--accent); }
-  .filter-wrap input::placeholder { color: #475569; }
-  .category { margin-bottom: 36px; }
-  .cat-header {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 14px;
-  }
-  .cat-header h2 {
-    font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-weight: 700;
-    color: #94a3b8;
-  }
-  .cat-line {
-    flex: 1;
-    height: 1px;
-    background: #1e293b;
-  }
-  .cat-dot {
-    width: 10px; height: 10px;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
-  .cat-pharm .cat-dot { background: #f59e0b; }
-  .cat-phys .cat-dot  { background: #10b981; }
-  .cat-physl .cat-dot { background: #6366f1; }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 10px;
-  }
-  .card {
-    background: #1e293b;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    padding: 12px 16px;
-    text-decoration: none;
-    color: #cbd5e1;
-    font-size: 0.85rem;
-    line-height: 1.4;
-    display: block;
-    transition: border-color 0.15s, color 0.15s, transform 0.1s;
-  }
-  .card:hover {
-    border-color: var(--accent);
-    color: #93c5fd;
-    transform: translateY(-1px);
-  }
-  .card.hidden { display: none; }
-  .card-prefix {
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    margin-bottom: 4px;
-  }
-  .cat-pharm .card-prefix { color: #f59e0b; }
-  .cat-phys .card-prefix  { color: #10b981; }
-  .cat-physl .card-prefix { color: #818cf8; }
-</style>
-</head>
-<body>
-<div class="top-header">
-  <h1>Primary FRCA — Viva Exam Player</h1>
-  <p>Interactive audio + transcript. Click any phrase to jump to that moment in the recording.</p>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh;padding:28px 18px 60px}
+.hd{text-align:center;margin-bottom:22px}.hd h1{font-size:1.6rem;font-weight:800;color:#f8fafc}.hd p{color:#64748b;font-size:.85rem;margin-top:6px}
+.wrap{max-width:1100px;margin:0 auto}
+.prog{max-width:520px;margin:0 auto 18px;font-size:.8rem;color:#94a3b8;text-align:center}
+.prog .pb{height:6px;background:#1e293b;border-radius:3px;margin-top:6px;overflow:hidden}.prog .pb i{display:block;height:100%;background:#10b981;width:0}
+#cont{display:none;max-width:520px;margin:0 auto 18px;background:#064e3b;border:1px solid #10b981;border-radius:10px;padding:12px 16px;text-decoration:none;color:#d1fae5}
+#cont b{color:#fff}
+.tools{max-width:520px;margin:0 auto 26px;display:flex;gap:8px}
+.tools input{flex:1;padding:10px 14px;border:1px solid #334155;border-radius:8px;background:#1e293b;color:#e2e8f0;font-size:.9rem;outline:none}
+.tools select{padding:8px;border:1px solid #334155;border-radius:8px;background:#1e293b;color:#e2e8f0}
+.cat{margin-bottom:30px}.cat h2{display:flex;align-items:center;gap:10px;font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#94a3b8;margin-bottom:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c)}.cnt{color:#475569;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.tc{position:relative;display:block;background:#1e293b;border:1px solid #334155;border-left:3px solid var(--c);border-radius:8px;padding:11px 14px 14px 14px;text-decoration:none;color:#e2e8f0;font-size:.88rem;line-height:1.35;overflow:hidden}
+.tc:hover{border-color:var(--c);background:#243146}
+.tt{display:block;padding-right:18px}.meta{display:block;font-size:.7rem;color:#64748b;margin-top:4px}
+.tick{position:absolute;right:10px;top:9px;color:#10b981;font-weight:800;display:none}.tc.done .tick{display:block}.tc.done .tt{color:#94a3b8}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px}.bar i{display:block;height:100%;background:var(--c);width:0}
+.hidden{display:none}
+</style></head><body><div class="wrap">
+<div class="hd"><h1>Primary FRCA — Viva Podcast Player</h1><p>90 topics · 21.3 hours · viva Q&amp;A synced to audio, revision notes and PDFs</p></div>
+<div class="prog"><span id="ptxt"></span><div class="pb"><i id="pbar"></i></div></div>
+<a id="cont" href="#"></a>
+<div class="tools"><input id="filter" type="search" placeholder="Filter topics…"><select id="show"><option value="all">All</option><option value="todo">Not listened</option><option value="done">Listened</option></select></div>
+<section class="cat" style="--c:#8b5cf6"><h2><span class="dot"></span>Pharmacology <span class="cnt" data-cat="Pharmacology"></span></h2><div class="grid"><a class="tc" data-slug="PrimFRCAPharmacology_Agonists_and_Antogonists" href="PrimFRCAPharmacology_Agonists_and_Antogonists.html"><span class="tick">✓</span><span class="tt">Agonists and Antagonists</span><span class="meta">14 Qs · 11:29</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Analgesics" href="PrimFRCAPharmacology_Analgesics.html"><span class="tick">✓</span><span class="tt">Analgesics</span><span class="meta">14 Qs · 27:28</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_ANS_and_Adrenergic_Receptors" href="PrimFRCAPharmacology_ANS_and_Adrenergic_Receptors.html"><span class="tick">✓</span><span class="tt">ANS and Adrenergic Receptors</span><span class="meta">10 Qs · 16:41</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Anti_convulsant_Agents" href="PrimFRCAPharmacology_Anti_convulsant_Agents.html"><span class="tick">✓</span><span class="tt">Anticonvulsant Agents</span><span class="meta">8 Qs · 10:40</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Anti_emetic_Agents" href="PrimFRCAPharmacology_Anti_emetic_Agents.html"><span class="tick">✓</span><span class="tt">Antiemetic Agents</span><span class="meta">11 Qs · 12:34</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Anti_hypertensive_Agents" href="PrimFRCAPharmacology_Anti_hypertensive_Agents.html"><span class="tick">✓</span><span class="tt">Antihypertensive Agents</span><span class="meta">9 Qs · 15:38</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Antiarhthymics_Agents" href="PrimFRCAPharmacology_Antiarhthymics_Agents.html"><span class="tick">✓</span><span class="tt">Antiarrhythmic Agents</span><span class="meta">12 Qs · 17:08</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Antibiotics" href="PrimFRCAPharmacology_Antibiotics.html"><span class="tick">✓</span><span class="tt">Antibiotics</span><span class="meta">13 Qs · 15:33</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Anticholinesterases" href="PrimFRCAPharmacology_Anticholinesterases.html"><span class="tick">✓</span><span class="tt">Anticholinesterases</span><span class="meta">9 Qs · 7:51</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Anticoagulant_Agents" href="PrimFRCAPharmacology_Anticoagulant_Agents.html"><span class="tick">✓</span><span class="tt">Anticoagulant Agents</span><span class="meta">20 Qs · 11:52</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Benzodiazepines" href="PrimFRCAPharmacology_Benzodiazepines.html"><span class="tick">✓</span><span class="tt">Benzodiazepines</span><span class="meta">8 Qs · 11:17</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Blood_Brain_Barrier" href="PrimFRCAPharmacology_Blood_Brain_Barrier.html"><span class="tick">✓</span><span class="tt">Blood Brain Barrier</span><span class="meta">10 Qs · 10:17</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Drug_Action_and_Receptors" href="PrimFRCAPharmacology_Drug_Action_and_Receptors.html"><span class="tick">✓</span><span class="tt">Drug Action and Receptors</span><span class="meta">16 Qs · 12:45</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Drug_Interactions" href="PrimFRCAPharmacology_Drug_Interactions.html"><span class="tick">✓</span><span class="tt">Drug Interactions</span><span class="meta">9 Qs · 11:43</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Drugs_acting_on_the_GI_Tract" href="PrimFRCAPharmacology_Drugs_acting_on_the_GI_Tract.html"><span class="tick">✓</span><span class="tt">Drugs acting on the GI Tract</span><span class="meta">10 Qs · 13:02</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Etomidate_and_Ketamine" href="PrimFRCAPharmacology_Etomidate_and_Ketamine.html"><span class="tick">✓</span><span class="tt">Etomidate and Ketamine</span><span class="meta">5 Qs · 9:15</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Hypoglycaemic_Agents" href="PrimFRCAPharmacology_Hypoglycaemic_Agents.html"><span class="tick">✓</span><span class="tt">Hypoglycaemic Agents</span><span class="meta">10 Qs · 16:36</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Inhalational_Agents" href="PrimFRCAPharmacology_Inhalational_Agents.html"><span class="tick">✓</span><span class="tt">Inhalational Agents</span><span class="meta">16 Qs · 30:53</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Inotropes" href="PrimFRCAPharmacology_Inotropes.html"><span class="tick">✓</span><span class="tt">Inotropes</span><span class="meta">8 Qs · 15:14</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Isomers" href="PrimFRCAPharmacology_Isomers.html"><span class="tick">✓</span><span class="tt">Isomers</span><span class="meta">9 Qs · 10:14</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Local_Anaesthetics" href="PrimFRCAPharmacology_Local_Anaesthetics.html"><span class="tick">✓</span><span class="tt">Local Anaesthetics</span><span class="meta">18 Qs · 21:51</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_MAC" href="PrimFRCAPharmacology_MAC.html"><span class="tick">✓</span><span class="tt">MAC</span><span class="meta">3 Qs · 8:04</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Neuromuscular_Blocking_Agents" href="PrimFRCAPharmacology_Neuromuscular_Blocking_Agents.html"><span class="tick">✓</span><span class="tt">Neuromuscular Blocking Agents</span><span class="meta">20 Qs · 22:09</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Nitrous_Oxide" href="PrimFRCAPharmacology_Nitrous_Oxide.html"><span class="tick">✓</span><span class="tt">Nitrous Oxide</span><span class="meta">16 Qs · 14:02</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Pharmacokinetics_1" href="PrimFRCAPharmacology_Pharmacokinetics_1.html"><span class="tick">✓</span><span class="tt">Pharmacokinetics 1</span><span class="meta">20 Qs · 18:12</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Pharmacokinetics_2" href="PrimFRCAPharmacology_Pharmacokinetics_2.html"><span class="tick">✓</span><span class="tt">Pharmacokinetics 2</span><span class="meta">23 Qs · 17:58</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Propofol_and_Thiopentone" href="PrimFRCAPharmacology_Propofol_and_Thiopentone.html"><span class="tick">✓</span><span class="tt">Propofol and Thiopentone</span><span class="meta">10 Qs · 19:41 · notes</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Statistical_Analysis" href="PrimFRCAPharmacology_Statistical_Analysis.html"><span class="tick">✓</span><span class="tt">Statistical Analysis</span><span class="meta">15 Qs · 12:14</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Statistical_Data" href="PrimFRCAPharmacology_Statistical_Data.html"><span class="tick">✓</span><span class="tt">Statistical Data</span><span class="meta">9 Qs · 10:55</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPharmacology_Suxamethonium" href="PrimFRCAPharmacology_Suxamethonium.html"><span class="tick">✓</span><span class="tt">Suxamethonium</span><span class="meta">15 Qs · 11:08</span><span class="bar"><i></i></span></a></div></section><section class="cat" style="--c:#0ea5e9"><h2><span class="dot"></span>Physics <span class="cnt" data-cat="Physics"></span></h2><div class="grid"><a class="tc" data-slug="PrimFRCAPhysics_Biological_Signals" href="PrimFRCAPhysics_Biological_Signals.html"><span class="tick">✓</span><span class="tt">Biological Signals</span><span class="meta">9 Qs · 11:26</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Blood_Pressure_Measurement" href="PrimFRCAPhysics_Blood_Pressure_Measurement.html"><span class="tick">✓</span><span class="tt">Blood Pressure Measurement</span><span class="meta">12 Qs · 12:51</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Breathing_Systems" href="PrimFRCAPhysics_Breathing_Systems.html"><span class="tick">✓</span><span class="tt">Breathing Systems</span><span class="meta">7 Qs · 14:16</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Capnography" href="PrimFRCAPhysics_Capnography.html"><span class="tick">✓</span><span class="tt">Capnography</span><span class="meta">11 Qs · 15:00</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Cardiac_Output_Measurement" href="PrimFRCAPhysics_Cardiac_Output_Measurement.html"><span class="tick">✓</span><span class="tt">Cardiac Output Measurement</span><span class="meta">11 Qs · 12:58</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Cylinders_and_Gas Supply" href="PrimFRCAPhysics_Cylinders_and_Gas Supply.html"><span class="tick">✓</span><span class="tt">Cylinders and Gas Supply</span><span class="meta">18 Qs · 16:13</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Defibrilators" href="PrimFRCAPhysics_Defibrilators.html"><span class="tick">✓</span><span class="tt">Defibrillators</span><span class="meta">8 Qs · 8:24</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Electrical_Safety" href="PrimFRCAPhysics_Electrical_Safety.html"><span class="tick">✓</span><span class="tt">Electrical Safety</span><span class="meta">12 Qs · 20:00</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Electricity" href="PrimFRCAPhysics_Electricity.html"><span class="tick">✓</span><span class="tt">Electricity</span><span class="meta">17 Qs · 12:19</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Electrocardiogram" href="PrimFRCAPhysics_Electrocardiogram.html"><span class="tick">✓</span><span class="tt">Electrocardiogram</span><span class="meta">9 Qs · 16:43</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Flow" href="PrimFRCAPhysics_Flow.html"><span class="tick">✓</span><span class="tt">Flow</span><span class="meta">14 Qs · 16:03</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Gas_Laws" href="PrimFRCAPhysics_Gas_Laws.html"><span class="tick">✓</span><span class="tt">Gas Laws</span><span class="meta">16 Qs · 13:01</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Heat_Loss" href="PrimFRCAPhysics_Heat_Loss.html"><span class="tick">✓</span><span class="tt">Heat Loss</span><span class="meta">11 Qs · 13:01</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Humidification" href="PrimFRCAPhysics_Humidification.html"><span class="tick">✓</span><span class="tt">Humidification</span><span class="meta">12 Qs · 12:41</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Intracranial_Pressure_Measurement" href="PrimFRCAPhysics_Intracranial_Pressure_Measurement.html"><span class="tick">✓</span><span class="tt">Intracranial Pressure Measurement</span><span class="meta">10 Qs · 12:53</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Lasers_and_Diathermy" href="PrimFRCAPhysics_Lasers_and_Diathermy.html"><span class="tick">✓</span><span class="tt">Lasers and Diathermy</span><span class="meta">13 Qs · 17:55</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Measurement_of_Anaesthetic_Agents" href="PrimFRCAPhysics_Measurement_of_Anaesthetic_Agents.html"><span class="tick">✓</span><span class="tt">Measurement of Anaesthetic Agents</span><span class="meta">8 Qs · 12:36</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Measurement_of_Gas_Volume_and_Flow" href="PrimFRCAPhysics_Measurement_of_Gas_Volume_and_Flow.html"><span class="tick">✓</span><span class="tt">Measurement of Gas Volume and Flow</span><span class="meta">9 Qs · 9:38</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Neuromuscular_Monitoring" href="PrimFRCAPhysics_Neuromuscular_Monitoring.html"><span class="tick">✓</span><span class="tt">Neuromuscular Monitoring</span><span class="meta">9 Qs · 12:24</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Oxygen_Measurement" href="PrimFRCAPhysics_Oxygen_Measurement.html"><span class="tick">✓</span><span class="tt">Oxygen Measurement</span><span class="meta">12 Qs · 10:13</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_pH_and_CO2_Measurement" href="PrimFRCAPhysics_pH_and_CO2_Measurement.html"><span class="tick">✓</span><span class="tt">pH and CO2 Measurement</span><span class="meta">8 Qs · 9:27</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Pressure_Measurement" href="PrimFRCAPhysics_Pressure_Measurement.html"><span class="tick">✓</span><span class="tt">Pressure Measurement</span><span class="meta">0 Qs · 13:50</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Pulse_Oximetry" href="PrimFRCAPhysics_Pulse_Oximetry.html"><span class="tick">✓</span><span class="tt">Pulse Oximetry</span><span class="meta">9 Qs · 9:49</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Resonance_and_Damping" href="PrimFRCAPhysics_Resonance_and_Damping.html"><span class="tick">✓</span><span class="tt">Resonance and Damping</span><span class="meta">9 Qs · 9:18</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Scavenging" href="PrimFRCAPhysics_Scavenging.html"><span class="tick">✓</span><span class="tt">Scavenging</span><span class="meta">15 Qs · 11:08</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_SI_Units" href="PrimFRCAPhysics_SI_Units.html"><span class="tick">✓</span><span class="tt">SI Units</span><span class="meta">13 Qs · 12:44</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Soda_Lime_and_CO2_Absorption" href="PrimFRCAPhysics_Soda_Lime_and_CO2_Absorption.html"><span class="tick">✓</span><span class="tt">Soda Lime and CO2 Absorption</span><span class="meta">11 Qs · 9:29</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Temperature_and_its_Measurement" href="PrimFRCAPhysics_Temperature_and_its_Measurement.html"><span class="tick">✓</span><span class="tt">Temperature and its Measurement</span><span class="meta">15 Qs · 11:21</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Ultrasound" href="PrimFRCAPhysics_Ultrasound.html"><span class="tick">✓</span><span class="tt">Ultrasound</span><span class="meta">11 Qs · 9:57</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysics_Vaporisers" href="PrimFRCAPhysics_Vaporisers.html"><span class="tick">✓</span><span class="tt">Vaporisers</span><span class="meta">10 Qs · 17:26</span><span class="bar"><i></i></span></a></div></section><section class="cat" style="--c:#f43f5e"><h2><span class="dot"></span>Physiology <span class="cnt" data-cat="Physiology"></span></h2><div class="grid"><a class="tc" data-slug="PrimFRCAPhysiology_Acid_Base_Physiology" href="PrimFRCAPhysiology_Acid_Base_Physiology.html"><span class="tick">✓</span><span class="tt">Acid Base Physiology</span><span class="meta">16 Qs · 17:00</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Action_Potentials" href="PrimFRCAPhysiology_Action_Potentials.html"><span class="tick">✓</span><span class="tt">Action Potentials</span><span class="meta">9 Qs · 14:59</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Adrenals" href="PrimFRCAPhysiology_Adrenals.html"><span class="tick">✓</span><span class="tt">Adrenals</span><span class="meta">9 Qs · 14:48</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Altitude_Physiology" href="PrimFRCAPhysiology_Altitude_Physiology.html"><span class="tick">✓</span><span class="tt">Altitude Physiology</span><span class="meta">8 Qs · 9:58</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Alveolar_Gas_Equation_and_Shunt" href="PrimFRCAPhysiology_Alveolar_Gas_Equation_and_Shunt.html"><span class="tick">✓</span><span class="tt">Alveolar Gas Equation and Shunt</span><span class="meta">12 Qs · 17:39</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Cardiac_Cycle" href="PrimFRCAPhysiology_Cardiac_Cycle.html"><span class="tick">✓</span><span class="tt">Cardiac Cycle</span><span class="meta">9 Qs · 18:01</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Cerebral_Circulation" href="PrimFRCAPhysiology_Cerebral_Circulation.html"><span class="tick">✓</span><span class="tt">Cerebral Circulation</span><span class="meta">9 Qs · 19:06</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Coronary_Circulation" href="PrimFRCAPhysiology_Coronary_Circulation.html"><span class="tick">✓</span><span class="tt">Coronary Circulation</span><span class="meta">11 Qs · 12:08</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_CSF" href="PrimFRCAPhysiology_CSF.html"><span class="tick">✓</span><span class="tt">CSF</span><span class="meta">10 Qs · 10:37</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Exercise_Physiology" href="PrimFRCAPhysiology_Exercise_Physiology.html"><span class="tick">✓</span><span class="tt">Exercise Physiology</span><span class="meta">16 Qs · 16:17</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Fluid_Balance" href="PrimFRCAPhysiology_Fluid_Balance.html"><span class="tick">✓</span><span class="tt">Fluid Balance</span><span class="meta">18 Qs · 16:46</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Glucose_and_Metabolism" href="PrimFRCAPhysiology_Glucose_and_Metabolism.html"><span class="tick">✓</span><span class="tt">Glucose and Metabolism</span><span class="meta">9 Qs · 11:59</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Hypoxic_Pulmonary_Vasoconstriction" href="PrimFRCAPhysiology_Hypoxic_Pulmonary_Vasoconstriction.html"><span class="tick">✓</span><span class="tt">Hypoxic Pulmonary Vasoconstriction</span><span class="meta">10 Qs · 11:04</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Immunology" href="PrimFRCAPhysiology_Immunology.html"><span class="tick">✓</span><span class="tt">Immunology</span><span class="meta">13 Qs · 16:15</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Liver_and_Clotting" href="PrimFRCAPhysiology_Liver_and_Clotting.html"><span class="tick">✓</span><span class="tt">Liver and Clotting</span><span class="meta">11 Qs · 18:36</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Lung_Volumes" href="PrimFRCAPhysiology_Lung_Volumes.html"><span class="tick">✓</span><span class="tt">Lung Volumes</span><span class="meta">17 Qs · 22:31</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Muscle_Physiology" href="PrimFRCAPhysiology_Muscle_Physiology.html"><span class="tick">✓</span><span class="tt">Muscle Physiology</span><span class="meta">13 Qs · 16:02</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Neuromuscular_Junction" href="PrimFRCAPhysiology_Neuromuscular_Junction.html"><span class="tick">✓</span><span class="tt">Neuromuscular Junction</span><span class="meta">10 Qs · 11:08</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Oxyhaemoglobin_Dissociation_Curve" href="PrimFRCAPhysiology_Oxyhaemoglobin_Dissociation_Curve.html"><span class="tick">✓</span><span class="tt">Oxyhaemoglobin Dissociation Curve</span><span class="meta">13 Qs · 14:53</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Pacemaker_Cells" href="PrimFRCAPhysiology_Pacemaker_Cells.html"><span class="tick">✓</span><span class="tt">Pacemaker Cells</span><span class="meta">7 Qs · 10:14</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Pituitary_and_Endocrine_Function" href="PrimFRCAPhysiology_Pituitary_and_Endocrine_Function.html"><span class="tick">✓</span><span class="tt">Pituitary and Endocrine Function</span><span class="meta">13 Qs · 19:58</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Proteins_and_Haemoglobin" href="PrimFRCAPhysiology_Proteins_and_Haemoglobin.html"><span class="tick">✓</span><span class="tt">Proteins and Haemoglobin</span><span class="meta">6 Qs · 8:33</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Reflex_Arc" href="PrimFRCAPhysiology_Reflex_Arc.html"><span class="tick">✓</span><span class="tt">Reflex Arc</span><span class="meta">6 Qs · 12:16</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Renal_Physiology" href="PrimFRCAPhysiology_Renal_Physiology.html"><span class="tick">✓</span><span class="tt">Renal Physiology</span><span class="meta">14 Qs · 19:03</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Respiratory_Compliance" href="PrimFRCAPhysiology_Respiratory_Compliance.html"><span class="tick">✓</span><span class="tt">Respiratory Compliance</span><span class="meta">11 Qs · 15:26</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Spinal_Cord" href="PrimFRCAPhysiology_Spinal_Cord.html"><span class="tick">✓</span><span class="tt">Spinal Cord</span><span class="meta">9 Qs · 12:19</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Starvation_and_Stress_Response" href="PrimFRCAPhysiology_Starvation_and_Stress_Response.html"><span class="tick">✓</span><span class="tt">Starvation and Stress Response</span><span class="meta">12 Qs · 16:59</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Thyroid_Gland" href="PrimFRCAPhysiology_Thyroid_Gland.html"><span class="tick">✓</span><span class="tt">Thyroid Gland</span><span class="meta">16 Qs · 18:26</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Valsalva_Manoeuvre" href="PrimFRCAPhysiology_Valsalva_Manoeuvre.html"><span class="tick">✓</span><span class="tt">Valsalva Manoeuvre</span><span class="meta">8 Qs · 8:57</span><span class="bar"><i></i></span></a><a class="tc" data-slug="PrimFRCAPhysiology_Ventilation_Perfusion_and_Deadspace" href="PrimFRCAPhysiology_Ventilation_Perfusion_and_Deadspace.html"><span class="tick">✓</span><span class="tt">Ventilation Perfusion and Deadspace</span><span class="meta">12 Qs · 16:43</span><span class="bar"><i></i></span></a></div></section>
 </div>
-
-<div class="filter-wrap">
-  <input type="text" id="filter" placeholder="Filter topics…" oninput="filterCards(this.value)">
-</div>
-
-<div class="category cat-pharm">
-<div class="cat-header"><div class="cat-dot"></div><h2>Pharmacology</h2><div class="cat-line"></div></div>
-<div class="grid">
-<a class="card" href="PrimFRCAPharmacology_Agonists_and_Antogonists.html"><div class="card-prefix">Pharmacology</div>Agonists and Antogonists</a>
-<a class="card" href="PrimFRCAPharmacology_Analgesics.html"><div class="card-prefix">Pharmacology</div>Analgesics</a>
-<a class="card" href="PrimFRCAPharmacology_ANS_and_Adrenergic_Receptors.html"><div class="card-prefix">Pharmacology</div>ANS and Adrenergic Receptors</a>
-<a class="card" href="PrimFRCAPharmacology_Anti_convulsant_Agents.html"><div class="card-prefix">Pharmacology</div>Anti convulsant Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Anti_emetic_Agents.html"><div class="card-prefix">Pharmacology</div>Anti emetic Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Anti_hypertensive_Agents.html"><div class="card-prefix">Pharmacology</div>Anti hypertensive Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Antiarhthymics_Agents.html"><div class="card-prefix">Pharmacology</div>Antiarhthymics Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Antibiotics.html"><div class="card-prefix">Pharmacology</div>Antibiotics</a>
-<a class="card" href="PrimFRCAPharmacology_Anticholinesterases.html"><div class="card-prefix">Pharmacology</div>Anticholinesterases</a>
-<a class="card" href="PrimFRCAPharmacology_Anticoagulant_Agents.html"><div class="card-prefix">Pharmacology</div>Anticoagulant Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Benzodiazepines.html"><div class="card-prefix">Pharmacology</div>Benzodiazepines</a>
-<a class="card" href="PrimFRCAPharmacology_Blood_Brain_Barrier.html"><div class="card-prefix">Pharmacology</div>Blood Brain Barrier</a>
-<a class="card" href="PrimFRCAPharmacology_Drug_Action_and_Receptors.html"><div class="card-prefix">Pharmacology</div>Drug Action and Receptors</a>
-<a class="card" href="PrimFRCAPharmacology_Drug_Interactions.html"><div class="card-prefix">Pharmacology</div>Drug Interactions</a>
-<a class="card" href="PrimFRCAPharmacology_Drugs_acting_on_the_GI_Tract.html"><div class="card-prefix">Pharmacology</div>Drugs acting on the GI Tract</a>
-<a class="card" href="PrimFRCAPharmacology_Etomidate_and_Ketamine.html"><div class="card-prefix">Pharmacology</div>Etomidate and Ketamine</a>
-<a class="card" href="PrimFRCAPharmacology_Hypoglycaemic_Agents.html"><div class="card-prefix">Pharmacology</div>Hypoglycaemic Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Inhalational_Agents.html"><div class="card-prefix">Pharmacology</div>Inhalational Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Inotropes.html"><div class="card-prefix">Pharmacology</div>Inotropes</a>
-<a class="card" href="PrimFRCAPharmacology_Isomers.html"><div class="card-prefix">Pharmacology</div>Isomers</a>
-<a class="card" href="PrimFRCAPharmacology_Local_Anaesthetics.html"><div class="card-prefix">Pharmacology</div>Local Anaesthetics</a>
-<a class="card" href="PrimFRCAPharmacology_MAC.html"><div class="card-prefix">Pharmacology</div>MAC</a>
-<a class="card" href="PrimFRCAPharmacology_Neuromuscular_Blocking_Agents.html"><div class="card-prefix">Pharmacology</div>Neuromuscular Blocking Agents</a>
-<a class="card" href="PrimFRCAPharmacology_Nitrous_Oxide.html"><div class="card-prefix">Pharmacology</div>Nitrous Oxide</a>
-<a class="card" href="PrimFRCAPharmacology_Pharmacokinetics_1.html"><div class="card-prefix">Pharmacology</div>Pharmacokinetics 1</a>
-<a class="card" href="PrimFRCAPharmacology_Pharmacokinetics_2.html"><div class="card-prefix">Pharmacology</div>Pharmacokinetics 2</a>
-<a class="card" href="PrimFRCAPharmacology_Propofol_and_Thiopentone.html"><div class="card-prefix">Pharmacology</div>Propofol and Thiopentone</a>
-<a class="card" href="PrimFRCAPharmacology_Statistical_Analysis.html"><div class="card-prefix">Pharmacology</div>Statistical Analysis</a>
-<a class="card" href="PrimFRCAPharmacology_Statistical_Data.html"><div class="card-prefix">Pharmacology</div>Statistical Data</a>
-<a class="card" href="PrimFRCAPharmacology_Suxamethonium.html"><div class="card-prefix">Pharmacology</div>Suxamethonium</a>
-</div>
-</div>
-<div class="category cat-phys">
-<div class="cat-header"><div class="cat-dot"></div><h2>Physics</h2><div class="cat-line"></div></div>
-<div class="grid">
-<a class="card" href="PrimFRCAPhysics_Biological_Signals.html"><div class="card-prefix">Physics</div>Biological Signals</a>
-<a class="card" href="PrimFRCAPhysics_Blood_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Blood Pressure Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Breathing_Systems.html"><div class="card-prefix">Physics</div>Breathing Systems</a>
-<a class="card" href="PrimFRCAPhysics_Capnography.html"><div class="card-prefix">Physics</div>Capnography</a>
-<a class="card" href="PrimFRCAPhysics_Cardiac_Output_Measurement.html"><div class="card-prefix">Physics</div>Cardiac Output Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Cylinders_and_Gas Supply.html"><div class="card-prefix">Physics</div>Cylinders and Gas Supply</a>
-<a class="card" href="PrimFRCAPhysics_Defibrilators.html"><div class="card-prefix">Physics</div>Defibrilators</a>
-<a class="card" href="PrimFRCAPhysics_Electrical_Safety.html"><div class="card-prefix">Physics</div>Electrical Safety</a>
-<a class="card" href="PrimFRCAPhysics_Electricity.html"><div class="card-prefix">Physics</div>Electricity</a>
-<a class="card" href="PrimFRCAPhysics_Electrocardiogram.html"><div class="card-prefix">Physics</div>Electrocardiogram</a>
-<a class="card" href="PrimFRCAPhysics_Flow.html"><div class="card-prefix">Physics</div>Flow</a>
-<a class="card" href="PrimFRCAPhysics_Gas_Laws.html"><div class="card-prefix">Physics</div>Gas Laws</a>
-<a class="card" href="PrimFRCAPhysics_Heat_Loss.html"><div class="card-prefix">Physics</div>Heat Loss</a>
-<a class="card" href="PrimFRCAPhysics_Humidification.html"><div class="card-prefix">Physics</div>Humidification</a>
-<a class="card" href="PrimFRCAPhysics_Intracranial_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Intracranial Pressure Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Lasers_and_Diathermy.html"><div class="card-prefix">Physics</div>Lasers and Diathermy</a>
-<a class="card" href="PrimFRCAPhysics_Measurement_of_Anaesthetic_Agents.html"><div class="card-prefix">Physics</div>Measurement of Anaesthetic Agents</a>
-<a class="card" href="PrimFRCAPhysics_Measurement_of_Gas_Volume_and_Flow.html"><div class="card-prefix">Physics</div>Measurement of Gas Volume and Flow</a>
-<a class="card" href="PrimFRCAPhysics_Neuromuscular_Monitoring.html"><div class="card-prefix">Physics</div>Neuromuscular Monitoring</a>
-<a class="card" href="PrimFRCAPhysics_Oxygen_Measurement.html"><div class="card-prefix">Physics</div>Oxygen Measurement</a>
-<a class="card" href="PrimFRCAPhysics_pH_and_CO2_Measurement.html"><div class="card-prefix">Physics</div>pH and CO2 Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Pressure_Measurement.html"><div class="card-prefix">Physics</div>Pressure Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Pulse_Oximetry.html"><div class="card-prefix">Physics</div>Pulse Oximetry</a>
-<a class="card" href="PrimFRCAPhysics_Resonance_and_Damping.html"><div class="card-prefix">Physics</div>Resonance and Damping</a>
-<a class="card" href="PrimFRCAPhysics_Scavenging.html"><div class="card-prefix">Physics</div>Scavenging</a>
-<a class="card" href="PrimFRCAPhysics_SI_Units.html"><div class="card-prefix">Physics</div>SI Units</a>
-<a class="card" href="PrimFRCAPhysics_Soda_Lime_and_CO2_Absorption.html"><div class="card-prefix">Physics</div>Soda Lime and CO2 Absorption</a>
-<a class="card" href="PrimFRCAPhysics_Temperature_and_its_Measurement.html"><div class="card-prefix">Physics</div>Temperature and its Measurement</a>
-<a class="card" href="PrimFRCAPhysics_Ultrasound.html"><div class="card-prefix">Physics</div>Ultrasound</a>
-<a class="card" href="PrimFRCAPhysics_Vaporisers.html"><div class="card-prefix">Physics</div>Vaporisers</a>
-</div>
-</div>
-<div class="category cat-physl">
-<div class="cat-header"><div class="cat-dot"></div><h2>Physiology</h2><div class="cat-line"></div></div>
-<div class="grid">
-<a class="card" href="PrimFRCAPhysiology_Acid_Base_Physiology.html"><div class="card-prefix">Physiology</div>Acid Base</a>
-<a class="card" href="PrimFRCAPhysiology_Action_Potentials.html"><div class="card-prefix">Physiology</div>Action Potentials</a>
-<a class="card" href="PrimFRCAPhysiology_Adrenals.html"><div class="card-prefix">Physiology</div>Adrenals</a>
-<a class="card" href="PrimFRCAPhysiology_Altitude_Physiology.html"><div class="card-prefix">Physiology</div>Altitude</a>
-<a class="card" href="PrimFRCAPhysiology_Alveolar_Gas_Equation_and_Shunt.html"><div class="card-prefix">Physiology</div>Alveolar Gas Equation and Shunt</a>
-<a class="card" href="PrimFRCAPhysiology_Cardiac_Cycle.html"><div class="card-prefix">Physiology</div>Cardiac Cycle</a>
-<a class="card" href="PrimFRCAPhysiology_Cerebral_Circulation.html"><div class="card-prefix">Physiology</div>Cerebral Circulation</a>
-<a class="card" href="PrimFRCAPhysiology_Coronary_Circulation.html"><div class="card-prefix">Physiology</div>Coronary Circulation</a>
-<a class="card" href="PrimFRCAPhysiology_CSF.html"><div class="card-prefix">Physiology</div>CSF</a>
-<a class="card" href="PrimFRCAPhysiology_Exercise_Physiology.html"><div class="card-prefix">Physiology</div>Exercise</a>
-<a class="card" href="PrimFRCAPhysiology_Fluid_Balance.html"><div class="card-prefix">Physiology</div>Fluid Balance</a>
-<a class="card" href="PrimFRCAPhysiology_Glucose_and_Metabolism.html"><div class="card-prefix">Physiology</div>Glucose and Metabolism</a>
-<a class="card" href="PrimFRCAPhysiology_Hypoxic_Pulmonary_Vasoconstriction.html"><div class="card-prefix">Physiology</div>Hypoxic Pulmonary Vasoconstriction</a>
-<a class="card" href="PrimFRCAPhysiology_Immunology.html"><div class="card-prefix">Physiology</div>Immunology</a>
-<a class="card" href="PrimFRCAPhysiology_Liver_and_Clotting.html"><div class="card-prefix">Physiology</div>Liver and Clotting</a>
-<a class="card" href="PrimFRCAPhysiology_Lung_Volumes.html"><div class="card-prefix">Physiology</div>Lung Volumes</a>
-<a class="card" href="PrimFRCAPhysiology_Muscle_Physiology.html"><div class="card-prefix">Physiology</div>Muscle</a>
-<a class="card" href="PrimFRCAPhysiology_Neuromuscular_Junction.html"><div class="card-prefix">Physiology</div>Neuromuscular Junction</a>
-<a class="card" href="PrimFRCAPhysiology_Oxyhaemoglobin_Dissociation_Curve.html"><div class="card-prefix">Physiology</div>Oxyhaemoglobin Dissociation Curve</a>
-<a class="card" href="PrimFRCAPhysiology_Pacemaker_Cells.html"><div class="card-prefix">Physiology</div>Pacemaker Cells</a>
-<a class="card" href="PrimFRCAPhysiology_Pituitary_and_Endocrine_Function.html"><div class="card-prefix">Physiology</div>Pituitary and Endocrine Function</a>
-<a class="card" href="PrimFRCAPhysiology_Proteins_and_Haemoglobin.html"><div class="card-prefix">Physiology</div>Proteins and Haemoglobin</a>
-<a class="card" href="PrimFRCAPhysiology_Reflex_Arc.html"><div class="card-prefix">Physiology</div>Reflex Arc</a>
-<a class="card" href="PrimFRCAPhysiology_Renal_Physiology.html"><div class="card-prefix">Physiology</div>Renal</a>
-<a class="card" href="PrimFRCAPhysiology_Respiratory_Compliance.html"><div class="card-prefix">Physiology</div>Respiratory Compliance</a>
-<a class="card" href="PrimFRCAPhysiology_Spinal_Cord.html"><div class="card-prefix">Physiology</div>Spinal Cord</a>
-<a class="card" href="PrimFRCAPhysiology_Starvation_and_Stress_Response.html"><div class="card-prefix">Physiology</div>Starvation and Stress Response</a>
-<a class="card" href="PrimFRCAPhysiology_Thyroid_Gland.html"><div class="card-prefix">Physiology</div>Thyroid Gland</a>
-<a class="card" href="PrimFRCAPhysiology_Valsalva_Manoeuvre.html"><div class="card-prefix">Physiology</div>Valsalva Manoeuvre</a>
-<a class="card" href="PrimFRCAPhysiology_Ventilation_Perfusion_and_Deadspace.html"><div class="card-prefix">Physiology</div>Ventilation Perfusion and Deadspace</a>
-</div>
-</div>
-
 <script>
-function filterCards(q) {
-  q = q.toLowerCase();
-  document.querySelectorAll('.card').forEach(c => {
-    c.classList.toggle('hidden', q && !c.textContent.toLowerCase().includes(q));
-  });
-}
-</script>
-</body>
-</html>
+(function(){
+const K="pfp";
+const get=(k,d)=>{try{const v=localStorage.getItem(K+':'+k);return v===null?d:JSON.parse(v)}catch(e){return d}};
+const done=get('done',{});const cards=[...document.querySelectorAll('.tc')];
+let n=0;cards.forEach(c=>{const s=c.dataset.slug;if(done[s]){c.classList.add('done');n++}
+  const p=get('pos:'+s,0);
+  const dur=(()=>{const t=c.querySelector('.meta').textContent.split(' · ')[1].split(':');return (+t[0])*60+(+t[1])})();
+  if(p&&dur&&!done[s])c.querySelector('.bar i').style.width=Math.min(100,p/dur*100)+'%';});
+document.getElementById('ptxt').textContent=n+' of '+cards.length+' topics listened';
+document.getElementById('pbar').style.width=(n/cards.length*100)+'%';
+document.querySelectorAll('.cnt').forEach(e=>{const cs=[...e.closest('.cat').querySelectorAll('.tc')];e.textContent=cs.filter(c=>c.classList.contains('done')).length+'/'+cs.length});
+const last=get('last',null);if(last&&last.slug){const a=document.getElementById('cont');a.style.display='block';a.href=last.slug+'.html';
+  a.innerHTML='▶ Continue: <b></b> <span style="opacity:.7"></span>';a.querySelector('b').textContent=last.title;a.querySelector('span').textContent='· '+last.category+' · '+Math.floor(last.t/60)+':'+String(Math.floor(last.t%60)).padStart(2,'0');}
+const f=document.getElementById('filter'),sh=document.getElementById('show');
+function apply(){const q=f.value.toLowerCase(),m=sh.value;cards.forEach(c=>{const ok=(!q||c.textContent.toLowerCase().includes(q)||c.closest('.cat').querySelector('h2').textContent.toLowerCase().includes(q))&&(m==='all'||(m==='done')===c.classList.contains('done'));c.classList.toggle('hidden',!ok)});
+  document.querySelectorAll('.cat').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.tc:not(.hidden)')))}
+f.addEventListener('input',apply);sh.addEventListener('change',apply);
+})();
+</script></body></html>

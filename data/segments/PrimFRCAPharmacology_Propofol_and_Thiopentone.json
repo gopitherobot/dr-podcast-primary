@@ -1,0 +1,1072 @@
+[
+{
+"start": 0.0,
+"end": 15.28,
+"text": "What are the properties of an ideal intravenous anesthetic agent?"
+},
+{
+"start": 15.28,
+"end": 18.08,
+"text": "Classify, classify, classify."
+},
+{
+"start": 18.08,
+"end": 23.36,
+"text": "When asked the properties of an any ideal drug categorize the answer into physical or"
+},
+{
+"start": 23.36,
+"end": 29.88,
+"text": "pharmaceutical, pharmacokinetic and pharmacodynamic properties."
+},
+{
+"start": 29.88,
+"end": 36.88,
+"text": "An ideal intravenous anesthetic agent would be soluble in water, stable in solution and"
+},
+{
+"start": 36.88,
+"end": 40.52,
+"text": "would not require reconstitution before use."
+},
+{
+"start": 40.52,
+"end": 46.0,
+"text": "It would also be stable in the presence of air and light and have a long shelf life at"
+},
+{
+"start": 46.0,
+"end": 47.88,
+"text": "room temperature."
+},
+{
+"start": 47.88,
+"end": 54.0,
+"text": "It should not support bacterial growth and should be compatible with other drugs and fluids."
+},
+{
+"start": 54.0,
+"end": 57.24,
+"text": "It should not have any additives."
+},
+{
+"start": 57.24,
+"end": 64.04,
+"text": "With regard to pharmacokinetics, an ideal anesthetic agent would have a rapid onset with a high"
+},
+{
+"start": 64.04,
+"end": 66.36,
+"text": "oil water solubility."
+},
+{
+"start": 66.36,
+"end": 72.96,
+"text": "It would be non-cumulative with infusion and would have a rapid and predictable recovery."
+},
+{
+"start": 72.96,
+"end": 77.0,
+"text": "It would be completely metabolized to inactive substances."
+},
+{
+"start": 77.0,
+"end": 83.44,
+"text": "It would also be safe to use in renal or liver impairment."
+},
+{
+"start": 83.44,
+"end": 90.32,
+"text": "In terms of pharmacodynamics, an ideal anesthetic agent would cause no pain on injection and would"
+},
+{
+"start": 90.32,
+"end": 95.52,
+"text": "be safe following extravasation or intra arterial injection."
+},
+{
+"start": 95.52,
+"end": 100.6,
+"text": "It would induce anesthesia within one arm brain circulation time."
+},
+{
+"start": 100.6,
+"end": 107.48,
+"text": "It would have some analgesic and anti-emetic properties and cause a degree of muscle relaxation."
+},
+{
+"start": 107.48,
+"end": 110.0,
+"text": "There would be no emergence phenomena."
+},
+{
+"start": 110.0,
+"end": 114.88,
+"text": "The drug would be anti-epileptic and it would not cause an increase in cerebral blood flow"
+},
+{
+"start": 114.88,
+"end": 117.24,
+"text": "or intracranial pressure."
+},
+{
+"start": 117.24,
+"end": 123.08,
+"text": "Ideally, there would be minimal cardiovascular or respiratory depression and the agent would"
+},
+{
+"start": 123.08,
+"end": 126.76,
+"text": "not cause histamine release or bronchospasm."
+},
+{
+"start": 126.76,
+"end": 133.12,
+"text": "It should also be safe in pregnancy and pediatrics and should not be teratogenic."
+},
+{
+"start": 133.12,
+"end": 141.0,
+"text": "Their concept remains useful nonetheless as a yardstick for assessing new agents."
+},
+{
+"start": 141.0,
+"end": 148.0,
+"text": "What is the ideal agent for total intravenous anesthesia and explain why?"
+},
+{
+"start": 148.0,
+"end": 154.68,
+"text": "The ideal agent for total intravenous anesthesia would be short-acting with a short half-life"
+},
+{
+"start": 154.68,
+"end": 159.24,
+"text": "to reduce the risk of accumulation and prolonged recovery."
+},
+{
+"start": 159.24,
+"end": 165.0,
+"text": "It would also provide a smooth and rapid induction, have a high metabolic clearance"
+},
+{
+"start": 165.0,
+"end": 167.4,
+"text": "and rapid elimination."
+},
+{
+"start": 167.4,
+"end": 173.16,
+"text": "Propofol is an ideal agent in this respect as it confers these properties."
+},
+{
+"start": 173.16,
+"end": 180.16,
+"text": "Its pharmacological profile and linear pharmacokinetics allow it to be given by infusion whilst still"
+},
+{
+"start": 180.16,
+"end": 183.52,
+"text": "providing good recovery characteristics."
+},
+{
+"start": 183.52,
+"end": 188.96,
+"text": "It can be used together with alfentanyl, fentanyl or remifentanyl."
+},
+{
+"start": 188.96,
+"end": 194.48,
+"text": "During a propofol infusion, the peripheral compartments are steadily loaded."
+},
+{
+"start": 194.48,
+"end": 199.68,
+"text": "With increasing duration of the infusion, more peripheral loading will occur such that in"
+},
+{
+"start": 199.68,
+"end": 205.08,
+"text": "time there will be a greater load of propofol to redistribute from the peripheral compartments"
+},
+{
+"start": 205.08,
+"end": 208.0,
+"text": "back into the central compartment."
+},
+{
+"start": 208.0,
+"end": 213.12,
+"text": "This maintains the propofol concentration in the plasma and consequently its duration"
+},
+{
+"start": 213.12,
+"end": 214.96,
+"text": "of action."
+},
+{
+"start": 214.96,
+"end": 218.48,
+"text": "The pharmacokinetics of propofol are predictable."
+},
+{
+"start": 218.48,
+"end": 223.72,
+"text": "As the infusion starts to load the second and third compartments, they approach steady"
+},
+{
+"start": 223.72,
+"end": 230.0,
+"text": "state and the final rate of infusion falls to match the rate of drug excretion."
+},
+{
+"start": 230.0,
+"end": 235.2,
+"text": "During prolonged infusion, the context sensitive half-life increases."
+},
+{
+"start": 235.2,
+"end": 241.56,
+"text": "However, if the infusion has been carefully titrated or used in low dose in combination"
+},
+{
+"start": 241.56,
+"end": 247.32,
+"text": "with a remifentanyl infusion, wake-up may still be relatively fast."
+},
+{
+"start": 247.32,
+"end": 254.28,
+"text": "Most sensitive half-life is approximately 20 minutes after 2 hours in fusion, 30 minutes"
+},
+{
+"start": 254.28,
+"end": 260.36,
+"text": "after 6 hours in fusion and 50 minutes after 9 hours in fusion."
+},
+{
+"start": 260.36,
+"end": 265.88,
+"text": "It should be remembered that there are pharmacokinetic variations between patients, therefore"
+},
+{
+"start": 265.88,
+"end": 270.68,
+"text": "the infusion must still be titrated to effect."
+},
+{
+"start": 270.68,
+"end": 275.52,
+"text": "Propofol tiva is particularly useful in neuroanesthesia."
+},
+{
+"start": 275.52,
+"end": 281.4,
+"text": "In addition to the advantageous properties already mentioned, it does not impair auto-regulation"
+},
+{
+"start": 281.4,
+"end": 287.8,
+"text": "or cause any increase in cerebral blood flow, cerebral metabolic rate for oxygen or intracranial"
+},
+{
+"start": 287.8,
+"end": 290.4,
+"text": "pressure."
+},
+{
+"start": 290.4,
+"end": 296.0,
+"text": "Can you draw the structures of propofol and thiopentone?"
+},
+{
+"start": 296.0,
+"end": 300.08,
+"text": "These are drugs that are familiar to all any statistics and therefore the examiners will"
+},
+{
+"start": 300.08,
+"end": 305.32,
+"text": "expect you to be able to draw their chemical structures."
+},
+{
+"start": 305.32,
+"end": 313.4,
+"text": "Thiopentone is a substituted stable phenolic compound, 2-6 diisopropylphenol."
+},
+{
+"start": 313.4,
+"end": 323.52,
+"text": "Thiopentone is a sulfur analog of the oxybarbiturate pentobarbitone, 5 ethyl, 5 methylbutyl, thiobarbituric"
+},
+{
+"start": 323.52,
+"end": 326.12,
+"text": "acid."
+},
+{
+"start": 326.12,
+"end": 330.76,
+"text": "What is in the thiopentone ampoule?"
+},
+{
+"start": 330.76,
+"end": 337.88,
+"text": "The thiopentone is supplied in a rubber-topped bottle as a pale yellow powder of 5 ethyl,"
+},
+{
+"start": 337.88,
+"end": 346.68,
+"text": "5 methylbutyl, thiobarbituric acid containing 6% anhydrous sodium carbonate."
+},
+{
+"start": 346.68,
+"end": 352.96,
+"text": "The gaseous environment within the bottle is nitrogen, which prevents oxidation."
+},
+{
+"start": 352.96,
+"end": 358.7,
+"text": "The sodium carbonate prevents carbon dioxide in the air from forming free acid that would"
+},
+{
+"start": 358.7,
+"end": 361.18,
+"text": "react with the thiopentone."
+},
+{
+"start": 361.18,
+"end": 369.58,
+"text": "The sodium iron replaces the hydrogen iron that associates C1 and C2 of the base compound."
+},
+{
+"start": 369.58,
+"end": 376.94,
+"text": "The powder is readily soluble in water, producing a 2.5% solution with a pH of 11."
+},
+{
+"start": 376.94,
+"end": 382.06,
+"text": "All salts of weak acids are alkaline in solution."
+},
+{
+"start": 382.06,
+"end": 389.14,
+"text": "At pH 11, having a pKa of 7.6, it is almost entirely ionized."
+},
+{
+"start": 389.14,
+"end": 398.66,
+"text": "However, once in the blood, the pH falls towards 7.4, at which 61% of the drug is non-ionized."
+},
+{
+"start": 398.66,
+"end": 404.38,
+"text": "This non-ionized portion is the more lipid soluble and readily crosses the blood brain"
+},
+{
+"start": 404.38,
+"end": 411.38,
+"text": "barrier into the lipid-rich brain tissue where it exerts its effect."
+},
+{
+"start": 420.94,
+"end": 426.62,
+"text": "What properties does the S atom confer to thiopentone?"
+},
+{
+"start": 426.62,
+"end": 434.9,
+"text": "Thiopentone is a thiobarbiturate and is the sulfur analogue of pentobarbitone, an oxybarbiturate."
+},
+{
+"start": 434.9,
+"end": 440.5,
+"text": "Thiobarbiturates have a fast onset of action and a relatively short duration of action"
+},
+{
+"start": 440.5,
+"end": 442.78,
+"text": "and recovery period."
+},
+{
+"start": 442.78,
+"end": 448.66,
+"text": "These properties make thiopentone a useful anesthetic induction agent, inducing anesthesia"
+},
+{
+"start": 448.66,
+"end": 453.54,
+"text": "in one arm-brain circulation time of intravenous injection."
+},
+{
+"start": 453.54,
+"end": 458.26,
+"text": "They are highly lipid soluble and rapidly cross the blood-brain barrier to penetrate"
+},
+{
+"start": 458.26,
+"end": 461.34,
+"text": "the brain."
+},
+{
+"start": 461.34,
+"end": 468.5,
+"text": "What molecule is formed when the sulfur atom is replaced by an oxygen atom?"
+},
+{
+"start": 468.5,
+"end": 475.06,
+"text": "Creating the sulfur atom on carbon-2 in thiobarbiturates with oxygen produces an oxybarbiturate"
+},
+{
+"start": 475.06,
+"end": 478.22,
+"text": "– e.g. phenobarbitone."
+},
+{
+"start": 478.22,
+"end": 481.54,
+"text": "Oxybarbiturates are the basic form of barbiturates."
+},
+{
+"start": 481.54,
+"end": 486.74,
+"text": "It is believed that the GABA-A receptor has a binding site for these drugs which have"
+},
+{
+"start": 486.74,
+"end": 490.18,
+"text": "a slow onset and long duration of action."
+},
+{
+"start": 490.18,
+"end": 497.02,
+"text": "They are useful hypnotics and sedative agents but are too slow to be used as induction agents."
+},
+{
+"start": 498.02,
+"end": 503.98,
+"text": "Where in the CNS do propofol and thiopentone act?"
+},
+{
+"start": 503.98,
+"end": 510.58,
+"text": "Thiopentone acts on the beta subunits of the GABA-A receptors in the central nervous system."
+},
+{
+"start": 510.58,
+"end": 517.22,
+"text": "It causes an increase in the duration of opening of the chloride channels, resulting in hyperpolarisation"
+},
+{
+"start": 517.22,
+"end": 519.66,
+"text": "and neuronal inhibition."
+},
+{
+"start": 519.66,
+"end": 525.18,
+"text": "The mechanism of action of propofol is less clear but is thought to involve reduced opening"
+},
+{
+"start": 525.18,
+"end": 530.74,
+"text": "times of the sodium channels in the neuronal membranes of the central nervous system."
+},
+{
+"start": 530.74,
+"end": 535.88,
+"text": "It does not seem to affect the beta subunit of the GABA-A receptor but may have a role"
+},
+{
+"start": 535.88,
+"end": 541.06,
+"text": "in regulating the inhibitory glycine receptor."
+},
+{
+"start": 541.06,
+"end": 544.82,
+"text": "Tell me about propofol."
+},
+{
+"start": 544.82,
+"end": 549.5,
+"text": "Propofol is a central anesthetic agent so detailed knowledge will be expected."
+},
+{
+"start": 549.5,
+"end": 554.22,
+"text": "The viver may start with an invitation to discuss propofol so have a clear structure in your"
+},
+{
+"start": 554.22,
+"end": 558.58,
+"text": "head as to how you are going to present it."
+},
+{
+"start": 558.58,
+"end": 562.66,
+"text": "Propofol is the most commonly used induction agent in the UK."
+},
+{
+"start": 562.66,
+"end": 568.94,
+"text": "It is also used in total intravenous anesthesia and for sedation in intensive care and during"
+},
+{
+"start": 568.94,
+"end": 571.74,
+"text": "regional anesthesia."
+},
+{
+"start": 571.74,
+"end": 578.26,
+"text": "Propofol is two-six diisopropylphenol, a phenol derivative."
+},
+{
+"start": 578.26,
+"end": 583.66,
+"text": "Due to its low solubility in water, it is formulated as a white isotonic oil in water"
+},
+{
+"start": 583.66,
+"end": 594.94,
+"text": "emulsion containing 1 or 2% propofol in 10% soybean oil, 2.25% glycerol, 1.2% purified"
+},
+{
+"start": 594.94,
+"end": 599.7,
+"text": "egg phosphatide, sodium hydroxide and water."
+},
+{
+"start": 599.7,
+"end": 606.1,
+"text": "The emulsion has a pH of 6 to 8.5 and a pKa of 11."
+},
+{
+"start": 606.1,
+"end": 613.62,
+"text": "At the physiological pH of 7.4, most of the drug is unionized and therefore active."
+},
+{
+"start": 613.62,
+"end": 619.74,
+"text": "It is given intravenously at a dose of 2 to 2.5 milligrams per kilogram for induction"
+},
+{
+"start": 619.74,
+"end": 628.14,
+"text": "and as an infusion of 4 to 12 milligrams per kilogram per hour for maintenance of anesthesia."
+},
+{
+"start": 628.14,
+"end": 633.1,
+"text": "Describe the pharmacokinetics of propofol."
+},
+{
+"start": 633.1,
+"end": 638.3,
+"text": "Whenever asked about the pharmacokinetics, think about breaking the answer down into absorption,"
+},
+{
+"start": 638.3,
+"end": 646.38,
+"text": "distribution, metabolism and excretion, ADME for short."
+},
+{
+"start": 646.38,
+"end": 650.34,
+"text": "Pharmacokinetics describes what the body does to a drug."
+},
+{
+"start": 650.34,
+"end": 657.74,
+"text": "It concerns the absorption, distribution, metabolism and elimination of drugs."
+},
+{
+"start": 657.74,
+"end": 659.54,
+"text": "Absorption."
+},
+{
+"start": 659.54,
+"end": 668.26,
+"text": "Propofol is only licensed for use via the intravenous route and therefore has 100% bioavailability."
+},
+{
+"start": 668.26,
+"end": 674.9,
+"text": "Propofol is 98% protein bound in the plasma."
+},
+{
+"start": 674.9,
+"end": 679.34,
+"text": "The volume of distribution is 4 liters per kilo."
+},
+{
+"start": 679.34,
+"end": 686.3,
+"text": "The distribution half-life is 1.3 to 4.1 minutes, resulting in a brief duration of anesthesia"
+},
+{
+"start": 686.3,
+"end": 690.3,
+"text": "following bolus administration of the drug."
+},
+{
+"start": 690.3,
+"end": 692.1,
+"text": "Metabolism."
+},
+{
+"start": 692.1,
+"end": 697.9,
+"text": "Propofol is rapidly metabolized in the liver, mainly to inactive glucuronide, sulfate and"
+},
+{
+"start": 697.9,
+"end": 704.78,
+"text": "glucuronide conjugates of the hydroxylated metabolite via cytochrome P450."
+},
+{
+"start": 704.78,
+"end": 707.54,
+"text": "Extra hepatic mechanisms may contribute."
+},
+{
+"start": 707.54,
+"end": 713.74,
+"text": "Its metabolism is unaffected by renal and hepatic disease."
+},
+{
+"start": 713.74,
+"end": 714.66,
+"text": "Excretion."
+},
+{
+"start": 714.66,
+"end": 720.74,
+"text": "The metabolites are excreted in the urine, with 0.3% being excreted unchanged."
+},
+{
+"start": 720.74,
+"end": 726.9,
+"text": "The clearance is 30 to 60 mils per kilo per minute and the terminal elimination half-life"
+},
+{
+"start": 726.9,
+"end": 729.74,
+"text": "is 5 to 12 hours."
+},
+{
+"start": 729.74,
+"end": 733.06,
+"text": "Clearance is reduced in the presence of renal failure."
+},
+{
+"start": 733.06,
+"end": 738.1,
+"text": "Under normal conditions, it does not accumulate."
+},
+{
+"start": 738.1,
+"end": 743.58,
+"text": "Can you compare and contrast propofol and thiopentone?"
+},
+{
+"start": 743.58,
+"end": 747.94,
+"text": "Some may advocate drawing a table to answer this question, however if you are not able"
+},
+{
+"start": 747.94,
+"end": 752.62,
+"text": "to do this quickly and slickly, it may be as easy to simply talk through the features"
+},
+{
+"start": 752.62,
+"end": 757.5,
+"text": "of both drugs but making sure that you still structure your answer."
+},
+{
+"start": 757.5,
+"end": 762.66,
+"text": "This can be done by breaking the properties down into physical, pharmacokinetic and pharmacodynamic"
+},
+{
+"start": 762.66,
+"end": 766.06,
+"text": "properties."
+},
+{
+"start": 766.06,
+"end": 772.5,
+"text": "In terms of the physical nature of the two substances, propofol is an alkyl phenol derivative."
+},
+{
+"start": 772.5,
+"end": 781.02,
+"text": "It is white, isotonic is a neutral aqueous emulsion in 10% soybean oil, 1.2% purified"
+},
+{
+"start": 781.02,
+"end": 789.42,
+"text": "egg phosphatide, 2.25% glycerol, sodium hydroxide and water."
+},
+{
+"start": 789.42,
+"end": 792.5,
+"text": "Thiopentone on the other hand is a thiobarbiturate."
+},
+{
+"start": 792.5,
+"end": 800.14,
+"text": "It is presented as a hygroscopic yellow powder of sodium thiopentone with 6% sodium bicarbonate,"
+},
+{
+"start": 800.14,
+"end": 805.7,
+"text": "reconstituted with water to a 2.5% solution."
+},
+{
+"start": 805.7,
+"end": 813.06,
+"text": "The dose of propofol is 1.5 to 2.5mg per kilogram as an intravenous bolus for induction"
+},
+{
+"start": 813.06,
+"end": 821.38,
+"text": "of anesthesia, 4 to 12mg per kilogram per hour as an infusion for maintenance of anesthesia"
+},
+{
+"start": 821.38,
+"end": 826.78,
+"text": "and 0.3 to 4mg per kilogram as an infusion for sedation."
+},
+{
+"start": 826.78,
+"end": 833.14,
+"text": "The dose of thiopentone is 4 to 6mg per kilogram as an intravenous bolus for induction of"
+},
+{
+"start": 833.14,
+"end": 836.22,
+"text": "anesthesia."
+},
+{
+"start": 836.22,
+"end": 842.54,
+"text": "Regarding their physical properties, propofol has a molecular weight of 178 and a pH of"
+},
+{
+"start": 842.54,
+"end": 844.98,
+"text": "6 to 8.5."
+},
+{
+"start": 844.98,
+"end": 852.22,
+"text": "It has a pKa in water of 11 so that at this pH it is almost entirely unionized."
+},
+{
+"start": 852.22,
+"end": 856.7,
+"text": "Of the drug, 98% is protein bound."
+},
+{
+"start": 856.7,
+"end": 865.22,
+"text": "In contrast, thiopentone has a molecular weight of 264, its solution has a pH of 11 and a pKa"
+},
+{
+"start": 865.22,
+"end": 870.34,
+"text": "of 7.6, at which it is almost entirely ionized."
+},
+{
+"start": 870.34,
+"end": 878.62,
+"text": "However, once in the blood, the pH falls towards 7.4 at which 61% of the drug is unionized,"
+},
+{
+"start": 878.62,
+"end": 883.06,
+"text": "so is more lipid soluble and can readily penetrate the brain."
+},
+{
+"start": 883.06,
+"end": 889.7,
+"text": "Of the drug, 60 to 80% is reversibly brown to protein, mainly albumin and is therefore"
+},
+{
+"start": 889.7,
+"end": 893.9,
+"text": "non-diffusable and inactive."
+},
+{
+"start": 893.9,
+"end": 899.22,
+"text": "When considering the pharmacodynamics, both propofol and thiopentone have a rapid onset"
+},
+{
+"start": 899.22,
+"end": 905.78,
+"text": "of action and recovery, although late recovery with thiopentone is delayed."
+},
+{
+"start": 905.78,
+"end": 913.46,
+"text": "Both propofol and thiopentone induce anesthesia in one brain arm circulation time."
+},
+{
+"start": 913.46,
+"end": 920.06,
+"text": "Propofol has a distribution half-life of 1.3 to 4.1 minutes, resulting in a brief duration"
+},
+{
+"start": 920.06,
+"end": 923.9,
+"text": "of anesthesia following bolus administration of the drug."
+},
+{
+"start": 923.9,
+"end": 929.94,
+"text": "Consciousness is lost in about 30 seconds and waking occurs about 10 minutes after a single"
+},
+{
+"start": 929.94,
+"end": 931.94,
+"text": "dose."
+},
+{
+"start": 931.94,
+"end": 936.06,
+"text": "Propofol lasts for 5 to 15 minutes."
+},
+{
+"start": 936.06,
+"end": 941.94,
+"text": "Propofol is non-cumulative when infused, under normal conditions, making it an ideal agent"
+},
+{
+"start": 941.94,
+"end": 946.1,
+"text": "for total intravenous anesthesia."
+},
+{
+"start": 946.1,
+"end": 951.94,
+"text": "Thiopentone on the other hand is cumulative with repeated administration."
+},
+{
+"start": 951.94,
+"end": 958.06,
+"text": "Propofol has a volume of distribution of 4 litres per kilo and a clearance of 30 to 60"
+},
+{
+"start": 958.06,
+"end": 961.42,
+"text": "miles per minute per kilo."
+},
+{
+"start": 961.42,
+"end": 967.62,
+"text": "Thiopentone has a volume of distribution of 2.5 litres per kilo and a clearance of 3.5"
+},
+{
+"start": 967.62,
+"end": 970.38,
+"text": "miles per minute per kilo."
+},
+{
+"start": 970.38,
+"end": 976.26,
+"text": "Owing to the high clearance of propofol, plasma levels fall more rapidly than those of thiopentone"
+},
+{
+"start": 976.26,
+"end": 980.14,
+"text": "following the initial distribution phase."
+},
+{
+"start": 980.14,
+"end": 986.34,
+"text": "The elimination half-life of propofol is 5 to 12 hours, whereas it is longer with thiopentone"
+},
+{
+"start": 986.34,
+"end": 989.18,
+"text": "at 6 to 15 hours."
+},
+{
+"start": 989.18,
+"end": 997.78,
+"text": "Both drugs are metabolised in the liver, propofol by oxidation and thiopentone by conjugation."
+},
+{
+"start": 997.78,
+"end": 1008.18,
+"text": "Propofol is metabolised to 26 diisopropyl phenol glucuronide and 26 diisopropyl quinol glucuronide."
+},
+{
+"start": 1008.18,
+"end": 1015.98,
+"text": "Whereas thiopentone is metabolised to thiopental carboxolic acid, hydroxythiopental and pentobarbital."
+},
+{
+"start": 1016.98,
+"end": 1023.7,
+"text": "Both agents are eliminated in the urine, less than 1% unchanged."
+},
+{
+"start": 1023.7,
+"end": 1030.02,
+"text": "In terms of their central nervous system effects, both propofol and thiopentone reduce intracranial"
+},
+{
+"start": 1030.02,
+"end": 1037.38,
+"text": "pressure, cerebral perfusion pressure and cerebral metabolic rate of oxygen consumption."
+},
+{
+"start": 1037.38,
+"end": 1043.06,
+"text": "Both drugs are anti-convulsants, but conversely there is a small risk of convulsions when"
+},
+{
+"start": 1043.1,
+"end": 1046.1,
+"text": "propofol is used in epileptic patients."
+},
+{
+"start": 1046.1,
+"end": 1051.46,
+"text": "Excitatory movements are common with propofol."
+},
+{
+"start": 1051.46,
+"end": 1056.74,
+"text": "When considering the cardiovascular system, both agents cause reduction in systemic vascular"
+},
+{
+"start": 1056.74,
+"end": 1061.82,
+"text": "resistance, cardiac output and consequently blood pressure."
+},
+{
+"start": 1061.82,
+"end": 1067.82,
+"text": "Vazodilatation with propofol occurs secondary to propofol stimulated production and release"
+},
+{
+"start": 1067.82,
+"end": 1070.38,
+"text": "of nitric oxide."
+},
+{
+"start": 1070.46,
+"end": 1075.54,
+"text": "Thiopental has variable effects on heart rate, usually a slight increase but occasionally"
+},
+{
+"start": 1075.54,
+"end": 1081.26,
+"text": "profound bradicardia or asistally, possibly due to the emotion."
+},
+{
+"start": 1081.26,
+"end": 1087.34,
+"text": "Thiopentone on the other hand causes a compensatory tachycardia."
+},
+{
+"start": 1087.34,
+"end": 1093.46,
+"text": "Both agents cause respiratory depression and a reduced response to hypercatnea."
+},
+{
+"start": 1093.46,
+"end": 1098.5,
+"text": "A greater suppression of laryngeal reflexes is seen with propofol."
+},
+{
+"start": 1098.5,
+"end": 1104.18,
+"text": "Thiopentone may cause luringospasm or bronchoconstriction."
+},
+{
+"start": 1104.18,
+"end": 1109.98,
+"text": "Renal and hepatic function are unaffected by propofol, whereas thiopentone causes a decrease"
+},
+{
+"start": 1109.98,
+"end": 1117.78,
+"text": "in renal plasma flow, an increase in ADH release and consequently a decrease in urine output."
+},
+{
+"start": 1117.78,
+"end": 1124.66,
+"text": "Thiopentone has no effect on hepatic function and is used in hepatic ancophyllopathy."
+},
+{
+"start": 1124.66,
+"end": 1129.38,
+"text": "Thiopentone possibly has an anti-ametic effect, which may be mediated by antagonism"
+},
+{
+"start": 1129.38,
+"end": 1133.3,
+"text": "of dopamine D2 receptors."
+},
+{
+"start": 1133.3,
+"end": 1138.3,
+"text": "Thiopentone can cause splagnic vasoconstriction."
+},
+{
+"start": 1138.3,
+"end": 1144.26,
+"text": "Thiopentone has no effect on the pregnant uterus and is used routinely in obstetrics."
+},
+{
+"start": 1144.26,
+"end": 1149.3,
+"text": "Propofol is not licensed in pregnancy as there is high placental transfer and dissociated"
+},
+{
+"start": 1149.3,
+"end": 1151.62,
+"text": "neonatal depression."
+},
+{
+"start": 1151.62,
+"end": 1157.74,
+"text": "In addition, the safety for prolonged propofol infusion in the pediatric population is questioned."
+},
+{
+"start": 1157.74,
+"end": 1165.34,
+"text": "It can lead to hyperlipidemia, metabolic acidosis, myocardial failure and death."
+},
+{
+"start": 1165.34,
+"end": 1168.46,
+"text": "Propofol causes pain on injection."
+},
+{
+"start": 1168.46,
+"end": 1174.42,
+"text": "Thiopentone causes tissue damage with extravasation and arterial constriction and thrombosis with"
+},
+{
+"start": 1174.42,
+"end": 1177.46,
+"text": "intra arterial injection."
+},
+{
+"start": 1177.46,
+"end": 1181.78,
+"text": "Thrombosis is contraindicated in poor freer, whereas propofol appears to be safe."
+}
+]

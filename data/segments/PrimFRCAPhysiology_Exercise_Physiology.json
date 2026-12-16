@@ -1,0 +1,732 @@
+[
+{
+"start": 0.0,
+"end": 11.32,
+"text": "Exercise What is the basal metabolic rate?"
+},
+{
+"start": 11.32,
+"end": 16.76,
+"text": "The basal metabolic rate is the amount of energy liberated by the breakdown of food per unit"
+},
+{
+"start": 16.76,
+"end": 23.4,
+"text": "time under standardized conditions. These conditions include a relaxed subject at comfortable"
+},
+{
+"start": 23.4,
+"end": 28.84,
+"text": "temperature, 12 hours after a meal and the basal metabolic rate must be corrected for"
+},
+{
+"start": 28.84,
+"end": 35.02,
+"text": "age, sex and surface area. It is determined either by measuring the heat produced by a"
+},
+{
+"start": 35.02,
+"end": 41.1,
+"text": "subject or their oxygen consumption, knowing that per liter of oxygen consumed, an average"
+},
+{
+"start": 41.1,
+"end": 49.38,
+"text": "of 20.1 kilojoules of energy is liberated. The normal basal metabolic rate in adult males"
+},
+{
+"start": 49.38,
+"end": 62.42,
+"text": "is 197 kilojoules per meter squared per hour or 40 calories per meter squared per hour."
+},
+{
+"start": 62.42,
+"end": 68.26,
+"text": "What factors increase the basal metabolic rate?"
+},
+{
+"start": 68.26,
+"end": 75.22,
+"text": "The basal metabolic rate is increased by muscle activity, raised catecholamines and stress,"
+},
+{
+"start": 75.22,
+"end": 85.58,
+"text": "raised temperature, hyperthyroidism, pregnancy, a recent meal in children and in males."
+},
+{
+"start": 85.58,
+"end": 89.38,
+"text": "What is a met?"
+},
+{
+"start": 89.38,
+"end": 95.14,
+"text": "Met stands for metabolic equivalent. It is a measure of the metabolic demands of an activity"
+},
+{
+"start": 95.14,
+"end": 103.62,
+"text": "in multiples of basal energy expenditure. For example, resting, awake and fasted would"
+},
+{
+"start": 103.62,
+"end": 116.18,
+"text": "be one met. Sleeping would be 0.9 met, walking is 3.5 met, jogging is 10 to 12 met and a marathon"
+},
+{
+"start": 116.18,
+"end": 121.5,
+"text": "run is 18 to 20 met."
+},
+{
+"start": 121.5,
+"end": 127.46,
+"text": "What is isometric and isotonic exercise?"
+},
+{
+"start": 127.46,
+"end": 134.18,
+"text": "Isometric, also known as static exercise, is when muscles contract against a resistance,"
+},
+{
+"start": 134.18,
+"end": 141.86,
+"text": "but they do not shorten or lengthen. Isotonic, also known as dynamic exercise, is when the"
+},
+{
+"start": 141.86,
+"end": 147.94,
+"text": "muscles shorten and lengthen and move joints. The same or similar muscles may be involved"
+},
+{
+"start": 147.94,
+"end": 154.5,
+"text": "in both types of exercise, but the pattern of contraction, blood flow and energy consumption"
+},
+{
+"start": 154.5,
+"end": 157.18,
+"text": "may differ."
+},
+{
+"start": 157.18,
+"end": 163.14,
+"text": "What are the different types of muscle fibres in skeletal muscle?"
+},
+{
+"start": 163.14,
+"end": 169.78,
+"text": "There are two main types of muscle fibre in skeletal muscle. They are slow twitch, otherwise"
+},
+{
+"start": 169.78,
+"end": 176.7,
+"text": "known as type 1 oxidative fibres or red fibres. They are red in colour, rich in myoglobin and"
+},
+{
+"start": 176.7,
+"end": 183.98,
+"text": "obtain their energy from oxidative metabolism. The second type is fast twitch or type 2"
+},
+{
+"start": 183.98,
+"end": 190.82,
+"text": "like allitic fibres and they contract rapidly too. They obtain their energy from anaerobic"
+},
+{
+"start": 190.82,
+"end": 193.74,
+"text": "like allitic sources."
+},
+{
+"start": 193.74,
+"end": 200.06,
+"text": "Type 1 slow twitch fibres are found in the back muscles, whereas type 2 fast twitch fibres"
+},
+{
+"start": 200.06,
+"end": 206.42,
+"text": "are found in the small muscles of the hand. Most muscles of the body have roughly equal proportions"
+},
+{
+"start": 206.42,
+"end": 210.9,
+"text": "of fast and slow twitch fibres."
+},
+{
+"start": 210.9,
+"end": 216.42,
+"text": "Tell me about the metabolic features of exercise."
+},
+{
+"start": 216.42,
+"end": 222.02,
+"text": "During exercise the body can expend up to 20 times the amount of energy it does at rest,"
+},
+{
+"start": 222.02,
+"end": 228.34,
+"text": "so the metabolic equivalent is 20 times the basal metabolic rate. Exercise can be aerobic"
+},
+{
+"start": 228.34,
+"end": 236.5,
+"text": "or anaerobic. In aerobic exercise the oxygen supply keeps up with demand. In anaerobic exercise"
+},
+{
+"start": 236.5,
+"end": 243.02,
+"text": "the oxygen supply is unable to keep up with demand, such as in a fast sprint or in isometric"
+},
+{
+"start": 243.02,
+"end": 248.54,
+"text": "exercise, when muscle contraction compresses vessels and cuts off the blood and therefore"
+},
+{
+"start": 248.54,
+"end": 251.02,
+"text": "the oxygen supply."
+},
+{
+"start": 251.02,
+"end": 258.54,
+"text": "The efficiency of the body during external exercise is roughly 25%. 75% of the energy used on external"
+},
+{
+"start": 258.54,
+"end": 265.26,
+"text": "exercise is released as heat energy. The energy the body uses to carry out external exercise"
+},
+{
+"start": 265.26,
+"end": 271.62,
+"text": "ultimately is from the oxidation of carbohydrate, fat and protein. However the immediate supply"
+},
+{
+"start": 271.62,
+"end": 280.42,
+"text": "of energy is from the hydrolysis of ATP to ADP and inorganic phosphate. This occurs when"
+},
+{
+"start": 280.42,
+"end": 286.3,
+"text": "the actin and myosin form cross bridges. In skeletal muscle the ATP stores support around"
+},
+{
+"start": 286.3,
+"end": 293.46,
+"text": "two seconds of vigorous exercise. Once exhausted the ATP is replenished by creatine phosphate"
+},
+{
+"start": 293.58,
+"end": 300.58,
+"text": "which is present in muscle in concentrations roughly 4 times that of ATP. It refossforilates"
+},
+{
+"start": 300.58,
+"end": 308.86,
+"text": "ADP to ATP. The initial use of these two energy sources allows time for other more long term"
+},
+{
+"start": 308.86,
+"end": 315.38,
+"text": "methods of energy reduction to commence. These include glycogen breakdown and glycolysis."
+},
+{
+"start": 315.38,
+"end": 322.38,
+"text": "There is an anaerobic process in which glucose is converted to pyruvate producing two ATP molecules."
+},
+{
+"start": 323.38,
+"end": 328.18,
+"text": "Pyruvate is reduced to lactate which enters the blood and circulates to the liver where"
+},
+{
+"start": 328.18,
+"end": 335.86,
+"text": "it is converted back to pyruvate. Glycogen stores release glucose 6 phosphate which enters"
+},
+{
+"start": 335.86,
+"end": 343.78,
+"text": "the glycolytic pathway increasing activity 1000 fold. Glycogen phosphorylase is the enzyme"
+},
+{
+"start": 343.78,
+"end": 350.54,
+"text": "responsible for releasing the glucose 6 phosphate from stores and this enzyme is activated by"
+},
+{
+"start": 350.54,
+"end": 356.34,
+"text": "the increased calcium concentrations that occur in exercise. Some energy is obtained"
+},
+{
+"start": 356.34,
+"end": 363.86,
+"text": "from gluconeogenesis particularly from recycling lactate. However this contribution is restricted"
+},
+{
+"start": 363.86,
+"end": 370.7,
+"text": "due to the hepatic vasoconstriction that occurs in exercise. In exercise the rate of glycolysis"
+},
+{
+"start": 370.7,
+"end": 376.76,
+"text": "initially exceeds the oxygen supply so lactate accumulates until the cardiovascular system"
+},
+{
+"start": 376.76,
+"end": 383.04,
+"text": "responds and makes the necessary adjustments to increase oxygen supply. During exercise"
+},
+{
+"start": 383.04,
+"end": 389.08,
+"text": "the energy supplies are obtained predominantly from muscle glycogen and fat stores. Glucose"
+},
+{
+"start": 389.08,
+"end": 394.44,
+"text": "from the liver and free fatty acids from adipose tissue make negligible contributions compared"
+},
+{
+"start": 394.44,
+"end": 401.04,
+"text": "to the stores in muscle. Can you summarise the amounts of energy produced per glucose"
+},
+{
+"start": 401.04,
+"end": 409.92,
+"text": "molecule in aerobic and anaerobic conditions? In aerobic conditions a molecule of glucose"
+},
+{
+"start": 409.92,
+"end": 421.0,
+"text": "will yield 38 ATP's or 39 per glucose 6 phosphate obtained from glycogen stores. In anaerobic"
+},
+{
+"start": 421.0,
+"end": 429.72,
+"text": "conditions a molecule of glucose will yield only 3 ATP molecules. Remember folks this material"
+},
+{
+"start": 429.72,
+"end": 435.0,
+"text": "belongs to Dr podcast limited and if you copy it to sell it or distribute it on amongst"
+},
+{
+"start": 435.0,
+"end": 439.36,
+"text": "your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 439.36,
+"end": 448.48,
+"text": "What is an oxygen debt? The oxygen debt refers to the period of increased oxygen consumption"
+},
+{
+"start": 448.48,
+"end": 454.32,
+"text": "that continues after exercise ceases. It is this period of higher oxygen consumption post"
+},
+{
+"start": 454.32,
+"end": 460.56,
+"text": "exercise that is used to repay the oxygen deficit incurred at the start of exercise when"
+},
+{
+"start": 460.56,
+"end": 467.52,
+"text": "the period of anaerobic energy production results in lactate accumulation."
+},
+{
+"start": 467.52,
+"end": 472.28,
+"text": "What are the partial pressures of oxygen at the level of the mitochondria at rest compared"
+},
+{
+"start": 472.28,
+"end": 479.92,
+"text": "to in extreme exercise? Remember if you are asked a specific question like this in your"
+},
+{
+"start": 479.92,
+"end": 485.12,
+"text": "driver and you do not know the answer do not guess if you have no idea and definitely"
+},
+{
+"start": 485.12,
+"end": 490.68,
+"text": "don't start to waffle or avoid answering the question it is acceptable to say I don't know"
+},
+{
+"start": 490.68,
+"end": 497.48,
+"text": "without automatically failing. At rest the partial pressure of oxygen in mitochondria"
+},
+{
+"start": 497.48,
+"end": 506.0,
+"text": "is close to that in venous blood around 2.7 to 4 kilopascals or 20 to 30 millimetres of mercury."
+},
+{
+"start": 506.0,
+"end": 510.84,
+"text": "We exercise the partial pressure of oxygen at the mitochondria level can fall as low"
+},
+{
+"start": 510.84,
+"end": 518.84,
+"text": "as 0.13 kilopascals or 1 millimetre of mercury before mitre conjugal activity is impaired."
+},
+{
+"start": 518.84,
+"end": 527.96,
+"text": "This is called the pasta point. Tell me about VO2 max and the anabolic threshold."
+},
+{
+"start": 527.96,
+"end": 535.96,
+"text": "VO2 max is the maximal oxygen uptake achievable for an individual. It is limited by cardiovascular"
+},
+{
+"start": 536.28,
+"end": 541.08,
+"text": "rather than metabolic or respiratory factors and it increases for an individual as they"
+},
+{
+"start": 541.08,
+"end": 547.36,
+"text": "become fitter. It is calculated by exercising a subject gradually to a maximum level over"
+},
+{
+"start": 547.36,
+"end": 556.16,
+"text": "15 minutes. Levels of exercise can be expressed as a percentage of VO2 max for example low intensity"
+},
+{
+"start": 556.16,
+"end": 563.72,
+"text": "exercise involving VO2 at around 20% of VO2 max are associated with greater fat oxidation"
+},
+{
+"start": 563.72,
+"end": 569.52,
+"text": "than carbohydrate oxidation. With higher intensities of exercise more of the energy"
+},
+{
+"start": 569.52,
+"end": 577.08,
+"text": "is obtained from oxidation of carbohydrates. At around 50 to 70% of the VO2 max the anabolic"
+},
+{
+"start": 577.08,
+"end": 582.64,
+"text": "threshold is reached. This is the point that oxygen delivery can no longer match demand"
+},
+{
+"start": 582.64,
+"end": 589.64,
+"text": "and lactic acid accumulates. Metabolism shifts from aerobic to anaerobic."
+},
+{
+"start": 590.64,
+"end": 596.24,
+"text": "What is the normal resting blood flow to skeletal muscle?"
+},
+{
+"start": 596.24,
+"end": 602.56,
+"text": "The normal resting blood flow to skeletal muscles is 1200 mils per minute which is equivalent"
+},
+{
+"start": 602.56,
+"end": 613.32,
+"text": "to 20.5% of the cardiac output. How does this change during exercise? During exercise the"
+},
+{
+"start": 613.32,
+"end": 619.24,
+"text": "blood flow to skeletal muscles can increase up to 20 fold. In light exercise it may increase"
+},
+{
+"start": 619.24,
+"end": 628.8,
+"text": "to around 4,500 mils per minute which is 47% of the cardiac output and as much as 22,000"
+},
+{
+"start": 628.8,
+"end": 635.8,
+"text": "mils per minute in heavy exercise which would be 88% of the cardiac output."
+},
+{
+"start": 635.8,
+"end": 644.44,
+"text": "How do these changes come about? These changes in skeletal muscle blood flow are brought about"
+},
+{
+"start": 644.44,
+"end": 650.84,
+"text": "by changes in resting muscle arterioles and are constricted by sympathetic tone to maintain"
+},
+{
+"start": 650.84,
+"end": 658.76,
+"text": "the blood flow. At rest, pre-capillary sphincters are closed and large vessels maintain the circulation."
+},
+{
+"start": 658.76,
+"end": 664.36,
+"text": "During exercise the partial pressure of oxygen decreases and that of calm the oxide increases"
+},
+{
+"start": 664.36,
+"end": 671.2,
+"text": "as does temperature, hydrodion and potassium ion concentrations together with ADP. All these"
+},
+{
+"start": 671.2,
+"end": 676.92,
+"text": "factors cause the pre-capillary sphincters to relax increasing total muscle blood flow"
+},
+{
+"start": 676.92,
+"end": 686.48,
+"text": "up to 20 fold. What happens to regional blood flow during exercise?"
+},
+{
+"start": 686.48,
+"end": 691.48,
+"text": "Coronary blood flow increases during exercise to meet the extra oxygen requirement associated"
+},
+{
+"start": 691.48,
+"end": 698.48,
+"text": "with increased cardiac work. The resting coronary blood flow of 250 mils per minute increases"
+},
+{
+"start": 698.48,
+"end": 702.88,
+"text": "to 1,000 mils per minute in heavy exercise."
+},
+{
+"start": 702.88,
+"end": 710.64,
+"text": "Renal blood flow decreases from resting flows of 1,100 mils per minute to 250 mils per minute"
+},
+{
+"start": 710.64,
+"end": 717.76,
+"text": "in heavy exercise. Blood flow to the GI tract also decreases from 1,400 mils per minute"
+},
+{
+"start": 717.76,
+"end": 722.56,
+"text": "to 300 mils per minute. Blood flow to the skin increases to aid with"
+},
+{
+"start": 722.56,
+"end": 728.8,
+"text": "heat loss. Overall in exercise, blood flow to skeletal muscle, coronary vessels in the"
+},
+{
+"start": 728.8,
+"end": 735.2,
+"text": "skin increases at the expense of blood flow to the kidneys and GI tract. Cerebral blood"
+},
+{
+"start": 735.2,
+"end": 741.12,
+"text": "flow does not alter at any level of exercise. It is skeletal muscle blood flow that shows"
+},
+{
+"start": 741.12,
+"end": 746.52,
+"text": "the greatest proportional increase up to 20 fold in very heavy exercise compared to coronary"
+},
+{
+"start": 746.6,
+"end": 752.36,
+"text": "flow which only increases about 4 fold."
+},
+{
+"start": 752.36,
+"end": 758.48,
+"text": "What are the cardiovascular changes that occur during exercise?"
+},
+{
+"start": 758.48,
+"end": 763.56,
+"text": "The cardiac output can increase 5 fold during exercise. There are many factors that contribute"
+},
+{
+"start": 763.56,
+"end": 768.36,
+"text": "to this increase. Venus return to the heart is increased by compression of the veins"
+},
+{
+"start": 768.36,
+"end": 773.4,
+"text": "in contracting muscles. It is also increased by the effect of abdominal contraction that"
+},
+{
+"start": 773.4,
+"end": 779.64,
+"text": "occurs during inspiration and pushes blood out of the abdominal veins in coordination with"
+},
+{
+"start": 779.64,
+"end": 785.48,
+"text": "a drop in intratheracic pressure. Breathing deeper and with an increased rate further enhances"
+},
+{
+"start": 785.48,
+"end": 791.4,
+"text": "this effect. Sympathetic stimulation results in veno constriction also improving venous"
+},
+{
+"start": 791.4,
+"end": 797.48,
+"text": "return to the heart. Peripheral vascular resistance falls due to the action of local metabolites"
+},
+{
+"start": 797.48,
+"end": 804.6,
+"text": "in muscle. This sustains the increased cardiac output. Heart rate increases initially due"
+},
+{
+"start": 804.6,
+"end": 810.6,
+"text": "to decreased vagal tone in proportion with the severity of exercise to around a maximum"
+},
+{
+"start": 810.6,
+"end": 818.28,
+"text": "of 200 beats per minute. Stroke volume also rises with severity of exercise up to a point"
+},
+{
+"start": 818.28,
+"end": 824.36,
+"text": "between medium and severe exercise. After this point it shows only a small further increase"
+},
+{
+"start": 824.36,
+"end": 830.2,
+"text": "before it begins to fall in very extreme exercise as the heart rate exceeds 200 beats"
+},
+{
+"start": 830.2,
+"end": 836.6,
+"text": "per minute. Since tachycardia will restrict diastolic filling time limiting stroke volume."
+},
+{
+"start": 838.12,
+"end": 843.88,
+"text": "Blood pressure increases as exercise severity increases. It is the systolic pressures that"
+},
+{
+"start": 843.88,
+"end": 849.56,
+"text": "increase most and diastolic pressures demonstrate much smaller increases. Therefore pulse pressures"
+},
+{
+"start": 849.64,
+"end": 855.48,
+"text": "widen. These changes occur rapidly at the beginning of exercise and seize abruptly as"
+},
+{
+"start": 855.48,
+"end": 861.32,
+"text": "the exercise stops. This is because of the muscle pump increasing venous return and motor"
+},
+{
+"start": 861.32,
+"end": 868.52,
+"text": "cortical and sympathetic activation. During exercise the increases occur much more slowly"
+},
+{
+"start": 868.52,
+"end": 874.04,
+"text": "and the mechanism controlling the gradual rise in cardiac output is the vasodilatation in muscle"
+},
+{
+"start": 874.04,
+"end": 881.32,
+"text": "and stimulation of the cardiovascular system. What are the respiratory changes that occur during"
+},
+{
+"start": 881.32,
+"end": 888.6,
+"text": "exercise? The respiratory changes in exercise mirror the cardiovascular changes somewhat."
+},
+{
+"start": 889.4,
+"end": 893.96,
+"text": "The tidal volume and respiratory rate rise in proportion to the demand for oxygen and for"
+},
+{
+"start": 893.96,
+"end": 900.28,
+"text": "carbon dioxide elimination. As for cardiac output these changes occur rapidly at the start"
+},
+{
+"start": 900.28,
+"end": 906.76,
+"text": "of exercise then more gradually as exercise intensity increases and they cease abruptly"
+},
+{
+"start": 906.76,
+"end": 912.92,
+"text": "as exercise stops. The ventilation increase is due to stimulation from the respiratory center"
+},
+{
+"start": 912.92,
+"end": 919.88,
+"text": "of the motor cortex and from proprioceptors from moving limbs. The slower gradual rise during"
+},
+{
+"start": 919.88,
+"end": 926.6,
+"text": "exercise is due to the increased sensitivity of the carotid bodies and as lactate builds they"
+},
+{
+"start": 927.0,
+"end": 931.88,
+"text": "receive additional stimulation resulting in a disproportionate rise in minute volume and"
+},
+{
+"start": 931.88,
+"end": 939.24,
+"text": "calm the outside removal. At extreme intense exercise the maximal oxygen consumption is reached"
+},
+{
+"start": 939.24,
+"end": 945.56,
+"text": "and oxygen consumption plateaus. If exercise continues to increase the anabolic threshold"
+},
+{
+"start": 945.56,
+"end": 952.44,
+"text": "will be exceeded and lactate will accumulate. In this situation muscle pH can fall from its"
+},
+{
+"start": 952.44,
+"end": 956.84,
+"text": "normal resting value of 7 to as low as a pH of 6.4."
+},
+{
+"start": 959.0,
+"end": 965.56,
+"text": "Arterial pH can fall to 7.1 and ventilation is stimulated and increases over and above"
+},
+{
+"start": 965.56,
+"end": 977.72,
+"text": "the necessary ventilation to achieve oxygen requirements and CO2 elimination."
+}
+]

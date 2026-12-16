@@ -1,0 +1,507 @@
+[
+{
+"start": 0.0,
+"end": 11.76,
+"text": "It is common for candidates to panic as soon as statistics is mentioned, but as long as"
+},
+{
+"start": 11.76,
+"end": 17.2,
+"text": "you know the basics you will do well in these questions. Just keep it simple and concise."
+},
+{
+"start": 17.2,
+"end": 21.12,
+"text": "Don't worry if you can't remember complicated formulas as long as you know the principles"
+},
+{
+"start": 21.12,
+"end": 24.28,
+"text": "you will pass."
+},
+{
+"start": 24.28,
+"end": 29.36,
+"text": "Which different types of data are you aware of?"
+},
+{
+"start": 29.36,
+"end": 35.8,
+"text": "Try your answer and then describe each different type of data in a logical manner."
+},
+{
+"start": 35.8,
+"end": 41.96,
+"text": "The two main types of data are quantitative data and qualitative data. Qualitative data"
+},
+{
+"start": 41.96,
+"end": 48.84,
+"text": "is not numerical and is usually just names or labels. Examples of qualitative data include"
+},
+{
+"start": 48.84,
+"end": 56.0,
+"text": "ASA grade, type of operation, pain scores or hair colour. Qualitative data can be further"
+},
+{
+"start": 56.0,
+"end": 62.48,
+"text": "classified into nominal data and ordinal data. Nominal data is mutually exclusive with"
+},
+{
+"start": 62.48,
+"end": 69.64,
+"text": "no logical order such as hair colour and type of operation. Ordinal data as the name suggests"
+},
+{
+"start": 69.64,
+"end": 76.44,
+"text": "has an intrinsic order such as pain scores and ASA grades."
+},
+{
+"start": 76.44,
+"end": 81.44,
+"text": "Quantitative data is numerical in value and the variable represents a value on a continuous"
+},
+{
+"start": 81.44,
+"end": 88.36,
+"text": "scale. Examples of quantitative data are heart rate, blood pressure and height. There"
+},
+{
+"start": 88.36,
+"end": 95.28,
+"text": "are further subclassifications of quantitative data such as discrete data, continuous data,"
+},
+{
+"start": 95.28,
+"end": 103.2,
+"text": "interval data and ratio data. Discrete data can only vary by a set amount such as the number"
+},
+{
+"start": 103.2,
+"end": 109.56,
+"text": "of children you have as it is not actually possible to have 2.4 children. This is in contrast"
+},
+{
+"start": 109.56,
+"end": 116.6,
+"text": "to continuous data which can take any number such as height, blood pressure and age. After"
+},
+{
+"start": 116.6,
+"end": 122.96,
+"text": "all it is possible to have a heart rate of 75.45 beats per minute or a systolic blood pressure"
+},
+{
+"start": 122.96,
+"end": 130.84,
+"text": "of 120.38 mm and mercury. Interval data occurs when the zero point on the scale is simply"
+},
+{
+"start": 130.84,
+"end": 137.2,
+"text": "another point and doesn't mean no measurement. An example of interval data is temperature"
+},
+{
+"start": 137.2,
+"end": 143.6,
+"text": "using the degrees Celsius scale where zero degrees Celsius does not mean no temperature"
+},
+{
+"start": 143.6,
+"end": 150.76,
+"text": "but describes how cold the substance is. In contrast if zero truly does mean no measurement"
+},
+{
+"start": 150.76,
+"end": 158.24,
+"text": "such as with heart rate or height then the data is described as being ratio data."
+},
+{
+"start": 158.24,
+"end": 165.04,
+"text": "How would you display qualitative data in graphical form? This is actually a simple question"
+},
+{
+"start": 165.04,
+"end": 171.24,
+"text": "to not let them confuse you. It is really as simple as you think it is."
+},
+{
+"start": 171.24,
+"end": 177.0,
+"text": "As qualitative data is not numerical but each variable has a label. It is best displayed"
+},
+{
+"start": 177.0,
+"end": 183.2,
+"text": "initially in a frequency table before being depicted as a bar chart or pie chart. Each"
+},
+{
+"start": 183.2,
+"end": 189.6,
+"text": "variable can be given a percentage of overall observations. For example 22% of people studied"
+},
+{
+"start": 189.6,
+"end": 197.12,
+"text": "were redheads whilst 54% were blonde. In general how do we describe quantitative"
+},
+{
+"start": 197.12,
+"end": 202.72,
+"text": "data? In data that is normally distributed we tend"
+},
+{
+"start": 202.72,
+"end": 208.56,
+"text": "to use the mean to describe the central tendency and the variance or the standard deviation"
+},
+{
+"start": 208.56,
+"end": 214.96,
+"text": "to describe the variation. Whilst in data that follows a non-normal distribution the central"
+},
+{
+"start": 215.04,
+"end": 220.56,
+"text": "tendency is described by the median and the interquartile range gives an idea of the scatter"
+},
+{
+"start": 220.56,
+"end": 227.72,
+"text": "about this point. What do you mean by a normal distribution and a non-normal distribution"
+},
+{
+"start": 227.72,
+"end": 235.8,
+"text": "of data? A distribution curve can be created by plotting the observed values on the x axis"
+},
+{
+"start": 235.8,
+"end": 241.76,
+"text": "and the frequency on the y axis. If data is normally distributed the distribution curve"
+},
+{
+"start": 241.76,
+"end": 248.96,
+"text": "is symmetrical and bell shaped. In a normal distribution the mean, the mode and the median"
+},
+{
+"start": 248.96,
+"end": 254.6,
+"text": "are all the same. This data can be described as parametric."
+},
+{
+"start": 254.6,
+"end": 260.4,
+"text": "Data is described as being non-normal or non-parametric if the distribution curve is not a symmetrical"
+},
+{
+"start": 260.4,
+"end": 267.36,
+"text": "bell shape. Instead the curve may be skewed in either direction or maybe by modal. If the"
+},
+{
+"start": 267.36,
+"end": 273.8,
+"text": "tail of skewed data extends to the right this is called a right or positive skew. On"
+},
+{
+"start": 273.8,
+"end": 279.2,
+"text": "the other hand if the tail of the skewed data extends to the left it is called a left or"
+},
+{
+"start": 279.2,
+"end": 285.12,
+"text": "negative skew. If data is skewed the mean, the mode and the"
+},
+{
+"start": 285.12,
+"end": 291.08,
+"text": "median are no longer the same. The mode which is the most frequently occurring value is"
+},
+{
+"start": 291.08,
+"end": 296.24,
+"text": "always the peak of the curve. The median which is the value where there are equal numbers"
+},
+{
+"start": 296.24,
+"end": 302.52,
+"text": "or results both below and above it moves towards the tail of the skewed data. The mean"
+},
+{
+"start": 302.52,
+"end": 307.68,
+"text": "which is the average of all the results is also pulled in the same direction as the tail"
+},
+{
+"start": 307.68,
+"end": 313.88,
+"text": "of skewed data because of the few erroneous results."
+},
+{
+"start": 319.08,
+"end": 324.16,
+"text": "or distribute it on amongst your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 324.16,
+"end": 331.96,
+"text": "How do you calculate the variance? To answer this question don't just write"
+},
+{
+"start": 331.96,
+"end": 336.4,
+"text": "out the formula you also need to demonstrate a good understanding about how you actually"
+},
+{
+"start": 336.4,
+"end": 345.12,
+"text": "calculate it. So first write down the formula then explain the terms and what they mean."
+},
+{
+"start": 345.12,
+"end": 350.36,
+"text": "To calculate the variance of data first you must work out the mean."
+},
+{
+"start": 350.36,
+"end": 356.2,
+"text": "Next you work out the difference of each individual result from the mean and then square it to"
+},
+{
+"start": 356.2,
+"end": 364.2,
+"text": "remove the negative values. For example if the mean is 5 and two of the"
+},
+{
+"start": 364.2,
+"end": 373.36,
+"text": "results are 7 and 3 then the calculations are 7-5 the mean which equals 2. You then square"
+},
+{
+"start": 373.36,
+"end": 381.48,
+"text": "this value which equals 4. Next do 3-5 which is minus 2 then square it"
+},
+{
+"start": 381.48,
+"end": 385.88,
+"text": "which equals 4. Once you have done this calculation with all"
+},
+{
+"start": 385.88,
+"end": 392.2,
+"text": "of the individual values you add them all together. Next divide this number by the degrees"
+},
+{
+"start": 392.2,
+"end": 400.28,
+"text": "of freedom which is the number of observations minus 1 or n minus 1. The formula is the sum"
+},
+{
+"start": 400.28,
+"end": 408.24,
+"text": "of the measured values minus the mean squared divided by the degrees of freedom."
+},
+{
+"start": 408.24,
+"end": 414.6,
+"text": "What is standard deviation? As we have already mentioned the central"
+},
+{
+"start": 414.6,
+"end": 420.6,
+"text": "tendency of parametric data is described by the mean and the variation around the mean"
+},
+{
+"start": 420.6,
+"end": 426.8,
+"text": "described as the variance or the standard deviation. The standard deviation is calculated"
+},
+{
+"start": 426.8,
+"end": 431.56,
+"text": "by the square root of the variance and is used more frequently because it describes"
+},
+{
+"start": 431.56,
+"end": 439.24,
+"text": "the data very conveniently. 68% of the population will fall within one standard deviation either"
+},
+{
+"start": 439.24,
+"end": 448.72,
+"text": "side of the mean, 96% within two standard deviations of the mean and 99% within three standard deviations"
+},
+{
+"start": 448.72,
+"end": 456.28,
+"text": "of the mean. What is the standard error of the mean?"
+},
+{
+"start": 456.28,
+"end": 460.84,
+"text": "It is easy to get confused about the standard error of the mean. Take some time to read about"
+},
+{
+"start": 460.84,
+"end": 468.2,
+"text": "it and understand it fully as it is crucial to statistical data interpretation."
+},
+{
+"start": 468.2,
+"end": 473.32,
+"text": "The standard error of the mean is used to determine whether the mean of the sample reflects the"
+},
+{
+"start": 473.32,
+"end": 480.56,
+"text": "mean of the true population. For example, imagine you have calculated the height of 108 year"
+},
+{
+"start": 480.56,
+"end": 487.6,
+"text": "old girls. Yet the true population of 8 year old girls is 10,000. By calculating the standard"
+},
+{
+"start": 487.6,
+"end": 492.64,
+"text": "error of the mean, you are able to show how the mean of your small sample reflects the mean"
+},
+{
+"start": 492.64,
+"end": 498.96,
+"text": "of the whole population. It is inherent that the larger the sample size, the more likely"
+},
+{
+"start": 498.96,
+"end": 505.04,
+"text": "the mean is to reflect the mean of the true population. Also, if the standard deviation"
+},
+{
+"start": 505.04,
+"end": 510.36,
+"text": "is small and hence the variance around the mean is small, then again, you can be more"
+},
+{
+"start": 510.36,
+"end": 517.32,
+"text": "confident that the mean of the sample is close to the mean of the true population."
+},
+{
+"start": 517.32,
+"end": 522.56,
+"text": "The standard error of the mean is calculated by dividing the standard deviation by the square"
+},
+{
+"start": 522.56,
+"end": 528.44,
+"text": "root of the degrees of freedom. The standard error of the mean can be thought of as the"
+},
+{
+"start": 528.44,
+"end": 535.24,
+"text": "standard deviation of the mean. So it can be said that 68% of sample means lie within"
+},
+{
+"start": 535.24,
+"end": 541.96,
+"text": "one standard error of the true population mean and 96% of sample means will lie within two"
+},
+{
+"start": 541.96,
+"end": 552.2,
+"text": "standard errors of the true population mean. What are confidence limits? Confidence limits"
+},
+{
+"start": 552.2,
+"end": 558.36,
+"text": "are related to the standard error of the mean. A sample mean will only lie outside two"
+},
+{
+"start": 558.36,
+"end": 568.12,
+"text": "or more accurately 1.96 standard errors, 5% of the time. Therefore, we can be 95% confident"
+},
+{
+"start": 568.12,
+"end": 574.44,
+"text": "that the sample mean does in fact reflect the population mean. The range between two standard"
+},
+{
+"start": 574.44,
+"end": 580.36,
+"text": "errors below the mean to two standard errors above the mean is called the confidence interval"
+},
+{
+"start": 580.36,
+"end": 585.76,
+"text": "and values are to either end the confidence limits. The confidence limits have the same"
+},
+{
+"start": 585.76,
+"end": 592.2,
+"text": "value as the data measurements which make them much easier to interpret."
+},
+{
+"start": 592.2,
+"end": 598.28,
+"text": "Can you use standard error of the mean for non-parametric data?"
+},
+{
+"start": 598.28,
+"end": 602.32,
+"text": "This question is clearly nonsense and they are just trying to confuse you, don't let"
+},
+{
+"start": 602.32,
+"end": 609.04,
+"text": "them. No, for data that is skewed the standard deviation"
+},
+{
+"start": 609.04,
+"end": 614.48,
+"text": "does not accurately reflect the variation of the data around the mean. Therefore, it"
+},
+{
+"start": 614.48,
+"end": 621.88,
+"text": "is impossible to calculate the standard error of the mean. Instead, the non-parametric data"
+},
+{
+"start": 621.88,
+"end": 627.76,
+"text": "we tend to quote a range which contains 50% of the results. The median is the value at"
+},
+{
+"start": 627.76,
+"end": 634.4,
+"text": "which 50% of the results are above and 50% are below. There are two other points which"
+},
+{
+"start": 634.48,
+"end": 640.56,
+"text": "are relevant, the 25th centile and the 75th centile."
+},
+{
+"start": 640.56,
+"end": 647.64,
+"text": "The 25th centile is a point at which 25% of the subjects lie below and the 75th centile"
+},
+{
+"start": 647.64,
+"end": 653.84,
+"text": "is the value at which 25% of the results are above. The range between these two values"
+},
+{
+"start": 653.84,
+"end": 655.84,
+"text": "is called the interquartile range."
+}
+]

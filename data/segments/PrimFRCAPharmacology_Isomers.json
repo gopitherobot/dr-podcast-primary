@@ -1,0 +1,482 @@
+[
+{
+"start": 0.0,
+"end": 14.04,
+"text": "This is a common question, and it is important to have a succinct answer. Most people know"
+},
+{
+"start": 14.04,
+"end": 20.72,
+"text": "what isomers are but are unable to give a good definition, make sure you can. Isomers"
+},
+{
+"start": 20.72,
+"end": 26.48,
+"text": "are chemical compounds which have the same molecular formula and therefore the same molecular"
+},
+{
+"start": 26.48,
+"end": 33.76,
+"text": "weight but have a different structural arrangement. As a result of the different structural"
+},
+{
+"start": 33.76,
+"end": 38.84,
+"text": "arrangements they have different physical or chemical properties."
+},
+{
+"start": 38.84,
+"end": 42.32,
+"text": "What are the different types of isomers?"
+},
+{
+"start": 42.32,
+"end": 46.2,
+"text": "Regardless of how well they know it, it is common for candidates to get confused about"
+},
+{
+"start": 46.2,
+"end": 51.4,
+"text": "the different types of isomers in the exam. Think it through carefully before answering."
+},
+{
+"start": 51.4,
+"end": 55.76,
+"text": "In addition you may find it helpful to write down the different classes and their subdivisions"
+},
+{
+"start": 55.76,
+"end": 59.04,
+"text": "as you are explaining it."
+},
+{
+"start": 59.04,
+"end": 66.36,
+"text": "There are two main classes of isomers, structural isomers and stereoisomers. Structural isomers"
+},
+{
+"start": 66.36,
+"end": 72.68,
+"text": "have identical chemical formulae but a different order of atomic bonds, hence they have different"
+},
+{
+"start": 72.68,
+"end": 79.56,
+"text": "chemical structures. Depending on the degree of structural similarity between the two isomers"
+},
+{
+"start": 79.64,
+"end": 86.2,
+"text": "their pharmacological effect may range from identical to markedly different. Structural"
+},
+{
+"start": 86.2,
+"end": 94.0,
+"text": "isomers can be further subclassified as chain structuralizomers, positional structuralizomers"
+},
+{
+"start": 94.0,
+"end": 103.4,
+"text": "and dynamic structuralizomers also called tautomerism. Stereoisomers have both the same atoms and the"
+},
+{
+"start": 103.44,
+"end": 110.44,
+"text": "same bond structures as each other but they have a different three-dimensional configuration."
+},
+{
+"start": 112.36,
+"end": 119.36,
+"text": "Stereoisomers can be subclassified as optical stereoisomers and geometric stereoisomers."
+},
+{
+"start": 123.0,
+"end": 128.08,
+"text": "Can you tell me more about the different types of structural isomers?"
+},
+{
+"start": 128.08,
+"end": 135.08,
+"text": "The three different types of structuralizomers are chain structuralizomers, positional structuralizomers"
+},
+{
+"start": 135.36,
+"end": 142.52,
+"text": "and dynamic structuralizomers. Chainizomers are compounds where the carbon chain alters"
+},
+{
+"start": 142.52,
+"end": 149.52,
+"text": "but the function groups remain the same. Butane and isobutene are an example of chain structuralizomers."
+},
+{
+"start": 150.52,
+"end": 156.52,
+"text": "Position structuralizomers in contrast to chain structuralizomers have the same basic"
+},
+{
+"start": 156.52,
+"end": 163.52,
+"text": "chain structure but the functional groups are in different positions. Isoflurane and"
+},
+{
+"start": 163.52,
+"end": 170.52,
+"text": "enflurane are examples of position structuralizomers. Dynamic structuralizomers or tautomerism is"
+},
+{
+"start": 172.52,
+"end": 178.52,
+"text": "the term given when a molecule exists in two different forms, often depending on the physical"
+},
+{
+"start": 179.52,
+"end": 186.52,
+"text": "environment. For example, midazolam is ionized at pH of four but changes structure by forming"
+},
+{
+"start": 187.84,
+"end": 194.84,
+"text": "a seven-membered ring unionized at a physiological pH, rendering it lipid soluble."
+},
+{
+"start": 196.12,
+"end": 201.32,
+"text": "Can you give some examples of stereoisomers?"
+},
+{
+"start": 201.32,
+"end": 207.32,
+"text": "As I mentioned earlier, there are two types of stereoisomers, geometric and optical. Geometric"
+},
+{
+"start": 207.32,
+"end": 213.8,
+"text": "isomers have the same chemical constituents and the same covalent bonds but a difference"
+},
+{
+"start": 213.8,
+"end": 220.48,
+"text": "in the spatial arrangement of atoms. Geometric isomers occur when a molecule has two dissimilar"
+},
+{
+"start": 220.48,
+"end": 227.64,
+"text": "groups attached to two carbon atoms, linked either by a double bond or a ring structure."
+},
+{
+"start": 227.64,
+"end": 233.04,
+"text": "If the two groups of atoms are on the same side of the covalent bond or ring, then this"
+},
+{
+"start": 233.12,
+"end": 239.2,
+"text": "arrangement is called cis. However, if the atoms are on opposite sides of the covalent"
+},
+{
+"start": 239.2,
+"end": 246.2,
+"text": "bond or ring, then this is called trans. Mivacurium contains three geometric isomers."
+},
+{
+"start": 247.36,
+"end": 254.36,
+"text": "The majority of the solution is the trans trans isomer. A third is the trans cis isomer and"
+},
+{
+"start": 254.36,
+"end": 261.36,
+"text": "only six percent is the cis cis isomer. Atrocurium has ten stereoisomers, of which cis atrocurium"
+},
+{
+"start": 262.36,
+"end": 269.36,
+"text": "is one of them. Opticalizomers are molecules which appear to be mirror images of each other"
+},
+{
+"start": 269.36,
+"end": 274.36,
+"text": "and could not be superimposed. They will contain at least one chiral center."
+},
+{
+"start": 278.36,
+"end": 280.36,
+"text": "What is a chiral center?"
+},
+{
+"start": 283.36,
+"end": 289.36,
+"text": "A chiral center is a carbon atom or a quaternary nitrogen surrounded by four different chemical"
+},
+{
+"start": 290.36,
+"end": 297.36,
+"text": "groups. The different groups are arranged around the central carbon. One group extends vertically"
+},
+{
+"start": 297.36,
+"end": 304.36,
+"text": "from carbon atom, while the other three groups point to the vertices of the tetrahedron."
+},
+{
+"start": 305.36,
+"end": 310.36,
+"text": "This arrangement means that there are two possible arrangements of the atoms, which are mirror"
+},
+{
+"start": 310.36,
+"end": 315.36,
+"text": "images of each other and therefore cannot be superimposed."
+},
+{
+"start": 315.36,
+"end": 321.36,
+"text": "This is often described as the property of handedness, and in fact the word chiral originates"
+},
+{
+"start": 321.36,
+"end": 328.36,
+"text": "from the Greek word for hand. The right hand is a mirror image of the left hand, yet they"
+},
+{
+"start": 328.36,
+"end": 335.36,
+"text": "cannot be superimposed. All optical stereoisomers are optically active, which means that they"
+},
+{
+"start": 335.36,
+"end": 342.36,
+"text": "will rotate the plane of polarized light. One isomer will rotate the light to the left,"
+},
+{
+"start": 342.36,
+"end": 349.36,
+"text": "and the other will rotate it to the right. Another name for optical stereoisomers is enantiomers."
+},
+{
+"start": 352.36,
+"end": 361.36,
+"text": "Optical stereoisomers have the same pharmacochemical properties, such as the boiling point, density,"
+},
+{
+"start": 361.36,
+"end": 367.36,
+"text": "and color. So if the drag action depends on these pharmacochemical properties, then all"
+},
+{
+"start": 367.36,
+"end": 374.36,
+"text": "the enantiomers can be expected to have similar actions. However, if the action of the drug"
+},
+{
+"start": 374.36,
+"end": 380.36,
+"text": "depends on binding to a receptor, then the conformational differences of the enantiomers"
+},
+{
+"start": 380.36,
+"end": 387.36,
+"text": "will lead to marked differences in the activity of the different optical isomers."
+},
+{
+"start": 393.36,
+"end": 398.36,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 398.36,
+"end": 404.36,
+"text": "How are different optical stereoisomers named?"
+},
+{
+"start": 404.36,
+"end": 411.36,
+"text": "Optical stereoisomers were previously named according to which way they rotated plane"
+},
+{
+"start": 411.36,
+"end": 418.36,
+"text": "polarized light. Dextro-rotatory to the right and levo-rotatory to the left."
+},
+{
+"start": 419.36,
+"end": 425.36,
+"text": "This naming system has now been replaced by the absolute arrangement of the atoms of the four groups"
+},
+{
+"start": 425.36,
+"end": 431.36,
+"text": "surrounding the carbon atom. It requires knowledge about the atomic numbers for the atoms."
+},
+{
+"start": 431.36,
+"end": 437.36,
+"text": "Firstly, the atom of the lowest atomic number is identified, and the observer imagines"
+},
+{
+"start": 437.36,
+"end": 444.36,
+"text": "this lies behind the plane of the page. The other three atoms now line on this plane"
+},
+{
+"start": 444.36,
+"end": 450.36,
+"text": "and their atomic number identified. If their atomic numbers descend in a clockwise fashion,"
+},
+{
+"start": 450.36,
+"end": 457.36,
+"text": "then they are labelled R or rectus. If they descend in an anti-clockwise manner,"
+},
+{
+"start": 457.36,
+"end": 461.36,
+"text": "then they are labelled S for sinister."
+},
+{
+"start": 461.36,
+"end": 465.36,
+"text": "What is a racemic mixture?"
+},
+{
+"start": 465.36,
+"end": 471.36,
+"text": "A racemic solution is one that contains equal proportions of different enantiomers."
+},
+{
+"start": 471.36,
+"end": 478.36,
+"text": "Examples of racemic mixtures that we use frequently in anesthesia include the volatile agents"
+},
+{
+"start": 478.36,
+"end": 485.36,
+"text": "with the exception of cevo-flurane, the local anesthetic bupivacane and atropine."
+},
+{
+"start": 485.36,
+"end": 491.36,
+"text": "In racemic mixtures, even though there are equal proportions of two different enantiomers,"
+},
+{
+"start": 491.36,
+"end": 495.36,
+"text": "one of the enantiomers may be responsible for all the side effects,"
+},
+{
+"start": 495.36,
+"end": 501.36,
+"text": "whilst the other enantiomers may confer the majority of the activity of the drug."
+},
+{
+"start": 501.36,
+"end": 506.36,
+"text": "What is an enantiopure preparation?"
+},
+{
+"start": 506.36,
+"end": 511.36,
+"text": "This is a preparation of a drug which only contains one enantiomer."
+},
+{
+"start": 511.36,
+"end": 518.36,
+"text": "In general, the sinister or S form has a better pharmacokinetic and pharmacodynamic profile"
+},
+{
+"start": 518.36,
+"end": 521.36,
+"text": "than the rectus or R form."
+},
+{
+"start": 521.36,
+"end": 527.36,
+"text": "Recently, S bupivacane, S-ropivacane and S ketamine have become widely available"
+},
+{
+"start": 527.36,
+"end": 535.36,
+"text": "and have a much better side effect profile than the forms which contain the R isomer as well."
+},
+{
+"start": 535.36,
+"end": 539.36,
+"text": "What are diastereoisomers?"
+},
+{
+"start": 539.36,
+"end": 544.36,
+"text": "Diastereoisomers are compounds which contain more than one chiral center,"
+},
+{
+"start": 544.36,
+"end": 548.36,
+"text": "so there are multiple stereoisomers."
+},
+{
+"start": 548.36,
+"end": 554.36,
+"text": "These isomers are not mirror images of each other, therefore cannot be called enantiomers."
+},
+{
+"start": 554.36,
+"end": 561.36,
+"text": "Atracurium contains four chiral centers, two of which are carbon atoms,"
+},
+{
+"start": 561.36,
+"end": 565.36,
+"text": "whilst the other two are quaternary nitrogen atoms."
+},
+{
+"start": 565.36,
+"end": 571.36,
+"text": "As a result, atracurium contains ten different three-dimensional structures,"
+},
+{
+"start": 571.36,
+"end": 575.36,
+"text": "one of which is cis-atracurium."
+},
+{
+"start": 575.36,
+"end": 579.36,
+"text": "Do physiological enantiomers exist?"
+},
+{
+"start": 579.36,
+"end": 585.36,
+"text": "In the body, compounds with a chiral center normally exist as single isomers."
+},
+{
+"start": 585.36,
+"end": 592.36,
+"text": "This is because the enzymes involved in their production normally only produce one conformation."
+},
+{
+"start": 592.36,
+"end": 598.36,
+"text": "For example, naturally occurring carbohydrates are dextrorotatory,"
+},
+{
+"start": 598.36,
+"end": 601.36,
+"text": "so they rotate light to the right."
+},
+{
+"start": 601.36,
+"end": 606.36,
+"text": "For example, glucose exists naturally in the body as D-glucose,"
+},
+{
+"start": 606.36,
+"end": 609.36,
+"text": "which is the dextrorotatory enantiomer."
+},
+{
+"start": 609.36,
+"end": 614.36,
+"text": "Interestingly, this is why it is often called dextrose."
+}
+]

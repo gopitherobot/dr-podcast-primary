@@ -1,0 +1,487 @@
+[
+{
+"start": 0.0,
+"end": 12.08,
+"text": "It would be helpful to your learning to listen to the spinal cord podcast in conjunction with"
+},
+{
+"start": 12.08,
+"end": 17.26,
+"text": "this podcast on the reflex arc. You must be able to draw a cross-section of the spinal"
+},
+{
+"start": 17.26,
+"end": 22.6,
+"text": "cord, labelling and explaining parts of the white and grey matter. You should also be"
+},
+{
+"start": 22.6,
+"end": 27.56,
+"text": "able to draw a diagrammatic representation of the various motor and sensory pathways in"
+},
+{
+"start": 27.56,
+"end": 38.72,
+"text": "reflex arcs. What is a reflex arc? A reflex arc is a pathway involving the nervous system"
+},
+{
+"start": 38.72,
+"end": 45.44,
+"text": "resulting in a predictable repetitive response to a particular sensory input and generally"
+},
+{
+"start": 45.44,
+"end": 54.24,
+"text": "not involving voluntary control. The pathway consists of a sense organ, an afferent neuron,"
+},
+{
+"start": 54.24,
+"end": 62.88,
+"text": "spinal more synapses, an efferent neuron and an effector. Can you tell me a little more"
+},
+{
+"start": 62.88,
+"end": 69.96,
+"text": "about different types of reflex arc? The reflex arc can be classified according"
+},
+{
+"start": 69.96,
+"end": 76.28,
+"text": "to its complexity, that is the number of synapses involved. They can be monosynaptic"
+},
+{
+"start": 76.28,
+"end": 83.28,
+"text": "such as stretch reflexes or polysynaptic with two or more synapses such as the withdrawal"
+},
+{
+"start": 83.28,
+"end": 90.44,
+"text": "reflex. Activation of a simple reflex may have widespread effects due to ascending, descending"
+},
+{
+"start": 90.44,
+"end": 98.04,
+"text": "pathways and excitatory and inhibitory interneuron involvement. In addition to involving skeletal"
+},
+{
+"start": 98.04,
+"end": 104.88,
+"text": "muscle, reflex arcs are the basis of the functioning of the autonomic nervous system. They can"
+},
+{
+"start": 104.88,
+"end": 109.92,
+"text": "be classified according to the source of the afferent input which may be from the autonomic"
+},
+{
+"start": 109.92,
+"end": 117.48,
+"text": "nervous system, for example a tachycardia in response to baroreceptor stimulation in hypotension"
+},
+{
+"start": 117.48,
+"end": 125.52,
+"text": "or the central nervous system such as a vasovagal episode in response to unpleasant visual stimuli."
+},
+{
+"start": 125.52,
+"end": 131.16,
+"text": "The autonomic reflex arcs can also be classified according to whether the efferent limb is part"
+},
+{
+"start": 131.16,
+"end": 137.96,
+"text": "of the parasympathetic or the sympathetic nervous system."
+},
+{
+"start": 137.96,
+"end": 145.84,
+"text": "Give an example of a monosynaptic reflex arc. You should be able to draw a basic reflex arc"
+},
+{
+"start": 145.84,
+"end": 152.6,
+"text": "and talk through it to help you answer such questions. An example of the simplest type"
+},
+{
+"start": 152.6,
+"end": 160.8,
+"text": "of reflex arc, a monosynaptic reflex arc is the knee jerk. The sense organ is a muscle spindle"
+},
+{
+"start": 160.8,
+"end": 167.92,
+"text": "which is stimulated by passive stretching of the muscle. Then a group 1A afferent neuron"
+},
+{
+"start": 167.92,
+"end": 174.2,
+"text": "transmits an impulse straight to the ventral horn of the spinal cord. Here there is a synapse"
+},
+{
+"start": 174.2,
+"end": 182.12,
+"text": "directly onto an alpha motor neuron which results in activation of extrafusal muscle fibres"
+},
+{
+"start": 182.12,
+"end": 190.68,
+"text": "and contraction of the quadriceps muscle. The excitatory transmitter released is glutamate"
+},
+{
+"start": 190.68,
+"end": 199.6,
+"text": "which produces an excitatory postsynaptic potential. These EPSPs sum 8 to generate a"
+},
+{
+"start": 199.6,
+"end": 208.52,
+"text": "motor neuron action potential. The afferent neuron also synapses on an inhibitory interneuron"
+},
+{
+"start": 208.52,
+"end": 217.2,
+"text": "which relaxes the opposing muscle group allowing the unopposed contraction of the quadriceps."
+},
+{
+"start": 217.2,
+"end": 224.68,
+"text": "The neurotransmitter released at inhibitory interneuron is glycine which hyperpolarizes"
+},
+{
+"start": 224.68,
+"end": 233.08,
+"text": "the motor neuron membrane by opening chloride channels. This produces an inhibitory postsynaptic"
+},
+{
+"start": 249.04,
+"end": 256.12,
+"text": "Tell me more about muscle spindles and how they work. A quick sketch of a muscle spindle"
+},
+{
+"start": 256.12,
+"end": 263.8,
+"text": "would be helpful to illustrate this answer. Muscle spindles are capsules of fibres present"
+},
+{
+"start": 263.8,
+"end": 270.68,
+"text": "in skeletal muscle that detect muscle length and movement. Their fibres are called intrafusal"
+},
+{
+"start": 270.68,
+"end": 277.04,
+"text": "fibres and are parallel and attached to the skeletal muscle fibres also called extrafusal"
+},
+{
+"start": 277.04,
+"end": 285.76,
+"text": "fibres. The intrafusal fibres are modified muscle fibres which contractile ends but essential"
+},
+{
+"start": 285.76,
+"end": 292.6,
+"text": "non-contractile portion and each spindle contains 3 to 10 such fibres enclosed in a collagen"
+},
+{
+"start": 292.6,
+"end": 301.84,
+"text": "sheath. There are 3 types of intrafusal fibres, the dynamic nuclear bag or bag 1 fibres,"
+},
+{
+"start": 301.84,
+"end": 310.12,
+"text": "the static nuclear bag or bag 2 fibres and the nuclear chain fibres. The muscle spindles"
+},
+{
+"start": 310.12,
+"end": 317.32,
+"text": "have sensory and motor innovation. There are 2 centuries supplies to each spindle primary"
+},
+{
+"start": 317.32,
+"end": 323.8,
+"text": "and secondary afferents. They terminate on the central non-contractile element of the"
+},
+{
+"start": 323.8,
+"end": 330.88,
+"text": "intrafusal fibres. Primary afferents are also known as 1A or dynamic fibres and are more"
+},
+{
+"start": 330.88,
+"end": 338.16,
+"text": "sensitive to rate of change of fibre length. They connect to nuclear bag and nuclear chain"
+},
+{
+"start": 338.16,
+"end": 346.56,
+"text": "fibres at junctions called annual spiral endings. They are the larger and faster fibres and"
+},
+{
+"start": 346.6,
+"end": 351.96,
+"text": "fire when the muscle is stretching but adapt and stop firing when the muscle stops changing"
+},
+{
+"start": 351.96,
+"end": 358.68,
+"text": "in length, therefore conveying proprioceptive information about the rate of change of the"
+},
+{
+"start": 358.68,
+"end": 367.48,
+"text": "muscle concerned. Secondary afferents are also known as 2 or static fibres and are more"
+},
+{
+"start": 367.48,
+"end": 375.56,
+"text": "sensitive to absolute fibre length. The motor innovation is by gamma motor neurons"
+},
+{
+"start": 375.56,
+"end": 381.36,
+"text": "which cause a slight contraction in the ends of the fibres when activated. The gamma motor"
+},
+{
+"start": 381.36,
+"end": 388.56,
+"text": "neurons are classified according to the intrafusal fibres they innervate. Static motor neurons"
+},
+{
+"start": 388.56,
+"end": 394.8,
+"text": "innervate the nuclear chain or bag 2 fibres and dynamic motor neurons innervate the bag"
+},
+{
+"start": 394.8,
+"end": 403.32,
+"text": "1 fibres and increase sensitivity of the 1A afferent fibres."
+},
+{
+"start": 403.32,
+"end": 410.08,
+"text": "The gamma motor neuron does not supplement overall muscle contraction. It modifies the"
+},
+{
+"start": 410.08,
+"end": 417.24,
+"text": "sensitivity of the muscle spindle to stretch. At the gamma motor neuron neuromuscular junction"
+},
+{
+"start": 417.24,
+"end": 425.48,
+"text": "when acetylcholine is released the contractile end portions of the intrafusal fibres contract."
+},
+{
+"start": 425.48,
+"end": 431.76,
+"text": "This stretches the non-contractile central portion of the fibre and opens stretch sensitive ion"
+},
+{
+"start": 431.76,
+"end": 439.32,
+"text": "channels on the afferent axons positioned on the central part of the intrafusal fibre."
+},
+{
+"start": 439.32,
+"end": 445.24,
+"text": "These channels allow entry of sodium therefore increasing the resting potential and making"
+},
+{
+"start": 445.24,
+"end": 453.76,
+"text": "an action potential more likely therefore increasing fibre sensitivity."
+},
+{
+"start": 453.76,
+"end": 464.0,
+"text": "What are the different types of motor neuron? Define and classify. A motor neuron is a neuron"
+},
+{
+"start": 464.0,
+"end": 469.32,
+"text": "that originates in the central nervous system and extends its axon into the periphery to"
+},
+{
+"start": 469.32,
+"end": 477.08,
+"text": "innervate skeletal muscle directly or indirectly. Motor neurons can be classified as upper motor"
+},
+{
+"start": 477.08,
+"end": 483.16,
+"text": "neurons or lower motor neurons. Upper motor neurons are neurons of the motor pathways in"
+},
+{
+"start": 483.16,
+"end": 489.4,
+"text": "the central nervous system. Lower motor neurons are neurons that directly innervate muscle."
+},
+{
+"start": 489.4,
+"end": 496.0,
+"text": "A lower motor neuron is often referred to as an efferent neuron and there are two types"
+},
+{
+"start": 496.0,
+"end": 503.76,
+"text": "alpha and gamma. Alpha motor neurons are large with axons of 10 to 20 micrometres in diameter"
+},
+{
+"start": 503.76,
+"end": 511.16,
+"text": "and innervate the extrafusal fibres of skeletal muscle. Gamma motor neurons are smaller with"
+},
+{
+"start": 511.16,
+"end": 517.72,
+"text": "axon diameters of only 3 to 6 micrometres in diameter and innervate the intrafusal fibres"
+},
+{
+"start": 517.72,
+"end": 524.8,
+"text": "of muscle spindles. The cell bodies of alpha and gamma motor neurons lie in the ventral horn"
+},
+{
+"start": 524.8,
+"end": 532.36,
+"text": "of the spinal cord. They may be excited or inhibited by descending pathways or as part"
+},
+{
+"start": 532.36,
+"end": 541.76,
+"text": "of a reflex arc by afferent neurons synapsing directly onto their cell bodies. Tell me about"
+},
+{
+"start": 541.76,
+"end": 551.48,
+"text": "the different sensory receptors. Sensory receptors are the receptors initiating the reflex arc."
+},
+{
+"start": 551.48,
+"end": 558.0,
+"text": "They can be classified according to the stimulus that they react to. They include mechanoreceptors,"
+},
+{
+"start": 558.0,
+"end": 567.24,
+"text": "chemoreceptors, thermoreceptors, photoreceptors and nociceptors. Mechanoreceptors detect changes"
+},
+{
+"start": 567.24,
+"end": 573.86,
+"text": "both inside and outside the body. They include muscle spindles that detect stretching of muscle"
+},
+{
+"start": 573.86,
+"end": 581.16,
+"text": "fibres, tendon organs that respond to muscle tension, baroreceptors responding to change"
+},
+{
+"start": 581.16,
+"end": 589.56,
+"text": "in blood pressure and pressure receptors responding to external pressure. Chemoreceptors"
+},
+{
+"start": 589.56,
+"end": 596.12,
+"text": "detect changes in hydrogen ion concentration in body fluids and are also involved in taste"
+},
+{
+"start": 596.12,
+"end": 603.6,
+"text": "and smell. Thermoreceptors include hypothalamic temperature receptors and cutaneous temperature"
+},
+{
+"start": 603.6,
+"end": 612.72,
+"text": "receptors. Photoreceptors on the retina are involved in sight. Nociceptors are a broad"
+},
+{
+"start": 612.72,
+"end": 619.72,
+"text": "name for the classification of pain receptors. These react to any potentially harmful stimulus"
+},
+{
+"start": 619.72,
+"end": 628.64,
+"text": "such as mechanical or chemical stimuli and include the receptor classes already mentioned."
+},
+{
+"start": 628.64,
+"end": 635.28,
+"text": "What are the mechanisms that cause activation of the sensory receptors?"
+},
+{
+"start": 635.28,
+"end": 640.36,
+"text": "Sensory receptors are usually activated as the afferent nerve endings are depolarized"
+},
+{
+"start": 640.36,
+"end": 647.2,
+"text": "by certain stimuli such as sodium influx due to increased membrane permeability to sodium."
+},
+{
+"start": 647.2,
+"end": 654.28,
+"text": "This localised depolarization of the nerve terminal is known as the generator potential."
+},
+{
+"start": 654.56,
+"end": 662.24,
+"text": "The nerve terminals can take the form of free or unmyelinated nerve endings."
+},
+{
+"start": 662.24,
+"end": 669.28,
+"text": "Pacinian corpuscles where lamellae cover the free nerve ending and sense changes in pressure"
+},
+{
+"start": 669.28,
+"end": 677.28,
+"text": "or be connected to specialised receptor cells such as in muscle spindles, vision and hearing."
+},
+{
+"start": 677.28,
+"end": 683.28,
+"text": "What are Golgi tendon organs?"
+},
+{
+"start": 683.28,
+"end": 692.28,
+"text": "Golgi tendon organs are mechanoreceptors located at the site where skeletal muscle fibers insert"
+},
+{
+"start": 692.28,
+"end": 700.28,
+"text": "into tendons. They exist in series with muscle fibers and sense tension in the muscle contraction."
+},
+{
+"start": 700.28,
+"end": 706.28,
+"text": "They exist in series with muscle fibers and sense tension in the muscle contraction."
+},
+{
+"start": 706.28,
+"end": 713.28,
+"text": "They are innervated by one beta-afferent fibers which are large myelinated fibers."
+},
+{
+"start": 713.28,
+"end": 721.28,
+"text": "The one beta-afferents either ascend to the cerebellum or synapse on interneurones in the spinal cord"
+},
+{
+"start": 721.28,
+"end": 728.28,
+"text": "and are involved in reflexes. The overall function of Golgi tendon organs"
+},
+{
+"start": 728.28,
+"end": 736.28,
+"text": "is to provide sensory feedback to help the regulation of muscle contraction via reflex pathways and central control."
+}
+]

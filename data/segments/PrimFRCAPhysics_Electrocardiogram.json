@@ -1,0 +1,842 @@
+[
+{
+"start": 0.0,
+"end": 10.18,
+"text": "The electrocardiogram or ECG is an important topic because it is used so widely, either"
+},
+{
+"start": 10.18,
+"end": 15.78,
+"text": "for monitoring or diagnostic uses. It is most likely to come up as part of a question on"
+},
+{
+"start": 15.78,
+"end": 22.1,
+"text": "a broader topic, for example about biological signals, or standards of monitoring in anesthesia."
+},
+{
+"start": 22.1,
+"end": 28.38,
+"text": "However, it is relatively easy to learn because it is so familiar. The ECG was first recorded"
+},
+{
+"start": 28.38,
+"end": 34.3,
+"text": "through an intact chest in 1887. Since then, there have been many modifications to both"
+},
+{
+"start": 34.3,
+"end": 39.38,
+"text": "the electrodes and analytical monitors such that very detailed information is available"
+},
+{
+"start": 39.38,
+"end": 46.34,
+"text": "instantly and can be used to monitor and diagnose high-risk patients effectively."
+},
+{
+"start": 46.34,
+"end": 51.18,
+"text": "What equipment is needed to monitor an ECG?"
+},
+{
+"start": 51.18,
+"end": 56.34,
+"text": "A question like this provides an ideal opportunity to show your general knowledge of components"
+},
+{
+"start": 56.34,
+"end": 61.54,
+"text": "required for any clinical monitor, and you may be able to steer a driver towards a topic"
+},
+{
+"start": 61.54,
+"end": 66.62,
+"text": "that you are more comfortable with. If you do try this, you must not show the examiners"
+},
+{
+"start": 66.62,
+"end": 73.14,
+"text": "that you are less comfortable talking about ECGs, otherwise they may pounce for a kill."
+},
+{
+"start": 73.14,
+"end": 78.78,
+"text": "They may also have a relatively closed marking scheme, so beware, you will not score any points"
+},
+{
+"start": 78.78,
+"end": 84.14,
+"text": "for talking about a subject that they can't score you on."
+},
+{
+"start": 84.14,
+"end": 88.46,
+"text": "Any biological signal requires a number of components before it can be displayed in"
+},
+{
+"start": 88.46,
+"end": 98.82,
+"text": "a meaningful fashion, and the ECG is no exception. These components are a detection device, a transducer,"
+},
+{
+"start": 98.82,
+"end": 108.46,
+"text": "an amplifier, and a display device. In the ECG, the electrodes act as detectors. A transducer"
+},
+{
+"start": 108.46,
+"end": 114.18,
+"text": "is unnecessary and the amplifiers are present in the display monitor."
+},
+{
+"start": 114.18,
+"end": 119.82,
+"text": "Other monitors, such as arterial or venous pressure and temperature measurement, will need"
+},
+{
+"start": 119.82,
+"end": 126.22,
+"text": "an input transducer after the detection device to convert the signal energy into electrical"
+},
+{
+"start": 126.22,
+"end": 134.06,
+"text": "energy. The electrical signal is then amplified before passing to a display device. The display"
+},
+{
+"start": 134.06,
+"end": 140.66,
+"text": "is usually able to be stored either on paper or in computer memory."
+},
+{
+"start": 140.66,
+"end": 146.1,
+"text": "What are the electrodes used for ECT monitoring made of?"
+},
+{
+"start": 146.1,
+"end": 150.94,
+"text": "Having satisfactory electrodes at the skin surface is essential for recording reasonable"
+},
+{
+"start": 150.94,
+"end": 157.66,
+"text": "electrical signals, and it reduces interference from other sources. Most ECG electrodes are"
+},
+{
+"start": 157.74,
+"end": 164.22,
+"text": "composed of a silver electrode surface in contact with silver chloride. This is in contact"
+},
+{
+"start": 164.22,
+"end": 170.78,
+"text": "with chloride ions embedded in a gel, which is in direct contact with the skin. The electrode"
+},
+{
+"start": 170.78,
+"end": 176.7,
+"text": "is secured to the skin by an adhesive disc. Significant dirt, hairs, or skin diseases"
+},
+{
+"start": 176.7,
+"end": 182.7,
+"text": "such as psoriasis or erythridorma may make electrode placement difficult."
+},
+{
+"start": 182.74,
+"end": 187.74,
+"text": "There may be problems using certain types of electrode. The water and electrolytes present"
+},
+{
+"start": 187.74,
+"end": 193.54,
+"text": "on the skin surface and the metal in the electrode can produce an electrical cell which generates"
+},
+{
+"start": 193.54,
+"end": 199.66,
+"text": "its own potential. When the biological signal passes through the electrode, the distribution"
+},
+{
+"start": 199.66,
+"end": 205.62,
+"text": "of ions within the electrode changes and this is known as polarization. The polarization will"
+},
+{
+"start": 205.62,
+"end": 209.86,
+"text": "affect the electrode potential, which will affect the signal produced by the recording"
+},
+{
+"start": 209.86,
+"end": 216.74,
+"text": "system. The silver, silver chloride choice of electrode is least likely to be affected"
+},
+{
+"start": 216.74,
+"end": 218.74,
+"text": "by these problems."
+},
+{
+"start": 218.74,
+"end": 228.14,
+"text": "Are some electrodes used for any other purposes? Similar electrodes can be used for either detection"
+},
+{
+"start": 228.14,
+"end": 235.14,
+"text": "or transmission of electricity to or from the patient. Other monitoring electrodes include"
+},
+{
+"start": 235.14,
+"end": 241.02,
+"text": "bi-spectral index monitors or situations where electricity is conducted to the patient"
+},
+{
+"start": 241.02,
+"end": 248.06,
+"text": "include neuromuscular blockade monitors, diothermia pads and defibrillator pads. If"
+},
+{
+"start": 248.06,
+"end": 253.9,
+"text": "a defibrillator pad is used to monitor an ECG, there is a massive polarization after a shock"
+},
+{
+"start": 253.9,
+"end": 259.46,
+"text": "is delivered, which may mean that there is a delay in monitoring the ECG until the charges"
+},
+{
+"start": 259.46,
+"end": 262.94,
+"text": "have realigned."
+},
+{
+"start": 262.94,
+"end": 267.22,
+"text": "How are ECG signals produced?"
+},
+{
+"start": 267.22,
+"end": 272.66,
+"text": "The signals recorded by the ECG are directly produced by depolarization of the heart muscle"
+},
+{
+"start": 272.66,
+"end": 278.62,
+"text": "with each contraction. A small proportion of the energy required for cardiac contraction"
+},
+{
+"start": 278.62,
+"end": 284.82,
+"text": "spreads into the surrounding tissues which can be detected at the surface of the body."
+},
+{
+"start": 284.82,
+"end": 289.9,
+"text": "The configuration of electrodes on the surface then allows analysis of electrical signals"
+},
+{
+"start": 289.9,
+"end": 293.94,
+"text": "from different parts of the heart."
+},
+{
+"start": 293.94,
+"end": 298.38,
+"text": "What are different ECG leads used for?"
+},
+{
+"start": 298.38,
+"end": 304.26,
+"text": "For monitoring, only three electrodes are necessary and these are called the limb leads."
+},
+{
+"start": 304.26,
+"end": 310.3,
+"text": "These monitors will produce a continuous recording which can be displayed. Electrodes are placed"
+},
+{
+"start": 310.3,
+"end": 315.54,
+"text": "on the right shoulder, the left shoulder and the left costal margin or leg and the signal"
+},
+{
+"start": 315.54,
+"end": 319.78,
+"text": "produced is the difference in the electrical signals that each of the electrodes detects"
+},
+{
+"start": 319.86,
+"end": 322.3,
+"text": "at the skin surface."
+},
+{
+"start": 322.3,
+"end": 327.46,
+"text": "The combination of different leads produces a signal from different parts of the heart."
+},
+{
+"start": 327.46,
+"end": 334.86,
+"text": "For example, lead one analyzes signals between the right arm and the left arm. Lead two analyzes"
+},
+{
+"start": 334.86,
+"end": 340.34,
+"text": "signals between the right arm and the left leg and lead three between the left arm and"
+},
+{
+"start": 340.34,
+"end": 342.48,
+"text": "the left leg."
+},
+{
+"start": 342.48,
+"end": 347.34,
+"text": "Lead two is most commonly used for monitoring in anesthesia and intensive care because"
+},
+{
+"start": 347.34,
+"end": 352.74,
+"text": "it gives a good signal across the left atrium, making it easier to see atrial and ventricular"
+},
+{
+"start": 352.74,
+"end": 356.66,
+"text": "dysrhythmias in this lead."
+},
+{
+"start": 356.66,
+"end": 362.42,
+"text": "Another three leads can be derived from these three electrodes. These are called the augmented"
+},
+{
+"start": 362.42,
+"end": 370.02,
+"text": "unipolar leads and use a reference electrode of all three electrodes combined. Lead AVR analyzes"
+},
+{
+"start": 370.02,
+"end": 376.54,
+"text": "signals from the right arm, AVL from the left arm and AVF from the left leg."
+},
+{
+"start": 376.54,
+"end": 382.54,
+"text": "With diagnosis, usually of arrhythmias, ischemia or other pressure or anatomical abnormalities,"
+},
+{
+"start": 382.54,
+"end": 386.58,
+"text": "then a 12 lead ECG is required."
+},
+{
+"start": 386.58,
+"end": 391.94,
+"text": "This uses the three limb leads and another six electrodes placed across the anterior chest"
+},
+{
+"start": 391.94,
+"end": 397.34,
+"text": "wall. These are called V1 to V6."
+},
+{
+"start": 397.34,
+"end": 403.94,
+"text": "V1 to V2 measure activity from the right side of the heart. V3 to V4 from the interventricular"
+},
+{
+"start": 403.94,
+"end": 408.7,
+"text": "septum and V5 and V6 from the left ventricle."
+},
+{
+"start": 408.7,
+"end": 413.7,
+"text": "Therefore, using a combination of different leads, analysis of separate areas of the heart"
+},
+{
+"start": 413.7,
+"end": 415.66,
+"text": "is possible."
+},
+{
+"start": 415.66,
+"end": 422.78,
+"text": "The inferior portion of the heart is demonstrated in leads AVF 2 and 3. The anterior part of"
+},
+{
+"start": 422.78,
+"end": 431.14,
+"text": "the heart is given by leads 1, 2, V1 and V2. The lateral part of the heart is given by"
+},
+{
+"start": 431.14,
+"end": 437.58,
+"text": "AVL 1, V5 and V6."
+},
+{
+"start": 447.78,
+"end": 452.3,
+"text": "Are there any other electrode configurations?"
+},
+{
+"start": 452.3,
+"end": 456.86,
+"text": "The electrodes can be placed anywhere on the body, but the positions described tend to give"
+},
+{
+"start": 456.86,
+"end": 462.34,
+"text": "the most accurate results as a starting point. It is essential that similar lead positions"
+},
+{
+"start": 462.34,
+"end": 468.18,
+"text": "are used for diagnostic ECGs, otherwise the detected signals will change which may cause"
+},
+{
+"start": 468.18,
+"end": 470.14,
+"text": "confusion."
+},
+{
+"start": 470.14,
+"end": 475.54,
+"text": "The chest electrodes may be placed over the left posterior chest wall and this will give"
+},
+{
+"start": 475.54,
+"end": 484.26,
+"text": "a posterior ECG. This might be useful to investigate right ventricular myocardial ischemia."
+},
+{
+"start": 484.26,
+"end": 492.06,
+"text": "Another configuration is the CM5 or central manubrium 5 configuration. This moves the"
+},
+{
+"start": 492.06,
+"end": 498.38,
+"text": "standard electrode position so that the right arm electrode sits in the suprasternal notch,"
+},
+{
+"start": 498.38,
+"end": 504.14,
+"text": "the left arm electrode sits at the apex, the left leg electrode sits on the left shoulder"
+},
+{
+"start": 504.14,
+"end": 508.5,
+"text": "or leg and acts as the ground reference electrode."
+},
+{
+"start": 508.5,
+"end": 514.26,
+"text": "Now if lead 1 is selected, it will display CM5 configuration which gives more detailed"
+},
+{
+"start": 514.26,
+"end": 522.3,
+"text": "information about the left ventricle and can detect ischemia or arrhythmias more easily."
+},
+{
+"start": 522.3,
+"end": 527.22,
+"text": "There are other more modern ECG systems available and one system often seen in coronary care"
+},
+{
+"start": 527.22,
+"end": 534.38,
+"text": "units is the Philips EZ12 lead system. This uses four electrodes positioned over the"
+},
+{
+"start": 534.38,
+"end": 540.62,
+"text": "pre-cordium and one reference electrode which can be positioned anywhere on the patient."
+},
+{
+"start": 540.62,
+"end": 547.9,
+"text": "But from just five leads, it can derive a 12 lead ECG in the usual familiar format. This"
+},
+{
+"start": 547.9,
+"end": 553.94,
+"text": "is useful so that patients requiring continuous monitoring for example for acute coronary syndromes"
+},
+{
+"start": 553.94,
+"end": 559.94,
+"text": "can have instant 12 lead ECGs available. It may also be used for higher risk patients"
+},
+{
+"start": 559.94,
+"end": 562.42,
+"text": "during angiography."
+},
+{
+"start": 562.42,
+"end": 567.9,
+"text": "Please interpret this ECG for me."
+},
+{
+"start": 567.9,
+"end": 573.82,
+"text": "If shown an ECG during any part of the OSCI or VIVA, it is essential to show that you have"
+},
+{
+"start": 573.82,
+"end": 579.34,
+"text": "a systematic approach that you think clearly and logically and hopefully come up with the"
+},
+{
+"start": 579.34,
+"end": 584.66,
+"text": "right diagnosis. Not all the marks will be on getting the exact answer. There will be"
+},
+{
+"start": 584.66,
+"end": 590.18,
+"text": "some specifically for your approach to interpreting a specialist investigation. The"
+},
+{
+"start": 590.18,
+"end": 596.58,
+"text": "key points are don't panic, stay calm and stick to your well-rehearsed method of interpreting"
+},
+{
+"start": 596.58,
+"end": 602.38,
+"text": "ECGs as you do every day. The example given below is one possible method but if you are"
+},
+{
+"start": 602.38,
+"end": 607.1,
+"text": "used to a different method then stick with that as long as it is systematic and makes"
+},
+{
+"start": 607.1,
+"end": 610.14,
+"text": "you think of all the relevant points."
+},
+{
+"start": 610.14,
+"end": 614.98,
+"text": "It may be easiest to be looking at an ECG while listening to this part of the podcast"
+},
+{
+"start": 614.98,
+"end": 618.22,
+"text": "to appreciate what all the correct features are."
+},
+{
+"start": 618.22,
+"end": 625.42,
+"text": "Firstly, state the patient's name, date of the ECG and any other details that are printed"
+},
+{
+"start": 625.42,
+"end": 627.62,
+"text": "on it."
+},
+{
+"start": 627.62,
+"end": 634.5,
+"text": "Check the speed of recording and the calibration. The speed is usually 25mm per second and is"
+},
+{
+"start": 634.5,
+"end": 641.46,
+"text": "printed on the bottom of the ECG and the calibration is normally 1mm per centimetre."
+},
+{
+"start": 641.46,
+"end": 647.38,
+"text": "This is represented by a vertical rectangular shape at the edge of the ECG line."
+},
+{
+"start": 647.38,
+"end": 657.1,
+"text": "Thirdly, check the heart rate, count the number of 5mm squares in between successive QRS complexes"
+},
+{
+"start": 657.1,
+"end": 663.26,
+"text": "and divide this number into 300. This will give you beats per minute."
+},
+{
+"start": 663.26,
+"end": 669.3,
+"text": "Occasionally you might be asked why we divide the number of squares into 300 and this of"
+},
+{
+"start": 669.3,
+"end": 674.46,
+"text": "course relates to the speed of the paper."
+},
+{
+"start": 674.46,
+"end": 682.18,
+"text": "Check the access next. A normal access is between minus 30 and plus 90 degrees. Left-axis"
+},
+{
+"start": 682.18,
+"end": 687.66,
+"text": "deviation may be seen in normal patients, especially if pregnant or having large volume"
+},
+{
+"start": 687.66,
+"end": 694.62,
+"text": "ascites. Left-bundled branch block or left ventricular hypertrophy, right-axis deviation"
+},
+{
+"start": 694.62,
+"end": 699.82,
+"text": "may be seen in normal people, right ventricular hypertrophy, right-bundled branch block and"
+},
+{
+"start": 699.82,
+"end": 702.74,
+"text": "left posterior hemiblock."
+},
+{
+"start": 702.74,
+"end": 709.42,
+"text": "Now check the rhythm. Firstly, is it regular or irregular? Mark the QRS complexes on another"
+},
+{
+"start": 709.42,
+"end": 715.18,
+"text": "edge of scrap paper if allowed. An irregular rhythm may be irregular irregular as in atrial"
+},
+{
+"start": 715.18,
+"end": 721.7,
+"text": "fibrillation or regularly irregular, i.e. missing every third QRS complex."
+},
+{
+"start": 721.7,
+"end": 731.54,
+"text": "Now move on to the P wave. These are usually easiest seen in V1 or AVR or lead 2."
+},
+{
+"start": 731.54,
+"end": 739.34,
+"text": "Count the PR interval. It's usually 3 to 5 small squares which is 0.12 to 0.2 of a second."
+},
+{
+"start": 739.34,
+"end": 747.38,
+"text": "Overlong to the QRS complex, the width should be less than 3 small squares or 0.12 seconds."
+},
+{
+"start": 747.38,
+"end": 754.3,
+"text": "It should be positive in leads 1, 2 and V4 to 6. There should be a stepwise increase"
+},
+{
+"start": 754.3,
+"end": 760.74,
+"text": "in height of chest leads from V1 to V4. The size of the complexes may increase or decrease"
+},
+{
+"start": 760.74,
+"end": 767.66,
+"text": "between leads 5 and V6. Now look for Q waves which might indicate previous"
+},
+{
+"start": 767.66,
+"end": 773.42,
+"text": "myocardial infarction. The height of the QRS is also important. The"
+},
+{
+"start": 773.42,
+"end": 781.18,
+"text": "amplitude of all the leads 1, 2 and 3 should be more than 5mm. If there's left ventricular"
+},
+{
+"start": 781.18,
+"end": 790.86,
+"text": "hypertrophy, then the R wave in V6 and the S wave in V1 may be more than 35mm in total."
+},
+{
+"start": 790.86,
+"end": 796.18,
+"text": "Right ventricular hypertrophy is shown by positive R waves in lead 1, especially if they"
+},
+{
+"start": 796.18,
+"end": 803.62,
+"text": "are taller than the S waves in V2. You may see extra waves such as J waves in"
+},
+{
+"start": 803.62,
+"end": 809.62,
+"text": "hyperthermia or delta waves in Wolf Parkinson White's Syndrome."
+},
+{
+"start": 809.62,
+"end": 817.22,
+"text": "Look at the ST segment. It should be within 1mm of the baseline and relatively flat."
+},
+{
+"start": 817.22,
+"end": 824.14,
+"text": "Now you come to the T waves. They should have the same orientation as the QRS complexes."
+},
+{
+"start": 824.14,
+"end": 832.18,
+"text": "Look at the QT interval. Often this or the corrected QT interval, the QTC, is calculated"
+},
+{
+"start": 832.18,
+"end": 841.18,
+"text": "and displayed at the top of the ECG. The normal range is 0.35 to 0.43 seconds."
+},
+{
+"start": 841.18,
+"end": 848.1,
+"text": "Look for U waves. These are small waves following the T waves and may represent slow repolarisation"
+},
+{
+"start": 848.1,
+"end": 853.78,
+"text": "of the papillary muscles and are more prominent in hypokalemia."
+},
+{
+"start": 853.78,
+"end": 860.42,
+"text": "You might then look for recognisable patterns such as the S1Q3 T3, pattern seen in pulmonary"
+},
+{
+"start": 860.42,
+"end": 867.34,
+"text": "embolism or acute pulmonary hypertension, bundle branch blocks or a stepwise decline"
+},
+{
+"start": 867.34,
+"end": 873.78,
+"text": "in height through the chest leads in dextrocardia. If you can't see anything wrong with it,"
+},
+{
+"start": 873.78,
+"end": 878.22,
+"text": "then it may well be normal. Don't panic."
+},
+{
+"start": 878.22,
+"end": 884.06,
+"text": "Are there any other situations where ECG monitoring may be useful?"
+},
+{
+"start": 884.06,
+"end": 889.66,
+"text": "Some patients have either portable external ECG monitors which are worn 24 hours a day and"
+},
+{
+"start": 889.66,
+"end": 897.02,
+"text": "this helps diagnose palpitations or syncope. Some patients need implantable devices to detect"
+},
+{
+"start": 897.02,
+"end": 903.38,
+"text": "arrhythmias over a longer period, e.g. detection of VT before implantation of an internal"
+},
+{
+"start": 903.38,
+"end": 909.42,
+"text": "therapy or other more unusual arrhythmias."
+},
+{
+"start": 909.42,
+"end": 914.7,
+"text": "Are there any standards for clinical monitoring during anesthesia?"
+},
+{
+"start": 914.7,
+"end": 921.18,
+"text": "These standards are available on the AAG BI website and only take five minutes to read."
+},
+{
+"start": 921.18,
+"end": 925.78,
+"text": "If you can recall them during an exam, it would look very impressive and demonstrate that you"
+},
+{
+"start": 925.78,
+"end": 930.46,
+"text": "are a responsible and diligent practitioner, which is what the examiners need to be sure"
+},
+{
+"start": 930.46,
+"end": 935.3,
+"text": "of to let you pass. If you have read these standards, then this will also be an easy topic"
+},
+{
+"start": 935.3,
+"end": 941.94,
+"text": "to continue talking and not let the examiners ask you any other nasty questions."
+},
+{
+"start": 941.94,
+"end": 945.7,
+"text": "The Association of Manistas of Great Britain and Ireland published the fourth edition of"
+},
+{
+"start": 945.7,
+"end": 950.54,
+"text": "their guidance, Recommendations of Standards of Monitoring During Anasthetesian Recovery"
+},
+{
+"start": 950.54,
+"end": 958.18,
+"text": "in 2007. This states many important principles, but the highlights are"
+},
+{
+"start": 958.18,
+"end": 963.14,
+"text": "finishing devices should be attached before induction of anesthesia and their use continued"
+},
+{
+"start": 963.14,
+"end": 968.14,
+"text": "until the patient is recovered from the effects of anesthesia."
+},
+{
+"start": 968.14,
+"end": 974.18,
+"text": "Palsoximetry, non-invasive blood pressure monitoring, e.c.g. airway gases and airway"
+},
+{
+"start": 974.18,
+"end": 980.46,
+"text": "pressure must be available for induction and maintenance of anesthesia."
+},
+{
+"start": 980.46,
+"end": 984.82,
+"text": "Palsoximetry and non-invasive blood pressure monitoring must be applied during recovery"
+},
+{
+"start": 984.82,
+"end": 990.98,
+"text": "from anesthesia, but e.c.g. nerve stimulator, capnography and temperature measurement must"
+},
+{
+"start": 990.98,
+"end": 997.42,
+"text": "be immediately available. For regional and local anesthesia or for sedation,"
+},
+{
+"start": 997.42,
+"end": 1003.02,
+"text": "Palsoximetry, non-invasive blood pressure and e.c.g. monitoring must be applied as a minimum."
+}
+]

@@ -1,0 +1,1282 @@
+[
+{
+"start": 0.0,
+"end": 11.92,
+"text": "What is the difference between an opiate and an opioid?"
+},
+{
+"start": 11.92,
+"end": 16.44,
+"text": "This is a common question, so make sure you can give a clear definition of an opiate and"
+},
+{
+"start": 16.44,
+"end": 19.0,
+"text": "an opioid."
+},
+{
+"start": 19.0,
+"end": 25.8,
+"text": "The term opiate refers to all naturally occurring substances that have morphine-like properties."
+},
+{
+"start": 25.8,
+"end": 30.96,
+"text": "This is different to an opioid, which is a much more general term that includes synthetic"
+},
+{
+"start": 30.96,
+"end": 36.4,
+"text": "substances that have an affinity for opioid receptors."
+},
+{
+"start": 36.4,
+"end": 42.92,
+"text": "What is the classification, action and distribution of each type of opioid receptor?"
+},
+{
+"start": 42.92,
+"end": 48.12,
+"text": "Opioid receptors are G-protein coupled receptors that are located throughout the central nervous"
+},
+{
+"start": 48.12,
+"end": 54.36,
+"text": "system with high concentrations in the nuclei of the tractors solidarius."
+},
+{
+"start": 54.36,
+"end": 59.88,
+"text": "The peri-acreductal grey area, the cerebral cortex and the thalamus."
+},
+{
+"start": 59.88,
+"end": 65.8,
+"text": "They are also located within the spinal cord, the gastrointestinal tract and have also now"
+},
+{
+"start": 65.8,
+"end": 73.24,
+"text": "been found on peripheral afferent nerve terminals and several other organs."
+},
+{
+"start": 73.24,
+"end": 79.16,
+"text": "The classification of opioid receptors is confused by different terminology."
+},
+{
+"start": 79.16,
+"end": 84.16,
+"text": "There are three types of receptor that are considered true opioid receptors, traditionally"
+},
+{
+"start": 84.16,
+"end": 89.76,
+"text": "classified as Mu, Kappa and Delta receptors."
+},
+{
+"start": 89.76,
+"end": 94.76,
+"text": "The receptors were named using the first letter of the first ligand that was found to bind"
+},
+{
+"start": 94.76,
+"end": 95.76,
+"text": "to them."
+},
+{
+"start": 95.76,
+"end": 102.64,
+"text": "For example, morphine was the first chemical shown to bind to Mu receptors."
+},
+{
+"start": 102.64,
+"end": 106.8,
+"text": "A number of different subtypes of each receptor exist."
+},
+{
+"start": 106.8,
+"end": 112.0,
+"text": "There are two Mu, three Kappa and two Delta."
+},
+{
+"start": 112.0,
+"end": 124.84,
+"text": "These receptors have been reclassified recently into OP-1, Delta, OP-2, Kappa and OP-3, Mu."
+},
+{
+"start": 124.84,
+"end": 132.16,
+"text": "In addition, a new opioid receptor has been identified known as nociceptin receptor or"
+},
+{
+"start": 132.16,
+"end": 136.76,
+"text": "ORL-1 receptor."
+},
+{
+"start": 136.76,
+"end": 144.06,
+"text": "The International Union of Pharmacology Subcommittee has now recommended that appropriate terminology"
+},
+{
+"start": 144.06,
+"end": 153.56,
+"text": "for three classical receptors and the non-classical nociceptin receptor should be MOP, DOP, KOP"
+},
+{
+"start": 153.56,
+"end": 160.24,
+"text": "and NOP, resectively, MOP, DOP, copper, NOP."
+},
+{
+"start": 160.24,
+"end": 165.68,
+"text": "The sigma receptor, previously thought to be an opioid receptor, is no longer classified"
+},
+{
+"start": 165.68,
+"end": 170.48,
+"text": "as such, because it does not meet all the necessary criteria."
+},
+{
+"start": 170.48,
+"end": 177.04,
+"text": "For example, naloxone does not reverse the effects of its stimulation."
+},
+{
+"start": 177.04,
+"end": 182.4,
+"text": "The actions and distributions of the classical opioid receptors are as follows."
+},
+{
+"start": 182.4,
+"end": 189.36,
+"text": "Mu receptor activation causes analgesia, meiosis and euphoria, which are predominantly Mu1 subtype"
+},
+{
+"start": 189.36,
+"end": 191.64,
+"text": "mediated effects."
+},
+{
+"start": 191.64,
+"end": 197.84,
+"text": "It also causes respiratory depression, bradycardia and inhibition of gut motility, which are"
+},
+{
+"start": 197.84,
+"end": 202.76,
+"text": "predominantly Mu2 subtype mediated effects."
+},
+{
+"start": 202.76,
+"end": 210.16,
+"text": "Mu receptors are responsible for supraspinal analgesia, so therefore act at brain level."
+},
+{
+"start": 210.16,
+"end": 214.6,
+"text": "Stimulation of mu receptors also causes physical dependence."
+},
+{
+"start": 214.6,
+"end": 221.24,
+"text": "The prototype agonist for Mu1 and Mu2 receptors is morphine."
+},
+{
+"start": 221.24,
+"end": 226.6,
+"text": "Delta receptor activation results in analgesia and respiratory depression."
+},
+{
+"start": 226.6,
+"end": 229.12,
+"text": "Analygesia is produced at spinal level."
+},
+{
+"start": 229.12,
+"end": 231.44,
+"text": "Their precise role is unclear."
+},
+{
+"start": 231.44,
+"end": 236.84,
+"text": "The prototype agonist are encephalin."
+},
+{
+"start": 236.84,
+"end": 243.96,
+"text": "Alpha receptor activation results in sedation, meiosis, respiratory depression, inhibition of"
+},
+{
+"start": 243.96,
+"end": 250.44,
+"text": "ADH release and analgesia, which is again at spinal level."
+},
+{
+"start": 250.44,
+"end": 255.52,
+"text": "Stimulation also causes physical dependence, though different to that cause by Mu receptor"
+},
+{
+"start": 255.52,
+"end": 257.36,
+"text": "activation."
+},
+{
+"start": 257.36,
+"end": 264.32,
+"text": "The prototype agonist is keto cyclazrazine."
+},
+{
+"start": 264.32,
+"end": 269.96,
+"text": "How do opioids work at a molecular level?"
+},
+{
+"start": 269.96,
+"end": 276.84,
+"text": "Opioid receptors essentially presynaptic and are coupled with inhibitory G proteins."
+},
+{
+"start": 276.84,
+"end": 283.48,
+"text": "Their activation has a number of actions including closing of voltage sensitive calcium channels,"
+},
+{
+"start": 283.48,
+"end": 290.36,
+"text": "stimulation of potassium efflux, leading to hyperpolarization of the cell membrane and"
+},
+{
+"start": 290.36,
+"end": 294.64,
+"text": "reduced cyclic adenosine monophosphate production."
+},
+{
+"start": 294.64,
+"end": 302.4,
+"text": "Overall, the effect is a reduction in neuronal cell excitability that results in reduced transmission"
+},
+{
+"start": 302.4,
+"end": 306.2,
+"text": "of nociceptive impulses."
+},
+{
+"start": 306.2,
+"end": 311.6,
+"text": "What are the roots of administration available for opioids?"
+},
+{
+"start": 311.6,
+"end": 318.0,
+"text": "Arts can be administered intravenously, intramuscularly orally, via the epidural or"
+},
+{
+"start": 318.0,
+"end": 323.0,
+"text": "intrathecal root or transdermally."
+},
+{
+"start": 323.0,
+"end": 328.08,
+"text": "What are the pharmacodynamic effects of opioids?"
+},
+{
+"start": 328.08,
+"end": 334.36,
+"text": "Remember, whenever describing the effects of any drug, make sure you classify your answer."
+},
+{
+"start": 334.36,
+"end": 340.16,
+"text": "This question is best answered by looking at individual body systems and turn."
+},
+{
+"start": 340.16,
+"end": 344.56,
+"text": "There are many effects of opioids on numerous body systems."
+},
+{
+"start": 344.56,
+"end": 352.36,
+"text": "Effects on the central nervous system include analgesia, sedation, euphoria and dysphoria,"
+},
+{
+"start": 352.36,
+"end": 356.32,
+"text": "hallucinations, tolerance and dependence."
+},
+{
+"start": 356.32,
+"end": 362.6,
+"text": "Opioids are most effective in relieving dull, continuously and poorly localised pain arising"
+},
+{
+"start": 362.6,
+"end": 364.4,
+"text": "from viscera."
+},
+{
+"start": 364.4,
+"end": 370.12,
+"text": "They are typically less effective against superficial and sharp pain."
+},
+{
+"start": 370.12,
+"end": 378.12,
+"text": "Neuropathic pain can be very resistant, but opioids may reduce pain intensity."
+},
+{
+"start": 378.12,
+"end": 384.24,
+"text": "Tolerance is the decrease in effect seen despite maintaining a given concentration of drug."
+},
+{
+"start": 384.24,
+"end": 390.76,
+"text": "The mechanism is not fully understood, but could involve down-regulation of opioid receptors"
+},
+{
+"start": 390.76,
+"end": 395.84,
+"text": "or decreased production of endogenous opioids."
+},
+{
+"start": 395.84,
+"end": 402.76,
+"text": "Tolerance exists when the sudden withdrawal of an opioid, after repeated use over a prolonged"
+},
+{
+"start": 402.76,
+"end": 409.04,
+"text": "period, results in various physical and psychological signs."
+},
+{
+"start": 409.04,
+"end": 419.36,
+"text": "These signs include restlessness, irritability, sweating, muscle cramps, vomiting and diarrhea."
+},
+{
+"start": 419.36,
+"end": 426.52,
+"text": "The cardiovascular effects include mild bradycardia as a result of decreased sympathetic drive"
+},
+{
+"start": 426.52,
+"end": 431.48,
+"text": "and a direct effect on the sino-atrial node."
+},
+{
+"start": 431.48,
+"end": 438.12,
+"text": "Peripheral vasodilotation is caused by histamine release and reduced sympathetic drive may result"
+},
+{
+"start": 438.12,
+"end": 445.8,
+"text": "in a slight fall in blood pressure that may be significant in hypovolemic patients."
+},
+{
+"start": 445.8,
+"end": 448.88,
+"text": "Opioids affect the respiratory system."
+},
+{
+"start": 448.88,
+"end": 452.56,
+"text": "The respiratory depression is mediated via mu-receptors at the respiratory centres in"
+},
+{
+"start": 452.56,
+"end": 454.92,
+"text": "the brainstem."
+},
+{
+"start": 454.92,
+"end": 460.48,
+"text": "Respiratory rate falls, more than tidal volume and the sensitivity of the brainstem to calm"
+},
+{
+"start": 460.48,
+"end": 463.12,
+"text": "dioxide is reduced."
+},
+{
+"start": 463.12,
+"end": 469.84,
+"text": "The brainstem response to hypoxia is less affected, but notably, if hypoxic stimulus is removed"
+},
+{
+"start": 469.84,
+"end": 477.36,
+"text": "by supplemental oxygen, there may be augmentation of respiratory depression."
+},
+{
+"start": 477.36,
+"end": 484.08,
+"text": "It also have an antitussive action, that is, they suppress the cough."
+},
+{
+"start": 484.08,
+"end": 489.8,
+"text": "Large doses of opioids, particularly remifentanyl, may occasionally produce generalised muscle"
+},
+{
+"start": 489.8,
+"end": 498.88,
+"text": "rigidity, especially of the thoracic wall and therefore they will interfere with ventilation."
+},
+{
+"start": 498.88,
+"end": 504.28,
+"text": "Direct stimulation of the chemo-receptor trigger zone causes nausea and vomiting."
+},
+{
+"start": 504.28,
+"end": 510.52,
+"text": "Direct muscle tone is increased by opioids, but motility is decreased, resulting in delayed"
+},
+{
+"start": 510.52,
+"end": 517.44,
+"text": "absorption, increased pressure in the biliary system and constipation."
+},
+{
+"start": 517.44,
+"end": 524.92,
+"text": "Endocrine effects include inhibition of the release of ACTH, prolactin and gonadotropic"
+},
+{
+"start": 524.92,
+"end": 531.48,
+"text": "hormone, and increased secretion of ADH."
+},
+{
+"start": 531.48,
+"end": 536.36,
+"text": "Estrogen of mu and capper receptors in the edinger Westphal nucleus of the oculomotor"
+},
+{
+"start": 536.36,
+"end": 543.44,
+"text": "nerve results in constriction of the pupils, meiosis."
+},
+{
+"start": 543.44,
+"end": 549.52,
+"text": "Some opioids, especially morphine, cause histamine release from mass cells, resulting in urtic"
+},
+{
+"start": 549.52,
+"end": 554.84,
+"text": "area, itching, bronchospasm and hypotension."
+},
+{
+"start": 554.84,
+"end": 561.28,
+"text": "Itching occurs most often after intrathecalopioids, and is more pronounced on the face, nose and"
+},
+{
+"start": 561.28,
+"end": 564.48,
+"text": "torso."
+},
+{
+"start": 564.48,
+"end": 571.48,
+"text": "The mechanism of this is centrally mediated and may be reversed by naloxone."
+},
+{
+"start": 571.48,
+"end": 576.8,
+"text": "Why do morphine, fentanyl and alfentanyl have such different onset times and duration of"
+},
+{
+"start": 576.8,
+"end": 579.32,
+"text": "action?"
+},
+{
+"start": 579.32,
+"end": 584.16,
+"text": "This is a commonly asked question, so make sure you prepare an answer before the exam."
+},
+{
+"start": 584.16,
+"end": 589.92,
+"text": "If you cannot remember the specific figures, just state the principles involved."
+},
+{
+"start": 589.92,
+"end": 596.48,
+"text": "The terminal half-life of alfentanyl is 100 minutes, which is half that a fentanyl,"
+},
+{
+"start": 596.48,
+"end": 603.2,
+"text": "which has a terminal half-life of 190 minutes, but the clearance of alfentanyl is much smaller"
+},
+{
+"start": 603.2,
+"end": 610.6,
+"text": "at 6ml per kilogram per minute, as opposed to 13ml per gram per minute of fentanyl."
+},
+{
+"start": 610.6,
+"end": 616.56,
+"text": "The shorter terminal half-life of alfentanyl is due to the smaller volume of distribution"
+},
+{
+"start": 616.56,
+"end": 619.16,
+"text": "compared to fentanyl."
+},
+{
+"start": 619.16,
+"end": 625.2,
+"text": "They compare with alfentanyl having a volume of distribution of 0.53 liters per kilogram"
+},
+{
+"start": 625.2,
+"end": 629.04,
+"text": "and fentanyl four liters per kilogram."
+},
+{
+"start": 629.04,
+"end": 635.64,
+"text": "These differences arise because fentanyl is highly lipid soluble and is extensively taken"
+},
+{
+"start": 635.64,
+"end": 639.28,
+"text": "up by fat and muscle."
+},
+{
+"start": 639.28,
+"end": 645.48,
+"text": "This redistribution also explains why fentanyl has a shorter duration of action when compared"
+},
+{
+"start": 645.48,
+"end": 649.84,
+"text": "to morphine, despite a slower clearance."
+},
+{
+"start": 649.84,
+"end": 653.92,
+"text": "Morphine has a clearance of 16ml per kilogram per minute, and if you remember fentanyl has"
+},
+{
+"start": 653.92,
+"end": 657.96,
+"text": "a clearance of 13ml per kilogram per minute."
+},
+{
+"start": 657.96,
+"end": 663.56,
+"text": "The high lipid solubility of fentanyl, when compared with morphine, also means therefore"
+},
+{
+"start": 663.56,
+"end": 672.2,
+"text": "that it crosses the blood-brain barrier faster, and therefore exerts a more rapid onset of action."
+},
+{
+"start": 672.2,
+"end": 680.36,
+"text": "fentanyl is poorly lipid soluble, and therefore has a much smaller initial volume of distribution."
+},
+{
+"start": 680.36,
+"end": 687.48,
+"text": "Despite this, it has a rapid onset of action, as it is a weak base with a pKa of 6.5, and"
+},
+{
+"start": 687.48,
+"end": 695.2,
+"text": "therefore a body pH, the unbound drug is nearly 90% unionized."
+},
+{
+"start": 695.2,
+"end": 701.56,
+"text": "As it is unionized, the molecules can cross the blood-brain barrier easily, and exert a"
+},
+{
+"start": 701.56,
+"end": 705.32,
+"text": "rapid central effect."
+},
+{
+"start": 705.32,
+"end": 710.4,
+"text": "How is morphine metabolized and excreted?"
+},
+{
+"start": 710.4,
+"end": 716.24,
+"text": "Morphine is conjugated in the liver to morphine 3 glucuronide, 70%."
+},
+{
+"start": 716.24,
+"end": 724.84,
+"text": "Morphine 6 glucuronide, 5 to 10%, and demethylated to norm morphine 20 to 25%."
+},
+{
+"start": 724.84,
+"end": 730.6,
+"text": "Morphine 6 glucuronide is an active metabolite, more potent than morphine."
+},
+{
+"start": 730.6,
+"end": 737.12,
+"text": "It is excreted predominantly in the urine, as conjugated metabolites, less than 10% is"
+},
+{
+"start": 737.12,
+"end": 741.12,
+"text": "excreted unchanged."
+},
+{
+"start": 746.28,
+"end": 753.48,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 753.48,
+"end": 756.84,
+"text": "Tell me about Remifentanyl."
+},
+{
+"start": 756.84,
+"end": 760.36,
+"text": "Remifentanyl is a pure mu agonist."
+},
+{
+"start": 760.36,
+"end": 768.28,
+"text": "It is a synthetic anilinopepyridine opioid, with methyl ester linkage."
+},
+{
+"start": 768.28,
+"end": 774.84,
+"text": "While it shares many of the effects associated with opioids, its metabolism makes it unique."
+},
+{
+"start": 774.84,
+"end": 780.76,
+"text": "It is mainly used to provide the analgesic component during general anesthesia, but has"
+},
+{
+"start": 780.76,
+"end": 786.72,
+"text": "a developing role in many other areas of anesthetics, including analgesia on intensive care"
+},
+{
+"start": 786.72,
+"end": 789.32,
+"text": "and in obstetrics."
+},
+{
+"start": 789.32,
+"end": 796.6,
+"text": "It is presented as a life-filized white powder in 1 milligram, 2 milligram or 5 milligram"
+},
+{
+"start": 796.6,
+"end": 802.56,
+"text": "vials of Remifentanyl hydrochloride in a glycine buffer."
+},
+{
+"start": 802.56,
+"end": 809.08,
+"text": "This is reconstituted, forming a clear, colourless solution for injection."
+},
+{
+"start": 809.08,
+"end": 816.68,
+"text": "Due to the glycine buffer, Remifentanyl is not licensed for epidural or intrathecal use."
+},
+{
+"start": 816.68,
+"end": 822.64,
+"text": "It is used intravenously, in boluses of 1 microgram per kilo and may be infused at"
+},
+{
+"start": 822.64,
+"end": 829.68,
+"text": "a rate of 0.025 to 1 micrograms per kilo per minute."
+},
+{
+"start": 829.68,
+"end": 834.04,
+"text": "The peak effect of the drug occurs within 1 to 3 minutes."
+},
+{
+"start": 834.04,
+"end": 840.0,
+"text": "The offset is rapid and predictable even after prolonged effusion."
+},
+{
+"start": 840.0,
+"end": 846.64,
+"text": "This is because the context sensitive half-life is independent of the time it has been infused."
+},
+{
+"start": 846.64,
+"end": 854.04,
+"text": "It can therefore be used to give high dose opioid analgesia to provide cardiovascular stability"
+},
+{
+"start": 854.04,
+"end": 858.68,
+"text": "during very stimulating surgery without post-operative effects."
+},
+{
+"start": 858.68,
+"end": 864.92,
+"text": "However, it is important to remember that other analgesics must be given post-operatively"
+},
+{
+"start": 864.92,
+"end": 869.48,
+"text": "as the effects of Remifentanyl will have worn off."
+},
+{
+"start": 869.48,
+"end": 876.44,
+"text": "Remifentanyl decreases the mean arterial pressure and particularly heart rate by 20%."
+},
+{
+"start": 876.44,
+"end": 881.64,
+"text": "Microcardial contractility and cardiac output may also decrease."
+},
+{
+"start": 881.64,
+"end": 887.76,
+"text": "It is a potent respiratory depressant causing a decrease in both respiratory rate and tidal"
+},
+{
+"start": 887.76,
+"end": 888.76,
+"text": "volume."
+},
+{
+"start": 888.76,
+"end": 896.8,
+"text": "It also diminishes the ventilatory response to hypoxia and hypercarbia."
+},
+{
+"start": 896.8,
+"end": 903.92,
+"text": "Chest wall rigidity known as wooden chest phenomenon may occur, which appears to be an effect via"
+},
+{
+"start": 903.92,
+"end": 910.88,
+"text": "muoreceptors located on GABA interneurones."
+},
+{
+"start": 910.88,
+"end": 916.36,
+"text": "This phenomenon can be relieved by muscle relaxants."
+},
+{
+"start": 916.36,
+"end": 922.48,
+"text": "Remifentanyl does not cause histamine release and therefore does not precipitate bronchospasm."
+},
+{
+"start": 922.48,
+"end": 926.36,
+"text": "It has centrally mediated vagal activity."
+},
+{
+"start": 926.36,
+"end": 930.88,
+"text": "It has minimal hypnotic or sedative effects."
+},
+{
+"start": 930.88,
+"end": 938.32,
+"text": "Emotional like other opioids decreases gastrointestinal motility, but appears to have a relatively"
+},
+{
+"start": 938.32,
+"end": 944.88,
+"text": "low incidence of nausea and vomiting associated with its use."
+},
+{
+"start": 944.88,
+"end": 952.16,
+"text": "Side effects include respiratory depression, bradycardia, nausea and vomiting."
+},
+{
+"start": 952.16,
+"end": 958.8,
+"text": "The metabolism of Remifentanyl is what really distinguishes it from other opioids."
+},
+{
+"start": 958.8,
+"end": 967.04,
+"text": "It rapidly undergoes ester hydrolysis by nonspecific and plasma esterases to a carboxylic"
+},
+{
+"start": 967.04,
+"end": 975.04,
+"text": "acid derivative which is 300 to 1,000 fold less potent than Remifentanyl itself."
+},
+{
+"start": 975.04,
+"end": 978.8,
+"text": "These derivatives are then excreted in the urine."
+},
+{
+"start": 978.8,
+"end": 984.52,
+"text": "The clearance of Remifentanyl is 40 mils per kilogram per minute and the elimination half"
+},
+{
+"start": 984.52,
+"end": 988.48,
+"text": "life is 10 minutes."
+},
+{
+"start": 988.48,
+"end": 992.12,
+"text": "How does Naubufen act?"
+},
+{
+"start": 992.12,
+"end": 1000.8,
+"text": "Naubufen is a mixed opioid agonist antagonist, i.e. it exerts agonist effects at one opioid"
+},
+{
+"start": 1000.8,
+"end": 1005.6,
+"text": "receptor and antagonist effects at the other."
+},
+{
+"start": 1005.6,
+"end": 1013.16,
+"text": "It is a semi-synthetic phenanthrene derivative and is presented as a clear colourless solution"
+},
+{
+"start": 1013.16,
+"end": 1019.8,
+"text": "for injection. It contains 10 milligrams per mil of Naubufen."
+},
+{
+"start": 1019.8,
+"end": 1024.76,
+"text": "It can be administered intravenously, intramuscularly or subcutaneously."
+},
+{
+"start": 1024.76,
+"end": 1031.12,
+"text": "It is an agonist at kappa receptors and antagonist at mu receptors."
+},
+{
+"start": 1031.12,
+"end": 1038.16,
+"text": "Naubufen therefore produces analgesia as a kappa effect while antagonising respiratory"
+},
+{
+"start": 1038.16,
+"end": 1044.8,
+"text": "depression and dependency problems that are associated with the mu receptor."
+},
+{
+"start": 1044.8,
+"end": 1051.72,
+"text": "Side effects include sedation, dizziness, vertigo, dry mouth and headache."
+},
+{
+"start": 1051.72,
+"end": 1059.36,
+"text": "Importantly Naubufen is ineffective in obtaining cardiovascular responses to laryngoscopy."
+},
+{
+"start": 1059.36,
+"end": 1064.2,
+"text": "The drug will precipitate withdrawal symptoms in opioid addicts."
+},
+{
+"start": 1064.2,
+"end": 1068.92,
+"text": "It is reversed by naloxone."
+},
+{
+"start": 1068.92,
+"end": 1075.92,
+"text": "What is the mode of action of nonsteroidal anti-inflammatory drugs?"
+},
+{
+"start": 1075.92,
+"end": 1080.56,
+"text": "It will be helpful to draw a diagram showing how prostaglandin and thromboxane are produced"
+},
+{
+"start": 1080.56,
+"end": 1084.76,
+"text": "when answering this question. Start with membrane phospholipids which are converted"
+},
+{
+"start": 1084.76,
+"end": 1090.88,
+"text": "to arachidonic acid by phospholipase A2. Next show the conversion of arachidonic acid"
+},
+{
+"start": 1090.88,
+"end": 1098.76,
+"text": "into the cycloendoproxidases, prostaglandin, thromboxane and prostagland by cyclooxygenase."
+},
+{
+"start": 1098.76,
+"end": 1108.4,
+"text": "Remember to add on as a side branch the conversion of arachidonic acid into leukotrines by lipooxygenase."
+},
+{
+"start": 1108.4,
+"end": 1114.24,
+"text": "Nonsteroidal anti-inflammatory drugs inhibit the enzyme cyclooxygenase."
+},
+{
+"start": 1114.24,
+"end": 1120.2,
+"text": "They therefore prevent the production of both prostaglandins and thromboxanes from membrane"
+},
+{
+"start": 1120.2,
+"end": 1129.84,
+"text": "phospholipids. Degreased prostaglandin E2 and prostaglandin F2 alpha synthesis results"
+},
+{
+"start": 1129.84,
+"end": 1136.04,
+"text": "in anti-inflammatory action. Whilst reduced thromboxane synthesis results in decreased"
+},
+{
+"start": 1136.04,
+"end": 1142.88,
+"text": "platelet aggregation and adhesiveness. The anti-piratic effects of nonsteroidal anti-inflammatory"
+},
+{
+"start": 1142.88,
+"end": 1150.16,
+"text": "agents are due to inhibition of centrally produced prostaglandins."
+},
+{
+"start": 1150.16,
+"end": 1158.4,
+"text": "Reduced prostaglandin synthesis in gastric mucosal cells can lead to ulceration. Lipooxygenase"
+},
+{
+"start": 1158.4,
+"end": 1167.28,
+"text": "is not inhibited by nonsteroidal anti-inflammatories. In fact when NSAIDs are given and the cyclooxygenase"
+},
+{
+"start": 1167.28,
+"end": 1174.8,
+"text": "pathway blocked more arachidonic acid is converted into leukotrine. This is thought to be the"
+},
+{
+"start": 1174.8,
+"end": 1184.36,
+"text": "mechanism behind exacerbation of asthma with NSAID use. Aspirin produces irreversible inhibition"
+},
+{
+"start": 1184.36,
+"end": 1192.56,
+"text": "by enzyme acetylation. So synthesis of new cyclooxygenase must occur for further production"
+},
+{
+"start": 1192.64,
+"end": 1200.64,
+"text": "of prostaglandins and thromboxanes. Other NSAIDs produce reversible enzyme inhibition. So when"
+},
+{
+"start": 1200.64,
+"end": 1209.12,
+"text": "plasma NSAID levels full the activity of the cyclooxygenase resumes. What is the difference"
+},
+{
+"start": 1209.12,
+"end": 1218.84,
+"text": "between Cox1 and Cox2 inhibitors and the respect of side effects? Cox exists as two enzymes or"
+},
+{
+"start": 1218.92,
+"end": 1233.32,
+"text": "iso enzymes. Cox1 and Cox2. Cox1 is a constitutive enzyme whereas Cox2 is induced at sites of inflammation."
+},
+{
+"start": 1233.32,
+"end": 1244.44,
+"text": "The existing NSAIDs are not selective. Inhibition of Cox1 appears to underline the majority of"
+},
+{
+"start": 1244.52,
+"end": 1252.6,
+"text": "unwanted effects of NSAIDs such as gastrointestinal irritation and bleeding and nephrotoxicity."
+},
+{
+"start": 1254.12,
+"end": 1262.6,
+"text": "In the stomach the prostaglandins, prostaglandin E2 and prostaglandin I2, inhibit acid secretion"
+},
+{
+"start": 1263.4,
+"end": 1272.12,
+"text": "and have a gastroprotective effect whereas in the kidney, prostaglandin E2 and prostaglandin I2"
+},
+{
+"start": 1272.2,
+"end": 1281.56,
+"text": "act as local vasodilators. Therefore inhibition of their synthesis reduces renal blood flow and"
+},
+{
+"start": 1281.56,
+"end": 1288.84,
+"text": "may precipitate acute renal failure. In addition the prolonged use of NSAIDs is associated with"
+},
+{
+"start": 1288.84,
+"end": 1293.56,
+"text": "risk of chronic renal failure due to the development of interstitial nephritis."
+},
+{
+"start": 1294.12,
+"end": 1302.76,
+"text": "Cox2 inhibition appears to provide the anti-inflammatory analgesic and anti-piratic effects."
+},
+{
+"start": 1304.36,
+"end": 1312.04,
+"text": "However this may be a simplistic division as Cox2 is also involved in the production of"
+},
+{
+"start": 1312.04,
+"end": 1320.6,
+"text": "protective prostaglandins in the presence of H. pylori induced gastritis. In addition it appears"
+},
+{
+"start": 1320.68,
+"end": 1327.08,
+"text": "that Cox2 inhibitors may increase the risk of cardiac events and have only been shown to reduce"
+},
+{
+"start": 1327.08,
+"end": 1335.0,
+"text": "the incidence of gastrointestinal side effects. Currently Cox2 inhibitors are only recommended in"
+},
+{
+"start": 1335.0,
+"end": 1341.88,
+"text": "those at increased risk of GI side effects and where low dose aspirin is not used."
+},
+{
+"start": 1342.44,
+"end": 1352.6,
+"text": "In addition to the GI and renal effects discussed, NSAIDs can trigger NSAIDs sensitive asthma."
+},
+{
+"start": 1353.56,
+"end": 1361.64,
+"text": "This occurs in up to 20% of asthmatics. Children are usually unaffected. The mechanism is suggested"
+},
+{
+"start": 1361.64,
+"end": 1369.72,
+"text": "as that by inhibiting cyclooxonease more arachidonic acid is converted to leukotrines which are known"
+},
+{
+"start": 1369.8,
+"end": 1377.88,
+"text": "to precipitate bronchospasm. NSAIDs also affect plate diffuction due to reduced thromboxane A2"
+},
+{
+"start": 1377.88,
+"end": 1386.04,
+"text": "production. This prevents platelet aggregation and vasoconstriction. There are several important"
+},
+{
+"start": 1386.04,
+"end": 1390.28,
+"text": "drug interaction involving the non-steroidal anti-inflammatory agents."
+},
+{
+"start": 1391.48,
+"end": 1398.36,
+"text": "Caution should be exercised when administrating these agents with anticoagulants such as heparin"
+},
+{
+"start": 1398.44,
+"end": 1405.08,
+"text": "or warfarin, especially warfarin as it may be displaced from its plasma protein binding sites"
+},
+{
+"start": 1405.72,
+"end": 1414.28,
+"text": "leading to an unpredictable increased effect. Serum lithium levels may also be affected."
+},
+{
+"start": 1415.88,
+"end": 1423.56,
+"text": "Up to 15% of patients may have raised serum transeminase levels as a result of nonsteroidal"
+},
+{
+"start": 1423.56,
+"end": 1427.32,
+"text": "anti-inflammatory agents inducing hepatotoxicity."
+},
+{
+"start": 1430.92,
+"end": 1435.64,
+"text": "Compare and contrast the properties and uses of catarallac and ibuprofen."
+},
+{
+"start": 1437.88,
+"end": 1445.0,
+"text": "Ibuprofen is a proprionic acid. It is licensed for adult and pediatric use above one year of age."
+},
+{
+"start": 1445.8,
+"end": 1453.08,
+"text": "The suggested maximum adult dose is 1.8 grams daily. The recommended pediatric dose is 20"
+},
+{
+"start": 1453.16,
+"end": 1460.52,
+"text": "milligrams per kilogram daily. It has mild antipyretic anti-inflammatory and analgesic effects."
+},
+{
+"start": 1461.72,
+"end": 1467.24,
+"text": "It has the lowest incidence of side effects of the commonly used nonsteroidal anti-inflammatory"
+},
+{
+"start": 1467.24,
+"end": 1475.88,
+"text": "agents. Ibuprofen has an elimination half-life of two to three hours and it is 99% protein bound."
+},
+{
+"start": 1476.76,
+"end": 1484.6,
+"text": "Catarallac is an acetic acid derivative. It has potent analgesic and antipyretic activity,"
+},
+{
+"start": 1485.16,
+"end": 1491.48,
+"text": "but limited anti-inflammatory action. It shares the side effect profile with other nonsteroidal"
+},
+{
+"start": 1491.48,
+"end": 1497.56,
+"text": "anti-inflammatory agents. It is specifically contraindicated in patients on heparin,"
+},
+{
+"start": 1498.12,
+"end": 1503.88,
+"text": "despite evidence suggesting that there may not be any reaction of clinical significance."
+},
+{
+"start": 1504.76,
+"end": 1511.0,
+"text": "Catarallac has an elimination half-life of five hours and it is 99% protein bound."
+},
+{
+"start": 1512.76,
+"end": 1514.28,
+"text": "How does paracetamol work?"
+},
+{
+"start": 1516.2,
+"end": 1523.88,
+"text": "Despite having no effect on cyclo-oxygenase in vitro, paracetamol has been classified as a nonsteroidal"
+},
+{
+"start": 1523.88,
+"end": 1532.44,
+"text": "anti-inflammatory drug because of its moderate analgesic and antipyretic effects. It is an"
+},
+{
+"start": 1532.76,
+"end": 1541.56,
+"text": "acetanilidide derivative. The mode of action is poorly understood. It has been proposed"
+},
+{
+"start": 1541.56,
+"end": 1547.64,
+"text": "that its antipyretic actions are due to inhibition of prostaglandin synthesis within the central"
+},
+{
+"start": 1547.64,
+"end": 1554.92,
+"text": "nervous system. It acts peripherally by blocking impulse generation within the bradykinin sensitive"
+},
+{
+"start": 1554.92,
+"end": 1559.8,
+"text": "chemoreceptors responsible for the generation of afferent nociceptive impulses."
+},
+{
+"start": 1559.8,
+"end": 1564.6,
+"text": "What is the mechanism of paracetamol toxicity?"
+},
+{
+"start": 1566.76,
+"end": 1573.96,
+"text": "Paracetamol is metabolised by the liver to mainly glucuronide conjugates but also to sulfate"
+},
+{
+"start": 1573.96,
+"end": 1581.0,
+"text": "and cystane conjugates. These are actively excreted in the urine with only a small fraction"
+},
+{
+"start": 1581.0,
+"end": 1591.8,
+"text": "being excreted unchanged. An acetyl-paminobenzoquinonamine is a highly toxic metabolite of paracetamol."
+},
+{
+"start": 1592.6,
+"end": 1600.28,
+"text": "It is normally produced in very small quantities and is rapidly conjugated by hepatic glutathione"
+},
+{
+"start": 1600.28,
+"end": 1607.8,
+"text": "which renders it harmless. Following a toxic dose, the hepatic conjugation pathways become"
+},
+{
+"start": 1607.8,
+"end": 1617.0,
+"text": "saturated. Glutathione supply becomes depleted and en acetyl-paminobenzoquinonamine results"
+},
+{
+"start": 1617.0,
+"end": 1625.4,
+"text": "in central lobonochrosis. En acetylcystane and methionine act as alternative supplies of"
+},
+{
+"start": 1625.4,
+"end": 1632.52,
+"text": "glutathione and can protect against paracetamol related hepatotoxicity if administered with"
+},
+{
+"start": 1632.6,
+"end": 1640.68,
+"text": "10 to 12 hours of ingestion. En acetylcystane is hydrolyzed to cystane which is a glutathione"
+},
+{
+"start": 1640.68,
+"end": 1648.44,
+"text": "precursor whilst methionine enhances glutathione synthesis."
+}
+]

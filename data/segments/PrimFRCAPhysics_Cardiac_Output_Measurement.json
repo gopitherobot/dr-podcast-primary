@@ -1,0 +1,752 @@
+[
+{
+"start": 0.0,
+"end": 6.84,
+"text": "Cardiac output measurement."
+},
+{
+"start": 6.84,
+"end": 11.12,
+"text": "For more detailed information on ultrasound and dopplers, please listen to our podcast"
+},
+{
+"start": 11.12,
+"end": 14.04,
+"text": "called Ultrasound."
+},
+{
+"start": 14.04,
+"end": 18.64,
+"text": "What do you understand by the term cardiac output?"
+},
+{
+"start": 18.64,
+"end": 23.08,
+"text": "The cardiac output is the amount of blood that the left ventricle pumps around the body"
+},
+{
+"start": 23.08,
+"end": 25.04,
+"text": "per minute."
+},
+{
+"start": 25.04,
+"end": 30.08,
+"text": "It is equal to the product of the stroke volume and the heart rate."
+},
+{
+"start": 30.08,
+"end": 35.88,
+"text": "With a normal heart rate between 70 and 80 beats per minute and an average stroke volume"
+},
+{
+"start": 35.88,
+"end": 42.96,
+"text": "of around 70 to 80 mils, the normal cardiac output of a 70 kilogram person is between 5"
+},
+{
+"start": 42.96,
+"end": 47.16,
+"text": "and 6 liters per minute at rest."
+},
+{
+"start": 47.16,
+"end": 50.76,
+"text": "How can we measure cardiac output?"
+},
+{
+"start": 50.76,
+"end": 53.72,
+"text": "Remember, always classify your answer."
+},
+{
+"start": 53.72,
+"end": 57.96,
+"text": "It is less important how you classify it, just make sure that you do."
+},
+{
+"start": 57.96,
+"end": 64.22,
+"text": "In this case, it would be reasonable to classify it into direct or non-direct or invasive versus"
+},
+{
+"start": 64.22,
+"end": 67.24,
+"text": "non-invasive."
+},
+{
+"start": 67.24,
+"end": 73.32,
+"text": "Cardiac output can be measured using invasive techniques, semi-invasive techniques or non-invasive"
+},
+{
+"start": 73.32,
+"end": 75.68,
+"text": "techniques."
+},
+{
+"start": 75.68,
+"end": 82.68,
+"text": "Cardiac techniques include the use of thermodilution or diodilution to ascertain the cardiac output"
+},
+{
+"start": 82.68,
+"end": 85.4,
+"text": "using the FIC principle."
+},
+{
+"start": 85.4,
+"end": 93.96,
+"text": "Alternatively, a picot can be used as an invasive technique to determine the cardiac output."
+},
+{
+"start": 93.96,
+"end": 104.08,
+"text": "Picot is an abbreviation for pulsed induced contour cardiac output that's pulsed induced"
+},
+{
+"start": 104.08,
+"end": 108.4,
+"text": "contour cardiac output."
+},
+{
+"start": 108.4,
+"end": 113.56,
+"text": "A semi-invasive technique for cardiac output measurement is the use of a trans esophageal"
+},
+{
+"start": 113.56,
+"end": 116.56,
+"text": "doppler."
+},
+{
+"start": 116.56,
+"end": 123.24,
+"text": "Non-invasive techniques for cardiac output measurement include trans-theracic doppler, magnetic resonance"
+},
+{
+"start": 123.24,
+"end": 127.68,
+"text": "imaging and thoracic impedance."
+},
+{
+"start": 127.68,
+"end": 134.36,
+"text": "You've mentioned doppler techniques several times, could you explain this in more detail?"
+},
+{
+"start": 134.36,
+"end": 140.24,
+"text": "The doppler effect describes the change in frequency of sound if either the transmitter"
+},
+{
+"start": 140.24,
+"end": 143.44,
+"text": "or the receiver is moving."
+},
+{
+"start": 143.44,
+"end": 149.08,
+"text": "An example of this is the change in pitch of sound emitted from a rapidly moving truck"
+},
+{
+"start": 149.08,
+"end": 151.84,
+"text": "as it passes the observer."
+},
+{
+"start": 151.84,
+"end": 157.88,
+"text": "A change in pitch represents a change in frequency of the sound waves."
+},
+{
+"start": 157.88,
+"end": 165.16,
+"text": "Ultrasound is very high frequency sound wave which exceeds the threshold of human hearing."
+},
+{
+"start": 165.16,
+"end": 171.88,
+"text": "Although we can't hear it, the doppler effect occurs with ultrasound too."
+},
+{
+"start": 171.88,
+"end": 176.84,
+"text": "The doppler effect is utilized in doppler ultrasonography."
+},
+{
+"start": 176.84,
+"end": 182.36,
+"text": "One waves from a vibrating crystal are directed at an archery and the reflected waves sensed"
+},
+{
+"start": 182.36,
+"end": 184.52,
+"text": "by another crystal."
+},
+{
+"start": 184.52,
+"end": 188.88,
+"text": "The waves are reflected back by the moving red blood cells."
+},
+{
+"start": 188.88,
+"end": 194.88,
+"text": "The frequency of these reflected waves increases by an amount that is proportional to the velocity"
+},
+{
+"start": 194.88,
+"end": 198.72,
+"text": "of flow towards the receiving crystal."
+},
+{
+"start": 198.72,
+"end": 204.68,
+"text": "It is difficult to calibrate the doppler ultrasound apparatus to provide quantitative measurements"
+},
+{
+"start": 204.68,
+"end": 211.84,
+"text": "of blood flow because estimates of the vessel caliber may not be accurate or the flow throughout"
+},
+{
+"start": 211.84,
+"end": 215.0,
+"text": "the vessel may not be uniform."
+},
+{
+"start": 215.0,
+"end": 221.08,
+"text": "However, the technique can be used to assess adequate blood flow through a vessel and provide"
+},
+{
+"start": 221.08,
+"end": 224.48,
+"text": "an estimate of cardiac output."
+},
+{
+"start": 224.48,
+"end": 230.28,
+"text": "In cardiac output measurement using doppler ultrasound, the aortic arch cross-sectional"
+},
+{
+"start": 230.28,
+"end": 236.32,
+"text": "area is estimated by knowledge of the patient's height and weight."
+},
+{
+"start": 236.32,
+"end": 242.64,
+"text": "The stroke volume is then estimated by integration of the velocity of the red blood cells and"
+},
+{
+"start": 242.64,
+"end": 246.08,
+"text": "the cross-sectional area of the aorta."
+},
+{
+"start": 246.08,
+"end": 254.68,
+"text": "Cardic output is then calculated by multiplying the stroke volume by the heart rate."
+},
+{
+"start": 254.68,
+"end": 261.4,
+"text": "Other ultrasound transducers can be incorporated into transtheracic probes, esophageal probes"
+},
+{
+"start": 261.4,
+"end": 265.56,
+"text": "and in pulmonary artery catheters."
+},
+{
+"start": 265.56,
+"end": 271.8,
+"text": "What are the advantages and disadvantages of esophageal doppler techniques?"
+},
+{
+"start": 271.8,
+"end": 276.52,
+"text": "An advantage of esophageal doppler is that it allows an estimate of cardiac output to"
+},
+{
+"start": 276.52,
+"end": 281.8,
+"text": "be made quickly and using only a minimally invasive technique."
+},
+{
+"start": 281.8,
+"end": 286.88,
+"text": "It also allows the response to therapeutic techniques such as a fluid challenge to be"
+},
+{
+"start": 286.88,
+"end": 289.64,
+"text": "rapidly assessed."
+},
+{
+"start": 289.64,
+"end": 297.64,
+"text": "The esophagus is in close anatomical proximity to the aorta at the level of T5 to T6 so there's"
+},
+{
+"start": 297.64,
+"end": 303.2,
+"text": "little interference from bone, soft tissue or from air in the lungs."
+},
+{
+"start": 303.2,
+"end": 308.92,
+"text": "In addition, the smooth muscle tone of the esophagus helps to hold the probe in position"
+},
+{
+"start": 308.92,
+"end": 312.08,
+"text": "for repeated measurements."
+},
+{
+"start": 312.08,
+"end": 317.36,
+"text": "A problem with the use of an esophageal doppler probe is that it can only be used in an adequately"
+},
+{
+"start": 317.36,
+"end": 324.08,
+"text": "sedated, probably intubated patient due to the discomfort of passing the probe and maintaining"
+},
+{
+"start": 324.08,
+"end": 326.24,
+"text": "it in position."
+},
+{
+"start": 326.24,
+"end": 335.92,
+"text": "Also, it must not be used in patients with pharyngeal esophageal pathology such as esophageal varices."
+},
+{
+"start": 335.92,
+"end": 340.92,
+"text": "Another problem with its use for repeated readings is that it is difficult to hold in"
+},
+{
+"start": 340.92,
+"end": 347.84,
+"text": "the correct position for long periods of time and will need to be frequently repositioned."
+},
+{
+"start": 347.84,
+"end": 350.24,
+"text": "You mentioned the thick principle."
+},
+{
+"start": 350.24,
+"end": 353.2,
+"text": "What do you mean by this?"
+},
+{
+"start": 353.2,
+"end": 358.32,
+"text": "The thick principle states that the uptake of the excretion of a substance by an organ or"
+},
+{
+"start": 358.32,
+"end": 364.6,
+"text": "tissue must be equal to the difference between the amount of substance entering and the amount"
+},
+{
+"start": 364.6,
+"end": 367.48,
+"text": "of substance leaving the organ."
+},
+{
+"start": 367.48,
+"end": 372.2,
+"text": "The amount of the substance entering the organ is equal to the product of the arterial blood"
+},
+{
+"start": 372.2,
+"end": 377.96,
+"text": "flow and the arterial concentration, whilst the amount leaving the organ is equal to the"
+},
+{
+"start": 377.96,
+"end": 382.44,
+"text": "venous blood flow multiplied by the venous concentration."
+},
+{
+"start": 382.44,
+"end": 387.84,
+"text": "If this formula is rearranged, it can be seen that the blood flow to the organ is equal"
+},
+{
+"start": 387.84,
+"end": 395.44,
+"text": "to the rate of uptake or excretion of the substance divided by the arterial venous concentration"
+},
+{
+"start": 395.44,
+"end": 398.44,
+"text": "difference."
+},
+{
+"start": 398.44,
+"end": 403.72,
+"text": "This can be applied to oxygen content of the blood to determine the cardiac output."
+},
+{
+"start": 403.72,
+"end": 408.84,
+"text": "The cardiac output equals pulmonary blood flow and we know that the lungs add oxygen to"
+},
+{
+"start": 408.84,
+"end": 409.84,
+"text": "the blood."
+},
+{
+"start": 409.84,
+"end": 416.64,
+"text": "So, firstly, the steady state oxygen content of the arterial and venous blood is measured."
+},
+{
+"start": 416.64,
+"end": 421.56,
+"text": "This allows the arterial venous concentration difference to be determined."
+},
+{
+"start": 421.56,
+"end": 427.36,
+"text": "Next, the oxygen uptake in the lungs over one minute is measured."
+},
+{
+"start": 427.36,
+"end": 433.4,
+"text": "Using the thick principle, oxygen uptake divided by the arterial venous oxygen difference is"
+},
+{
+"start": 433.4,
+"end": 440.24,
+"text": "equal to the pulmonary blood flow, which in turn is equal to the cardiac output."
+},
+{
+"start": 440.24,
+"end": 446.08,
+"text": "It is important to note that the thick principle can only be used when the arterial supply represents"
+},
+{
+"start": 446.08,
+"end": 450.48,
+"text": "the only source of the substance that is taken up."
+},
+{
+"start": 450.48,
+"end": 455.8,
+"text": "The thick principle underlies the thermal and di-dilution techniques that are also used"
+},
+{
+"start": 455.8,
+"end": 459.24,
+"text": "to measure cardiac output."
+},
+{
+"start": 468.96,
+"end": 473.64,
+"text": "How would you measure oxygen taken up by the lungs?"
+},
+{
+"start": 473.64,
+"end": 479.52,
+"text": "The patient is asked to breathe through a spirometer filled with 100% oxygen."
+},
+{
+"start": 479.52,
+"end": 486.48,
+"text": "Included in the circuit is a calm dioxide absorber, so all exhaled calm dioxide is removed."
+},
+{
+"start": 486.48,
+"end": 491.08,
+"text": "After one minute, the amount of oxygen taken up by the lungs can be ascertained from the"
+},
+{
+"start": 491.08,
+"end": 496.52,
+"text": "final concentration of oxygen in the spirometer."
+},
+{
+"start": 496.52,
+"end": 501.56,
+"text": "How would you measure arterial and venous oxygen content?"
+},
+{
+"start": 501.56,
+"end": 506.88,
+"text": "A peripheral arterial blood sample is thought to be accurate enough to estimate the oxygen"
+},
+{
+"start": 506.88,
+"end": 510.36,
+"text": "content of the pulmonary veins."
+},
+{
+"start": 510.36,
+"end": 516.28,
+"text": "In order to measure the venous oxygen content, a pulmonary artery catheter must be inserted"
+},
+{
+"start": 516.28,
+"end": 520.68,
+"text": "and a mixed venous sample taken from it."
+},
+{
+"start": 520.68,
+"end": 527.08,
+"text": "Tell me about the thermodilution techniques used to measure cardiac output."
+},
+{
+"start": 527.08,
+"end": 531.88,
+"text": "The thermodilution is a commonly used method in clinical use to measure cardiac output at"
+},
+{
+"start": 531.88,
+"end": 533.48,
+"text": "the bedside."
+},
+{
+"start": 533.48,
+"end": 538.96,
+"text": "A pulmonary artery catheter is inserted via the internal jugular or subclavian vein."
+},
+{
+"start": 538.96,
+"end": 544.92,
+"text": "The pulmonary artery catheter is floated through the right atrium and ventricle and as the name"
+},
+{
+"start": 544.92,
+"end": 549.0,
+"text": "suggests the N sits in the pulmonary artery."
+},
+{
+"start": 549.0,
+"end": 552.08,
+"text": "Pulmonary artery catheters have several different lumens."
+},
+{
+"start": 552.08,
+"end": 557.36,
+"text": "The most proximal is positioned 30 centimetres from the tip of the catheter and opens into"
+},
+{
+"start": 557.36,
+"end": 559.72,
+"text": "the right atrium."
+},
+{
+"start": 559.72,
+"end": 566.72,
+"text": "A thermostore is located 3.7 centimetres from the end of the pulmonary artery catheter and"
+},
+{
+"start": 566.72,
+"end": 571.28,
+"text": "when in position it sits in the pulmonary artery."
+},
+{
+"start": 571.28,
+"end": 578.12,
+"text": "Using the thermodilution technique of cardiac measurement, cold saline is injected through"
+},
+{
+"start": 578.12,
+"end": 582.28,
+"text": "the proximal lumen into the right atrium."
+},
+{
+"start": 582.28,
+"end": 587.84,
+"text": "The thermistor in the pulmonary artery then measures the change in blood temperature."
+},
+{
+"start": 587.84,
+"end": 593.16,
+"text": "The recorded temperatures allow the generation of a temperature to time curve."
+},
+{
+"start": 593.16,
+"end": 598.56,
+"text": "A computer connected to the pulmonary artery catheter then calculates the cardiac output"
+},
+{
+"start": 598.56,
+"end": 605.88,
+"text": "using the steward Hamilton equation which is a variation on the FIC equation."
+},
+{
+"start": 605.88,
+"end": 611.52,
+"text": "How does this technique differ from di-dilutional techniques?"
+},
+{
+"start": 611.52,
+"end": 617.92,
+"text": "Using di-dilutional techniques a known amount of indocyanin green is injected into a central"
+},
+{
+"start": 617.92,
+"end": 625.16,
+"text": "vein while blood is continuously sampled from a peripheral artery cannula."
+},
+{
+"start": 625.16,
+"end": 630.48,
+"text": "Indocyanin green is used because it is non-toxic and has a short half-life."
+},
+{
+"start": 630.48,
+"end": 636.48,
+"text": "The change in di concentration measured by the samples taken from the arterial cannula"
+},
+{
+"start": 636.48,
+"end": 641.36,
+"text": "allows a concentration against time curve to be produced."
+},
+{
+"start": 641.36,
+"end": 647.0,
+"text": "If the cardiac output is high the di is washed out quicker and in contrast if the cardiac"
+},
+{
+"start": 647.0,
+"end": 651.12,
+"text": "output is low the di is washed out more slowly."
+},
+{
+"start": 651.12,
+"end": 660.0,
+"text": "Unfortunately the di recirculates and produces a second peak in the di concentration time curve."
+},
+{
+"start": 660.0,
+"end": 666.84,
+"text": "To overcome this semi-logarithmic paper is used where the vertical axis is logarithmic"
+},
+{
+"start": 666.84,
+"end": 669.72,
+"text": "and the horizontal axis is linear."
+},
+{
+"start": 669.72,
+"end": 675.36,
+"text": "This produces a curve where the initial down stroke is a straight line."
+},
+{
+"start": 675.36,
+"end": 682.32,
+"text": "If this straight line is continued down to join the x-axis an enclosed area is formed."
+},
+{
+"start": 682.32,
+"end": 688.8,
+"text": "The cardiac output can be determined by the dose of di injected divided by this enclosed"
+},
+{
+"start": 688.8,
+"end": 689.8,
+"text": "area."
+},
+{
+"start": 689.8,
+"end": 697.36,
+"text": "How does a pico differ from the thermodilutional techniques you have described?"
+},
+{
+"start": 697.36,
+"end": 703.0,
+"text": "A pico avoids the risks associated with the insertion of a pulmonary artery catheter and"
+},
+{
+"start": 703.0,
+"end": 708.64,
+"text": "instead uses a standard central line with a thermistor at its tip and a special arterial"
+},
+{
+"start": 708.64,
+"end": 714.04,
+"text": "catheter which is placed in the brachial or the femoral artery and has a thermodilution"
+},
+{
+"start": 714.04,
+"end": 717.04,
+"text": "sensor incorporated within it."
+},
+{
+"start": 717.04,
+"end": 721.76,
+"text": "It produces curves which are much flatter and longer than in a traditional pulmonary artery"
+},
+{
+"start": 721.76,
+"end": 728.12,
+"text": "thermodilution technique but has the advantage in that it is not affected by the respiratory"
+},
+{
+"start": 728.12,
+"end": 730.88,
+"text": "cycle."
+},
+{
+"start": 730.88,
+"end": 735.8,
+"text": "How does thoracic impedance measure cardiac output?"
+},
+{
+"start": 735.8,
+"end": 740.96,
+"text": "In this technique two different electrodes are placed on the neck and lower thorax."
+},
+{
+"start": 740.96,
+"end": 748.52,
+"text": "A low amplitude and high frequency alternating current is introduced between the two electrodes."
+},
+{
+"start": 748.52,
+"end": 752.84,
+"text": "The electrical impedance between these two electrodes can be measured."
+},
+{
+"start": 752.84,
+"end": 759.84,
+"text": "The electrical impedance represents the thoracic impedance, factors which affect thoracic impedance"
+},
+{
+"start": 759.84,
+"end": 764.2,
+"text": "are ventilation and paltaltar blood flow."
+},
+{
+"start": 764.2,
+"end": 769.16,
+"text": "By only taking into consideration the paltalt changes in the thoracic impedance the stroke"
+},
+{
+"start": 769.16,
+"end": 772.3,
+"text": "volume may be calculated."
+},
+{
+"start": 772.3,
+"end": 777.68,
+"text": "This leads to measurement of the cardiac output by multiplying the stroke volume by the heart"
+},
+{
+"start": 777.68,
+"end": 778.16,
+"text": "rate."
+}
+]

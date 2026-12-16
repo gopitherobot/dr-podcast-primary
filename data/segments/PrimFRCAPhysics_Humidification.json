@@ -1,0 +1,737 @@
+[
+{
+"start": 0.0,
+"end": 4.56,
+"text": "Humidification"
+},
+{
+"start": 4.56,
+"end": 11.0,
+"text": "What is the clinical importance of humidification for a NIST test?"
+},
+{
+"start": 11.0,
+"end": 18.6,
+"text": "Humidification is incredibly important to anesthetists, because the normal mechanism for humidifying"
+},
+{
+"start": 18.6,
+"end": 26.72,
+"text": "inspired gases, the nose, is often bypassed by either an endotracheal tube or a tracheostomy."
+},
+{
+"start": 26.72,
+"end": 32.08,
+"text": "This has major consequences on the tracheo bronchial tree if gases supplied to the patient"
+},
+{
+"start": 32.08,
+"end": 34.68,
+"text": "aren't warmed and humidified."
+},
+{
+"start": 34.68,
+"end": 40.44,
+"text": "The airway secretions become dry and tenacious and can lead to thick mucus plugs which can"
+},
+{
+"start": 40.44,
+"end": 43.16,
+"text": "potentially block the airways."
+},
+{
+"start": 43.16,
+"end": 49.68,
+"text": "There is also a reduction of ciliary activity and impairment of the mucociliary escalator."
+},
+{
+"start": 49.68,
+"end": 55.68,
+"text": "If the ciliary continuously exposed to dry gases, they soon disappear and the epithelium"
+},
+{
+"start": 55.68,
+"end": 58.24,
+"text": "becomes keratinized."
+},
+{
+"start": 58.24,
+"end": 63.24,
+"text": "Another consequence of prolonged inspiration of dry gases is heat loss through latent heat"
+},
+{
+"start": 63.24,
+"end": 71.04,
+"text": "of vaporization, as the body has to humidify the gases in the respiratory tract."
+},
+{
+"start": 71.04,
+"end": 78.16,
+"text": "Which patients are particularly at risk from airway damage if dry inspired gases are used?"
+},
+{
+"start": 78.16,
+"end": 85.56,
+"text": "High risk patients include those who are undergoing prolonged anesthesia and intensive care patients."
+},
+{
+"start": 85.56,
+"end": 90.84,
+"text": "Patients with underlying respiratory disease are also at risk as damage to the mucociliary"
+},
+{
+"start": 90.84,
+"end": 94.44,
+"text": "escalator will have much more significance."
+},
+{
+"start": 94.44,
+"end": 102.12,
+"text": "Other patients at risk are those at the extremes of age such as neonates and the elderly."
+},
+{
+"start": 102.12,
+"end": 106.4,
+"text": "How do we express humidity?"
+},
+{
+"start": 106.4,
+"end": 113.4,
+"text": "Humidity is normally described as either absolute humidity or relative humidity."
+},
+{
+"start": 113.4,
+"end": 118.64,
+"text": "Relative humidity is the mass of water vapor present in a given volume of air."
+},
+{
+"start": 118.64,
+"end": 124.16,
+"text": "The values of absolute humidity are normally expressed as milligrams per litre or grams"
+},
+{
+"start": 124.16,
+"end": 130.0,
+"text": "per cubic meter, both of which have the same numerical value."
+},
+{
+"start": 130.0,
+"end": 135.24,
+"text": "Relative humidity is the ratio of the mass of water in a given volume of air to the mass"
+},
+{
+"start": 135.24,
+"end": 140.68,
+"text": "of water required to saturate that given volume of air at the same temperature."
+},
+{
+"start": 140.68,
+"end": 145.32,
+"text": "It is usually expressed as a percentage."
+},
+{
+"start": 145.32,
+"end": 150.24,
+"text": "What methods are available to measure humidity?"
+},
+{
+"start": 150.24,
+"end": 152.96,
+"text": "Remember, always classify."
+},
+{
+"start": 152.96,
+"end": 156.96,
+"text": "With this sort of question, you really don't want to have to get into the finer details"
+},
+{
+"start": 156.96,
+"end": 162.32,
+"text": "of a Herr hygrometer, so start your answer with a clear classification."
+},
+{
+"start": 162.32,
+"end": 167.12,
+"text": "This way you show the examiner you have a clear understanding of the topic and you may escape"
+},
+{
+"start": 167.12,
+"end": 174.28,
+"text": "without having to go into any further specific details of the different techniques."
+},
+{
+"start": 174.28,
+"end": 179.16,
+"text": "Instruments to measure humidity can be divided into those which measure relative humidity"
+},
+{
+"start": 179.16,
+"end": 183.24,
+"text": "and those which measure absolute humidity."
+},
+{
+"start": 183.24,
+"end": 188.96,
+"text": "Relative humidity can be measured using a hair hygrometer, a wet and dry bulb hygrometer"
+},
+{
+"start": 188.96,
+"end": 192.64,
+"text": "or a regnose hygrometer."
+},
+{
+"start": 192.8,
+"end": 199.0,
+"text": "The simplest method of measuring relative humidity is to use a hair hygrometer."
+},
+{
+"start": 199.0,
+"end": 205.04,
+"text": "This instrument works on the principle that the hair gets longer as the humidity rises."
+},
+{
+"start": 205.04,
+"end": 210.84,
+"text": "The hair is attached to a spring and a pointer and as the length of the hair changes, the"
+},
+{
+"start": 210.84,
+"end": 214.24,
+"text": "pointer moves over a scale."
+},
+{
+"start": 214.24,
+"end": 220.0,
+"text": "The wet and dry bulb hygrometer is another instrument that is used to measure the humidity"
+},
+{
+"start": 220.0,
+"end": 226.48,
+"text": "and dry bulb hygrometer is another instrument for measuring relative humidity."
+},
+{
+"start": 226.48,
+"end": 229.44,
+"text": "This technique uses two thermometers."
+},
+{
+"start": 229.44,
+"end": 234.34,
+"text": "One of the thermometers is in equilibrium with the ambient temperature of the room."
+},
+{
+"start": 234.34,
+"end": 240.64,
+"text": "The bulb of the second thermometer is surrounded by a wick which is in contact with a water bath."
+},
+{
+"start": 240.64,
+"end": 245.28,
+"text": "The temperature displayed by this thermometer is consequently lower than the ambient room"
+},
+{
+"start": 245.28,
+"end": 249.52,
+"text": "temperature because of the cooling effect of the evaporation of the water surrounding"
+},
+{
+"start": 249.52,
+"end": 254.22,
+"text": "the bulb, the latent heat of vaporization."
+},
+{
+"start": 254.22,
+"end": 259.0,
+"text": "The temperature difference between the two thermometers is related to the rate of evaporation"
+},
+{
+"start": 259.0,
+"end": 263.68,
+"text": "of water which in turn is related to the ambient humidity."
+},
+{
+"start": 263.68,
+"end": 272.72,
+"text": "A figure for the relative humidity is calculated from a set of tables and this temperature difference."
+},
+{
+"start": 272.72,
+"end": 278.08,
+"text": "The third way of measuring relative humidity is using a regnose hygrometer."
+},
+{
+"start": 278.08,
+"end": 284.4,
+"text": "In this technique, air is bubbled through a solution of ether within a silver tube."
+},
+{
+"start": 284.4,
+"end": 289.8,
+"text": "As air passes through the solution, it evaporates the ether and thus reduces the temperature"
+},
+{
+"start": 289.8,
+"end": 291.28,
+"text": "of the liquid."
+},
+{
+"start": 291.28,
+"end": 295.72,
+"text": "The point at which condensation or misting appears on the outer shiny surface of the"
+},
+{
+"start": 295.72,
+"end": 301.6,
+"text": "tube is called the dew point and represents the temperature at which the ambient air"
+},
+{
+"start": 301.6,
+"end": 305.8,
+"text": "around the outside of the tube is fully saturated."
+},
+{
+"start": 305.8,
+"end": 311.08,
+"text": "The ratio of the saturated vapor pressure at the dew point to the saturated vapor pressure"
+},
+{
+"start": 311.08,
+"end": 314.84,
+"text": "at ambient temperature gives the relative humidity."
+},
+{
+"start": 314.84,
+"end": 319.64,
+"text": "The result is determined from tables."
+},
+{
+"start": 319.64,
+"end": 325.56,
+"text": "Absolute rather than relative humidity can be measured using a transducer."
+},
+{
+"start": 325.56,
+"end": 331.2,
+"text": "The transducer detects a change in electrical resistance or capacitance as the substance"
+},
+{
+"start": 331.2,
+"end": 339.08,
+"text": "absorbs water from the atmosphere which is in turn dependent on the ambient humidity."
+},
+{
+"start": 339.08,
+"end": 345.0,
+"text": "Mass spectrometry can be used to accurately measure humidity and has a quick response time."
+},
+{
+"start": 345.0,
+"end": 351.28,
+"text": "However, the equipment is cumbersome, expensive and rarely ever used."
+},
+{
+"start": 351.28,
+"end": 356.32,
+"text": "So in conclusion, the different techniques for measuring humidity that is important you"
+},
+{
+"start": 356.32,
+"end": 363.48,
+"text": "know about is the Herr hygrometer, the wet and dry bulb hygrometer, regnal hygrometer,"
+},
+{
+"start": 363.48,
+"end": 367.88,
+"text": "transducers and mass spectrometry."
+},
+{
+"start": 367.88,
+"end": 371.12,
+"text": "You mentioned the saturated water vapor pressure."
+},
+{
+"start": 371.12,
+"end": 374.96,
+"text": "What do you mean by this term?"
+},
+{
+"start": 374.96,
+"end": 381.76,
+"text": "It is the maximum attainable water vapor pressure at a certain temperature."
+},
+{
+"start": 381.76,
+"end": 387.88,
+"text": "What is the simplest method we use to humidify inspired gases?"
+},
+{
+"start": 387.88,
+"end": 393.8,
+"text": "We commonly use heat and moisture exchangers which provide a passive form of humidification."
+},
+{
+"start": 393.8,
+"end": 401.84,
+"text": "HME contain a paper, foam or sponge element which is covered by hygroscopic material enclosed"
+},
+{
+"start": 401.84,
+"end": 405.84,
+"text": "in a sealed unit with an inlet and an outlet."
+},
+{
+"start": 405.84,
+"end": 413.04,
+"text": "As the patient exhales their warm, moist expired gases, they pass through the HME element."
+},
+{
+"start": 413.04,
+"end": 418.24,
+"text": "The gas is consequently cooled which causes water to condense on the element."
+},
+{
+"start": 418.24,
+"end": 423.56,
+"text": "The element in turn is warmed by the specific heat of the water condensing on it and by the"
+},
+{
+"start": 423.56,
+"end": 427.56,
+"text": "specific heat of the expired gases."
+},
+{
+"start": 427.56,
+"end": 431.68,
+"text": "During inspiration, the reverse of this process occurs."
+},
+{
+"start": 431.68,
+"end": 438.04,
+"text": "As cold, dry gases are inspired, they become warmed as they pass through the HME."
+},
+{
+"start": 438.04,
+"end": 444.44,
+"text": "In addition, the water which condensed on the HME element during expiration now evaporates"
+},
+{
+"start": 444.44,
+"end": 448.08,
+"text": "and humidifies the inspiratory gases."
+},
+{
+"start": 448.08,
+"end": 453.96,
+"text": "After inspiration, the transfer of heat and water to the inspiratory gases results in cooling"
+},
+{
+"start": 453.96,
+"end": 459.48,
+"text": "of the HME so it is ready for the next expiration and the whole process can occur again."
+},
+{
+"start": 467.64,
+"end": 472.76,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 472.76,
+"end": 479.16,
+"text": "How does the efficiency of an HME compare with the normal humidification of inspired"
+},
+{
+"start": 479.16,
+"end": 484.0,
+"text": "gases in the nose and farings?"
+},
+{
+"start": 484.0,
+"end": 490.32,
+"text": "Under optimum conditions, an HME will achieve an inspired air humidity of 25 grams per cubic"
+},
+{
+"start": 490.32,
+"end": 491.32,
+"text": "meter."
+},
+{
+"start": 491.32,
+"end": 497.48,
+"text": "Normally, the air reaching the trachea is saturated with water vapor to a humidity of 34 grams"
+},
+{
+"start": 497.48,
+"end": 503.08,
+"text": "per square meter, so HME give a relative humidity of 60 to 70%."
+},
+{
+"start": 503.08,
+"end": 509.8,
+"text": "What are the disadvantages of HME?"
+},
+{
+"start": 509.8,
+"end": 517.72,
+"text": "The HME humidifier takes 15 to 20 minutes to reach its optimum ability to humidify dry gases."
+},
+{
+"start": 517.72,
+"end": 523.84,
+"text": "The performance of the HME is affected by inspired tidal volume and minute volumes which"
+},
+{
+"start": 523.84,
+"end": 528.44,
+"text": "affect the time that the gases are in contact with the HME medium."
+},
+{
+"start": 528.44,
+"end": 533.72,
+"text": "The performance is also affected by the water vapor content and temperature of the exhaled"
+},
+{
+"start": 533.72,
+"end": 537.48,
+"text": "gases."
+},
+{
+"start": 537.48,
+"end": 542.76,
+"text": "The efficiency of the system decreases with time and an HME is only recommended for use"
+},
+{
+"start": 542.76,
+"end": 545.48,
+"text": "for 24 hours."
+},
+{
+"start": 545.48,
+"end": 550.8,
+"text": "With the use of an HME, there is an increase in resistance to flow of approximately 0.1"
+},
+{
+"start": 550.8,
+"end": 556.64,
+"text": "to 2 centimetres of water, and this resistance is increased more dramatically if the element"
+},
+{
+"start": 556.64,
+"end": 560.68,
+"text": "becomes blocked with mucous sore secretions."
+},
+{
+"start": 560.68,
+"end": 566.58,
+"text": "HME increase the dead space of the breathing circuit, which could increase PCO2 unless"
+},
+{
+"start": 566.58,
+"end": 569.88,
+"text": "alveolar ventilation is increased."
+},
+{
+"start": 569.88,
+"end": 575.84,
+"text": "There is also a risk of infections with organisms such as pseudomonas."
+},
+{
+"start": 575.84,
+"end": 579.72,
+"text": "What is a hot water bath humidifier?"
+},
+{
+"start": 579.72,
+"end": 585.04,
+"text": "A hot water bath humidifier is commonly used in intensive care units to deliver a relative"
+},
+{
+"start": 585.04,
+"end": 588.92,
+"text": "humidity much higher than is possible with an HME."
+},
+{
+"start": 588.92,
+"end": 594.64,
+"text": "This is an active system where the hot water bath is heated to 60 degrees Celsius to inhibit"
+},
+{
+"start": 594.64,
+"end": 597.64,
+"text": "microbial contamination."
+},
+{
+"start": 597.64,
+"end": 602.6,
+"text": "The fresh gas flow is channeled into the container and is directed to pass in close"
+},
+{
+"start": 602.6,
+"end": 607.96,
+"text": "contact with the hot water, allowing it to gain maximum saturation."
+},
+{
+"start": 607.96,
+"end": 613.32,
+"text": "The saturated gases then pass out a long tubing which has poor thermal insulation properties,"
+},
+{
+"start": 613.32,
+"end": 618.32,
+"text": "which causes an essential decrease in the temperature of the inspired gases."
+},
+{
+"start": 618.32,
+"end": 622.24,
+"text": "The temperature of the gases is measured by a thermistor at the patient end, which can"
+},
+{
+"start": 622.24,
+"end": 625.52,
+"text": "trigger changes in the water bath temperature."
+},
+{
+"start": 625.52,
+"end": 631.44,
+"text": "When using a hot water humidifier, it is possible to deliver gases at 37 degrees Celsius,"
+},
+{
+"start": 631.44,
+"end": 635.28,
+"text": "which are fully saturated."
+},
+{
+"start": 635.28,
+"end": 640.64,
+"text": "What are the disadvantages of using a hot water bath humidifier?"
+},
+{
+"start": 640.64,
+"end": 646.32,
+"text": "A disadvantage of using a hot water bath humidifier is that it is an expensive and bulky piece"
+},
+{
+"start": 646.32,
+"end": 647.76,
+"text": "of equipment."
+},
+{
+"start": 647.76,
+"end": 652.2,
+"text": "There is a risk of scolding the patient, although there are thermostats present which will"
+},
+{
+"start": 652.2,
+"end": 657.72,
+"text": "automatically switch the power to the heater off if extreme temperatures are reached."
+},
+{
+"start": 657.72,
+"end": 661.36,
+"text": "There is also a risk of electric shock."
+},
+{
+"start": 661.36,
+"end": 666.2,
+"text": "Another potential problem with a hot water bath humidifier is that vaporized water can"
+},
+{
+"start": 666.2,
+"end": 671.96,
+"text": "condense in a redundant loop of tubing and can both obstruct the gas flow to the patient"
+},
+{
+"start": 671.96,
+"end": 675.12,
+"text": "or may get blown into the patient's airways."
+},
+{
+"start": 675.12,
+"end": 678.84,
+"text": "For this reason, a water trap is always included in the unit."
+},
+{
+"start": 679.84,
+"end": 684.96,
+"text": "What is a cascade humidifier?"
+},
+{
+"start": 684.96,
+"end": 689.68,
+"text": "This is a variation of the hot water bath, where the gas is allowed to bubble through a perforated"
+},
+{
+"start": 689.68,
+"end": 695.28,
+"text": "plate and through the water to maximise the amount of gas exposed to the water."
+},
+{
+"start": 695.28,
+"end": 701.88,
+"text": "The large surface area of the gas exposed to water ensures that the gas becomes fully humidified."
+},
+{
+"start": 701.88,
+"end": 704.96,
+"text": "It is more efficient than a hot water bath humidifier."
+},
+{
+"start": 705.96,
+"end": 710.76,
+"text": "How do nebulizers work?"
+},
+{
+"start": 710.76,
+"end": 714.0,
+"text": "nebulizers can also be used as a humidifier."
+},
+{
+"start": 714.0,
+"end": 720.24,
+"text": "A capillary tube embedded in a water container sits near to a high pressure gas stream."
+},
+{
+"start": 720.24,
+"end": 725.6,
+"text": "As gas flows through a venturi, creating a negative pressure, water is entrained through"
+},
+{
+"start": 725.6,
+"end": 729.64,
+"text": "the capillary tube and broken into fine droplets."
+},
+{
+"start": 729.64,
+"end": 734.92,
+"text": "These droplets can be made even smaller by directing them at an anvil."
+},
+{
+"start": 734.92,
+"end": 739.88,
+"text": "nebulizers are able to produce droplets of between two and four microns."
+},
+{
+"start": 739.88,
+"end": 744.76,
+"text": "These droplets tend to be deposited in the pharynx and upper airways."
+},
+{
+"start": 744.76,
+"end": 750.24,
+"text": "There are also ultrasonic devices, in which water is nebulised by a plate that vibrates"
+},
+{
+"start": 750.24,
+"end": 752.84,
+"text": "at ultrasonic frequencies."
+},
+{
+"start": 752.84,
+"end": 758.32,
+"text": "These are not commonly used, because they can deliver gas which is 100% humidified, so"
+},
+{
+"start": 758.32,
+"end": 761.28,
+"text": "they will easily overload the pulmonary tree with fluid."
+}
+]

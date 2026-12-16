@@ -1,0 +1,727 @@
+[
+{
+"start": 0.0,
+"end": 6.08,
+"text": "Heat loss."
+},
+{
+"start": 6.08,
+"end": 12.24,
+"text": "This podcast should be listened to in conjunction with temperature and its measurement."
+},
+{
+"start": 12.24,
+"end": 18.16,
+"text": "Tell me about the mechanisms by which patients lose heat intraoperatively."
+},
+{
+"start": 18.16,
+"end": 23.16,
+"text": "Remember always start by classifying your answer, then if you are not interrupted with"
+},
+{
+"start": 23.16,
+"end": 28.32,
+"text": "another question, go on and describe each process in more detail."
+},
+{
+"start": 28.32,
+"end": 33.08,
+"text": "The mnemonic to remember the main four processes starting with the most important and progressing"
+},
+{
+"start": 33.08,
+"end": 37.64,
+"text": "to the least important process is royal college exam room."
+},
+{
+"start": 37.64,
+"end": 48.04,
+"text": "Royal stands for radiation, college for convection, exam for evaporation and room for respiration."
+},
+{
+"start": 48.04,
+"end": 54.28,
+"text": "The mechanisms of heat loss can be divided into five different processes."
+},
+{
+"start": 55.12,
+"end": 61.48,
+"text": "Convection, evaporation, respiration and conduction."
+},
+{
+"start": 61.48,
+"end": 67.84,
+"text": "Radiation accounts for up to 50% of the heat loss which occurs in theatre and is due to"
+},
+{
+"start": 67.84,
+"end": 74.6,
+"text": "the transfer of heat from a hotter object, the patient, to cooler objects."
+},
+{
+"start": 74.6,
+"end": 81.04,
+"text": "The process is accelerated in anesthesia because the patient is often surrounded by cold objects"
+},
+{
+"start": 81.04,
+"end": 84.96,
+"text": "and prevented from receiving heat from the environment."
+},
+{
+"start": 84.96,
+"end": 92.68,
+"text": "Further heat loss will occur by radiation if the body has to heat up cool IV fluids."
+},
+{
+"start": 92.68,
+"end": 98.48,
+"text": "Convection accounts for 30% of heat loss in the anesthetized patient."
+},
+{
+"start": 98.48,
+"end": 104.84,
+"text": "Convection is the process by which the air adjacent to the surface of the body is warmed."
+},
+{
+"start": 104.84,
+"end": 110.04,
+"text": "The warmed air then expands and it becomes less dense and rises."
+},
+{
+"start": 110.04,
+"end": 115.24,
+"text": "This provides a convection current which takes heat away from the patient."
+},
+{
+"start": 115.24,
+"end": 121.32,
+"text": "It is accelerated in theatre if large body areas are exposed to the convection currents."
+},
+{
+"start": 121.32,
+"end": 127.92,
+"text": "Heat losses are particularly large due to convection in laminar flow theatres."
+},
+{
+"start": 127.92,
+"end": 131.4,
+"text": "Evaporation accounts for 20% of heat loss."
+},
+{
+"start": 131.4,
+"end": 137.32,
+"text": "As the moisture on the body surface evaporates, it loses heat as the latent heat of evaporation"
+},
+{
+"start": 137.32,
+"end": 140.04,
+"text": "and the body temperature drops."
+},
+{
+"start": 140.04,
+"end": 145.28,
+"text": "The amount of heat lost from this process is dependent on the water vapor pressure gradient"
+},
+{
+"start": 145.28,
+"end": 147.96,
+"text": "between the skin and the air."
+},
+{
+"start": 147.96,
+"end": 153.28,
+"text": "It is an important mechanism for heat loss in health but becomes an undesirable process"
+},
+{
+"start": 153.28,
+"end": 155.2,
+"text": "during surgery."
+},
+{
+"start": 155.2,
+"end": 162.0,
+"text": "It is accelerated in surgery if there is a large moist surface area open such as in laparotomies,"
+},
+{
+"start": 162.0,
+"end": 167.28,
+"text": "major orthopedic cases or reconstructive plastic surgery."
+},
+{
+"start": 167.28,
+"end": 173.32,
+"text": "Respiration causes heat loss by evaporation and by heating of inspired gases."
+},
+{
+"start": 173.32,
+"end": 180.8,
+"text": "It accounts for 10% of total heat loss and can be reduced by using heat and moisture exchanges."
+},
+{
+"start": 180.8,
+"end": 187.28,
+"text": "Conduction, which is heat loss due to direct contact with a cooler substance, is not a significant"
+},
+{
+"start": 187.28,
+"end": 189.72,
+"text": "cause of heat loss in theatre."
+},
+{
+"start": 189.72,
+"end": 195.64,
+"text": "It is only a problem if the patient is lying directly on an efficient heat conductor such"
+},
+{
+"start": 195.64,
+"end": 198.0,
+"text": "as a metal table."
+},
+{
+"start": 198.0,
+"end": 205.92,
+"text": "Conduction accounts for only 5% of heat loss."
+},
+{
+"start": 205.92,
+"end": 211.28,
+"text": "What measures can we as a niecetist take to avoid heat loss?"
+},
+{
+"start": 211.28,
+"end": 215.32,
+"text": "Think about the method you use to prevent heat loss in your everyday practice."
+},
+{
+"start": 215.32,
+"end": 218.92,
+"text": "This is all they want to know."
+},
+{
+"start": 218.92,
+"end": 224.92,
+"text": "Loss by radiation can be minimised by increasing the operating room temperature and where possible"
+},
+{
+"start": 224.92,
+"end": 229.24,
+"text": "covering exposed surfaces with warm blankets."
+},
+{
+"start": 229.24,
+"end": 232.36,
+"text": "Forced air blankets can also be used."
+},
+{
+"start": 232.36,
+"end": 237.88,
+"text": "All intravenous fluids that are given to susceptible patients should be warmed to prevent heat loss"
+},
+{
+"start": 237.88,
+"end": 240.52,
+"text": "by radiation."
+},
+{
+"start": 240.52,
+"end": 245.64,
+"text": "Fluids used for irrigation should be warmed and exposed viscera should be covered or enclosed"
+},
+{
+"start": 245.64,
+"end": 248.36,
+"text": "in plastic bags."
+},
+{
+"start": 248.36,
+"end": 253.0,
+"text": "Inspired gases should be humidified and heat exchanges used."
+},
+{
+"start": 253.0,
+"end": 259.08,
+"text": "Low flow circle systems help to keep gases well humidified by only introducing small flow"
+},
+{
+"start": 259.08,
+"end": 266.72,
+"text": "rates of cold gas and by using the exothermic process of CO2 absorption."
+},
+{
+"start": 266.72,
+"end": 271.56,
+"text": "Why is this important to maintain body temperature?"
+},
+{
+"start": 271.56,
+"end": 277.08,
+"text": "Body temperature is tightly regulated because many transport systems and enzymes will not"
+},
+{
+"start": 277.08,
+"end": 280.44,
+"text": "work outside a limited temperature range."
+},
+{
+"start": 280.44,
+"end": 286.68,
+"text": "The normal body temperature is 37 degrees Celsius and thermoregulatory mechanisms maintain"
+},
+{
+"start": 286.68,
+"end": 291.2,
+"text": "this by 0.2 degrees Celsius."
+},
+{
+"start": 291.2,
+"end": 296.6,
+"text": "What do you mean by thermoregulatory mechanisms?"
+},
+{
+"start": 296.6,
+"end": 301.6,
+"text": "Temperature information from the skin, central tissues and neural tissues are passed to the"
+},
+{
+"start": 301.6,
+"end": 308.12,
+"text": "hypothalamus where the information is integrated and compared to temperature thresholds."
+},
+{
+"start": 308.12,
+"end": 313.7,
+"text": "If the body becomes hot and the temperature exceeds the warm threshold then heat losing"
+},
+{
+"start": 313.7,
+"end": 320.16,
+"text": "responses are initiated such as behavioural modification, for example the removal of clothes,"
+},
+{
+"start": 320.16,
+"end": 325.34,
+"text": "cutaneous vasodilatation, sweating and panting."
+},
+{
+"start": 325.34,
+"end": 331.04,
+"text": "If the body is cold and the temperature less than the cold threshold then thermogenic activities"
+},
+{
+"start": 331.04,
+"end": 332.72,
+"text": "are initiated."
+},
+{
+"start": 332.72,
+"end": 337.4,
+"text": "These include behavioural activities such as putting on more clothes and turning on heat"
+},
+{
+"start": 337.4,
+"end": 345.8,
+"text": "sources, cutaneous vasoconstriction, shivering and non-shivering thermogenesis."
+},
+{
+"start": 345.8,
+"end": 350.88,
+"text": "Non-shivering thermogenesis is an effective method of heat production in infants who utilise"
+},
+{
+"start": 350.88,
+"end": 358.12,
+"text": "specialised brown fat to increase metabolic rate by fat oxidation."
+},
+{
+"start": 358.12,
+"end": 362.56,
+"text": "What is the definition of hypothermia?"
+},
+{
+"start": 362.56,
+"end": 369.76,
+"text": "Hypothermia is defined as a core body temperature of less than 36 degrees Celsius."
+},
+{
+"start": 369.76,
+"end": 380.28,
+"text": "It is associated with near drowning, exposure, the elderly, hypothyroidism and prolonged surgery."
+},
+{
+"start": 380.28,
+"end": 386.12,
+"text": "Why are patients at risk of hypothermia when they have an anesthetic?"
+},
+{
+"start": 386.12,
+"end": 390.28,
+"text": "Anesthesia has a number of effects on temperature control."
+},
+{
+"start": 390.28,
+"end": 396.8,
+"text": "Firstly, the behavioural aspect of thermoregulatory control is completely abolished and the patient"
+},
+{
+"start": 396.8,
+"end": 401.96,
+"text": "is unable to control the number of clothes they are wearing, their environment or the"
+},
+{
+"start": 401.96,
+"end": 404.56,
+"text": "level of voluntary muscle activity."
+},
+{
+"start": 404.56,
+"end": 410.88,
+"text": "Also, cutaneous vasoconstriction which is normally responsible for heat preservation is"
+},
+{
+"start": 410.88,
+"end": 417.92,
+"text": "antagonised by vasodilatory anesthetic agents such as propofol and volatile agents."
+},
+{
+"start": 417.92,
+"end": 424.0,
+"text": "In addition, the temperature thresholds which are normally present are affected by anesthesia."
+},
+{
+"start": 424.0,
+"end": 431.64,
+"text": "The hypothermic thresholds are markedly reduced by up to 3 to 4 degrees Celsius, so thermoregulatory"
+},
+{
+"start": 431.64,
+"end": 438.0,
+"text": "mechanisms to heat loss are greatly impaired or even abolished."
+},
+{
+"start": 443.64,
+"end": 448.88,
+"text": "distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 448.88,
+"end": 455.88,
+"text": "What are the clinical consequences of hypothermia?"
+},
+{
+"start": 455.88,
+"end": 458.84,
+"text": "Remember always classify your answer."
+},
+{
+"start": 458.84,
+"end": 463.68,
+"text": "For this type of question it will probably be easiest to classify your answer into the effects"
+},
+{
+"start": 463.68,
+"end": 469.8,
+"text": "on the different body systems, starting with the most important."
+},
+{
+"start": 469.8,
+"end": 475.48,
+"text": "The cardiovascular consequences of hypothermia are as a result of the slowing down of normal"
+},
+{
+"start": 475.48,
+"end": 478.96,
+"text": "metabolic and physiological processes."
+},
+{
+"start": 478.96,
+"end": 485.56,
+"text": "This leads to hypotension, bradycardia and can in severe cases lead to dysrhythmias such"
+},
+{
+"start": 485.56,
+"end": 487.96,
+"text": "as ventricular fibrillation."
+},
+{
+"start": 487.96,
+"end": 495.72,
+"text": "Interestingly, most deaths from the Titanic disaster were due to VF rather than drowning."
+},
+{
+"start": 495.72,
+"end": 502.76,
+"text": "In hypothermia, the cardiac output is also decreased and blood viscosity increases."
+},
+{
+"start": 502.76,
+"end": 509.28,
+"text": "The oxygen hemoglobin dissociation curve is shifted to the left, increasing oxygen affinity"
+},
+{
+"start": 509.28,
+"end": 513.0,
+"text": "and consequently reducing oxygen delivery."
+},
+{
+"start": 513.0,
+"end": 519.2,
+"text": "In severe cases of hypothermia, pulmonary edema may occur."
+},
+{
+"start": 519.2,
+"end": 524.52,
+"text": "Within the central nervous system, there is progressive deterioration in mental function"
+},
+{
+"start": 524.52,
+"end": 529.52,
+"text": "to the point where the EEG will record no cerebral activity."
+},
+{
+"start": 529.52,
+"end": 534.44,
+"text": "The metabolic effects of hypothermia are also important."
+},
+{
+"start": 534.44,
+"end": 541.48,
+"text": "The metabolic rate drops by approximately 6% for every drop in temperature of 1 degrees"
+},
+{
+"start": 541.48,
+"end": 543.24,
+"text": "Celsius."
+},
+{
+"start": 543.24,
+"end": 549.32,
+"text": "Enzymatic reactions throughout the body are slowed, particularly of importance to the anesthetist"
+},
+{
+"start": 549.4,
+"end": 555.76,
+"text": "is the slowing of all the enzymes controlling the reactions of intermediate metabolism."
+},
+{
+"start": 555.76,
+"end": 561.36,
+"text": "This results in prolongation of the actions of most anesthetic drugs, particularly neuromuscular"
+},
+{
+"start": 561.36,
+"end": 563.68,
+"text": "blocking agents."
+},
+{
+"start": 563.68,
+"end": 569.4,
+"text": "Renal function becomes depressed with hypothermia and in time, acidosis will develop."
+},
+{
+"start": 569.4,
+"end": 575.36,
+"text": "However, the patient may have a diuresis due to the failure of active reabsorption of sodium"
+},
+{
+"start": 575.36,
+"end": 579.04,
+"text": "and water in the renal tubules."
+},
+{
+"start": 579.04,
+"end": 586.08,
+"text": "So glycemia can occur because there is a failure of glucose utilisation."
+},
+{
+"start": 586.08,
+"end": 590.76,
+"text": "How would you manage severe hypothermia?"
+},
+{
+"start": 590.76,
+"end": 596.76,
+"text": "Always start with the basic generic approach of ABC before moving on to the specific management"
+},
+{
+"start": 596.76,
+"end": 599.52,
+"text": "options for severe hypothermia."
+},
+{
+"start": 599.52,
+"end": 607.2,
+"text": "Firstly, it is important to assess the airway, breathing and circulation."
+},
+{
+"start": 607.2,
+"end": 612.6,
+"text": "As soon as these areas have been successfully managed, it is important to initiate re-warming"
+},
+{
+"start": 612.6,
+"end": 614.96,
+"text": "of the patient."
+},
+{
+"start": 614.96,
+"end": 621.04,
+"text": "Rapid re-warming is better for rapid onset hypothermia such as sudden immersion, whereas"
+},
+{
+"start": 621.04,
+"end": 627.84,
+"text": "slow re-warming of approximately 1 degrees Celsius per hour is more appropriate for hypothermia"
+},
+{
+"start": 627.84,
+"end": 631.16,
+"text": "of gradual onset."
+},
+{
+"start": 631.16,
+"end": 636.88,
+"text": "Externals used for re-warming of patients are from external heat sources and using internal"
+},
+{
+"start": 636.88,
+"end": 640.32,
+"text": "warming methods."
+},
+{
+"start": 640.32,
+"end": 646.8,
+"text": "External warming methods include forced air blankets and radiant heaters."
+},
+{
+"start": 646.8,
+"end": 652.92,
+"text": "Internal warming can be via the use of warm intravenous fluids, intraperitoneal fluids"
+},
+{
+"start": 652.92,
+"end": 655.84,
+"text": "and intra gastric fluids."
+},
+{
+"start": 655.84,
+"end": 660.8,
+"text": "Air irrigation with warm fluids is another technique which can be used."
+},
+{
+"start": 660.8,
+"end": 665.48,
+"text": "Another technique for re-warming is to put the patient on a cardiac bypass machine."
+},
+{
+"start": 665.48,
+"end": 670.88,
+"text": "This is obviously extremely invasive and costly."
+},
+{
+"start": 670.88,
+"end": 675.24,
+"text": "How do forced air warmers work?"
+},
+{
+"start": 675.24,
+"end": 682.36,
+"text": "Forced air warmers heat up the ambient air to a temperature of 32 to 37 degrees Celsius."
+},
+{
+"start": 682.36,
+"end": 687.56,
+"text": "The air is then delivered via a hose to a thin walled channeled bag positioned over"
+},
+{
+"start": 687.56,
+"end": 694.2,
+"text": "the patient, warming them by conduction, convection and radiation."
+},
+{
+"start": 694.2,
+"end": 701.24,
+"text": "They have been found to be effective even when only a limited surface area is covered."
+},
+{
+"start": 701.24,
+"end": 706.88,
+"text": "What methods can you use to warm intravenous fluids?"
+},
+{
+"start": 706.88,
+"end": 710.52,
+"text": "There are two methods of warming intravenous fluids."
+},
+{
+"start": 710.52,
+"end": 718.32,
+"text": "The dry heat warmer and the coaxial fluid heating system, often called the hot line."
+},
+{
+"start": 718.32,
+"end": 724.76,
+"text": "The dry heat warmer consists of a thin walled PVC bag that is inserted between the two hot"
+},
+{
+"start": 724.76,
+"end": 726.72,
+"text": "metal plates."
+},
+{
+"start": 726.72,
+"end": 730.4,
+"text": "Fluid passes through the bag and gets warmed."
+},
+{
+"start": 730.4,
+"end": 736.04,
+"text": "The coaxial fluid warmer consists of an inner tube and outer tube."
+},
+{
+"start": 736.04,
+"end": 742.56,
+"text": "The outside tube carries heated sterilized fluid whilst the inside tube delivers warmed"
+},
+{
+"start": 742.56,
+"end": 744.92,
+"text": "fluids to the patient."
+},
+{
+"start": 744.92,
+"end": 752.12,
+"text": "The sterile water is heated to 40 degrees Celsius and stored by the heating case."
+},
+{
+"start": 752.12,
+"end": 757.92,
+"text": "The water is circulated through the outside tube to avoid it being cooled by the continuous"
+},
+{
+"start": 757.92,
+"end": 762.96,
+"text": "flow of cold IV fluids for the patient."
+},
+{
+"start": 762.96,
+"end": 768.2,
+"text": "What is the target temperature of IV fluids?"
+},
+{
+"start": 768.2,
+"end": 774.28,
+"text": "The fluid should be heated to 37 degrees Celsius because at this stage there is no significant"
+},
+{
+"start": 774.28,
+"end": 780.32,
+"text": "hemolysis or increase in osmotic fragility of the red blood cells which may occur above"
+},
+{
+"start": 780.32,
+"end": 781.1,
+"text": "this temperature."
+}
+]

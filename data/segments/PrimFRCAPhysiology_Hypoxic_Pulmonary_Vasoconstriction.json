@@ -1,0 +1,597 @@
+[
+{
+"start": 0.0,
+"end": 12.56,
+"text": "A question on hypoxic pulmonary vasoconstriction may crop up in a vivor on pulmonary vascular"
+},
+{
+"start": 12.56,
+"end": 19.36,
+"text": "resistance and the factors affecting it, or it may be asked in isolation."
+},
+{
+"start": 19.36,
+"end": 24.28,
+"text": "How does the vascular resistance in the pulmonary circulation compare with that in the systemic"
+},
+{
+"start": 24.28,
+"end": 27.28,
+"text": "circulation?"
+},
+{
+"start": 27.28,
+"end": 31.28,
+"text": "You can demonstrate knowledge of Ohm's law when answering this."
+},
+{
+"start": 31.28,
+"end": 36.32,
+"text": "Remember V equals I times R."
+},
+{
+"start": 36.32,
+"end": 40.52,
+"text": "The pulmonary circulation is a very low resistance circuit."
+},
+{
+"start": 40.52,
+"end": 46.24,
+"text": "The pressure drop across the pulmonary circulation is only about 10 millimetres of mercury."
+},
+{
+"start": 46.24,
+"end": 51.6,
+"text": "This is derived from the mean pulmonary artery pressure of 15 millimetres of mercury minus"
+},
+{
+"start": 51.6,
+"end": 56.04,
+"text": "the mean left atrial pressure of 5 millimetres of mercury."
+},
+{
+"start": 56.04,
+"end": 61.12,
+"text": "And yet, the flow is the same as in the systemic circulation."
+},
+{
+"start": 61.12,
+"end": 66.48,
+"text": "Applying Ohm's law, where the pressure difference across a vascular system is equal to the product"
+},
+{
+"start": 66.48,
+"end": 69.88,
+"text": "of the total flow and the vascular resistance."
+},
+{
+"start": 69.88,
+"end": 75.08,
+"text": "It can therefore be seen that the pulmonary vascular resistance is only one tenth of the"
+},
+{
+"start": 75.08,
+"end": 77.44,
+"text": "systemic vascular resistance."
+},
+{
+"start": 77.44,
+"end": 83.44,
+"text": "As the pressure drop across the systemic circulation is 10 times greater at around 100 millimetres"
+},
+{
+"start": 83.44,
+"end": 85.32,
+"text": "of mercury."
+},
+{
+"start": 85.32,
+"end": 90.28,
+"text": "Between aortic pressure of 100 millimetres of mercury minus the mean right atrial pressure"
+},
+{
+"start": 90.28,
+"end": 94.28,
+"text": "of 2 millimetres of mercury."
+},
+{
+"start": 94.28,
+"end": 101.34,
+"text": "What are the major factors that affect pulmonary vascular resistance, PVR?"
+},
+{
+"start": 101.34,
+"end": 107.2,
+"text": "There are three major factors that affect pulmonary vascular resistance."
+},
+{
+"start": 107.2,
+"end": 114.32,
+"text": "The three major factors are hypoxic pulmonary vasoconstriction, pulmonary artery pressure"
+},
+{
+"start": 114.32,
+"end": 118.08,
+"text": "and lung volume."
+},
+{
+"start": 118.08,
+"end": 124.64,
+"text": "What do you mean by hypoxic pulmonary vasoconstriction, HPV?"
+},
+{
+"start": 124.64,
+"end": 130.28,
+"text": "There is no need to panic here, it does exactly what it says on the tin, i.e. hypoxic pulmonary"
+},
+{
+"start": 130.28,
+"end": 138.04,
+"text": "vasoconstriction is when the pulmonary arterioles constrict in response to low alveolar PaO2 levels,"
+},
+{
+"start": 138.04,
+"end": 142.04,
+"text": "so that blood is shunted to better ventilated areas of the lung."
+},
+{
+"start": 142.04,
+"end": 151.64,
+"text": "Remember it is a response to low alveolar PaO2 levels and not low blood PaO2 levels."
+},
+{
+"start": 151.64,
+"end": 157.04,
+"text": "Hypoxic pulmonary vasoconstriction is a protective physiological mechanism that diverts blood"
+},
+{
+"start": 157.04,
+"end": 163.2,
+"text": "away from hypoxic or collapsed areas of the lung, shunting it to better ventilated zones."
+},
+{
+"start": 163.2,
+"end": 169.8,
+"text": "There is a reflex vasoconstriction of small pulmonary arterioles in response to a low alveolar oxygen"
+},
+{
+"start": 169.8,
+"end": 176.0,
+"text": "tension of less than 11 to 13 kilopascals in adjacent alveoli."
+},
+{
+"start": 176.0,
+"end": 182.24,
+"text": "This local mechanism acts rapidly to help match ventilation and perfusion, which is advantageous"
+},
+{
+"start": 182.24,
+"end": 185.54,
+"text": "in maintaining oxygen uptake."
+},
+{
+"start": 185.54,
+"end": 190.72,
+"text": "It starts within seconds of the reduction in alveolar partial pressure of oxygen, with"
+},
+{
+"start": 190.72,
+"end": 196.36,
+"text": "lower blood flow halving within minutes from its value during normal oxygen levels."
+},
+{
+"start": 196.36,
+"end": 202.16,
+"text": "It is a biphasic response, suggesting that hypoxic pulmonary vasoconstriction involves"
+},
+{
+"start": 202.16,
+"end": 205.0,
+"text": "multi-factorial mechanisms."
+},
+{
+"start": 205.0,
+"end": 209.76,
+"text": "There is an initial transient increase in pulmonary vascular resistance, followed by"
+},
+{
+"start": 209.76,
+"end": 214.48,
+"text": "a second more sustained phase of vasoconstriction."
+},
+{
+"start": 214.48,
+"end": 220.52,
+"text": "This is an unusual response, as elsewhere in the circulatory system, tissue hypoxia results"
+},
+{
+"start": 220.52,
+"end": 225.32,
+"text": "in vasodilatation of vascular beds."
+},
+{
+"start": 225.32,
+"end": 230.0,
+"text": "What is the significance of HPV?"
+},
+{
+"start": 230.0,
+"end": 235.44,
+"text": "Hypoxic pulmonary vasoconstriction is of greatest significance in disease states."
+},
+{
+"start": 235.44,
+"end": 241.4,
+"text": "For example, it explains the upper lobe diversion seen in early left ventricular failure, where"
+},
+{
+"start": 241.4,
+"end": 248.68,
+"text": "blood in the hypoxic and congested bases of the lungs is diverted to the upper zones."
+},
+{
+"start": 248.68,
+"end": 253.76,
+"text": "Hypoxic pulmonary vasoconstriction may also affect the pulmonary vessels in general, as"
+},
+{
+"start": 253.76,
+"end": 256.68,
+"text": "is the case in the fetus."
+},
+{
+"start": 256.68,
+"end": 263.04,
+"text": "Here a low alveolar partial pressure of oxygen is responsible for generalized hypoxic pulmonary"
+},
+{
+"start": 263.04,
+"end": 268.92,
+"text": "vasoconstriction, increasing pulmonary vascular resistance and reducing blood flow through"
+},
+{
+"start": 268.92,
+"end": 275.32,
+"text": "the pulmonary vascular bed to about 15% of the fetal cardiac output."
+},
+{
+"start": 275.32,
+"end": 280.52,
+"text": "When oxygen enters the lungs at the first breath, the pulmonary vascular resistance falls"
+},
+{
+"start": 280.6,
+"end": 288.6,
+"text": "dramatically due to vascular smooth muscle relaxation and the pulmonary blood flow increases."
+},
+{
+"start": 288.6,
+"end": 294.24,
+"text": "Hypoxic pulmonary vasoconstriction is also relevant in cardiac defects, where hypoxemia"
+},
+{
+"start": 294.24,
+"end": 299.68,
+"text": "may cause a generalized rise in pulmonary vascular resistance, increasing the work of"
+},
+{
+"start": 299.68,
+"end": 304.52,
+"text": "the right ventricle and increasing right to left shunting."
+},
+{
+"start": 304.52,
+"end": 310.48,
+"text": "Another example of generalized hypoxic pulmonary vasoconstriction is seen at high altitude,"
+},
+{
+"start": 310.56,
+"end": 316.68,
+"text": "where it causes a significant increase in pulmonary vascular resistance."
+},
+{
+"start": 316.68,
+"end": 321.08,
+"text": "What is the mechanism for HPV?"
+},
+{
+"start": 321.08,
+"end": 328.2,
+"text": "The exact mechanism for hypoxic pulmonary vasoconstriction is unknown, but it does occur in excised"
+},
+{
+"start": 328.2,
+"end": 332.56,
+"text": "isolated lung, so is not neurally mediated."
+},
+{
+"start": 332.56,
+"end": 338.6,
+"text": "It is likely that it involves nitric oxide, a potent vasodilator synthesised by the pulmonary"
+},
+{
+"start": 339.0,
+"end": 343.48,
+"text": "artery endothelium, when the alveolar partial pressure of oxygen is normal."
+},
+{
+"start": 343.48,
+"end": 349.56,
+"text": "If the alveolar partial pressure of oxygen falls below 9.3 kilopascals, less nitric oxide"
+},
+{
+"start": 349.56,
+"end": 354.8,
+"text": "is synthesised, resulting in pulmonary vasoconstriction."
+},
+{
+"start": 354.8,
+"end": 361.6,
+"text": "It may also involve inhibition of oxygen-sensitive potassium channels in pulmonary blood vessels,"
+},
+{
+"start": 361.6,
+"end": 367.52,
+"text": "leading to membrane depolarisation, increased cytoplasmic calcium ion concentrations and"
+},
+{
+"start": 367.52,
+"end": 369.88,
+"text": "smooth muscle contraction."
+},
+{
+"start": 369.88,
+"end": 374.32,
+"text": "This effect is not seen in the systemic circulation."
+},
+{
+"start": 379.6,
+"end": 387.08,
+"text": "it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 387.08,
+"end": 392.12,
+"text": "What factors modify HPV?"
+},
+{
+"start": 392.12,
+"end": 400.0,
+"text": "The toxic pulmonary vasoconstriction is potentiated or increased by acidosis, hypercarbia and drugs"
+},
+{
+"start": 400.0,
+"end": 407.6,
+"text": "such as cyclo-oxygenase inhibitors, propranolol and the respiratory stimulant almatrine."
+},
+{
+"start": 407.6,
+"end": 416.52,
+"text": "It is attenuated or reduced by alkalosis, hypocapnea, vasodilators, for example nitrates,"
+},
+{
+"start": 416.52,
+"end": 424.96,
+"text": "sodium nitroproside, nitric oxide, calcium channel blockers and jobutamine, bronchodilators"
+},
+{
+"start": 424.96,
+"end": 429.28,
+"text": "and volatile anesthetic agents."
+},
+{
+"start": 429.28,
+"end": 434.88,
+"text": "What is the importance of HPV to anesthetist?"
+},
+{
+"start": 434.88,
+"end": 439.92,
+"text": "HPV is just one of the factors that influence VQ relationships in the lung."
+},
+{
+"start": 439.92,
+"end": 446.28,
+"text": "Anesthetist rarely intervene to actively exploit the mechanism, but it is influenced by anesthesia"
+},
+{
+"start": 446.28,
+"end": 451.48,
+"text": "and it has relevance for situations such as one lung anesthesia, so it continues to be"
+},
+{
+"start": 451.48,
+"end": 455.08,
+"text": "of interest to examine us."
+},
+{
+"start": 455.08,
+"end": 461.0,
+"text": "A high-inspired oxygen concentration may inhibit hypoxic pulmonary vasoconstriction by"
+},
+{
+"start": 461.0,
+"end": 468.24,
+"text": "maintaining higher alveolar partial pressure of oxygen, even in alveoli that are underventilated."
+},
+{
+"start": 468.24,
+"end": 474.48,
+"text": "Hypoxic pulmonary vasoconstriction is also inhibited by all volatile agents with a dose-dependent"
+},
+{
+"start": 474.48,
+"end": 476.24,
+"text": "effect."
+},
+{
+"start": 476.28,
+"end": 483.12,
+"text": "Its oxide, however, has a less potent action and intravenous agents have little effect."
+},
+{
+"start": 483.12,
+"end": 489.28,
+"text": "Hypoxic pulmonary vasoconstriction may be potentiated by factors which reduce cardiac output, as"
+},
+{
+"start": 489.28,
+"end": 495.52,
+"text": "this will cause a reduction in mixed venous partial pressure of oxygen."
+},
+{
+"start": 495.52,
+"end": 501.2,
+"text": "Hypoxic pulmonary vasoconstriction is of importance in one lung anesthesia where it should improve"
+},
+{
+"start": 501.2,
+"end": 503.36,
+"text": "oxygenation."
+},
+{
+"start": 503.36,
+"end": 512.56,
+"text": "Hypoxic pulmonary vasoconstriction directly, but also potentiate hypoxic pulmonary vasoconstriction"
+},
+{
+"start": 512.56,
+"end": 515.8,
+"text": "by reducing cardiac output."
+},
+{
+"start": 515.8,
+"end": 521.36,
+"text": "Consequently, inhalational agents cause no change in the hypoxic pulmonary vasoconstriction"
+},
+{
+"start": 521.36,
+"end": 527.28,
+"text": "response during thoracotomy and one lung ventilation."
+},
+{
+"start": 527.28,
+"end": 532.76,
+"text": "What is the relationship between PVR and lung volume?"
+},
+{
+"start": 532.76,
+"end": 538.28,
+"text": "The pulmonary vascula resistance is high at both high and low lung volumes, which is"
+},
+{
+"start": 538.28,
+"end": 540.44,
+"text": "due to different mechanisms."
+},
+{
+"start": 540.44,
+"end": 546.04,
+"text": "The lowest pulmonary vascula resistance is at the functional residual capacity."
+},
+{
+"start": 546.04,
+"end": 552.12,
+"text": "At low lung volumes, the extra alveolar vessels are narrow and resistance is high."
+},
+{
+"start": 552.12,
+"end": 557.36,
+"text": "With lung expansion, the walls of these vessels are pulled by the elastic fibres in the lung,"
+},
+{
+"start": 557.36,
+"end": 561.68,
+"text": "their diameter increases and resistance decreases."
+},
+{
+"start": 561.68,
+"end": 566.84,
+"text": "At high volumes, the increased stretching distorts and decreases the diameter of the"
+},
+{
+"start": 566.84,
+"end": 572.2,
+"text": "pulmonary capillaries causing an increase in resistance."
+},
+{
+"start": 572.2,
+"end": 577.52,
+"text": "How does pulmonary artery pressure affect PVR?"
+},
+{
+"start": 577.52,
+"end": 583.6,
+"text": "Pulmonary vascula resistance is significantly reduced by an increase in pulmonary artery pressure."
+},
+{
+"start": 583.6,
+"end": 588.88,
+"text": "This is due to recruitment and distention of pulmonary capillaries."
+},
+{
+"start": 589.88,
+"end": 593.92,
+"text": "This describes the opening of previously closed pulmonary capillaries."
+},
+{
+"start": 593.92,
+"end": 598.68,
+"text": "This is the most important mechanism if pulmonary pressure is low."
+},
+{
+"start": 598.68,
+"end": 603.52,
+"text": "As pulmonary pressure increases further, the open capillaries now descend even more, which"
+},
+{
+"start": 603.52,
+"end": 608.92,
+"text": "causes further lowering of pulmonary vascula resistance."
+},
+{
+"start": 608.92,
+"end": 613.04,
+"text": "How do you calculate PVR?"
+},
+{
+"start": 613.04,
+"end": 619.2,
+"text": "If you know the formula, write it down on paper for the examiners to see."
+},
+{
+"start": 619.2,
+"end": 627.84,
+"text": "The equation for pulmonary vascula resistance is mean pulmonary artery pressure minus pulmonary"
+},
+{
+"start": 627.84,
+"end": 634.64,
+"text": "capillary wedge pressure times 80 divided by the cardiac output."
+},
+{
+"start": 634.64,
+"end": 641.48,
+"text": "It is in dines per second per centimeter to the power 5."
+},
+{
+"start": 641.48,
+"end": 646.04,
+"text": "All three of these variables can be determined using a swan gans catheter."
+},
+{
+"start": 646.04,
+"end": 653.2,
+"text": "The normal value is 100 dines per second per centimeter to the power 5, which as we've said"
+},
+{
+"start": 653.2,
+"end": 659.92,
+"text": "before is about one-tenth of the systemic vascula resistance, which is normally 1000 dines"
+},
+{
+"start": 659.92,
+"end": 664.4,
+"text": "seconds to divided by the centimeters to the power 5."
+}
+]

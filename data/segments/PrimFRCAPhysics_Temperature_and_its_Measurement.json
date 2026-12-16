@@ -1,0 +1,672 @@
+[
+{
+"start": 0.0,
+"end": 6.92,
+"text": "temperature and its measurement."
+},
+{
+"start": 6.92,
+"end": 13.2,
+"text": "We recommend that you listen to this podcast in conjunction with the podcast Heat Loss."
+},
+{
+"start": 13.2,
+"end": 16.2,
+"text": "What is heat?"
+},
+{
+"start": 16.2,
+"end": 21.28,
+"text": "Heat is a form of energy which is determined by how active the molecules of a particular"
+},
+{
+"start": 21.28,
+"end": 23.42,
+"text": "substance are."
+},
+{
+"start": 23.42,
+"end": 28.12,
+"text": "Heat can be transferred from a hotter substance to a cooler substance."
+},
+{
+"start": 28.12,
+"end": 33.44,
+"text": "If heat energy is added to a substance, not only will the temperature increase but the physical"
+},
+{
+"start": 33.44,
+"end": 36.02,
+"text": "properties will also change."
+},
+{
+"start": 36.02,
+"end": 42.96,
+"text": "For example the resistance may increase or it may expand or change state."
+},
+{
+"start": 42.96,
+"end": 46.8,
+"text": "What is temperature?"
+},
+{
+"start": 46.8,
+"end": 52.24,
+"text": "Temperature is a measure of the average kinetic energy of the individual atoms and molecules"
+},
+{
+"start": 52.24,
+"end": 54.52,
+"text": "which make up the substance."
+},
+{
+"start": 54.52,
+"end": 62.12,
+"text": "By measuring temperature we are able to quantify the thermal state of the substance."
+},
+{
+"start": 62.12,
+"end": 66.12,
+"text": "What are the units of temperature?"
+},
+{
+"start": 66.12,
+"end": 70.96,
+"text": "The SI unit for temperature measurement is the Kelvin."
+},
+{
+"start": 70.96,
+"end": 81.48,
+"text": "One Kelvin is 1 over 273.15 of the thermodynamic temperature of the triple point of water."
+},
+{
+"start": 81.48,
+"end": 85.6,
+"text": "In medicine we commonly use degrees Celsius."
+},
+{
+"start": 85.6,
+"end": 92.52,
+"text": "Zero degrees Celsius is equal to 273.15 Kelvin."
+},
+{
+"start": 92.52,
+"end": 97.16,
+"text": "The intervals on the Kelvin and degrees Celsius scale are the same."
+},
+{
+"start": 97.16,
+"end": 107.84,
+"text": "Thus the temperature in Kelvin is equal to the temperature in degrees Celsius plus 273.15."
+},
+{
+"start": 107.84,
+"end": 111.92,
+"text": "What is the triple point of water?"
+},
+{
+"start": 111.92,
+"end": 118.36,
+"text": "The triple point of water is the temperature at which ice, water and water vapour are all"
+},
+{
+"start": 118.36,
+"end": 121.36,
+"text": "in equilibrium."
+},
+{
+"start": 121.36,
+"end": 125.16,
+"text": "How can temperature be measured?"
+},
+{
+"start": 125.16,
+"end": 128.4,
+"text": "Remember it is important to classify your answer."
+},
+{
+"start": 128.4,
+"end": 133.92,
+"text": "Do not just start randomly mentioning different methods of measuring temperature, stop, think"
+},
+{
+"start": 133.92,
+"end": 137.2,
+"text": "and then classify."
+},
+{
+"start": 137.2,
+"end": 144.04,
+"text": "There are three main types of device for measuring temperature, electrical, non-electrical and"
+},
+{
+"start": 144.04,
+"end": 146.88,
+"text": "infrared."
+},
+{
+"start": 146.88,
+"end": 154.04,
+"text": "Non-electrical methods include alcohol and mercury thermometers and dial thermometers."
+},
+{
+"start": 154.04,
+"end": 161.08,
+"text": "Electrical techniques are resistance thermometers, thermistors and thermocouples."
+},
+{
+"start": 161.08,
+"end": 167.16,
+"text": "Other techniques include tympanic membrane thermometers."
+},
+{
+"start": 167.16,
+"end": 172.52,
+"text": "What are the limitations to mercury thermometers?"
+},
+{
+"start": 172.52,
+"end": 178.04,
+"text": "Mercury thermometers work because the volume of mercury expands when the temperature rises."
+},
+{
+"start": 178.04,
+"end": 184.96,
+"text": "They are calibrated against fixed points like the triple point and the boiling point of water."
+},
+{
+"start": 184.96,
+"end": 190.12,
+"text": "There are several problems with mercury thermometers which limit their use in anesthesia."
+},
+{
+"start": 190.12,
+"end": 195.0,
+"text": "Firstly, they are slow to equilibrate with the temperature and take two to three minutes"
+},
+{
+"start": 195.0,
+"end": 197.32,
+"text": "for an accurate measurement."
+},
+{
+"start": 197.32,
+"end": 202.6,
+"text": "In addition, there are limited sites that can be used for measurement using a mercury thermometer,"
+},
+{
+"start": 202.6,
+"end": 205.56,
+"text": "especially in anesthesia."
+},
+{
+"start": 205.56,
+"end": 209.92,
+"text": "Rectal measurements with a mercury thermometer may be especially slow due to the presence"
+},
+{
+"start": 209.92,
+"end": 212.08,
+"text": "of fecal material."
+},
+{
+"start": 212.08,
+"end": 217.08,
+"text": "In neonates, there is a risk of rectal perforation if a mercury thermometer is used to take a"
+},
+{
+"start": 217.08,
+"end": 219.28,
+"text": "rectal measurement."
+},
+{
+"start": 219.32,
+"end": 226.36,
+"text": "The mercury thermometers also carry the risk of breakage, trauma and toxicity."
+},
+{
+"start": 236.24,
+"end": 241.0,
+"text": "What are the advantages of an alcohol thermometer?"
+},
+{
+"start": 241.0,
+"end": 246.68,
+"text": "In modern practice, alcohol thermometers are used instead of mercury thermometers."
+},
+{
+"start": 246.68,
+"end": 251.48,
+"text": "This is because they are much cheaper and don't carry the risk of toxicity."
+},
+{
+"start": 251.48,
+"end": 257.0,
+"text": "They are also better suited to colder temperatures because mercury, unlike alcohol, solidifies"
+},
+{
+"start": 257.0,
+"end": 260.24,
+"text": "at minus 39 degrees Celsius."
+},
+{
+"start": 260.24,
+"end": 265.96,
+"text": "In contrast, however, alcohol thermometers are not accurate at high temperatures because alcohol"
+},
+{
+"start": 265.96,
+"end": 271.24,
+"text": "boils at 78.5 degrees Celsius."
+},
+{
+"start": 271.24,
+"end": 275.32,
+"text": "What are dial thermometers?"
+},
+{
+"start": 275.32,
+"end": 281.2,
+"text": "Vinyl thermometers may consist of either a bimetallic strip or a board engage."
+},
+{
+"start": 281.2,
+"end": 287.04,
+"text": "A bimetallic strip thermometer is a coil comprising of two different metals that have different"
+},
+{
+"start": 287.04,
+"end": 289.68,
+"text": "coefficients of expansion."
+},
+{
+"start": 289.68,
+"end": 295.08,
+"text": "As the temperature rises, the two different metals expand by different amounts, causing"
+},
+{
+"start": 295.08,
+"end": 300.52,
+"text": "the coil to tighten and the pointer to move across the scale."
+},
+{
+"start": 300.52,
+"end": 305.88,
+"text": "A board engage is normally used to measure pressure, but it can also measure temperature"
+},
+{
+"start": 305.88,
+"end": 312.32,
+"text": "if the gauge is attached to a small sensing element containing mercury or a volatile fluid."
+},
+{
+"start": 312.32,
+"end": 317.56,
+"text": "As the temperature increases, the volume of the sensing substance increases, which causes"
+},
+{
+"start": 317.56,
+"end": 323.32,
+"text": "a small increase in pressure which can be detected by the board engage and measured as degrees"
+},
+{
+"start": 323.32,
+"end": 326.32,
+"text": "Celsius."
+},
+{
+"start": 326.32,
+"end": 331.28,
+"text": "Describe the different types of electrical thermometer."
+},
+{
+"start": 331.28,
+"end": 341.36,
+"text": "There are three types of electrical thermometer, resistance thermometers, thermistors and thermocouples."
+},
+{
+"start": 341.36,
+"end": 347.48,
+"text": "Describe in more detail how a resistance thermometer works."
+},
+{
+"start": 347.48,
+"end": 352.6,
+"text": "Resistance thermometers are based on the principle that when temperature increases, it causes a"
+},
+{
+"start": 352.6,
+"end": 356.76,
+"text": "linear increase in the electrical resistance of metals."
+},
+{
+"start": 356.76,
+"end": 362.44,
+"text": "Consequently, resistance thermometers consist of a platinum wire, a source of electrical"
+},
+{
+"start": 362.44,
+"end": 366.44,
+"text": "potential and an ammeter to measure the current."
+},
+{
+"start": 366.44,
+"end": 371.44,
+"text": "A change in resistance due to a change in temperature is measured by the ammeter and"
+},
+{
+"start": 371.44,
+"end": 373.88,
+"text": "is then calibrated to show temperature."
+},
+{
+"start": 373.88,
+"end": 377.28,
+"text": "The addition of a wheat stone bridge improves their accuracy."
+},
+{
+"start": 377.64,
+"end": 383.88,
+"text": "However, resistance thermometers are not used in clinical practice."
+},
+{
+"start": 383.88,
+"end": 387.72,
+"text": "How do thermistors work?"
+},
+{
+"start": 387.72,
+"end": 394.4,
+"text": "A thermistor contains a small bead of a semi-conductive material, usually a metal oxide,"
+},
+{
+"start": 394.4,
+"end": 398.24,
+"text": "which is incorporated into a wheat stone bridge circuit."
+},
+{
+"start": 398.24,
+"end": 403.84,
+"text": "In contrast to the resistance thermometer, the resistance of a thermistor falls non-linearly"
+},
+{
+"start": 403.92,
+"end": 407.92,
+"text": "with an increase in temperature."
+},
+{
+"start": 407.92,
+"end": 413.28,
+"text": "What are the advantages and disadvantages of a thermistor?"
+},
+{
+"start": 413.28,
+"end": 418.72,
+"text": "The beads of metal oxide in the thermistor can be made very small, and they are incredibly"
+},
+{
+"start": 418.72,
+"end": 423.64,
+"text": "very robust, so can be used easily within the theatre setup."
+},
+{
+"start": 423.64,
+"end": 430.56,
+"text": "They are used in the tips of pulmonary artery flotation catheters for thermodilutional techniques."
+},
+{
+"start": 430.56,
+"end": 435.72,
+"text": "Although the change in resistance is non-linear, they can be manufactured so that over their"
+},
+{
+"start": 435.72,
+"end": 439.24,
+"text": "working range the response is virtually linear."
+},
+{
+"start": 439.24,
+"end": 444.64,
+"text": "A disadvantage with thermistors is that with time the calibration may drift, and it may become"
+},
+{
+"start": 444.64,
+"end": 446.08,
+"text": "less accurate."
+},
+{
+"start": 446.08,
+"end": 451.44,
+"text": "Also, if the thermistor is subjected to severe changes in temperature, for example during"
+},
+{
+"start": 451.44,
+"end": 456.92,
+"text": "heat sterilization, the calibration may change."
+},
+{
+"start": 456.92,
+"end": 461.08,
+"text": "How do thermocouples work?"
+},
+{
+"start": 461.08,
+"end": 466.24,
+"text": "Thermicouples work based on the seabec effect, which states that at the junction between"
+},
+{
+"start": 466.24,
+"end": 472.16,
+"text": "two dissimilar metals a voltage is produced, and that the voltage is proportional to the"
+},
+{
+"start": 472.16,
+"end": 473.96,
+"text": "temperature."
+},
+{
+"start": 473.96,
+"end": 480.16,
+"text": "This junction is known as a thermocouple, and metals such as copper and constanton a copper"
+},
+{
+"start": 480.16,
+"end": 483.6,
+"text": "and nickel alloy are used."
+},
+{
+"start": 483.6,
+"end": 488.92,
+"text": "Another junction is needed to complete the circuit, and at this junction a temperature-dependent"
+},
+{
+"start": 488.92,
+"end": 491.44,
+"text": "voltage will also develop."
+},
+{
+"start": 491.44,
+"end": 497.32,
+"text": "One of these junctions is kept at a constant temperature as the reference junction, whilst"
+},
+{
+"start": 497.32,
+"end": 501.88,
+"text": "the other junction acts as a measuring probe."
+},
+{
+"start": 501.88,
+"end": 506.4,
+"text": "Thermicouples are stable and accurate to 0.1 degrees celsius."
+},
+{
+"start": 506.4,
+"end": 511.92,
+"text": "They can also be manufactured and used in the form of a needle."
+},
+{
+"start": 511.92,
+"end": 516.64,
+"text": "What do you know about infrared temperature measuring?"
+},
+{
+"start": 516.64,
+"end": 520.16,
+"text": "The human body emits infrared radiation."
+},
+{
+"start": 520.16,
+"end": 524.96,
+"text": "The intensity and wavelength of this radiation is dependent on the temperature."
+},
+{
+"start": 524.96,
+"end": 531.16,
+"text": "A tympanic membrane thermometer uses a tube, which is inserted into the ear, and it directs"
+},
+{
+"start": 531.16,
+"end": 536.68,
+"text": "the radiation which is emitted from the ear onto a pyoelectric sensor."
+},
+{
+"start": 536.68,
+"end": 542.68,
+"text": "The sensor comprises of a polarised substance, normally a ceramic crystalline material, whose"
+},
+{
+"start": 542.68,
+"end": 546.68,
+"text": "polarity changes with temperature."
+},
+{
+"start": 546.68,
+"end": 553.64,
+"text": "The polarity can be detected as an electrical output, which is in turn proportional to temperature."
+},
+{
+"start": 553.64,
+"end": 559.52,
+"text": "The response time of a tympanic membrane thermometer is very rapid compared to other thermometers."
+},
+{
+"start": 559.52,
+"end": 564.28,
+"text": "Inaccuracies can occur with wax in the ear canal, or if the probe is not directed at"
+},
+{
+"start": 564.28,
+"end": 569.24,
+"text": "the tympanic membrane, but at the side of the ear canal."
+},
+{
+"start": 569.24,
+"end": 573.64,
+"text": "Where can core body temperature be measured?"
+},
+{
+"start": 573.64,
+"end": 579.2,
+"text": "Sites which allow the measurement of core body temperature include the nasopharynx, the distal"
+},
+{
+"start": 579.2,
+"end": 586.48,
+"text": "esophagus, the pulmonary artery, the rectum, the bladder, and the tympanic membrane."
+},
+{
+"start": 586.48,
+"end": 590.12,
+"text": "There are advantages and disadvantages to all of them."
+},
+{
+"start": 590.12,
+"end": 597.24,
+"text": "The best method is via pulmonary artery catheter, but this is clearly too invasive for many patients."
+},
+{
+"start": 597.24,
+"end": 602.24,
+"text": "The nasopharynx offers an accurate measurement of core body temperature, provided it is"
+},
+{
+"start": 602.24,
+"end": 607.48,
+"text": "inserted into the nasopharynx under direct vision, and that gas leaking around the cuff"
+},
+{
+"start": 607.48,
+"end": 612.28,
+"text": "of the endotracheal tube does not interfere with its reading."
+},
+{
+"start": 612.28,
+"end": 616.84,
+"text": "Isophageal measurement is most stable in the lower quarter of the esophagus, where it is"
+},
+{
+"start": 616.88,
+"end": 622.24,
+"text": "not affected by tracheal gases, and where, due to its position, it accurately records"
+},
+{
+"start": 622.24,
+"end": 624.56,
+"text": "cardiac temperature."
+},
+{
+"start": 624.56,
+"end": 629.8,
+"text": "The tympanic membrane accurately mirrors esophageal temperature, providing there are no draughts"
+},
+{
+"start": 629.8,
+"end": 633.52,
+"text": "in the external auditory canal."
+},
+{
+"start": 633.52,
+"end": 639.56,
+"text": "The bladder temperature is determined mainly by urine flow, and unless there is 270 mils"
+},
+{
+"start": 639.56,
+"end": 646.64,
+"text": "of urine a day, the bladder temperature will not accurately reflect core body temperature."
+},
+{
+"start": 646.68,
+"end": 651.08,
+"text": "The core body temperature is affected by the insulating properties of feces, and blood"
+},
+{
+"start": 651.08,
+"end": 657.08,
+"text": "returning from the lower limbs, so rectal temperature can be 0.5 to 1 degrees Celsius"
+},
+{
+"start": 657.08,
+"end": 659.88,
+"text": "higher than elsewhere."
+},
+{
+"start": 659.88,
+"end": 663.6,
+"text": "Skin temperature will allow the peripheral to core temperature gradient to be worked"
+},
+{
+"start": 663.6,
+"end": 670.12,
+"text": "out, and may give a useful index of the adequacy of peripheral perfusion."
+},
+{
+"start": 670.12,
+"end": 676.0,
+"text": "So in conclusion, the area is used most commonly in anesthesia for accurate core temperature"
+},
+{
+"start": 676.0,
+"end": 681.72,
+"text": "measurement include the nasopharynx, the lower esophagus, and the tympanic membrane."
+}
+]

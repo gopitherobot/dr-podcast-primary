@@ -1,0 +1,677 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Starvation and the Stress Response"
+},
+{
+"start": 5.0,
+"end": 10.0,
+"text": "What happens during starvation?"
+},
+{
+"start": 10.0,
+"end": 15.0,
+"text": "Define and classify"
+},
+{
+"start": 15.0,
+"end": 21.0,
+"text": "Starvation is an absence or inadequacy of exogenous intake."
+},
+{
+"start": 21.0,
+"end": 28.0,
+"text": "It can be partial or complete, and so the body has to survive totally or in part on its endogenous stores."
+},
+{
+"start": 28.0,
+"end": 35.0,
+"text": "The body's response to starvation can be divided into behavioral and biochemical responses."
+},
+{
+"start": 35.0,
+"end": 40.0,
+"text": "Behavioral responses involve reduction of the body's energy expenditure,"
+},
+{
+"start": 40.0,
+"end": 46.0,
+"text": "this is achieved by reduction in spontaneous activity and unnecessary movement being eliminated."
+},
+{
+"start": 46.0,
+"end": 52.0,
+"text": "In severe starvation, all but critical life-saving movements will cease."
+},
+{
+"start": 52.0,
+"end": 56.0,
+"text": "Biochemical responses can be subdivided into three phases."
+},
+{
+"start": 56.0,
+"end": 69.0,
+"text": "Glyco-genolysis, gluconeogenesis and ketogenesis, which occur as major pathways at different durations of starvation."
+},
+{
+"start": 69.0,
+"end": 75.0,
+"text": "What happens in the first 24 to 48 hours of starvation?"
+},
+{
+"start": 75.0,
+"end": 85.0,
+"text": "Initially during starvation, when food intake ceases, blood glucose levels fall resulting in a decrease in insulin and an increase in glucagon."
+},
+{
+"start": 85.0,
+"end": 92.0,
+"text": "This hormonal change is not only triggered by the blood glucose levels, but by the autonomic nervous system."
+},
+{
+"start": 92.0,
+"end": 102.0,
+"text": "Alpha stimulation results in inhibition of insulin and glucagon, whereas beta stimulation results in stimulation of the two hormones."
+},
+{
+"start": 102.0,
+"end": 109.0,
+"text": "These changes result in mobilization of glycogen stores, glycogenolysis."
+},
+{
+"start": 109.0,
+"end": 112.0,
+"text": "The body stores glycogen in the liver and muscle."
+},
+{
+"start": 112.0,
+"end": 123.0,
+"text": "Liver glycogen, about 50 to 120 grams in total, is broken down to glucose 6-phosphate and then to glucose, which enters the blood."
+},
+{
+"start": 123.0,
+"end": 137.0,
+"text": "Muscle stores of glycogen, totalling 350 to 400 grams, undergo glycolysis and pyruvate is produced, which is converted to lactate and released into the circulation."
+},
+{
+"start": 137.0,
+"end": 144.0,
+"text": "Lactate is a substrate for gluconeogenesis and is converted to glucose in the liver."
+},
+{
+"start": 144.0,
+"end": 157.0,
+"text": "The liver and muscle stores of glycogen are exhausted after 24 to 48 hours of starvation, and other pathways take over if starvation continues."
+},
+{
+"start": 157.0,
+"end": 162.0,
+"text": "What happens after several days starvation?"
+},
+{
+"start": 163.0,
+"end": 176.0,
+"text": "During the first 48 hours of starvation, when the major source of energy is from glycogenolysis, gluconeogenesis is increasing, providing another source of glucose for the body."
+},
+{
+"start": 176.0,
+"end": 190.0,
+"text": "After this initial increase in gluconeogenesis, over the following one to two weeks it slowly declines, as tissues adapt to metabolize ketone bodies and the basic metabolic rate decreases."
+},
+{
+"start": 190.0,
+"end": 196.0,
+"text": "Gluconeogenesis is the synthesis of glucose from amino acids, glycerol and lactate."
+},
+{
+"start": 196.0,
+"end": 202.0,
+"text": "It is stimulated by the fall in insulin levels and increase in glucagon."
+},
+{
+"start": 202.0,
+"end": 207.0,
+"text": "These hormonal changes stimulate peripheral tissues to release amino acids."
+},
+{
+"start": 207.0,
+"end": 213.0,
+"text": "Over 50% of these amino acids are alanine and glutamine."
+},
+{
+"start": 213.0,
+"end": 221.0,
+"text": "Alanine is converted to glucose in the liver and glutamine is converted to glucose to a lesser degree in the kidney."
+},
+{
+"start": 221.0,
+"end": 228.0,
+"text": "This process produces only about half the amount of glucose compared to the amount of protein it requires."
+},
+{
+"start": 228.0,
+"end": 234.0,
+"text": "1.75 grams of protein makes 1 gram of glucose."
+},
+{
+"start": 235.0,
+"end": 247.0,
+"text": "As the brain alone needs 100 to 120 grams of glucose per day, if gluconeogenesis was the main process involved, the body would very rapidly lose protein."
+},
+{
+"start": 247.0,
+"end": 259.0,
+"text": "Scolatal muscle is the largest protein store and therefore the main source of the precursors for gluconeogenesis which are lactate and amino acids."
+},
+{
+"start": 259.0,
+"end": 263.0,
+"text": "This causes muscle wasting and weakness."
+},
+{
+"start": 263.0,
+"end": 267.0,
+"text": "Another precursor for gluconeogenesis is glycerol."
+},
+{
+"start": 267.0,
+"end": 278.0,
+"text": "Glycerol comes from fat stores and is mobilized by lipolysis when triglycerides are converted to free fatty acids in glycerol."
+},
+{
+"start": 278.0,
+"end": 284.0,
+"text": "The glycerol is released into the blood and then converted to glucose in the liver."
+},
+{
+"start": 284.0,
+"end": 290.0,
+"text": "Ketogenesis is the final adaptive process in starvation."
+},
+{
+"start": 290.0,
+"end": 299.0,
+"text": "Under normal conditions, free fatty acids are esterified in the liver to triglycerides under the influence of insulin."
+},
+{
+"start": 299.0,
+"end": 310.0,
+"text": "When there are low insulin levels, free fatty acids are converted to ketone bodies, acetoacetate and beta-hydroxybutyrate."
+},
+{
+"start": 310.0,
+"end": 317.0,
+"text": "Most tissues in the body, including the brain, are able to metabolize these ketones instead of glucose."
+},
+{
+"start": 318.0,
+"end": 331.0,
+"text": "Normal levels of ketones are about 0.2 millimoles per liter and in starvation, these may rise to 6 to 7 millimoles per liter."
+},
+{
+"start": 331.0,
+"end": 336.0,
+"text": "Summarize the hormonal changes in starvation."
+},
+{
+"start": 337.0,
+"end": 347.0,
+"text": "In response to decreased blood glucose levels and autonomic activation, insulin levels decrease and glucocone levels increase."
+},
+{
+"start": 347.0,
+"end": 357.0,
+"text": "The net result is glycogenolytic and lipolytic pathways being activated and free fatty acids produced."
+},
+{
+"start": 357.0,
+"end": 362.0,
+"text": "Glucagon also promotes gluconeogenesis."
+},
+{
+"start": 362.0,
+"end": 373.0,
+"text": "T3 levels fall and reverse T3 levels rise, which decreases the basal metabolic rate and has a protein sparing effect."
+},
+{
+"start": 373.0,
+"end": 382.0,
+"text": "Sympathetic activity is reduced over a long period of starvation, resulting in problems with blood pressure and temperature control."
+},
+{
+"start": 383.0,
+"end": 390.0,
+"text": "What are the total body reserves of carbohydrate, fat and protein?"
+},
+{
+"start": 390.0,
+"end": 401.0,
+"text": "Carbohydrate is stored as liver and muscle glycogen with a total quantity of about 0.5 kilograms, which is exhausted in 24 hours."
+},
+{
+"start": 401.0,
+"end": 407.0,
+"text": "Fat is stored as adipose tissue at about 12 to 15 kilograms."
+},
+{
+"start": 407.0,
+"end": 411.0,
+"text": "This will last up to about 25 days."
+},
+{
+"start": 411.0,
+"end": 420.0,
+"text": "Protein is mostly in muscle and there's 4 to 6 kilograms, which last up to 12 days."
+},
+{
+"start": 420.0,
+"end": 426.0,
+"text": "What is meant by the protein sparing effect of glucose?"
+},
+{
+"start": 426.0,
+"end": 430.0,
+"text": "Small amounts of glucose reduce protein breakdown."
+},
+{
+"start": 430.0,
+"end": 438.0,
+"text": "This is thought to be due to the effects of insulin preventing protein catabolism."
+},
+{
+"start": 438.0,
+"end": 444.0,
+"text": "How long can someone survive complete starvation?"
+},
+{
+"start": 444.0,
+"end": 448.0,
+"text": "Death would normally occur between 60 and 70 days."
+},
+{
+"start": 448.0,
+"end": 453.0,
+"text": "When fat stores run out, body protein is oxidized for fuel."
+},
+{
+"start": 453.0,
+"end": 465.0,
+"text": "Once half the muscle mass is lost, there is such weakness, respiratory secretions cannot be adequately cleared and pneumonia ensues."
+},
+{
+"start": 469.0,
+"end": 477.0,
+"text": "and if you copy it to sell it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 477.0,
+"end": 482.0,
+"text": "What markers of nutritional state do you know?"
+},
+{
+"start": 482.0,
+"end": 487.0,
+"text": "The nutritional state of patients may be assessed in a number of ways."
+},
+{
+"start": 487.0,
+"end": 494.0,
+"text": "The assessments can be a clinical history, examination or biochemical examination."
+},
+{
+"start": 494.0,
+"end": 504.0,
+"text": "A clinical history may yield information about diet, bowel habit, previous surgery or other factors that may influence the patient's nutritional status."
+},
+{
+"start": 504.0,
+"end": 512.0,
+"text": "Examination and assessment of BMI and general appearance can also give useful information."
+},
+{
+"start": 512.0,
+"end": 524.0,
+"text": "Skinful thickness known as anthropometric measurements may be used to assess malnutrition and also monitor progress following intervention."
+},
+{
+"start": 524.0,
+"end": 532.0,
+"text": "Biochemical markers may be used and albumin, transferin and pre-albumin can be very useful."
+},
+{
+"start": 532.0,
+"end": 540.0,
+"text": "However, albumin may fall as part of the acute phase response so is not a reliable marker."
+},
+{
+"start": 542.0,
+"end": 546.0,
+"text": "Describe the stress response."
+},
+{
+"start": 546.0,
+"end": 549.0,
+"text": "Classify your answer."
+},
+{
+"start": 549.0,
+"end": 559.0,
+"text": "The stress response is the term used to describe the widespread metabolic and hormonal changes which occur in response to trauma, including surgical trauma."
+},
+{
+"start": 559.0,
+"end": 571.0,
+"text": "It is a complex neuroendocrine response with the net effect of substrate mobilisation, muscle protein loss and sodium and water retention."
+},
+{
+"start": 571.0,
+"end": 578.0,
+"text": "The magnitude of this response is proportional to the severity of the trauma."
+},
+{
+"start": 578.0,
+"end": 588.0,
+"text": "The stress response may be considered in three phases, the ebb phase, the catabolic flow phase and the anabolic flow phase."
+},
+{
+"start": 588.0,
+"end": 595.0,
+"text": "The ebb phase defines the initial period of shock following trauma and lasts up to 24 hours."
+},
+{
+"start": 595.0,
+"end": 605.0,
+"text": "It is the time period when substrate is mobilised but the body remains in shock and does not make use of the substrate that has become available."
+},
+{
+"start": 605.0,
+"end": 613.0,
+"text": "It is therefore a period of hypometabolism with a reduced basal metabolic rate and reduced body temperature."
+},
+{
+"start": 613.0,
+"end": 618.0,
+"text": "Cardiac output is reduced and alactic acidosis accumulates."
+},
+{
+"start": 618.0,
+"end": 630.0,
+"text": "The catabolic flow phase defines the period after this, associated with fat and protein metabolism, increased nitrogen excretion and weight loss."
+},
+{
+"start": 630.0,
+"end": 637.0,
+"text": "The anabolic flow phase is restoration of fat and protein stores and weight gain."
+},
+{
+"start": 637.0,
+"end": 649.0,
+"text": "In the flow phase, the body makes use of the substrate available and goes into a period of regeneration and repair with an increased basal metabolic rate and an increased body temperature."
+},
+{
+"start": 649.0,
+"end": 654.0,
+"text": "Cardiac output is high and the lactic acidosis resolves."
+},
+{
+"start": 654.0,
+"end": 664.0,
+"text": "The hormones mediating these response are those involved in the fight or flight response, associated with activation of the sympathetic nervous system."
+},
+{
+"start": 664.0,
+"end": 671.0,
+"text": "Adrenal secretion of catecholamines increase resulting in tachycardia and hypertension."
+},
+{
+"start": 671.0,
+"end": 680.0,
+"text": "Alpha adrenocepter stimulation predominates and therefore decreased insulin release and increased glucagon results."
+},
+{
+"start": 680.0,
+"end": 685.0,
+"text": "Glycogen is broken down and glucose is mobilised from the liver."
+},
+{
+"start": 685.0,
+"end": 691.0,
+"text": "Lipolysis is stimulated and free fatty acids are released from adipose tissue."
+},
+{
+"start": 691.0,
+"end": 701.0,
+"text": "Reaning is released from the kidney due to sympathetic stimulation and promotes angiotensin I conversion to angiotensin II."
+},
+{
+"start": 701.0,
+"end": 709.0,
+"text": "This stimulates aldosterone release from the adrenal cortex and results in water and sodium retention."
+},
+{
+"start": 709.0,
+"end": 715.0,
+"text": "Cortisol increases as part of the stress response, but this is a more gradual rise."
+},
+{
+"start": 715.0,
+"end": 721.0,
+"text": "Cortisol stimulates protein metabolism, gluconeogenesis and lipolysis."
+},
+{
+"start": 721.0,
+"end": 730.0,
+"text": "It also has an anti insulin effect by inhibiting peripheral glucose utilisation and anti-inflammatory effects."
+},
+{
+"start": 730.0,
+"end": 739.0,
+"text": "Hypothalamic releasing factors increase in response to trauma, which stimulates the anterior pituitary."
+},
+{
+"start": 739.0,
+"end": 745.0,
+"text": "ACTH is released and this stimulates the glucocorticoid release from the adrenal glands."
+},
+{
+"start": 745.0,
+"end": 748.0,
+"text": "Also, growth hormone increases."
+},
+{
+"start": 748.0,
+"end": 752.0,
+"text": "Growth hormone has protein anabolic effects."
+},
+{
+"start": 752.0,
+"end": 757.0,
+"text": "It also promotes lipolysis and has an anti insulin effect."
+},
+{
+"start": 757.0,
+"end": 762.0,
+"text": "Prolactin rises but there is no clear reason for this."
+},
+{
+"start": 762.0,
+"end": 766.0,
+"text": "Other anterior pituitary hormones change little."
+},
+{
+"start": 766.0,
+"end": 777.0,
+"text": "The posterior pituitary secretes increased ADH, which has an anti diuretic effect and acts as a vasopressor."
+},
+{
+"start": 777.0,
+"end": 782.0,
+"text": "The body also mounts an inflammatory response as part of the stress response."
+},
+{
+"start": 782.0,
+"end": 790.0,
+"text": "This involves the release of cytokines, including interleukins, interferons and tumour necrosis factor."
+},
+{
+"start": 790.0,
+"end": 795.0,
+"text": "Interleukin 6 is the main cytokone released in response to surgery."
+},
+{
+"start": 795.0,
+"end": 805.0,
+"text": "It induces acute phase protein synthesis, including CRP, fibrinogen, complement proteins and many others."
+},
+{
+"start": 805.0,
+"end": 815.0,
+"text": "The function of these proteins is to limit tissue damage and promote hemostasis and recovery of tissues."
+},
+{
+"start": 815.0,
+"end": 821.0,
+"text": "Can you summarise the metabolic component to the stress response?"
+},
+{
+"start": 821.0,
+"end": 829.0,
+"text": "The metabolic component of the stress response can be considered with respect to carbohydrate, protein and fat metabolism."
+},
+{
+"start": 829.0,
+"end": 839.0,
+"text": "Carbohydrate metabolism is affected by reduced insulin levels, decreased tissue sensitivity to insulin and increased glucagon."
+},
+{
+"start": 839.0,
+"end": 844.0,
+"text": "The blood glucose rises in proportion to the severity of the injury."
+},
+{
+"start": 845.0,
+"end": 851.0,
+"text": "Protein metabolism is increased with the overall effect being loss of protein and muscle mass."
+},
+{
+"start": 851.0,
+"end": 858.0,
+"text": "Released amino acids are used for gluconeogenesis and acute phase protein synthesis."
+},
+{
+"start": 858.0,
+"end": 862.0,
+"text": "Lipid metabolism following trauma undergoes few changes."
+},
+{
+"start": 862.0,
+"end": 868.0,
+"text": "Lypolysis is promoted and ketone production increases."
+},
+{
+"start": 868.0,
+"end": 873.0,
+"text": "What is the relevance of the stress response to the anesthetist?"
+},
+{
+"start": 874.0,
+"end": 880.0,
+"text": "It is suggested that attenuation of the stress response may improve patient outcomes."
+},
+{
+"start": 880.0,
+"end": 888.0,
+"text": "Clear evidence on this subject is lacking, but the stress response can have obvious harmful effects in susceptible patients."
+},
+{
+"start": 888.0,
+"end": 899.0,
+"text": "For example, the sympathetic activation causing hypertension and tachycardia should be prevented in patients with ischemic heart disease."
+},
+{
+"start": 900.0,
+"end": 905.0,
+"text": "Abolishing the stress response could have logical benefits for all patients."
+},
+{
+"start": 905.0,
+"end": 915.0,
+"text": "Reducing the hypoglycemic response may be beneficial as hypoglycemia is associated with poor wound healing, increased infection risk,"
+},
+{
+"start": 915.0,
+"end": 921.0,
+"text": "water and electrolyte loss and damage to the nervous system and myocardium."
+},
+{
+"start": 921.0,
+"end": 927.0,
+"text": "Other benefits include reducing the water retention and electrolyte imbalance,"
+},
+{
+"start": 927.0,
+"end": 939.0,
+"text": "reducing the protein catabolism and nitrogen loss and reducing the hypercoagulable state and thrombo-genesis."
+},
+{
+"start": 939.0,
+"end": 944.0,
+"text": "What factors do you know that influence the stress response?"
+},
+{
+"start": 944.0,
+"end": 948.0,
+"text": "Define and classify."
+},
+{
+"start": 948.0,
+"end": 954.0,
+"text": "The stress response may be modified by regional anesthetics and analgesics."
+},
+{
+"start": 954.0,
+"end": 959.0,
+"text": "Abolition of the stress response can be achieved by epidural anesthesia."
+},
+{
+"start": 959.0,
+"end": 969.0,
+"text": "Lumber epidurals, when used for lower abdominal, pelvic or lower limb surgery, have been shown to be most effective at attenuating the stress response."
+},
+{
+"start": 969.0,
+"end": 977.0,
+"text": "The rasic epidurals are less effective as they achieve a less complete block of the lumber autonomic nerves."
+},
+{
+"start": 978.0,
+"end": 988.0,
+"text": "Although regional techniques prevent afferent input and inhibit the neuroendocrine responses, they do not affect the cytokine mediated responses."
+},
+{
+"start": 988.0,
+"end": 1000.0,
+"text": "Morphine does inhibit the hypothalamic, pituitary, adrenal axis, but no evidence has demonstrated any difference in outcomes from surgery,"
+},
+{
+"start": 1000.0,
+"end": 1004.0,
+"text": "despite good analgesia and patient satisfaction."
+},
+{
+"start": 1004.0,
+"end": 1008.0,
+"text": "General anestheticsia does not alter the stress response."
+},
+{
+"start": 1008.0,
+"end": 1014.0,
+"text": "However, the induction agent-etomidate is a potent inhibitor of steroidogenesis"
+},
+{
+"start": 1014.0,
+"end": 1019.0,
+"text": "and is therefore not licensed for use in critically ill patients."
+}
+]

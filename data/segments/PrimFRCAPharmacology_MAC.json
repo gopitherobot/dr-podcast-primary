@@ -1,0 +1,327 @@
+[
+{
+"start": 0.0,
+"end": 16.48,
+"text": "To answer this question, you need to know about the mayor-overton hypothesis of the"
+},
+{
+"start": 16.48,
+"end": 21.92,
+"text": "mechanism of action of volatile anesthetics. Nobody really understands how volatile agents"
+},
+{
+"start": 21.92,
+"end": 26.88,
+"text": "work, but this hypothesis is widely accepted."
+},
+{
+"start": 26.88,
+"end": 34.44,
+"text": "Lipid-solubility is a way of representing the lipid-solubility of an anesthetic agent."
+},
+{
+"start": 34.44,
+"end": 41.24,
+"text": "The Maya-overton hypothesis suggests a link between the lipid-solubility, or the oil-gas"
+},
+{
+"start": 41.24,
+"end": 49.52,
+"text": "partition coefficient, and potency, or the MAC, of an inhaled anesthetic agent."
+},
+{
+"start": 49.52,
+"end": 55.28,
+"text": "When plotting a logarithmic graph of one against the other, the hypothesis proposes"
+},
+{
+"start": 55.28,
+"end": 60.9,
+"text": "that there will be a straight line showing an inverse relationship. In other words, when"
+},
+{
+"start": 60.9,
+"end": 69.24,
+"text": "log MAC is high, log oil-gas partition coefficient will be low, and vice versa."
+},
+{
+"start": 69.24,
+"end": 76.76,
+"text": "The mayor-overton hypothesis is actually a hypothesis of the mechanism of action of anesthetics."
+},
+{
+"start": 76.76,
+"end": 81.6,
+"text": "It states that the action is related to the lipid-solubility of the anesthetic agent,"
+},
+{
+"start": 81.6,
+"end": 87.6,
+"text": "and that it takes place at the level of the central nervous system cell membrane."
+},
+{
+"start": 87.6,
+"end": 94.26,
+"text": "If this hypothesis was entirely correct, the product of MAC multiplied by oil-gas partition"
+},
+{
+"start": 94.26,
+"end": 101.64,
+"text": "coefficient would be a constant value. This is however not the case. New agents have"
+},
+{
+"start": 101.64,
+"end": 107.36,
+"text": "a value which is different from older agents, which suggests that there must be either different"
+},
+{
+"start": 107.36,
+"end": 112.32,
+"text": "sites of action or different mechanisms."
+},
+{
+"start": 112.32,
+"end": 115.4,
+"text": "Define mark."
+},
+{
+"start": 115.4,
+"end": 123.12,
+"text": "MAC stands for minimum alveolar concentration. MAC is the minimum alveolar concentration"
+},
+{
+"start": 123.12,
+"end": 131.0,
+"text": "of inhalation anesthetic agent at sea level in 100% oxygen, at which 50% of un-premedicated"
+},
+{
+"start": 131.0,
+"end": 138.0,
+"text": "experimental animals will fail to respond to a standard midline incision."
+},
+{
+"start": 138.0,
+"end": 145.76,
+"text": "Strictly, this is MAC50, although MAC50 is taken to be the standard and is therefore simply"
+},
+{
+"start": 145.76,
+"end": 152.28,
+"text": "known as MAC or MAC. If you wanted to consider the concentration of anesthetic which would"
+},
+{
+"start": 152.28,
+"end": 160.32,
+"text": "prevent response to a stimulus in 90% of patients, it would be called MAC90."
+},
+{
+"start": 160.32,
+"end": 166.16,
+"text": "MAC is therefore inversely related to potency. In other words, an agent with a high MAC has"
+},
+{
+"start": 166.16,
+"end": 169.36,
+"text": "a low potency."
+},
+{
+"start": 169.36,
+"end": 175.48,
+"text": "MAC is useful in clinical practice as the alveolar concentration of volatile agents can be measured"
+},
+{
+"start": 175.48,
+"end": 183.56,
+"text": "easily by measuring the end tidal concentration. Rapid, cerebral blood flow means that equilibrium"
+},
+{
+"start": 183.56,
+"end": 191.04,
+"text": "between alveolar and brain concentration occurs rapidly. And once equilibrium is reached,"
+},
+{
+"start": 191.04,
+"end": 198.52,
+"text": "the actual concentrations in the alveoli and the brain tissue are virtually equal."
+},
+{
+"start": 198.52,
+"end": 202.28,
+"text": "What factors affect MAC?"
+},
+{
+"start": 202.28,
+"end": 207.12,
+"text": "When trying to remember what increases and decreases MAC, it may be helpful to think of"
+},
+{
+"start": 207.12,
+"end": 212.24,
+"text": "it as low things and things that slow your body down and make it lower and high things"
+},
+{
+"start": 212.28,
+"end": 217.12,
+"text": "and things that make your body speed up and make it higher. The only one that might catch"
+},
+{
+"start": 217.12,
+"end": 224.88,
+"text": "you out is pregnancy which decreases MAC. The following lists to illustrate what I mean."
+},
+{
+"start": 224.88,
+"end": 232.88,
+"text": "MAC can be increased and decreased by different factors. It is decreased by increasing age,"
+},
+{
+"start": 232.88,
+"end": 247.6,
+"text": "hypovolemia, hypothermia, hypoxia, hypocapnea, hyponatremia, anemia, pregnancy, coexisting"
+},
+{
+"start": 247.6,
+"end": 256.32,
+"text": "diseases such as hypothyroidism, acute alcohol consumption, drugs which suppress the central"
+},
+{
+"start": 256.32,
+"end": 265.88,
+"text": "nervous system, e.g. opioids and benzodiazepines, other drugs such as clonidine, lidocaine and"
+},
+{
+"start": 265.88,
+"end": 279.24,
+"text": "nitrous oxide. MAC is increased by decreasing age, hypothermia, hypocapnea, hyponatremia,"
+},
+{
+"start": 279.24,
+"end": 290.44,
+"text": "viral toxicosis, chronic alcohol and opioid abuse, severe anxiety, simple though adrenal"
+},
+{
+"start": 290.44,
+"end": 299.88,
+"text": "stimulation and increases in ambient pressure. It is also worth mentioning that gender, weight,"
+},
+{
+"start": 299.88,
+"end": 308.24,
+"text": "height and duration of anesthesia do not auto-MAC. MAC is normally distributed and it is therefore"
+},
+{
+"start": 308.24,
+"end": 314.8,
+"text": "important to remember that not all patients will be unresponsive to the standard surgical"
+},
+{
+"start": 314.8,
+"end": 324.04,
+"text": "stimulus. Equally, some patients will be unresponsive with less than one MAC. MAC relates to movement"
+},
+{
+"start": 324.04,
+"end": 330.84,
+"text": "and not awareness. The alveolar concentration of volatile anesthetic required to prevent"
+},
+{
+"start": 330.84,
+"end": 337.36,
+"text": "awareness is less than the concentration to prevent movement or MAC in other words."
+},
+{
+"start": 337.36,
+"end": 345.04,
+"text": "Doses of MAC of different agents you simultaneously are additive. So in other words, if you use"
+},
+{
+"start": 345.04,
+"end": 352.72,
+"text": "half a MAC of one agent, i.e. see the fluorine, and half a MAC of another agent, e.g. nitrous"
+},
+{
+"start": 368.16,
+"end": 376.24,
+"text": "What is the oil gas coefficient and MAC of isofluorine, desfluorine and cevofluorine?"
+},
+{
+"start": 376.24,
+"end": 380.56,
+"text": "This is two columns of the table of physical properties of volatile agents that you just"
+},
+{
+"start": 380.56,
+"end": 386.0,
+"text": "have to learn prior to the exam. It is best to learn the values for all anesthetic agents"
+},
+{
+"start": 386.0,
+"end": 391.28,
+"text": "including halothane, nitrous oxide and xenon, although in a viver you'd be likely to be"
+},
+{
+"start": 391.28,
+"end": 397.04,
+"text": "asked about agents which you commonly use, which may of course include nitrous oxide."
+},
+{
+"start": 397.04,
+"end": 401.92,
+"text": "You'll find that in the MCQ a knowledge of all of these agents will be expected. It's"
+},
+{
+"start": 401.92,
+"end": 405.8,
+"text": "probably easiest to sit down with the table and a blank piece of paper in front of you"
+},
+{
+"start": 405.8,
+"end": 412.4,
+"text": "to learn this, rather than listening to the values, but we'll go through them here."
+},
+{
+"start": 412.4,
+"end": 422.04,
+"text": "Cevofluorine has a MAC of 0.75% and an oil gas partition coefficient of 224. Isofluorine"
+},
+{
+"start": 422.04,
+"end": 432.04,
+"text": "has a MAC of 1.17% and an oil gas partition coefficient of 98, which is the same as N-fluorine"
+},
+{
+"start": 432.04,
+"end": 437.4,
+"text": "although the MAC of N-fluorine is 1.68."
+},
+{
+"start": 437.4,
+"end": 446.44,
+"text": "Cevofluorine has a MAC of 1.8% and an oil gas partition coefficient of 80."
+},
+{
+"start": 446.44,
+"end": 455.4,
+"text": "Desflorine has a MAC of 6.6% and an oil gas partition coefficient of 29."
+},
+{
+"start": 455.4,
+"end": 465.12,
+"text": "Nitrous oxide has a MAC of 105% and an oil gas partition coefficient of 1.4 and xenon has"
+},
+{
+"start": 465.12,
+"end": 472.32,
+"text": "a MAC of 71% and an oil gas partition coefficient of 1.9."
+},
+{
+"start": 472.32,
+"end": 479.6,
+"text": "In general, remember that those with lower MACs have higher oil gas partition coefficients"
+},
+{
+"start": 479.6,
+"end": 484.88,
+"text": "and those with high MACs have high oil gas partition coefficients."
+}
+]

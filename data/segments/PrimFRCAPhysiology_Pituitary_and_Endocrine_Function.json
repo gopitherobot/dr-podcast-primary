@@ -1,0 +1,1072 @@
+[
+{
+"start": 0.0,
+"end": 19.36,
+"text": "I'm afraid questions about the endocrine system are both feared and frequently get asked."
+},
+{
+"start": 19.36,
+"end": 24.0,
+"text": "If you learn some basic principles and definitions it will help you get a good handle on the topic"
+},
+{
+"start": 24.0,
+"end": 29.16,
+"text": "and help you give structured answers."
+},
+{
+"start": 29.16,
+"end": 33.76,
+"text": "The endocrine system is a system of communication within the body."
+},
+{
+"start": 33.76,
+"end": 39.48,
+"text": "In combination with the nervous system it allows signaling between different parts of the body."
+},
+{
+"start": 39.48,
+"end": 45.58,
+"text": "The endocrine system mediates slow communication between large number of cells at different"
+},
+{
+"start": 45.58,
+"end": 53.26,
+"text": "sites compared to the nervous system which acts more rapidly and at more specific sites."
+},
+{
+"start": 53.26,
+"end": 58.72,
+"text": "The endocrine system is concerned with basal processes such as metabolism, growth and"
+},
+{
+"start": 58.72,
+"end": 60.84,
+"text": "reproduction."
+},
+{
+"start": 60.84,
+"end": 68.98,
+"text": "It consists of secretory cells forming ductless glands which release hormones into the bloodstream."
+},
+{
+"start": 68.98,
+"end": 78.08,
+"text": "The hormones are transmitter substances which exert their effects on specific target tissues."
+},
+{
+"start": 78.08,
+"end": 81.88,
+"text": "What is a hormone?"
+},
+{
+"start": 81.88,
+"end": 87.48,
+"text": "A hormone is a substance which is secreted into the bloodstream and exerts its effects"
+},
+{
+"start": 87.48,
+"end": 94.0,
+"text": "on a target tissue distant to its site of release."
+},
+{
+"start": 94.0,
+"end": 100.6,
+"text": "What are neuroendocrine cells and can you give examples?"
+},
+{
+"start": 100.6,
+"end": 107.34,
+"text": "A neuroendocrine cell is a cell that when stimulated by a nervous stimulus releases transmitter"
+},
+{
+"start": 107.34,
+"end": 111.04,
+"text": "substances into the circulation."
+},
+{
+"start": 111.04,
+"end": 116.84,
+"text": "Examples include the release of hormones into the portal circulation of the hypothalamus"
+},
+{
+"start": 116.84,
+"end": 124.12,
+"text": "and the release of hormones from the adrenal medulla into the general circulation."
+},
+{
+"start": 124.12,
+"end": 129.36,
+"text": "What are the structures of hormones?"
+},
+{
+"start": 129.36,
+"end": 134.76,
+"text": "Hormones can be broadly divided into three different types based on their structures."
+},
+{
+"start": 134.76,
+"end": 141.8,
+"text": "There are derivatives of single amino acids such as thyroxin and catecholamines, polypeptide"
+},
+{
+"start": 141.8,
+"end": 148.04,
+"text": "chains containing amino acids with carbohydrate chains attached such as growth hormone and"
+},
+{
+"start": 148.04,
+"end": 155.48,
+"text": "insulin and steroid hormones which are based on the steroid nucleus such as aldosterone"
+},
+{
+"start": 155.48,
+"end": 159.24,
+"text": "and cortisol."
+},
+{
+"start": 159.24,
+"end": 164.4,
+"text": "How do hormones exert their effects?"
+},
+{
+"start": 164.4,
+"end": 166.92,
+"text": "Different hormones act in different ways."
+},
+{
+"start": 166.92,
+"end": 171.8,
+"text": "Each hormone has specific receptors on its target cells."
+},
+{
+"start": 171.8,
+"end": 179.76,
+"text": "There are broadly two types of receptor, intracellular receptors and membrane-bound receptors."
+},
+{
+"start": 179.76,
+"end": 186.56,
+"text": "Intracellular receptors are the targets for fat-soluble hormones such as steroid hormones."
+},
+{
+"start": 186.56,
+"end": 193.04,
+"text": "Fat-soluble hormones can diffuse easily across the cell membrane into the cytoplasm."
+},
+{
+"start": 193.04,
+"end": 198.56,
+"text": "The receptor may be present in the cytoplasm or in the nucleus."
+},
+{
+"start": 198.56,
+"end": 206.96,
+"text": "Once bound, the hormone receptor complex alters gene expression thereby exerting its effect"
+},
+{
+"start": 206.96,
+"end": 215.4,
+"text": "which may be coding for a different protein or changing synthesis of an existing protein."
+},
+{
+"start": 215.4,
+"end": 221.64,
+"text": "Hormone-bound receptors could be tyrosine, kinase-linked receptors or G-protein coupled"
+},
+{
+"start": 221.64,
+"end": 223.92,
+"text": "receptors."
+},
+{
+"start": 223.92,
+"end": 229.2,
+"text": "These types of receptors usually respond to water-soluble hormones such as the polypeptide"
+},
+{
+"start": 229.2,
+"end": 231.52,
+"text": "hormones."
+},
+{
+"start": 231.52,
+"end": 236.52,
+"text": "When the hormone binds to the receptor, they release intracellular second messengers to"
+},
+{
+"start": 236.52,
+"end": 244.2,
+"text": "stimulate cellular processes thereby exerting their effects."
+},
+{
+"start": 244.2,
+"end": 250.08,
+"text": "Type and give an example of a negative feedback system."
+},
+{
+"start": 250.08,
+"end": 255.76,
+"text": "A negative feedback system in its simplest form is when the product from the target cells"
+},
+{
+"start": 255.76,
+"end": 259.76,
+"text": "inhibits the secretion from the endocrine cells."
+},
+{
+"start": 259.76,
+"end": 264.6,
+"text": "It can be more complex than this, for example if the product inhibits release of more than"
+},
+{
+"start": 264.6,
+"end": 266.72,
+"text": "one hormone."
+},
+{
+"start": 266.72,
+"end": 272.24,
+"text": "An example of a negative feedback system is the release of thyroid stimulating hormone"
+},
+{
+"start": 272.24,
+"end": 275.2,
+"text": "from the anterior pituitary."
+},
+{
+"start": 275.2,
+"end": 281.8,
+"text": "This stimulates the release of thyroxine and high levels of thyroxine feedback and inhibit"
+},
+{
+"start": 281.8,
+"end": 286.44,
+"text": "the release of TSH."
+},
+{
+"start": 286.44,
+"end": 292.12,
+"text": "What are the anatomical relations of a pituitary?"
+},
+{
+"start": 292.12,
+"end": 297.36,
+"text": "The pituitary is about one centimetre diameter and sits at the base of the brain in the pituitary"
+},
+{
+"start": 297.36,
+"end": 301.56,
+"text": "fossa or cella tersica."
+},
+{
+"start": 301.56,
+"end": 309.48,
+"text": "The fossa is covered over superiorly by the diaphragma cella which is a fold of durometer."
+},
+{
+"start": 309.48,
+"end": 316.2,
+"text": "It is connected superiorly to the hypothalamus by the pituitary stalk or infundibulum which"
+},
+{
+"start": 316.2,
+"end": 321.28,
+"text": "passes through a central aperture in this fold."
+},
+{
+"start": 321.28,
+"end": 327.6,
+"text": "Below is the body of the sphenoid and actually lies the cavernous sinus and its contents, with"
+},
+{
+"start": 327.6,
+"end": 334.08,
+"text": "the inter-convernous sinuses communicating in front, behind and below."
+},
+{
+"start": 334.08,
+"end": 341.76,
+"text": "The optic chiasm lies above and in front of the infundibulum."
+},
+{
+"start": 341.76,
+"end": 346.32,
+"text": "What is the structure of the pituitary gland?"
+},
+{
+"start": 346.32,
+"end": 350.84,
+"text": "If you can remember the embryological origins of the pituitary, you can work out the structure"
+},
+{
+"start": 350.84,
+"end": 354.76,
+"text": "of the lobes."
+},
+{
+"start": 354.76,
+"end": 361.16,
+"text": "The pituitary consists of three lobes, anterior, posterior and a very small intermediate lobe"
+},
+{
+"start": 361.16,
+"end": 365.16,
+"text": "or pars intermediate."
+},
+{
+"start": 365.16,
+"end": 368.4,
+"text": "These reflect its embryological origin."
+},
+{
+"start": 368.4,
+"end": 374.6,
+"text": "The posterior lobe originates from a downgrowth of the hypothalamus and the anterior and intermediate"
+},
+{
+"start": 374.6,
+"end": 380.2,
+"text": "lobes originate from upgrowth of the primitive mouth cavity."
+},
+{
+"start": 380.2,
+"end": 385.4,
+"text": "These lobes fuse together and develop direct vascular connections."
+},
+{
+"start": 385.4,
+"end": 390.08,
+"text": "The anterior lobe consists of many cells which are classified according to the hormones"
+},
+{
+"start": 390.08,
+"end": 392.36,
+"text": "they secrete."
+},
+{
+"start": 392.36,
+"end": 400.36,
+"text": "The pars intermediate contains numerous colloid vesicles resembling thyroid tissue."
+},
+{
+"start": 400.36,
+"end": 407.64,
+"text": "The posterior lobe is made up of nerve fibres with their cell bodies lying in the hypothalamus."
+},
+{
+"start": 407.64,
+"end": 413.44,
+"text": "The long portal veins connect the hypothalamus and the anterior pituitary and the anterior"
+},
+{
+"start": 413.44,
+"end": 420.92,
+"text": "and posterior lobes of the pituitary are connected via the short portal veins."
+},
+{
+"start": 426.44,
+"end": 433.96,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 433.96,
+"end": 439.12,
+"text": "What are the functions of the hypothalamus?"
+},
+{
+"start": 439.12,
+"end": 444.84,
+"text": "The hypothalamus acts as a control center for a variety of functions of the body."
+},
+{
+"start": 444.84,
+"end": 452.48,
+"text": "It controls autonomic nervous system activity, temperature regulation, first, hunger, sexual"
+},
+{
+"start": 452.48,
+"end": 458.72,
+"text": "activity and in fact exerts control over most of the endocrine system."
+},
+{
+"start": 458.72,
+"end": 464.32,
+"text": "It receives input from higher centers and releases factors that stimulate or inhibit"
+},
+{
+"start": 464.32,
+"end": 470.6,
+"text": "release of other hormones such as pituitary hormones."
+},
+{
+"start": 470.6,
+"end": 475.32,
+"text": "How has body temperature maintained?"
+},
+{
+"start": 475.32,
+"end": 480.24,
+"text": "Maintenance of body temperature is a complex mechanism coordinated by the temperature regulation"
+},
+{
+"start": 480.24,
+"end": 482.96,
+"text": "center in the hypothalamus."
+},
+{
+"start": 482.96,
+"end": 486.84,
+"text": "There are central and peripheral thermo-receptors."
+},
+{
+"start": 486.84,
+"end": 491.84,
+"text": "These detect changes in the temperature of regional blood supply and such changes affect"
+},
+{
+"start": 491.84,
+"end": 494.72,
+"text": "the neuronal firing rates."
+},
+{
+"start": 494.72,
+"end": 501.56,
+"text": "The central thermo-receptors are mostly situated within the hypothalamus where much but not"
+},
+{
+"start": 501.56,
+"end": 505.4,
+"text": "all of the integration occurs."
+},
+{
+"start": 505.4,
+"end": 510.4,
+"text": "Other structures within the CNS are likely to play a part but such structures have yet"
+},
+{
+"start": 510.4,
+"end": 513.44,
+"text": "to be identified."
+},
+{
+"start": 513.44,
+"end": 520.56,
+"text": "The central control system compares the afferent signals to a base value and evokes a proportional"
+},
+{
+"start": 520.56,
+"end": 523.96,
+"text": "response."
+},
+{
+"start": 523.96,
+"end": 531.48,
+"text": "Under normal conditions, body temperature fluctuates by less than 0.5 degrees Celsius."
+},
+{
+"start": 531.48,
+"end": 535.6,
+"text": "This is achieved by the integration of different responses."
+},
+{
+"start": 535.6,
+"end": 538.8,
+"text": "The body is divided into two compartments."
+},
+{
+"start": 538.8,
+"end": 545.52,
+"text": "The core consisting of deep tissues including brain, thoracic and abdominal organs and the"
+},
+{
+"start": 545.52,
+"end": 551.84,
+"text": "periphery including subcutaneous tissues and skin."
+},
+{
+"start": 551.84,
+"end": 559.8,
+"text": "The periphery may be altered by vasomotor control and this contributes to core temperature control."
+},
+{
+"start": 559.8,
+"end": 565.16,
+"text": "The responses can be thought of as those to conserve heat and those to lose heat and in"
+},
+{
+"start": 565.16,
+"end": 572.6,
+"text": "each category we can consider behavioral and physiological temperature regulation."
+},
+{
+"start": 572.6,
+"end": 578.76,
+"text": "Behavioral temperature regulation is conscious and voluntary and includes dressing and undressing"
+},
+{
+"start": 578.76,
+"end": 580.56,
+"text": "appropriately."
+},
+{
+"start": 580.56,
+"end": 588.72,
+"text": "Body positioning to conserve or lose heat and exercising to increase heat production."
+},
+{
+"start": 588.72,
+"end": 594.04,
+"text": "Physiological heat conservation is achieved by autonomic activation resulting in peripheral"
+},
+{
+"start": 594.04,
+"end": 600.28,
+"text": "vasoconstriction and therefore resulting in reduced convection and the activation of"
+},
+{
+"start": 600.28,
+"end": 603.68,
+"text": "effector signals for shivering."
+},
+{
+"start": 603.68,
+"end": 608.8,
+"text": "Shivering is controlled by motor innovation and is an involuntary response of skeletal"
+},
+{
+"start": 608.8,
+"end": 610.44,
+"text": "muscles."
+},
+{
+"start": 610.44,
+"end": 616.6,
+"text": "It is an energy consuming process and can lead to more heat loss due to movement of limbs"
+},
+{
+"start": 616.6,
+"end": 624.0,
+"text": "and reduced tissue insulation as blood is diverted to the vessel rich muscle groups."
+},
+{
+"start": 624.08,
+"end": 630.0,
+"text": "Sympathetic activation of sweat glands results in sweat production and the evaporation of"
+},
+{
+"start": 630.0,
+"end": 633.56,
+"text": "sweat cools the skin."
+},
+{
+"start": 633.56,
+"end": 639.36,
+"text": "Physiological heat loss is achieved by peripheral vasodilotation resulting in an increase in"
+},
+{
+"start": 639.36,
+"end": 642.32,
+"text": "heat loss by convection."
+},
+{
+"start": 642.32,
+"end": 647.48,
+"text": "Swept glands undergo sympathetic stimulation resulting in sweating and evaporation of"
+},
+{
+"start": 647.48,
+"end": 653.48,
+"text": "sweat from the skin cools the skin itself."
+},
+{
+"start": 653.48,
+"end": 658.88,
+"text": "This is the function of the posterior pituitary."
+},
+{
+"start": 658.88,
+"end": 667.96,
+"text": "The posterior pituitary secretes two hormones, antidiuretic hormone also cause vasopressin"
+},
+{
+"start": 667.96,
+"end": 670.56,
+"text": "and oxytocin."
+},
+{
+"start": 670.56,
+"end": 676.88,
+"text": "These hormones are synthesized in the superoptic and paraventricular nuclei and travel down nerve"
+},
+{
+"start": 676.88,
+"end": 682.84,
+"text": "axons into the posterior pituitary where they are released into the bloodstream in response"
+},
+{
+"start": 682.84,
+"end": 686.52,
+"text": "to nervous stimuli."
+},
+{
+"start": 686.52,
+"end": 695.44,
+"text": "Antidiuretic hormone is a 9 amino acid polypeptide synthesized in the superoptic nucleus."
+},
+{
+"start": 695.44,
+"end": 699.92,
+"text": "Its primary function is to conserve body water."
+},
+{
+"start": 699.92,
+"end": 706.24,
+"text": "It achieves this by acting on the renal distal tubules and collecting ducts to increase their"
+},
+{
+"start": 706.24,
+"end": 712.32,
+"text": "permeability to water allowing it to pass back into the interstitium."
+},
+{
+"start": 712.32,
+"end": 718.4,
+"text": "This results in a decreased urine output and an increased urine concentration and increased"
+},
+{
+"start": 718.4,
+"end": 721.72,
+"text": "extracellular fluid volume."
+},
+{
+"start": 721.72,
+"end": 728.08,
+"text": "In high concentrations antidiuretic hormone also causes vasoconstriction and therefore"
+},
+{
+"start": 728.08,
+"end": 731.34,
+"text": "raises the blood pressure."
+},
+{
+"start": 731.34,
+"end": 736.56,
+"text": "Antidiuretic hormone is released in response to an increased blood osmolality which is"
+},
+{
+"start": 736.56,
+"end": 741.2,
+"text": "sensed by the hypothalamic osmo receptors."
+},
+{
+"start": 741.2,
+"end": 746.16,
+"text": "It is also released in response to hypovolemia."
+},
+{
+"start": 746.16,
+"end": 755.16,
+"text": "Oxytocin is also a 9 amino acid peptide synthesized in the paraventricular nuclei."
+},
+{
+"start": 755.16,
+"end": 758.72,
+"text": "It stimulates smooth muscle in the breast and nutrus."
+},
+{
+"start": 758.72,
+"end": 765.28,
+"text": "It is released in response to nipple stimulation."
+},
+{
+"start": 765.28,
+"end": 771.12,
+"text": "Which hormones are released by the anterior pituitary?"
+},
+{
+"start": 771.12,
+"end": 776.08,
+"text": "As a general rule, when answering any question, never say that there are definite number of"
+},
+{
+"start": 776.08,
+"end": 777.48,
+"text": "answers."
+},
+{
+"start": 777.48,
+"end": 782.72,
+"text": "For example it would be best to avoid saying that there are 6 anterior pituitary hormones."
+},
+{
+"start": 782.72,
+"end": 786.88,
+"text": "This is because then if you can only remember 4 or 5 it is obvious that you have forgotten"
+},
+{
+"start": 786.88,
+"end": 787.88,
+"text": "some."
+},
+{
+"start": 787.88,
+"end": 792.52,
+"text": "It would be better to say that there are several hormones released by the anterior pituitary"
+},
+{
+"start": 792.52,
+"end": 796.72,
+"text": "and then if you forget one the examiner may not notice and you can continue with your"
+},
+{
+"start": 796.72,
+"end": 800.4,
+"text": "answer without getting stuck trying to remember one hormone."
+},
+{
+"start": 800.4,
+"end": 804.56,
+"text": "In the following answers I have not followed this rule, to try and help you learn and to"
+},
+{
+"start": 804.56,
+"end": 808.2,
+"text": "add clarity."
+},
+{
+"start": 808.2,
+"end": 813.28,
+"text": "The anterior pituitary contains cells that secrete a number of hormones."
+},
+{
+"start": 813.28,
+"end": 820.48,
+"text": "5 cell types have been identified and 6 hormones are released by the anterior pituitary."
+},
+{
+"start": 820.48,
+"end": 829.88,
+"text": "Submatotropes secrete growth hormone, lactotropes secrete prolactin, corticotropes secrete"
+},
+{
+"start": 829.88,
+"end": 840.28,
+"text": "ACTH, thyrotrophs secrete thyrotrophin or TSH and gonadotropes secrete luteinizing"
+},
+{
+"start": 840.28,
+"end": 843.76,
+"text": "hormone and FSH."
+},
+{
+"start": 843.76,
+"end": 848.6,
+"text": "The anterior pituitary hormones can be thought of in two groups."
+},
+{
+"start": 848.6,
+"end": 857.32,
+"text": "The stimulating hormones, ACTH, TSH, LH and FSH and the directly acting hormones, growth"
+},
+{
+"start": 857.4,
+"end": 861.88,
+"text": "hormone and prolactin."
+},
+{
+"start": 861.88,
+"end": 868.28,
+"text": "Describe the regulation of the anterior pituitary by the hypothalamus."
+},
+{
+"start": 868.28,
+"end": 872.96,
+"text": "The hypothalamus controls anterior pituitary secretions."
+},
+{
+"start": 872.96,
+"end": 878.96,
+"text": "Nuclei in the hypothalamus synthesize releasing or inhibiting factors which are released into"
+},
+{
+"start": 878.96,
+"end": 884.08,
+"text": "the portal veins in response to higher signals."
+},
+{
+"start": 884.08,
+"end": 889.64,
+"text": "These then circulate the anterior pituitary in the long portal veins where they regulate"
+},
+{
+"start": 889.64,
+"end": 893.68,
+"text": "release of anterior pituitary hormones."
+},
+{
+"start": 893.68,
+"end": 901.68,
+"text": "There are 7 hypothalamic hormones involved in regulating anterior pituitary secretion."
+},
+{
+"start": 901.68,
+"end": 911.12,
+"text": "They are adrenocorticatrophic releasing hormone, thyroid releasing hormone, growth hormone releasing"
+},
+{
+"start": 911.12,
+"end": 920.04,
+"text": "hormone, prolactin releasing hormone, prolactin inhibiting hormone or dopamine, gonadotropin"
+},
+{
+"start": 920.04,
+"end": 928.84,
+"text": "releasing hormone and somatostatin, somatostatin inhibits the release of growth hormone, prolactin"
+},
+{
+"start": 928.84,
+"end": 933.68,
+"text": "and thyroid stimulating hormone."
+},
+{
+"start": 933.68,
+"end": 938.6,
+"text": "What are the functions of growth hormone?"
+},
+{
+"start": 938.6,
+"end": 943.6,
+"text": "Growth hormone is a polypeptide hormone released from the anterior pituitary."
+},
+{
+"start": 943.6,
+"end": 947.84,
+"text": "It is composed of 191 amino acids."
+},
+{
+"start": 947.84,
+"end": 953.84,
+"text": "It is controlled by hypothalamic hormones, growth hormone releasing hormone which stimulates"
+},
+{
+"start": 953.84,
+"end": 959.36,
+"text": "it with release and somatostatin which inhibits its release."
+},
+{
+"start": 959.36,
+"end": 965.32,
+"text": "Growth hormone itself has a negative feedback effect and inhibits its own release."
+},
+{
+"start": 965.32,
+"end": 970.68,
+"text": "Growth hormone has the overall effect of promoting growth, mostly skeletal growth and"
+},
+{
+"start": 970.68,
+"end": 972.72,
+"text": "cell division."
+},
+{
+"start": 972.72,
+"end": 978.76,
+"text": "It is an anabolic hormone but it antagonizes the effects of insulin."
+},
+{
+"start": 978.76,
+"end": 984.8,
+"text": "It stimulates amino acid uptake intermuscle and liver protein synthesis."
+},
+{
+"start": 984.8,
+"end": 992.16,
+"text": "As part of the stress response, it reduces glucose uptake intermuscle and stimulates lipolysis"
+},
+{
+"start": 992.16,
+"end": 995.16,
+"text": "and gluconeogenesis."
+},
+{
+"start": 995.16,
+"end": 1002.88,
+"text": "Its release is stimulated by hypoglycemia, exercise, stress such as the stress response"
+},
+{
+"start": 1002.88,
+"end": 1012.68,
+"text": "to surgery, trauma, infection, psychological stress, a protein meal, glucagons and dopamine"
+},
+{
+"start": 1012.68,
+"end": 1015.72,
+"text": "receptor agonists."
+},
+{
+"start": 1015.72,
+"end": 1022.04,
+"text": "Growth hormone's actions are mediated by other peptide hormones called somatomedins."
+},
+{
+"start": 1022.04,
+"end": 1025.68,
+"text": "These are produced by the liver in response to growth hormone."
+},
+{
+"start": 1025.68,
+"end": 1032.84,
+"text": "The main somatomedins are called insulin-like growth factor, 1 and 2."
+},
+{
+"start": 1032.84,
+"end": 1036.96,
+"text": "They are so named because of their structure."
+},
+{
+"start": 1036.96,
+"end": 1042.52,
+"text": "Insulin growth factor 1 is mostly responsible for skeletal growth and insulin growth factor"
+},
+{
+"start": 1042.52,
+"end": 1048.84,
+"text": "2 for anabolic response and tissue repair."
+},
+{
+"start": 1048.84,
+"end": 1053.8,
+"text": "What are the functions of prolactin?"
+},
+{
+"start": 1053.8,
+"end": 1058.44,
+"text": "Prolactin is a polypeptide hormone with 199 amino acids."
+},
+{
+"start": 1058.44,
+"end": 1063.64,
+"text": "It acts on female milk-producing alveolar cells."
+},
+{
+"start": 1063.64,
+"end": 1069.52,
+"text": "Release of prolactin is controlled by hypothalamic hormones prolactin-releasing and prolactin-inhibiting"
+},
+{
+"start": 1069.52,
+"end": 1073.8,
+"text": "hormone, which is otherwise known as dopamine."
+},
+{
+"start": 1073.8,
+"end": 1078.44,
+"text": "Its release is also stimulated by nipple stimulation."
+},
+{
+"start": 1078.44,
+"end": 1084.96,
+"text": "Prolactin levels also rise with sexual intercourse and as part of the stress response."
+},
+{
+"start": 1084.96,
+"end": 1090.76,
+"text": "Its role in these circumstances is not clear."
+},
+{
+"start": 1090.76,
+"end": 1096.4,
+"text": "Tell me about the anterior pituitary stimulating hormones."
+},
+{
+"start": 1096.4,
+"end": 1104.6,
+"text": "The anterior pituitary stimulating hormones are thyroid stimulating hormone, TSH, adrenocorticatrophic"
+},
+{
+"start": 1104.6,
+"end": 1114.04,
+"text": "hormone, ACTH, and the gonadotropins, FSH and LH."
+},
+{
+"start": 1114.04,
+"end": 1120.24,
+"text": "Thyroid stimulating hormone stimulates the synthesis and secretion of thyroid hormones."
+},
+{
+"start": 1120.24,
+"end": 1125.64,
+"text": "Its secretion is controlled by the hypothalamic hormones, thyroid releasing hormone, which"
+},
+{
+"start": 1125.64,
+"end": 1131.44,
+"text": "stimulates its release and somatostatin, which inhibits its release."
+},
+{
+"start": 1131.44,
+"end": 1137.16,
+"text": "Its release is also subject to negative feedback from thyroid hormones."
+},
+{
+"start": 1137.16,
+"end": 1143.48,
+"text": "If there is a deficiency of thyroid hormones due, for example, to a lack of iodine, then"
+},
+{
+"start": 1143.48,
+"end": 1148.48,
+"text": "the levels of TSH would rise and result in goiter."
+},
+{
+"start": 1148.48,
+"end": 1155.84,
+"text": "ACTH is a 39 amino acid polypeptide hormone, which stimulates the release of corticosteroid"
+},
+{
+"start": 1155.84,
+"end": 1158.56,
+"text": "from the adrenal glands."
+},
+{
+"start": 1158.56,
+"end": 1163.24,
+"text": "This effect is on glucocorticoids and aldosterone."
+},
+{
+"start": 1163.24,
+"end": 1170.52,
+"text": "ACTH release is controlled by adrenocorticatrophic releasing hormone from the hypothalamus, transmitted"
+},
+{
+"start": 1170.52,
+"end": 1175.76,
+"text": "to the anterior pituitary in the long portal vessels."
+},
+{
+"start": 1175.76,
+"end": 1180.4,
+"text": "It is also subject to negative feedback of cortisol on the hypothalamus and anterior"
+},
+{
+"start": 1180.4,
+"end": 1183.0,
+"text": "pituitary."
+},
+{
+"start": 1183.0,
+"end": 1188.72,
+"text": "The gonadotropins, luteinizing hormone and follicular stimulating hormone, promote the"
+},
+{
+"start": 1188.72,
+"end": 1193.44,
+"text": "development of the egg in females and the sperm in males, and the production of the"
+},
+{
+"start": 1193.44,
+"end": 1198.24,
+"text": "sex hormones, estradiol in females and testosterone in males."
+}
+]

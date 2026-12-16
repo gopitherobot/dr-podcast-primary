@@ -1,0 +1,582 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": "Scavenging"
+},
+{
+"start": 4.0,
+"end": 10.0,
+"text": "What methods are there to reduce pollution in the operating theatre?"
+},
+{
+"start": 10.0,
+"end": 15.0,
+"text": "Methods to reduce pollution in the operating theatre include"
+},
+{
+"start": 15.0,
+"end": 21.0,
+"text": "theatre ventilation systems, scavenging systems, the circle breathing system,"
+},
+{
+"start": 21.0,
+"end": 26.0,
+"text": "total intravenous anesthesia and regional anesthesia."
+},
+{
+"start": 27.0,
+"end": 33.0,
+"text": "What are the maximum levels permitted of anesthetic gases in the UK and in other countries?"
+},
+{
+"start": 34.0,
+"end": 38.0,
+"text": "In the United Kingdom the recommended maximum acceptable concentrations"
+},
+{
+"start": 38.0,
+"end": 45.0,
+"text": "set by the Health and Safety Commission in 1996 over an eight-hour period are as follows"
+},
+{
+"start": 45.0,
+"end": 49.0,
+"text": "For nitrous oxide they are 100 parts per million"
+},
+{
+"start": 49.0,
+"end": 53.0,
+"text": "For Enflurane and Isoflurane they are 50 parts per million"
+},
+{
+"start": 53.0,
+"end": 56.0,
+"text": "and for Hallethane they are 10 parts per million."
+},
+{
+"start": 56.0,
+"end": 60.0,
+"text": "In other countries they are 25 parts per million for nitrous oxide"
+},
+{
+"start": 60.0,
+"end": 66.0,
+"text": "and 2 parts per million for any of the halogenated agents."
+},
+{
+"start": 66.0,
+"end": 72.0,
+"text": "What are the potential implications of exceeding these concentrations?"
+},
+{
+"start": 72.0,
+"end": 76.0,
+"text": "An increased instance of spontaneous abortions has been noted"
+},
+{
+"start": 76.0,
+"end": 79.0,
+"text": "in staff working in the operating theatres."
+},
+{
+"start": 79.0,
+"end": 84.0,
+"text": "This could be due to increased exposure to trace quantities of anesthetic agents"
+},
+{
+"start": 84.0,
+"end": 89.0,
+"text": "in the air. Although there is no firm evidence to support this"
+},
+{
+"start": 89.0,
+"end": 94.0,
+"text": "it is reasonable to take measures to reduce pollution levels."
+},
+{
+"start": 95.0,
+"end": 98.0,
+"text": "What is scavenging?"
+},
+{
+"start": 98.0,
+"end": 102.0,
+"text": "Define and then classify."
+},
+{
+"start": 103.0,
+"end": 107.0,
+"text": "Scavenging is the removal and safe disposal of waste anesthetic gases."
+},
+{
+"start": 108.0,
+"end": 112.0,
+"text": "Scavenging systems can be divided into active and passive systems"
+},
+{
+"start": 112.0,
+"end": 115.0,
+"text": "and open and closed systems."
+},
+{
+"start": 117.0,
+"end": 121.0,
+"text": "Describe the features of a passive scavenging system."
+},
+{
+"start": 122.0,
+"end": 128.0,
+"text": "Passive scavenging systems are driven by the pressure the patient generates on expiration."
+},
+{
+"start": 129.0,
+"end": 132.0,
+"text": "A passive system consists of a collecting system"
+},
+{
+"start": 132.0,
+"end": 136.0,
+"text": "which can be a shroud connected to the APL valve."
+},
+{
+"start": 137.0,
+"end": 141.0,
+"text": "This is connected to a receiving system by standard plastic tubing"
+},
+{
+"start": 141.0,
+"end": 144.0,
+"text": "which is referred to as the transfer system."
+},
+{
+"start": 145.0,
+"end": 150.0,
+"text": "The tubing has 30mm connectors to ensure it is not accidentally connected"
+},
+{
+"start": 150.0,
+"end": 152.0,
+"text": "to the breathing system."
+},
+{
+"start": 153.0,
+"end": 159.0,
+"text": "The receiving system consists of a reservoir to ensure adequate removal of the gases"
+},
+{
+"start": 159.0,
+"end": 164.0,
+"text": "even if the removal rate is slower than the peak expiratory flow rate."
+},
+{
+"start": 165.0,
+"end": 168.0,
+"text": "The reservoir could be a rubber bag or a rigid bottle."
+},
+{
+"start": 169.0,
+"end": 174.0,
+"text": "If the system is closed there must be a dumping valve and a pressure relief valve"
+},
+{
+"start": 174.0,
+"end": 180.0,
+"text": "to prevent excess negative or positive pressure being applied to the patient's airways."
+},
+{
+"start": 181.0,
+"end": 185.0,
+"text": "The receiving system is connected to a disposal system"
+},
+{
+"start": 185.0,
+"end": 190.0,
+"text": "which is often a wide bore copper pipe leading directly to the atmosphere"
+},
+{
+"start": 190.0,
+"end": 193.0,
+"text": "or into the theatre ventilation system."
+},
+{
+"start": 194.0,
+"end": 200.0,
+"text": "If it leads directly to the atmosphere it is recommended that its outlet is above roof level"
+},
+{
+"start": 200.0,
+"end": 205.0,
+"text": "to prevent re-entry of the scavenged gases into the building."
+},
+{
+"start": 206.0,
+"end": 211.0,
+"text": "There is no external energy supply involved in passive scavenging systems."
+},
+{
+"start": 216.0,
+"end": 220.0,
+"text": "and if you copy it to sell it or distribute it on amongst your friends"
+},
+{
+"start": 220.0,
+"end": 223.0,
+"text": "you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 225.0,
+"end": 230.0,
+"text": "What are the advantages and disadvantages of a passive scavenging system?"
+},
+{
+"start": 231.0,
+"end": 236.0,
+"text": "The advantages of a passive scavenging system are that it is simple to construct"
+},
+{
+"start": 236.0,
+"end": 238.0,
+"text": "and has no running costs."
+},
+{
+"start": 239.0,
+"end": 245.0,
+"text": "Theatre ventilation systems or extractor fans can assist in its extraction and disposal."
+},
+{
+"start": 247.0,
+"end": 253.0,
+"text": "The disadvantages are that if it is connected to theatre ventilation systems"
+},
+{
+"start": 253.0,
+"end": 257.0,
+"text": "recirculation or reverse flows may occur."
+},
+{
+"start": 258.0,
+"end": 264.0,
+"text": "It is also possible for excess negative or positive pressures to occur at the outlet"
+},
+{
+"start": 264.0,
+"end": 266.0,
+"text": "where it connects to the atmosphere."
+},
+{
+"start": 267.0,
+"end": 271.0,
+"text": "Strong winds can cause this and could cause the flow to reverse."
+},
+{
+"start": 272.0,
+"end": 278.0,
+"text": "The outlet situated above roof level can result in dense vapour such as nitrous oxide"
+},
+{
+"start": 278.0,
+"end": 281.0,
+"text": "giving back pressure into the breathing system."
+},
+{
+"start": 282.0,
+"end": 286.0,
+"text": "As the outlet is connected to the atmosphere it must be protected from insects"
+},
+{
+"start": 286.0,
+"end": 288.0,
+"text": "with a wire mesh."
+},
+{
+"start": 290.0,
+"end": 293.0,
+"text": "Describe the features of an active scavenging system."
+},
+{
+"start": 295.0,
+"end": 299.0,
+"text": "Active scavenging systems are driven by an external power source"
+},
+{
+"start": 299.0,
+"end": 303.0,
+"text": "and the scavenged gases are drawn away from the patient by a vacuum."
+},
+{
+"start": 303.0,
+"end": 308.0,
+"text": "An active scavenging system consists of the same components as a passive system."
+},
+{
+"start": 309.0,
+"end": 315.0,
+"text": "There is a collecting system, transfer system, receiving system and disposal system."
+},
+{
+"start": 316.0,
+"end": 320.0,
+"text": "The receiving system is commonly a valveless open-ended reservoir."
+},
+{
+"start": 321.0,
+"end": 325.0,
+"text": "The reservoir is commonly cylindrical with a vented base"
+},
+{
+"start": 325.0,
+"end": 329.0,
+"text": "and connected to the anesthetic machine in the vertical position."
+},
+{
+"start": 330.0,
+"end": 337.0,
+"text": "It contains a float to indicate flow and a bacterial filter between the receiving and disposal system."
+},
+{
+"start": 338.0,
+"end": 342.0,
+"text": "An alternative reservoir is a bag with safety valves"
+},
+{
+"start": 342.0,
+"end": 346.0,
+"text": "to prevent the risk of excessive positive or negative pressure."
+},
+{
+"start": 347.0,
+"end": 354.0,
+"text": "This is connected to an active disposal system which consists of a fan or an ejector flow meter"
+},
+{
+"start": 355.0,
+"end": 357.0,
+"text": "used to generate a vacuum."
+},
+{
+"start": 358.0,
+"end": 362.0,
+"text": "The ejector flow meter works using the Venturi principle."
+},
+{
+"start": 363.0,
+"end": 369.0,
+"text": "Oxygen or air flowing through the ejector causes entrainment of the waste anesthetic gases."
+},
+{
+"start": 370.0,
+"end": 377.0,
+"text": "The rate of removal can be altered using a flow meter until it is equal to the fresh gas supply rate."
+},
+{
+"start": 378.0,
+"end": 382.0,
+"text": "A low pressure high volume system is required for active scavenging."
+},
+{
+"start": 383.0,
+"end": 390.0,
+"text": "It is able to remove 75 litres per minute with peak flows around 130 litres per minute."
+},
+{
+"start": 391.0,
+"end": 395.0,
+"text": "Therefore, the hospital suction system is not suitable"
+},
+{
+"start": 395.0,
+"end": 400.0,
+"text": "as it is a higher pressure system with lower flow rates."
+},
+{
+"start": 402.0,
+"end": 407.0,
+"text": "What are the advantages and disadvantages of an active scavenging system?"
+},
+{
+"start": 409.0,
+"end": 414.0,
+"text": "Advantages of active scavenging systems are that they can cope with a large range of flow rates"
+},
+{
+"start": 415.0,
+"end": 417.0,
+"text": "from 30 to 130 litres per minute."
+},
+{
+"start": 418.0,
+"end": 421.0,
+"text": "The receiving system can cope with changing flow rates"
+},
+{
+"start": 422.0,
+"end": 426.0,
+"text": "which result in a steady flow being passed into the disposal system."
+},
+{
+"start": 427.0,
+"end": 431.0,
+"text": "They are a convenient way of scavenging for large hospitals with many theatres."
+},
+{
+"start": 433.0,
+"end": 438.0,
+"text": "The disadvantages are that older active scavenging systems use the hospital's centralised vacuum"
+},
+{
+"start": 439.0,
+"end": 443.0,
+"text": "but now it is recommended an independent vacuum pump is used"
+},
+{
+"start": 444.0,
+"end": 446.0,
+"text": "which makes them far more expensive."
+},
+{
+"start": 447.0,
+"end": 453.0,
+"text": "It is possible that a blockage beyond the receiving system could result in excess positive pressure"
+},
+{
+"start": 454.0,
+"end": 456.0,
+"text": "being delivered to the patient causing barotrauma."
+},
+{
+"start": 457.0,
+"end": 463.0,
+"text": "Excessive negative pressure could occur if the vented end of the receiving system became blocked"
+},
+{
+"start": 464.0,
+"end": 468.0,
+"text": "resulting in collapse of the breathing system reservoir bag and possible rebreathing"
+},
+{
+"start": 469.0,
+"end": 471.0,
+"text": "or negative pressure pulmonary edema."
+},
+{
+"start": 472.0,
+"end": 476.0,
+"text": "What is a damping valve and what pressure should it open?"
+},
+{
+"start": 478.0,
+"end": 483.0,
+"text": "A damping valve is a device to prevent excessive negative pressure being applied to the patient's airway."
+},
+{
+"start": 484.0,
+"end": 491.0,
+"text": "It should open at a pressure of minus 0.5 centimetres of water allowing air to be drawn in."
+},
+{
+"start": 493.0,
+"end": 498.0,
+"text": "What are the requirements for pressure limits and gas flows in scavenging systems?"
+},
+{
+"start": 499.0,
+"end": 507.0,
+"text": "The maximum negative pressure is 0.5 centimetres of water at a gas flow of 30 litres per minute."
+},
+{
+"start": 508.0,
+"end": 514.0,
+"text": "The maximum positive pressure is 5 centimetres of water at a gas flow of 30 litres per minute"
+},
+{
+"start": 515.0,
+"end": 519.0,
+"text": "and 10 centimetres of water at a gas flow of 90 litres per minute."
+},
+{
+"start": 522.0,
+"end": 524.0,
+"text": "What are the features of theatre ventilation systems?"
+},
+{
+"start": 525.0,
+"end": 535.0,
+"text": "Theatre ventilation systems are important in scavenging as regardless of the scavenging system used it is inevitable some gases will escape."
+},
+{
+"start": 536.0,
+"end": 545.0,
+"text": "The recommendation is that ventilation should provide 15 air changes per hour in areas where volatile anesthetics are used."
+},
+{
+"start": 547.0,
+"end": 551.0,
+"text": "What is the difference between open and closed scavenging systems?"
+},
+{
+"start": 551.0,
+"end": 565.0,
+"text": "Open scavenging techniques refer suction being applied to a part of the system which is left open to the atmosphere with no valves or bags present."
+},
+{
+"start": 566.0,
+"end": 573.0,
+"text": "Techniques include placing a funnel next to the expiratory valve to aspirate anesthetic agents."
+},
+{
+"start": 574.0,
+"end": 584.0,
+"text": "These systems lack control and require high flows and placement of the funnel must be very close to the release point of the gases to be effective."
+},
+{
+"start": 585.0,
+"end": 587.0,
+"text": "What is the Alder Zorber?"
+},
+{
+"start": 589.0,
+"end": 598.0,
+"text": "The Alder Zorber is a passive scavenging device. It is also known as the Cardiff Alder Zorber or a charcoal canister."
+},
+{
+"start": 599.0,
+"end": 601.0,
+"text": "How does the Alder Zorber work?"
+},
+{
+"start": 603.0,
+"end": 615.0,
+"text": "The Alder Zorber consists of a canister containing activated charcoal particles. It is connected to the APL valve or ventilator expiratory valve by connector tubing."
+},
+{
+"start": 616.0,
+"end": 623.0,
+"text": "The waste gases pass through the canister and halogenated inhalation agents are absorbed by the charcoal particles."
+},
+{
+"start": 624.0,
+"end": 629.0,
+"text": "What are the advantages and disadvantages of the Alder Zorber?"
+},
+{
+"start": 631.0,
+"end": 639.0,
+"text": "The advantage of the Alder Zorber is that it is a small and portable device that can be easily transported with the anesthetic machine."
+},
+{
+"start": 640.0,
+"end": 652.0,
+"text": "It also has no set-up costs. Disadvantages of the Alder Zorber are that the only way of telling if it is exhausted is the increasing weight and they tend to require replacement of the air."
+},
+{
+"start": 653.0,
+"end": 662.0,
+"text": "Every 12 hours of use so the costs build up. The charcoal only absorbs halogenated agents and not nitrous oxide."
+},
+{
+"start": 663.0,
+"end": 668.0,
+"text": "Any heating of the canister causes the release of agents back into the atmosphere."
+}
+]

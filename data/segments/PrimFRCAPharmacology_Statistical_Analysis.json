@@ -1,0 +1,492 @@
+[
+{
+"start": 0.0,
+"end": 12.16,
+"text": "Many people are scared about getting a question on statistics, but as long as you know the basics,"
+},
+{
+"start": 12.16,
+"end": 17.0,
+"text": "you will probably be relieved to have avoided other pharmacology questions."
+},
+{
+"start": 17.0,
+"end": 21.96,
+"text": "Don't over-complicate things, have a good grasp on the basics of statistical analysis"
+},
+{
+"start": 21.96,
+"end": 26.72,
+"text": "and you will breeze through this part of the viver."
+},
+{
+"start": 26.72,
+"end": 31.72,
+"text": "In statistical terms, what do we mean by the p-value?"
+},
+{
+"start": 31.72,
+"end": 37.72,
+"text": "The p stands for probability, and it represents the probability of an event occurring."
+},
+{
+"start": 37.72,
+"end": 46.72,
+"text": "Therefore, a p-value of 1 means that the event always occurs, and a p-value of 0 means that the event never occurs."
+},
+{
+"start": 46.72,
+"end": 53.72,
+"text": "We use p-values when we are comparing the difference between a sample population and the true population."
+},
+{
+"start": 53.72,
+"end": 59.72,
+"text": "In general, the sample size is normally significantly smaller than the true population size,"
+},
+{
+"start": 59.72,
+"end": 66.72,
+"text": "and we need to determine that any difference between the two groups has not occurred purely by chance."
+},
+{
+"start": 66.72,
+"end": 73.72,
+"text": "It is accepted that if there is only a probability of 1 in 20, which equates to a p-value of 0.05,"
+},
+{
+"start": 73.72,
+"end": 78.72,
+"text": "that the difference between the two groups has occurred by chance."
+},
+{
+"start": 78.72,
+"end": 86.72,
+"text": "This is considered to be small enough to be disregarded, and therefore the difference between the two groups is statistically different."
+},
+{
+"start": 86.72,
+"end": 94.72,
+"text": "If the p-value is greater than 0.05, then the difference between the two groups is not statistically significant,"
+},
+{
+"start": 94.72,
+"end": 98.72,
+"text": "and it occurred purely by chance."
+},
+{
+"start": 98.72,
+"end": 102.72,
+"text": "What is the null hypothesis?"
+},
+{
+"start": 102.72,
+"end": 111.72,
+"text": "When statistical tests are performed, an assumption is made at the beginning that there is no significant difference between the means of the samples,"
+},
+{
+"start": 111.72,
+"end": 115.72,
+"text": "or that they originate from the same parent population."
+},
+{
+"start": 115.72,
+"end": 119.72,
+"text": "This is called the null hypothesis."
+},
+{
+"start": 119.72,
+"end": 125.72,
+"text": "If the result of the statistical test produces a p-value of less than 0.05,"
+},
+{
+"start": 125.72,
+"end": 134.72,
+"text": "which means that the probability that the two samples originate from the same population is less than 1 in 20 times."
+},
+{
+"start": 134.72,
+"end": 144.72,
+"text": "Therefore, the null hypothesis can be rejected, and there is considered to be a statistically significant difference between the samples."
+},
+{
+"start": 144.72,
+"end": 155.72,
+"text": "If the result of the test gives a p-value of greater than 0.05, then there is a higher probability that the difference has occurred purely by chance,"
+},
+{
+"start": 155.72,
+"end": 162.72,
+"text": "and the null hypothesis that there is no difference between the samples is accepted."
+},
+{
+"start": 162.72,
+"end": 165.72,
+"text": "What is a type 1 error?"
+},
+{
+"start": 165.72,
+"end": 169.72,
+"text": "It is important you know the difference of type 1 and type 2 error."
+},
+{
+"start": 169.72,
+"end": 176.72,
+"text": "It is easy to get confused between the two, so make sure you take the time to learn their definitions."
+},
+{
+"start": 176.72,
+"end": 181.72,
+"text": "A type 1 error is also called an alpha error, or a false positive."
+},
+{
+"start": 181.72,
+"end": 189.72,
+"text": "It occurs when a null hypothesis is wrongly rejected, so a difference between samples is found when there is none."
+},
+{
+"start": 189.72,
+"end": 196.72,
+"text": "The lower the p-value, and the larger the sample size, the smaller the chance of making a type 1 error."
+},
+{
+"start": 196.72,
+"end": 207.72,
+"text": "By convention, we accept a p-value of 0.05, which means that we accept the risk of making a type 1 error at a probability of 1 in 20."
+},
+{
+"start": 207.72,
+"end": 210.72,
+"text": "What is a type 2 error?"
+},
+{
+"start": 210.72,
+"end": 216.72,
+"text": "A type 2 error is also known as a beta error, or a false negative."
+},
+{
+"start": 216.72,
+"end": 224.72,
+"text": "A type 2 error occurs when the null hypothesis is accepted, even though there is actually a difference between samples."
+},
+{
+"start": 224.72,
+"end": 229.72,
+"text": "There are three factors that increase the chance of making a type 2 error."
+},
+{
+"start": 229.72,
+"end": 239.72,
+"text": "This includes a small sample size, a large variation in the study population, and situations when a small difference is clinically important."
+},
+{
+"start": 239.72,
+"end": 249.72,
+"text": "In contrast to a type 1 error, where only a 5% chance of making an error is accepted, more leniency is allowed for type 2 errors."
+},
+{
+"start": 249.72,
+"end": 254.72,
+"text": "It is considered acceptable to allow a 20% chance of making a type 2 error."
+},
+{
+"start": 254.72,
+"end": 260.72,
+"text": "This means that the study is said to have a power of equal or less than 0.2."
+},
+{
+"start": 260.72,
+"end": 265.72,
+"text": "What do you mean by the power of a study?"
+},
+{
+"start": 265.72,
+"end": 273.72,
+"text": "The power of a study is a measurement of its likelihood of detecting a difference between groups, if that difference really does exist."
+},
+{
+"start": 273.72,
+"end": 277.72,
+"text": "The power of a study is related to the type 2 error."
+},
+{
+"start": 277.72,
+"end": 283.72,
+"text": "The power can be said to the 1 minus beta, if beta is the probability of a type 2 error."
+},
+{
+"start": 283.72,
+"end": 288.72,
+"text": "The power is effectively the probability of avoiding a type 2 error."
+},
+{
+"start": 288.72,
+"end": 300.72,
+"text": "In a study, if no difference between two groups is detected, it can only be concluded that there is no clinically important difference in the samples, if the power of the study is adequate."
+},
+{
+"start": 300.72,
+"end": 311.72,
+"text": "If a type 2 error has been made, which is the same as saying the power of the study was insufficient, then all that you can conclude is the sample size is too small."
+},
+{
+"start": 311.72,
+"end": 319.72,
+"text": "To ensure that if no differences are found between samples at the end of a study, meaningful conclusions can still be made."
+},
+{
+"start": 319.72,
+"end": 325.72,
+"text": "The power of a proposed study must be calculated prior to starting the study."
+},
+{
+"start": 325.72,
+"end": 335.72,
+"text": "The number of patients who must be included in the study to ensure a sufficient power can be determined by using equations or normograms."
+},
+{
+"start": 335.72,
+"end": 341.72,
+"text": "How do you choose which statistical test to use to analyse data?"
+},
+{
+"start": 341.72,
+"end": 347.72,
+"text": "A number of considerations need to be taken prior to choosing the most appropriate statistical test."
+},
+{
+"start": 347.72,
+"end": 354.72,
+"text": "Firstly, the nature of the data must be considered. Is the data qualitative or quantitative?"
+},
+{
+"start": 355.72,
+"end": 363.72,
+"text": "If the data is quantitative, then the type of distribution must be considered. Is the data parametric or non-parametric?"
+},
+{
+"start": 363.72,
+"end": 371.72,
+"text": "Next, you must take into account the number of different groups. Are there only two groups, or are there more than two groups?"
+},
+{
+"start": 371.72,
+"end": 380.72,
+"text": "Finally, consider if the data is paired or unpaired. So in summary, there are four considerations which must be taken into account."
+},
+{
+"start": 380.72,
+"end": 392.72,
+"text": "Is the data qualitative or quantitative? Is the data parametric or non-parametric? Are there two groups, or are there more than two groups?"
+},
+{
+"start": 392.72,
+"end": 396.72,
+"text": "Is the data paired or unpaired?"
+},
+{
+"start": 406.72,
+"end": 411.72,
+"text": "Which test would you use to analyse qualitative data?"
+},
+{
+"start": 411.72,
+"end": 421.72,
+"text": "The chi-square test is one of the few statistical tests that is easy to calculate and as a result you should know it in a bit more detail than the others."
+},
+{
+"start": 421.72,
+"end": 432.72,
+"text": "Qualitative data such as ASA grades, pain scores and hair colour are typically analysed by using the chi-squared test or the fish's exact test."
+},
+{
+"start": 432.72,
+"end": 442.72,
+"text": "A 2x2 contingency table is best analysed by the fish's exact test, and for larger tables the chi-squared test is used."
+},
+{
+"start": 442.72,
+"end": 449.72,
+"text": "The chi-squared test can be used on a 2x2 contingency table, but it is less accurate than the fissure exact test."
+},
+{
+"start": 449.72,
+"end": 459.72,
+"text": "If any of the frequencies in the contingency table is less than 5, then the Yates correction of the chi-squared test must be made."
+},
+{
+"start": 459.72,
+"end": 468.72,
+"text": "The chi-squared test compares the frequency of observed results against the frequency that would be expected if there was no difference between the groups."
+},
+{
+"start": 468.72,
+"end": 475.72,
+"text": "For ease of explanation I will discuss the chi-square test with use on a 2x2 contingency table."
+},
+{
+"start": 475.72,
+"end": 482.72,
+"text": "A contingency table is created which has the two different sample groups and the two possible outcomes."
+},
+{
+"start": 483.72,
+"end": 486.72,
+"text": "For example, imagine two different drugs."
+},
+{
+"start": 486.72,
+"end": 495.72,
+"text": "Drug A and drug B are given and the number of patients who vomited after each drug and the number that didn't vomit are recorded."
+},
+{
+"start": 495.72,
+"end": 503.72,
+"text": "If there is no difference between the two drugs you would expect the number of people who vomited after each drug to be the same."
+},
+{
+"start": 503.72,
+"end": 513.72,
+"text": "So, if 5 people vomited after drug A and 25 vomited after drug B, then you would expect 15 people to vomit after either drug."
+},
+{
+"start": 513.72,
+"end": 520.72,
+"text": "For each box in the contingency table, after working out the expected value you apply the formula."
+},
+{
+"start": 520.72,
+"end": 526.72,
+"text": "Expected minus observed squared divided by the expected value."
+},
+{
+"start": 526.72,
+"end": 531.72,
+"text": "The results of the four calculations are added together to give the chi-square result."
+},
+{
+"start": 531.72,
+"end": 539.72,
+"text": "The p-value depends on the chi-square and the degrees of freedom and can be determined from statistical tables."
+},
+{
+"start": 539.72,
+"end": 545.72,
+"text": "The fish's exact test is difficult to calculate and only understood by statisticians."
+},
+{
+"start": 545.72,
+"end": 552.72,
+"text": "However, there are computer packages which make analysis using a fish's exact test much easier."
+},
+{
+"start": 552.72,
+"end": 557.72,
+"text": "What is the difference between paired and unpaired data?"
+},
+{
+"start": 557.72,
+"end": 568.72,
+"text": "Data is considered to be unpaired if two different groups of patients are being studied, whereas data is paired if two variables which are being tested are from the same patients."
+},
+{
+"start": 568.72,
+"end": 577.72,
+"text": "For example, if the anti-hypertensive effects of two different drugs are being studied on the same group of patients."
+},
+{
+"start": 577.72,
+"end": 583.72,
+"text": "If your data is parametric, which statistical test would you use?"
+},
+{
+"start": 583.72,
+"end": 596.72,
+"text": "It is best to draw a simple schematic diagram whilst describing this to the examiners to make it clear you really do have a good level of understanding, and this will also stop you getting confused."
+},
+{
+"start": 596.72,
+"end": 602.72,
+"text": "If you know your data is parametric, then first you must determine how many groups there are."
+},
+{
+"start": 603.72,
+"end": 613.72,
+"text": "If there are two groups of data, then you would use either the paired student t-test or the unpaired student t-test, depending on whether the data is paired or unpaired."
+},
+{
+"start": 613.72,
+"end": 621.72,
+"text": "If you have more than two groups, you would use the pair ANOVA or unpaired ANOVA."
+},
+{
+"start": 621.72,
+"end": 626.72,
+"text": "Tell me a bit more about the student t-test."
+},
+{
+"start": 626.72,
+"end": 642.72,
+"text": "A much dreaded question, but just keep it simple, the examiners are not expecting PhD level knowledge of all the different statistical tests, a basic overview of the more popular ones such as chi-squared and the student t-test is more than adequate."
+},
+{
+"start": 642.72,
+"end": 653.72,
+"text": "The student t-test is used to analyse normally distributed data, and relies on knowledge of the difference between the means of the two samples and to the standard error of the difference."
+},
+{
+"start": 653.72,
+"end": 661.72,
+"text": "t is calculated using the formula, the difference between the means divided by the standard error of the difference."
+},
+{
+"start": 661.72,
+"end": 669.72,
+"text": "The p-value is then read from statistical tables using the t-value and the sample numbers."
+},
+{
+"start": 669.72,
+"end": 672.72,
+"text": "What is ANOVA?"
+},
+{
+"start": 672.72,
+"end": 681.72,
+"text": "ANOVA is the analysis of variance, and it is used to compare parametric quantitative data when there are more than two different groups."
+},
+{
+"start": 681.72,
+"end": 688.72,
+"text": "The mathematics of ANOVA are complicated, and computer software is used to handle the data."
+},
+{
+"start": 688.72,
+"end": 694.72,
+"text": "Which statistical tests would you use if the data is non-parametric?"
+},
+{
+"start": 694.72,
+"end": 700.72,
+"text": "Again, it will come across much more clearly if you draw a spider diagram whilst explaining this."
+},
+{
+"start": 700.72,
+"end": 709.72,
+"text": "You will not be expected to know about these tests in details, but you should know the situations when you would use each of the different tests."
+},
+{
+"start": 709.72,
+"end": 715.72,
+"text": "As with parametric data, first it is important to decide how many groups of data there are."
+},
+{
+"start": 715.72,
+"end": 725.72,
+"text": "If there are two groups, you would use the Wilcoxen signed rank test if the data is paired, and the Mann-Whitney U test if the data is unpaired."
+},
+{
+"start": 725.72,
+"end": 734.72,
+"text": "If you have more than two groups, you would use the Freedman's test if the data is paired, and the Cruzal Wallace test if the data is unpaired."
+}
+]

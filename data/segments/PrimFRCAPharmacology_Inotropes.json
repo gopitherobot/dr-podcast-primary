@@ -1,0 +1,762 @@
+[
+{
+"start": 0.0,
+"end": 14.72,
+"text": "This podcast complements the podcast on the autonomic nervous system and adrenoceptors."
+},
+{
+"start": 14.72,
+"end": 17.84,
+"text": "What is an INA trope?"
+},
+{
+"start": 17.84,
+"end": 23.12,
+"text": "An INA trope alters the force of contraction of cardiac muscle without changing preload"
+},
+{
+"start": 23.12,
+"end": 25.0,
+"text": "or afterload."
+},
+{
+"start": 25.0,
+"end": 33.44,
+"text": "INA tropes increase cardiac contractility whilst negative INA tropes decrease cardiac contractility."
+},
+{
+"start": 33.44,
+"end": 41.2,
+"text": "Can you name some positive INA tropeic drugs?"
+},
+{
+"start": 41.2,
+"end": 44.4,
+"text": "It is really important to have a classification here."
+},
+{
+"start": 44.4,
+"end": 49.6,
+"text": "Don't just launch straight in with noradrenalin or adrenaline, as although few of the INA tropes"
+},
+{
+"start": 49.6,
+"end": 54.08,
+"text": "are actually used in clinical practice, you need to demonstrate an understanding of the"
+},
+{
+"start": 54.08,
+"end": 60.4,
+"text": "rarer or newer classes of drug."
+},
+{
+"start": 60.4,
+"end": 67.28,
+"text": "Class 1 INA tropes increase intracellular calcium and can be subdivided into calcium ions, drugs"
+},
+{
+"start": 67.28,
+"end": 74.16,
+"text": "that increase cardiac cyclic AMP such as adrenoceptor agonists, phosphodiesterase inhibitors and"
+},
+{
+"start": 74.16,
+"end": 82.88,
+"text": "glucagon and finally drugs affecting the sodium potassium ATPase pump such as digoxin."
+},
+{
+"start": 82.88,
+"end": 91.08,
+"text": "Class 2 INA tropes increase the sensitivity of actamycin to calcium and include levosomendin."
+},
+{
+"start": 91.08,
+"end": 101.48,
+"text": "Class 3 INA tropes act via metabolic or endocrinological pathways and include triiodothyranine or T3."
+},
+{
+"start": 101.48,
+"end": 108.6,
+"text": "The most commonly used positive INA tropeic agents belong to class 1 and are adrenoceptor agonists."
+},
+{
+"start": 108.6,
+"end": 115.04,
+"text": "These can be naturally occurring such as adrenaline, noradrenalin and dopamine or synthetic such"
+},
+{
+"start": 115.04,
+"end": 121.24,
+"text": "as dopamine, dopamine, isoprenaline and salbutamol."
+},
+{
+"start": 121.24,
+"end": 125.8,
+"text": "Can you explain how digoxin acts as an INA trope?"
+},
+{
+"start": 125.8,
+"end": 130.56,
+"text": "This is controversial as it is questionable whether digoxin acts as an INA trope at all,"
+},
+{
+"start": 130.56,
+"end": 136.84,
+"text": "however always explain the mechanism before arguing the toss."
+},
+{
+"start": 136.84,
+"end": 142.68,
+"text": "Sodium is mainly used as rate control in atrial fibrillation and atrial flutter, but has also"
+},
+{
+"start": 142.68,
+"end": 149.88,
+"text": "been used for many years in heart failure, especially if this is resistant to other treatments."
+},
+{
+"start": 149.88,
+"end": 155.0,
+"text": "Digoxin inhibits the sodium potassium pump on the sarcoleminal membrane which causes an"
+},
+{
+"start": 155.0,
+"end": 158.28,
+"text": "increase in intracellular sodium."
+},
+{
+"start": 158.28,
+"end": 163.24,
+"text": "Sodium is normally pumped into the cell by a sodium calcium exchange pump that relies"
+},
+{
+"start": 163.24,
+"end": 168.04,
+"text": "on the high sodium gradient from outside to inside the cell."
+},
+{
+"start": 168.04,
+"end": 173.8,
+"text": "Increasing the concentration of sodium in the cell decreases this concentration gradient,"
+},
+{
+"start": 173.8,
+"end": 180.76,
+"text": "therefore less sodium is pumped into the cell and consequently less calcium is pumped out in return,"
+},
+{
+"start": 180.76,
+"end": 187.16,
+"text": "therefore increasing the intracellular concentration of calcium."
+},
+{
+"start": 187.16,
+"end": 192.12,
+"text": "An increase in intracellular calcium causes the positive inotropic effect."
+},
+{
+"start": 193.64,
+"end": 198.76,
+"text": "Any positive inotropic effect is somewhat offset by digoxin's other effect,"
+},
+{
+"start": 198.76,
+"end": 201.64,
+"text": "which is to activate the parasympathetic nervous system."
+},
+{
+"start": 203.0,
+"end": 208.12,
+"text": "Some might argue that digoxin only acts as an INA trope in a minority of patients."
+},
+{
+"start": 210.84,
+"end": 214.92,
+"text": "When do you give calcium and why is it important in cardiac contractility?"
+},
+{
+"start": 215.8,
+"end": 222.04,
+"text": "Calcium is given to correct hypocalcemia, especially when the ionized calcium is low."
+},
+{
+"start": 222.04,
+"end": 227.56,
+"text": "It is also used to antagonize the effects of hyperkalemia and hypermagnesemia."
+},
+{
+"start": 229.0,
+"end": 232.6,
+"text": "Ionized calcium is vital in normal myocyte contraction."
+},
+{
+"start": 233.4,
+"end": 240.04,
+"text": "Calcium enters through voltage-gated calcium channels in the sarcolemna in a response to depolarization."
+},
+{
+"start": 240.12,
+"end": 247.0,
+"text": "This increase in cytoplasmic calcium causes more calcium to be released from the sarcoplasmic"
+},
+{
+"start": 247.0,
+"end": 254.68,
+"text": "reticulum. In resting cardiac myocytes, tropomycin overlays the myosin binding site on actin,"
+},
+{
+"start": 254.68,
+"end": 258.44,
+"text": "preventing cross linkage between these two and therefore contraction."
+},
+{
+"start": 259.24,
+"end": 264.92,
+"text": "If calcium is available, it binds to troponin C, which causes a conformational change in the"
+},
+{
+"start": 265.0,
+"end": 270.68,
+"text": "tropomycin complex, allowing the myosin heads access to the binding sites on actin,"
+},
+{
+"start": 270.68,
+"end": 272.36,
+"text": "and therefore muscle contraction."
+},
+{
+"start": 274.52,
+"end": 277.16,
+"text": "Two different intravenous preparations are available."
+},
+{
+"start": 277.72,
+"end": 281.64,
+"text": "Calcium gluconate 10% and calcium chloride 10%."
+},
+{
+"start": 282.2,
+"end": 287.24,
+"text": "Although calcium gluconate is classically used to antagonize the effects of hyperkalemia,"
+},
+{
+"start": 287.24,
+"end": 292.04,
+"text": "it contains less elemental calcium, approximately 9 milligrams in 10 mils,"
+},
+{
+"start": 292.04,
+"end": 295.96,
+"text": "compared to 27 milligrams in 10 mils of 10% calcium chloride."
+},
+{
+"start": 296.68,
+"end": 299.96,
+"text": "Where do you use adrenaline in your practice and at what dose?"
+},
+{
+"start": 301.96,
+"end": 305.16,
+"text": "This is being asked in a set of questions on ionotropes,"
+},
+{
+"start": 305.16,
+"end": 310.12,
+"text": "so it would be easy to get stuck just on this as an answer. But always think laterally,"
+},
+{
+"start": 310.12,
+"end": 313.32,
+"text": "there are many areas in your practice where you use adrenaline."
+},
+{
+"start": 313.32,
+"end": 316.28,
+"text": "Don't forget its use as an addition to local anaesthetics."
+},
+{
+"start": 317.16,
+"end": 324.36,
+"text": "Adrenaline is used in cardiac arrest situations at a dose of 1 milligram every 4 to 5 minutes,"
+},
+{
+"start": 324.36,
+"end": 327.72,
+"text": "or a dose of 10 micrograms per kilogram in pediatric arrests."
+},
+{
+"start": 328.44,
+"end": 335.0,
+"text": "It is also used in cases of anaphylaxis, at incremental doses of 100 micrograms intravenously,"
+},
+{
+"start": 335.0,
+"end": 337.8,
+"text": "or 0.3 to 0.5 milligrams intramusculi."
+},
+{
+"start": 338.68,
+"end": 344.6,
+"text": "Adrenaline infusions are used as an inotropin critical care in the dose range 0.01 micrograms"
+},
+{
+"start": 344.6,
+"end": 349.64,
+"text": "per kilo per minute, to 0.3 micrograms per kilo per minute, and even higher."
+},
+{
+"start": 349.64,
+"end": 355.8,
+"text": "Nebulized adrenaline at a dose of 1 milligram in 2 mils normal saline can be used for severe"
+},
+{
+"start": 355.8,
+"end": 360.52,
+"text": "asthma attacks, and to reduce airway edema where there is airway obstruction."
+},
+{
+"start": 361.64,
+"end": 365.24,
+"text": "Finally, adrenaline is added to local anaesthetic solutions,"
+},
+{
+"start": 365.24,
+"end": 370.92,
+"text": "usually in a dose of 1 in 200,000. This serves several useful functions,"
+},
+{
+"start": 370.92,
+"end": 374.04,
+"text": "including prolonging the action of the local anaesthetic."
+},
+{
+"start": 374.04,
+"end": 379.48,
+"text": "Decreasing bleeding at the site of infiltration, and acting as a marker for intravenous injection."
+},
+{
+"start": 380.28,
+"end": 385.56,
+"text": "Adrenaline also reduces systemic uptake, and increases the safe concentration of"
+},
+{
+"start": 385.56,
+"end": 390.28,
+"text": "lidocaine from 3 milligrams per kilogram to 7 milligrams per kilogram,"
+},
+{
+"start": 390.28,
+"end": 393.24,
+"text": "but does not alter the safe concentration of bupivacane."
+},
+{
+"start": 395.96,
+"end": 398.36,
+"text": "What is the mechanism of action of adrenaline?"
+},
+{
+"start": 399.16,
+"end": 405.64,
+"text": "This is asking about adrenoceptors so could come up in physiology or a pharmacology driver."
+},
+{
+"start": 408.04,
+"end": 413.32,
+"text": "Adrenaline is a naturally occurring catacolamine. It is secreted into the bloodstream by the"
+},
+{
+"start": 413.32,
+"end": 419.56,
+"text": "adrenal medulla. It is secreted into the bloodstream by the adrenal medulla in response to sympathetic"
+},
+{
+"start": 419.56,
+"end": 427.56,
+"text": "stimulation. It stimulates alpha 1, beta 1, and beta 2 adrenaceptors. Adrenaceptors are"
+},
+{
+"start": 427.56,
+"end": 434.04,
+"text": "G protein coupled receptors that when activated result in an increase in calcium influx into cells."
+},
+{
+"start": 434.04,
+"end": 440.2,
+"text": "Alpha adrenaceptors are linked to a GQ protein, which stimulates phospholipase C to produce"
+},
+{
+"start": 440.2,
+"end": 444.92,
+"text": "second messengers, ionocytal triphosphate, and diacylglycerol."
+},
+{
+"start": 446.28,
+"end": 453.32,
+"text": "Beta adrenaceptors are linked to GS protein, which stimulates adenolate cyclase to produce cyclic"
+},
+{
+"start": 453.32,
+"end": 460.44,
+"text": "AMP as the second messenger from ATP. Cyclic AMP goes on to activate protein kinase A."
+},
+{
+"start": 461.32,
+"end": 467.72,
+"text": "LODOS adrenaline infusions of 0.01 to 0.02 micrograms per kilo per minute"
+},
+{
+"start": 467.72,
+"end": 474.44,
+"text": "mainly stimulate beta 2 adrenaceptors. This leads to smooth muscle relaxation in the bronchi,"
+},
+{
+"start": 474.44,
+"end": 480.12,
+"text": "uterus, and gastrin testinal tract, dilatation of skeletal muscle arteries,"
+},
+{
+"start": 480.12,
+"end": 487.8,
+"text": "and an increase in glycogenolysis. Mid-range infusions of 0.03 to 0.2 micrograms per kilo per"
+},
+{
+"start": 487.8,
+"end": 494.28,
+"text": "minute stimulate mainly beta 1 adrenaceptors. This results in inotropy and cronotropy,"
+},
+{
+"start": 494.28,
+"end": 502.2,
+"text": "with an increased contractility and automaticity in sinoatrial node, atrial, atrial ventricular node,"
+},
+{
+"start": 502.2,
+"end": 508.04,
+"text": "and ventricular muscle cells, as well as increased renin release and an increase in lipolysis in"
+},
+{
+"start": 508.04,
+"end": 515.72,
+"text": "adipose tissue. High dose infusions of 0.2 to 0.3 micrograms per kilo per minute stimulate"
+},
+{
+"start": 515.72,
+"end": 523.32,
+"text": "mainly alpha receptors. These cause generalized vaso and veno constriction, increasing systemic"
+},
+{
+"start": 523.32,
+"end": 531.24,
+"text": "vascular resistance, and therefore preload and afterload. Remember folks, this material belongs"
+},
+{
+"start": 536.84,
+"end": 539.48,
+"text": "you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 541.64,
+"end": 543.56,
+"text": "What are the side effects of adrenaline?"
+},
+{
+"start": 545.72,
+"end": 552.28,
+"text": "Cardiovascular. In common with all inotropes, adrenaline increases myocardial oxygen demand,"
+},
+{
+"start": 552.28,
+"end": 558.52,
+"text": "which could lead to myocardial ischemia in susceptible patients. Adrenaline causes tachycardia"
+},
+{
+"start": 558.52,
+"end": 564.76,
+"text": "and may cause ventricular arrhythmias. This was a particular problem during halothane anesthesia."
+},
+{
+"start": 565.64,
+"end": 569.8,
+"text": "Adrenaline infusions can cause down-regulation of beta-adrenaceptors,"
+},
+{
+"start": 569.8,
+"end": 574.76,
+"text": "if used for longer than 24 hours, and therefore the patient may demonstrate tachyphylaxis."
+},
+{
+"start": 576.28,
+"end": 582.76,
+"text": "Gastrointestinal. Especially at high doses, adrenaline can cause splanknic vasoconstriction,"
+},
+{
+"start": 582.76,
+"end": 586.76,
+"text": "which can lead to ischemia, which has been linked to bacterial translocation."
+},
+{
+"start": 587.96,
+"end": 594.36,
+"text": "Metabolic. Adrenaline increases glycogenolysis, gluconeogenesis, and lipolysis."
+},
+{
+"start": 594.76,
+"end": 599.8,
+"text": "This causes hyperglycemia, and all patients will require an insulin sliding scale."
+},
+{
+"start": 600.44,
+"end": 603.32,
+"text": "There is also an increase in lactic acidosis."
+},
+{
+"start": 605.56,
+"end": 608.84,
+"text": "Can you compare and contrast adrenaline nor adrenaline?"
+},
+{
+"start": 611.08,
+"end": 616.12,
+"text": "It's really important you have a structure here. The examiner may want you to write a table,"
+},
+{
+"start": 616.12,
+"end": 619.96,
+"text": "in which case they would probably ask you to construct a table comparing the two."
+},
+{
+"start": 620.84,
+"end": 623.64,
+"text": "If not, you need to construct a table in your head."
+},
+{
+"start": 624.44,
+"end": 630.28,
+"text": "Minimonic for describing any drugs is cup adorset dame. The cup stands for chemical,"
+},
+{
+"start": 630.84,
+"end": 635.16,
+"text": "uses, and presentation. A is for actions."
+},
+{
+"start": 636.92,
+"end": 645.72,
+"text": "Dorset is for dose, onset, root of administration, side effects, everything else, and toxic effects."
+},
+{
+"start": 646.36,
+"end": 651.72,
+"text": "These last three are often easy to lump together, so work systematically through the major systems,"
+},
+{
+"start": 651.72,
+"end": 660.84,
+"text": "that is CVS, RS, CNS, GI, renal, hematological, and metabolic."
+},
+{
+"start": 661.56,
+"end": 666.76,
+"text": "The dame part of this mnemonic is the pharmacokinetics, and stands for distribution,"
+},
+{
+"start": 667.32,
+"end": 673.16,
+"text": "absorption, metabolism, and elimination. You should be able to describe any drug and"
+},
+{
+"start": 673.24,
+"end": 676.2,
+"text": "compare and contrast any two drugs using this formula."
+},
+{
+"start": 678.52,
+"end": 681.64,
+"text": "Both adrenaline and noradrenaline are naturally occurring,"
+},
+{
+"start": 681.64,
+"end": 686.76,
+"text": "catecholamines, secreted by the adrenal medulla in response to sympathetic stimulation."
+},
+{
+"start": 687.64,
+"end": 691.24,
+"text": "Adrenaline is secreted in much greater amounts by the adrenal glands."
+},
+{
+"start": 692.04,
+"end": 697.48,
+"text": "Noradrenaline functions as the neurotransmitter at synapses in the sympathetic nervous system."
+},
+{
+"start": 698.44,
+"end": 703.56,
+"text": "Noradrenaline is an inotrope used in critical care, especially in septic patients."
+},
+{
+"start": 704.12,
+"end": 710.28,
+"text": "Adrenaline has many uses, including in adult and pediatric arrests in anaphylaxis,"
+},
+{
+"start": 710.28,
+"end": 715.24,
+"text": "nebulised in severe asthma, or cases of upper airway obstruction secondary to edema,"
+},
+{
+"start": 715.24,
+"end": 721.4,
+"text": "as an inotrope and as a local anesthetic additive. Both are presented as a clear colourless solution"
+},
+{
+"start": 721.48,
+"end": 729.16,
+"text": "in glass files. Adrenaline comes in concentrations of 1 in 1000 and 1 in 10,000. Mini jets contain"
+},
+{
+"start": 729.16,
+"end": 734.92,
+"text": "10 mils of 1 in 10,000. Noradrenaline comes as a solution of 2 milligrams per mil."
+},
+{
+"start": 735.64,
+"end": 741.88,
+"text": "Two mils of which is usually diluted with 50 mils 5% dextrose to give a concentration of 80"
+},
+{
+"start": 741.88,
+"end": 748.92,
+"text": "micrograms per mil. Both act on adrenaceptors in the body. Adrenaline, at low dose, stimulates"
+},
+{
+"start": 748.92,
+"end": 755.96,
+"text": "beta-adrenaceptors, causing bronchodilatation, glycogenolysis, inotropy, and cronotropy."
+},
+{
+"start": 756.52,
+"end": 763.08,
+"text": "And at high doses, stimulates mainly alpha-adrenaceptors, causing widespread vaso and veno constriction."
+},
+{
+"start": 763.96,
+"end": 769.32,
+"text": "Noradrenaline has mainly alpha-adrenaceptor action, with some beta-1 agonist effects."
+},
+{
+"start": 770.2,
+"end": 777.64,
+"text": "The dose range used in noradrenaline infusion is 0.01 to 0.4 micrograms per kilo per minute."
+},
+{
+"start": 778.44,
+"end": 782.68,
+"text": "Adrenaline is used at different doses, depending upon the clinical circumstance."
+},
+{
+"start": 783.32,
+"end": 789.08,
+"text": "The dose in adult arrest is 1 milligram, with 10 micrograms per kilogram in pediatric arrests."
+},
+{
+"start": 789.72,
+"end": 796.12,
+"text": "In anaphylaxis, 0.5 milligrams intramusculi, or increments of 100 micrograms intravenously are"
+},
+{
+"start": 796.12,
+"end": 803.72,
+"text": "given. Infusions of 0.01 to 0.3 micrograms per kilo per minute are used in critical care,"
+},
+{
+"start": 803.72,
+"end": 809.56,
+"text": "and adrenaline is usually added to local anesthetic solutions in a concentration of 1 in 200,000."
+},
+{
+"start": 811.48,
+"end": 816.44,
+"text": "Both have a quick onset and offset of action, with a plasma half-life of 2 minutes."
+},
+{
+"start": 818.68,
+"end": 822.76,
+"text": "Noradrenaline must be administered intravenously through a central line."
+},
+{
+"start": 822.76,
+"end": 829.4,
+"text": "Adrenaline can be administered intravenously, intramusculi, subcutaneously, or via a nebulizer,"
+},
+{
+"start": 829.4,
+"end": 833.56,
+"text": "and can be administered peripherally, but infusions should be given through a central line."
+},
+{
+"start": 834.28,
+"end": 839.32,
+"text": "Cardiovascular effects include an increased myocardial oxygen demand with both drugs,"
+},
+{
+"start": 839.32,
+"end": 846.12,
+"text": "which can lead to cardiac ischemia. Adrenaline can cause attackicardia and ventricular arrhythmias,"
+},
+{
+"start": 846.12,
+"end": 851.72,
+"text": "whilst noradrenaline typically causes a bradicardia. Systematic blood pressures are increased with"
+},
+{
+"start": 851.72,
+"end": 858.28,
+"text": "both agents. If adrenaline infusions are continued for over 24 hours, a down regulation of beta"
+},
+{
+"start": 858.28,
+"end": 865.08,
+"text": "receptors can occur. Adrenaline is a potent bronchodilator, whilst noradrenaline has"
+},
+{
+"start": 865.08,
+"end": 869.48,
+"text": "no effect on airway calibre. Both agents cause pulmonary vasoconstriction."
+},
+{
+"start": 871.32,
+"end": 876.76,
+"text": "Both noradrenaline and adrenaline at high doses can cause splankmic vasoconstriction."
+},
+{
+"start": 877.56,
+"end": 882.68,
+"text": "Adrenaline increases renal blood flow, whereas noradrenaline reduces renal blood flow,"
+},
+{
+"start": 882.68,
+"end": 887.56,
+"text": "but renal perfusion may be actually improved with noradrenaline by the increase in blood pressure."
+},
+{
+"start": 889.0,
+"end": 894.12,
+"text": "Adrenaline has greater metabolic effects, causing an increase in basal metabolic rate,"
+},
+{
+"start": 894.12,
+"end": 902.68,
+"text": "glycogenolysis, gluconeogenesis, and lipolysis. This results in hyperglycemia and lactic acidosis."
+},
+{
+"start": 902.68,
+"end": 908.2,
+"text": "Both agents have a similar metabolism, by catacolomethyltransferase in the liver,"
+},
+{
+"start": 908.2,
+"end": 914.12,
+"text": "and monoaminoxidase in adrenergic neurons to inactive metabolites that are excreted in the urine."
+}
+]

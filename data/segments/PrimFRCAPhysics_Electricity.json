@@ -1,0 +1,597 @@
+[
+{
+"start": 0.0,
+"end": 10.84,
+"text": "Questions on electricity could be asked in the Oscar or Viva. You may be shown pictures"
+},
+{
+"start": 10.84,
+"end": 15.56,
+"text": "of electrical symbols that you will be asked to identify and explain the principles behind"
+},
+{
+"start": 15.56,
+"end": 20.92,
+"text": "how they work. You should therefore be familiar with all the commonly used electrical symbols"
+},
+{
+"start": 20.92,
+"end": 26.04,
+"text": "and be able to identify and draw them. Such questions may lead to other topics such as"
+},
+{
+"start": 26.04,
+"end": 32.32,
+"text": "diothermy or defibrillators which are covered in separate podcasts."
+},
+{
+"start": 32.32,
+"end": 37.96,
+"text": "What do you understand by the concept of electric charge?"
+},
+{
+"start": 37.96,
+"end": 41.96,
+"text": "You may be asked about the basic electrical principles and you need to understand these"
+},
+{
+"start": 41.96,
+"end": 48.08,
+"text": "to pass. A charged body can display either a positive"
+},
+{
+"start": 48.08,
+"end": 55.12,
+"text": "or negative charge. This results from electron transfer, with the electron being responsible"
+},
+{
+"start": 55.12,
+"end": 62.48,
+"text": "for the negative charge and to the atomic nuclei being responsible for the positive charge."
+},
+{
+"start": 62.48,
+"end": 68.96,
+"text": "Excess electrons result in a negative charge and a deficit of electrons result in a positive"
+},
+{
+"start": 68.96,
+"end": 74.28,
+"text": "charge. Charge is the quantity of electricity and is"
+},
+{
+"start": 74.28,
+"end": 81.68,
+"text": "measured in Coulombs. One Coulomb is the quantity of electric charge that passes a point when"
+},
+{
+"start": 81.72,
+"end": 88.2,
+"text": "the current of one ampere flows for a period of one second."
+},
+{
+"start": 88.2,
+"end": 92.8,
+"text": "How does this relate to electric current?"
+},
+{
+"start": 92.8,
+"end": 98.44,
+"text": "Electric current is the rate of passage of electrons through a substance that is the"
+},
+{
+"start": 98.44,
+"end": 105.48,
+"text": "rate of passage of electric charge. It is therefore measured in Coulombs per second"
+},
+{
+"start": 105.48,
+"end": 113.92,
+"text": "which is the ampere. One ampere is equal to one Coulomb per second."
+},
+{
+"start": 113.92,
+"end": 121.56,
+"text": "Electric current can be classified into direct current and alternating current. Direct current"
+},
+{
+"start": 121.56,
+"end": 127.76,
+"text": "describes the flow of current in one direction only while alternating current describes the"
+},
+{
+"start": 127.76,
+"end": 133.04,
+"text": "direction of flow changing back and forth."
+},
+{
+"start": 133.04,
+"end": 137.52,
+"text": "You should be able to draw diagrams to illustrate the difference between direct and alternating"
+},
+{
+"start": 137.52,
+"end": 142.48,
+"text": "current. Learn them and practice drawing them."
+},
+{
+"start": 142.48,
+"end": 146.96,
+"text": "What sources of direct current do you know?"
+},
+{
+"start": 146.96,
+"end": 153.16,
+"text": "Batteries and thermocouples supply direct current."
+},
+{
+"start": 153.16,
+"end": 162.88,
+"text": "Define amperes. Amperes are the unit of current measurement in the SI system. One ampere represents"
+},
+{
+"start": 162.88,
+"end": 171.96,
+"text": "the flow of 6.24 times 10 to the 18 electrons per second. One ampere is also equal to one"
+},
+{
+"start": 171.96,
+"end": 175.24,
+"text": "Coulomb per second."
+},
+{
+"start": 175.24,
+"end": 178.88,
+"text": "What are the features of the mains electricity supply?"
+},
+{
+"start": 178.88,
+"end": 185.96,
+"text": "The UK mains current is alternating current with a frequency of 50 hertz and a root mean"
+},
+{
+"start": 185.96,
+"end": 195.32,
+"text": "square voltage of 240 volts. The peak voltage is 340 volts."
+},
+{
+"start": 195.32,
+"end": 200.64,
+"text": "What materials are good conductors and why?"
+},
+{
+"start": 200.64,
+"end": 206.88,
+"text": "Conductors are readily able to conduct electrons from one atom to another and therefore an electric"
+},
+{
+"start": 206.88,
+"end": 213.12,
+"text": "current passes through the material. They are usually metals as the outer shell electrons"
+},
+{
+"start": 213.12,
+"end": 220.2,
+"text": "are loosely bound and move readily under the influence of a potential difference. Carbon,"
+},
+{
+"start": 220.2,
+"end": 227.8,
+"text": "saline and body fluids are also good conductors. Insulators are the opposite to conductors"
+},
+{
+"start": 227.8,
+"end": 233.08,
+"text": "and have tightly bound electrons in their outer shell so they are unable to move and"
+},
+{
+"start": 233.08,
+"end": 237.0,
+"text": "form an electric current."
+},
+{
+"start": 237.0,
+"end": 241.76,
+"text": "What are semiconductors and when do we use them?"
+},
+{
+"start": 241.76,
+"end": 248.52,
+"text": "Semiconductors are materials with conductivity between that of conductors and insulators."
+},
+{
+"start": 248.52,
+"end": 254.8,
+"text": "They have outer shell electrons bound reasonably tightly but they are able to escape and conduct"
+},
+{
+"start": 254.8,
+"end": 261.84,
+"text": "with some extra energy. This principle gives semiconductors a useful role in many devices"
+},
+{
+"start": 261.84,
+"end": 269.16,
+"text": "such as thermistors, transistors and diodes. They are used in thermistors when heat is the"
+},
+{
+"start": 269.16,
+"end": 275.36,
+"text": "source of extra energy. The more heat, the more electrons escape so the more electricity"
+},
+{
+"start": 275.36,
+"end": 278.2,
+"text": "conducted."
+},
+{
+"start": 278.2,
+"end": 281.44,
+"text": "What is ohm's law?"
+},
+{
+"start": 281.44,
+"end": 289.52,
+"text": "Ohm's law describes the relationship between potential difference, current and resistance."
+},
+{
+"start": 289.52,
+"end": 296.56,
+"text": "It states that at a constant temperature current passing through a conductor is directly proportional"
+},
+{
+"start": 296.56,
+"end": 303.96,
+"text": "to the potential difference and inversely proportional to the resistance."
+},
+{
+"start": 303.96,
+"end": 311.4,
+"text": "Write down ohm's law current i equals voltage over resistance."
+},
+{
+"start": 311.4,
+"end": 315.88,
+"text": "There is another law referring to flow over fluid that is analogous to ohm's law. Do you"
+},
+{
+"start": 315.88,
+"end": 318.92,
+"text": "know what this is?"
+},
+{
+"start": 318.92,
+"end": 325.92,
+"text": "Yes, Pusse's law that states that in laminar flow the flow of fluid is directly proportional"
+},
+{
+"start": 325.92,
+"end": 332.52,
+"text": "to the pressure difference and inversely proportional to the resistance to flow. Therefore"
+},
+{
+"start": 332.52,
+"end": 338.96,
+"text": "electrical resistance behaves the same way as resistance to flow."
+},
+{
+"start": 338.96,
+"end": 345.04,
+"text": "Can you explain a little more about the concept of potential difference and resistance?"
+},
+{
+"start": 345.04,
+"end": 351.6,
+"text": "As described by ohm's law the resistance is equal to the potential difference or voltage"
+},
+{
+"start": 351.6,
+"end": 359.36,
+"text": "over the current in amperes. When a potential difference, when a potential difference between"
+},
+{
+"start": 359.36,
+"end": 365.88,
+"text": "two points exists then current flows. The resistance to the movement of electrons or ions"
+},
+{
+"start": 365.88,
+"end": 372.88,
+"text": "through a material is caused by the collision of electrons resulting in heat energy being dispersed"
+},
+{
+"start": 372.88,
+"end": 380.0,
+"text": "to the surrounding molecules. As resistance equals voltage over current the unit is one"
+},
+{
+"start": 380.0,
+"end": 386.2,
+"text": "volt over ampere which is called the ohm."
+},
+{
+"start": 386.2,
+"end": 392.48,
+"text": "Potential difference is measured in volts. One volt is the potential difference which"
+},
+{
+"start": 392.48,
+"end": 399.0,
+"text": "produces a current of one ampere in a conductor when the power dissipated between the two points"
+},
+{
+"start": 399.0,
+"end": 408.4,
+"text": "is one watt. That is, voltage equals power in watts over current in amps."
+},
+{
+"start": 408.4,
+"end": 413.48,
+"text": "What factors may increase electrical resistance?"
+},
+{
+"start": 413.48,
+"end": 419.08,
+"text": "Electrical resistance in a conductor will rise with increased temperature but the inverse"
+},
+{
+"start": 419.08,
+"end": 426.52,
+"text": "applies to semiconductors. Resistance will increase if a wire is stretched and becomes"
+},
+{
+"start": 426.52,
+"end": 432.16,
+"text": "longer and thinner. This is the principle used in a strain gauge when the resulting"
+},
+{
+"start": 432.16,
+"end": 439.32,
+"text": "changes in current flow are amplified and displayed. For example, in pressure transducers"
+},
+{
+"start": 439.32,
+"end": 443.8,
+"text": "used for monitoring invasive blood pressure."
+},
+{
+"start": 443.8,
+"end": 448.8,
+"text": "What is a Wheatstone Bridge and can you draw one?"
+},
+{
+"start": 448.8,
+"end": 453.32,
+"text": "Practice drawing the Wheatstone Bridge circuit."
+},
+{
+"start": 453.32,
+"end": 459.52,
+"text": "A Wheatstone Bridge is a circuit used to monitor changes in resistance. It consists of"
+},
+{
+"start": 459.52,
+"end": 467.12,
+"text": "a set of four resistors, a source of electrical potential and a galvanometer. The bridge should"
+},
+{
+"start": 467.12,
+"end": 472.72,
+"text": "be balanced out and when the two arms of the bridge are equal no current flows through the"
+},
+{
+"start": 472.72,
+"end": 481.72,
+"text": "galvanometer. Two of the resistances are fixed and one is variable with the fourth being unknown."
+},
+{
+"start": 481.72,
+"end": 487.64,
+"text": "One branch of the bridge contains the unknown and variable resistor and to the other branch"
+},
+{
+"start": 487.64,
+"end": 495.64,
+"text": "the two of known resistance. They are all balanced until the galvanometer reads zero. Any deflection"
+},
+{
+"start": 495.64,
+"end": 503.92,
+"text": "thereafter is from the unknown resistor and the signal can be amplified and recorded."
+},
+{
+"start": 503.92,
+"end": 510.88,
+"text": "What is capacitance? A question on capacitance may well lead to further questions on the"
+},
+{
+"start": 510.88,
+"end": 514.88,
+"text": "principles of the defibrillator."
+},
+{
+"start": 514.88,
+"end": 522.12,
+"text": "Capacitance is the ability to hold electric charge and is measured in farads. A capacitor"
+},
+{
+"start": 522.12,
+"end": 528.68,
+"text": "has one farad of capacitance if a potential difference of one volt is present across its"
+},
+{
+"start": 528.68,
+"end": 537.36,
+"text": "plates when they hold a charge of one Coulomb. A capacitor consists of two plates separated"
+},
+{
+"start": 537.36,
+"end": 544.64,
+"text": "by an insulator. The insulator is known as the dielectric. It will allow the passage"
+},
+{
+"start": 544.64,
+"end": 550.56,
+"text": "of alternating current as it is continually charging and discharging with the reversing"
+},
+{
+"start": 550.56,
+"end": 557.88,
+"text": "flow of current. This property of alternating current allows it to pass across an air gap"
+},
+{
+"start": 557.88,
+"end": 565.32,
+"text": "and interfere with biological electrical signals. Direct current charges up the plates but"
+},
+{
+"start": 565.32,
+"end": 571.48,
+"text": "fades away as the capacitor becomes fully charged. Capacitors are used in defibrillator"
+},
+{
+"start": 571.48,
+"end": 576.12,
+"text": "circuits to store charge."
+},
+{
+"start": 576.12,
+"end": 581.68,
+"text": "What factors improve the ability of a capacitor to store charge?"
+},
+{
+"start": 581.68,
+"end": 588.16,
+"text": "The factors influencing the ability of a capacitor to store charge are the area of the plates with"
+},
+{
+"start": 588.16,
+"end": 595.12,
+"text": "a larger area indicating a better capacity for storage. The distance between the plates also"
+},
+{
+"start": 595.12,
+"end": 600.12,
+"text": "increases the amount of charge that can be stored, as does the properties of the particular"
+},
+{
+"start": 600.12,
+"end": 604.32,
+"text": "insulating material used."
+},
+{
+"start": 604.32,
+"end": 609.84,
+"text": "Remember folks, this material belongs to Dr Podcast Ltd and if you copy it to sell it or"
+},
+{
+"start": 609.84,
+"end": 617.0,
+"text": "distribute it on amongst your friends you will be breaking the law and could be prosecuted."
+},
+{
+"start": 617.0,
+"end": 620.44,
+"text": "What is inductance?"
+},
+{
+"start": 620.44,
+"end": 626.48,
+"text": "inductance is the capacity for an electromotive force to be induced in a circuit by changing"
+},
+{
+"start": 626.48,
+"end": 633.56,
+"text": "the current flowing in that circuit or a neighbouring circuit. Every wire with alternating current"
+},
+{
+"start": 633.56,
+"end": 640.72,
+"text": "flowing down it is surrounded by a magnetic field and this induces an electromotive force"
+},
+{
+"start": 640.72,
+"end": 646.96,
+"text": "proportional to the rate of change of the current. The induction is caused by the opening and"
+},
+{
+"start": 647.04,
+"end": 654.52,
+"text": "closing of a DC circuit or the continuous changing directions of an AC circuit."
+},
+{
+"start": 654.52,
+"end": 661.08,
+"text": "An inductor is a coil of wire and is used in many electrical circuits including defibrillator"
+},
+{
+"start": 661.08,
+"end": 668.56,
+"text": "and transformers. Inductance is a source of interference in biological electrical signals."
+},
+{
+"start": 668.56,
+"end": 675.16,
+"text": "The unit of inductance is the Henry and the symbol is an L."
+},
+{
+"start": 675.16,
+"end": 679.88,
+"text": "Why is an inductor used in the defibrillator circuit?"
+},
+{
+"start": 679.88,
+"end": 685.24,
+"text": "The inductor is necessary in a defibrillator circuit because the current and charge from"
+},
+{
+"start": 685.24,
+"end": 691.24,
+"text": "the discharging capacitor decay rapidly and so the inductors are useful to prolong the"
+},
+{
+"start": 691.24,
+"end": 695.08,
+"text": "duration of current flow."
+},
+{
+"start": 695.08,
+"end": 698.96,
+"text": "What is impedance?"
+},
+{
+"start": 698.96,
+"end": 705.24,
+"text": "impedance is the sum of the capacitance, inductance and the resistance of an alternating current"
+},
+{
+"start": 705.24,
+"end": 711.24,
+"text": "in an electrical circuit. In other words it is the opposition to flow of the current in"
+},
+{
+"start": 711.24,
+"end": 718.08,
+"text": "alternating current circuits. It is similar to resistance and is measured in ohms but it"
+},
+{
+"start": 718.08,
+"end": 725.32,
+"text": "is dependent on current frequency and is represented by the letter Z. An example of the use of"
+},
+{
+"start": 725.36,
+"end": 732.2,
+"text": "impedance is in the isolating capacitor. This is present in some diothermy circuits and"
+},
+{
+"start": 732.2,
+"end": 738.28,
+"text": "offers high impedance against the dangerous mains frequency so protecting the patient against"
+},
+{
+"start": 738.28,
+"end": 739.28,
+"text": "electrocution."
+}
+]

@@ -1,0 +1,962 @@
+[
+{
+"start": 0.0,
+"end": 11.36,
+"text": "This question covers the pharmacology of hypoglycemics but could also appear in the clinical"
+},
+{
+"start": 11.36,
+"end": 16.88,
+"text": "viva and place more relevance on diabetes and the management of patients with diabetes"
+},
+{
+"start": 16.88,
+"end": 19.6,
+"text": "who are undergoing surgery."
+},
+{
+"start": 19.6,
+"end": 23.8,
+"text": "How has diabetes classified?"
+},
+{
+"start": 23.8,
+"end": 29.88,
+"text": "Diabetes is a metabolic disorder characterized by chronic hypoglycemia which leads to"
+},
+{
+"start": 29.88,
+"end": 36.44,
+"text": "disturbances in carbohydrate, fat and protein metabolism."
+},
+{
+"start": 36.44,
+"end": 45.36,
+"text": "It occurs as a result of either insufficient insulin production or insulin resistance."
+},
+{
+"start": 45.36,
+"end": 51.24,
+"text": "The World Health Organization and the American Diabetes Association classify the condition"
+},
+{
+"start": 51.24,
+"end": 54.56,
+"text": "into four different types."
+},
+{
+"start": 54.56,
+"end": 63.8,
+"text": "Number one, characterized by beta cell destruction usually leading to absolute insulin deficiency."
+},
+{
+"start": 63.8,
+"end": 71.6,
+"text": "These patients are prone to developing ketoacidosis and are typically diagnosed at a young age."
+},
+{
+"start": 71.6,
+"end": 79.24,
+"text": "Type two, characterized by insulin resistance with a relative insulin deficiency."
+},
+{
+"start": 79.24,
+"end": 83.92,
+"text": "This is by far the most common form of diabetes."
+},
+{
+"start": 83.92,
+"end": 89.64,
+"text": "Basically it affects an older group of patients who are often overweight and may demonstrate"
+},
+{
+"start": 89.64,
+"end": 94.56,
+"text": "features of Syndrome X."
+},
+{
+"start": 94.56,
+"end": 102.0,
+"text": "Type three, other types or specific types of secondary diabetes for example due to disorders"
+},
+{
+"start": 102.0,
+"end": 110.32,
+"text": "of the exocrine pancreas, e.g. pancreatitis or cystic fibrosis, drug induced e.g. steroids"
+},
+{
+"start": 110.32,
+"end": 118.44,
+"text": "or thiosides or the endocrineopathies, e.g. cushing or acromegli."
+},
+{
+"start": 118.44,
+"end": 124.12,
+"text": "And then the fourth type is gestational diabetes mellitus."
+},
+{
+"start": 124.12,
+"end": 132.0,
+"text": "This is a more satisfactory way of classifying the disease than others, e.g. IDDM and NIDDM"
+},
+{
+"start": 132.0,
+"end": 137.88,
+"text": "because it takes into account the pathophysiology of the condition rather than putting the emphasis"
+},
+{
+"start": 137.88,
+"end": 139.84,
+"text": "on treatment."
+},
+{
+"start": 139.84,
+"end": 145.36,
+"text": "Type two diabetes can be on insulin however they do not have insulin-dependent diabetes"
+},
+{
+"start": 145.36,
+"end": 149.88,
+"text": "mellitus which can be therefore be misleading."
+},
+{
+"start": 149.88,
+"end": 156.24,
+"text": "In addition to diabetes itself, two separate conditions known as impaired glucose tolerance"
+},
+{
+"start": 156.24,
+"end": 160.76,
+"text": "and impaired fasting glucose are recognized."
+},
+{
+"start": 160.76,
+"end": 164.72,
+"text": "How is diabetes diagnosed?"
+},
+{
+"start": 164.72,
+"end": 167.48,
+"text": "This question involves learning some numbers."
+},
+{
+"start": 167.48,
+"end": 172.68,
+"text": "In the UK we refer to glucose measurements in millimoles per liter which unfortunately"
+},
+{
+"start": 172.68,
+"end": 178.48,
+"text": "means lots of decimal points because the definitions were originally set in milligrams per deciliter"
+},
+{
+"start": 178.48,
+"end": 180.84,
+"text": "as used in the United States."
+},
+{
+"start": 180.84,
+"end": 186.04,
+"text": "Also, don't be caught out by the difference in serum glucose and plasma glucose values,"
+},
+{
+"start": 186.04,
+"end": 192.76,
+"text": "they are different and all definitions below use plasma glucose values."
+},
+{
+"start": 192.76,
+"end": 196.96,
+"text": "Diagnosis of diabetes is both clinical and biochemical."
+},
+{
+"start": 196.96,
+"end": 203.52,
+"text": "Diagnosis of hyperglycemia include polyureia, polydipsia and weight loss."
+},
+{
+"start": 203.52,
+"end": 208.84,
+"text": "Biochemical measurements of plasma or serum glucose concentrations can be either random,"
+},
+{
+"start": 208.84,
+"end": 215.96,
+"text": "fasting for at least eight hours or part of an oral glucose tolerance test."
+},
+{
+"start": 215.96,
+"end": 221.24,
+"text": "Diabetes can be diagnosed if any of the three following criteria are met."
+},
+{
+"start": 221.4,
+"end": 227.6,
+"text": "One, the presence of symptoms of hyperglycemia which are polyureia, polydipsia and weight"
+},
+{
+"start": 227.6,
+"end": 234.44,
+"text": "loss together with a random plasma glucose concentration of 11.1 millimoles per liter or"
+},
+{
+"start": 234.44,
+"end": 236.28,
+"text": "greater."
+},
+{
+"start": 236.28,
+"end": 243.0,
+"text": "Two, a fasting plasma glucose greater than or equal to 7 millimoles per liter."
+},
+{
+"start": 243.0,
+"end": 247.08,
+"text": "In order to check fasting plasma glucose the patient should be starved for at least eight"
+},
+{
+"start": 247.08,
+"end": 249.08,
+"text": "hours."
+},
+{
+"start": 249.08,
+"end": 257.56,
+"text": "The third, a two hour postload glucose during an oral glucose tolerance test of 11.1 millimoles"
+},
+{
+"start": 257.56,
+"end": 260.76,
+"text": "per liter or greater."
+},
+{
+"start": 260.76,
+"end": 266.36,
+"text": "The method for performing an oral glucose tolerance test is that after a period of fasting for"
+},
+{
+"start": 266.36,
+"end": 273.04,
+"text": "at least eight hours, a time zero or baseline plasma glucose level is checked and the patient"
+},
+{
+"start": 273.04,
+"end": 275.52,
+"text": "is given a glucose solution to drink."
+},
+{
+"start": 275.52,
+"end": 279.84,
+"text": "This should contain 75 grams of glucose."
+},
+{
+"start": 279.84,
+"end": 285.8,
+"text": "After two hours, a repeat plasma glucose level is checked and if this is 11.1 millimoles"
+},
+{
+"start": 285.8,
+"end": 291.68,
+"text": "per liter or greater, a diagnosis of diabetes can be made."
+},
+{
+"start": 291.68,
+"end": 298.28,
+"text": "Impaired fasting glucose is defined as a fasting plasma glucose of between 5.6 and 6.9 millimoles"
+},
+{
+"start": 298.28,
+"end": 300.8,
+"text": "per liter."
+},
+{
+"start": 300.8,
+"end": 307.96,
+"text": "Basic glucose tolerance is a two hour postload glucose of 7.8 to 11.1 millimoles per liter"
+},
+{
+"start": 307.96,
+"end": 311.4,
+"text": "whilst doing an oral glucose tolerance test."
+},
+{
+"start": 311.4,
+"end": 318.18,
+"text": "So to recap, with regards to random glucose, anything over 11.1 millimoles per liter is"
+},
+{
+"start": 318.18,
+"end": 320.84,
+"text": "consistent with diabetes."
+},
+{
+"start": 320.84,
+"end": 327.72,
+"text": "When testing fasting plasma glucose, less than 5.6 millimoles per liter is normal, 5.6"
+},
+{
+"start": 327.72,
+"end": 333.88,
+"text": "to 6.9 millimoles per liter is consistent with impaired fasting glucose and 7 millimoles"
+},
+{
+"start": 333.88,
+"end": 338.8,
+"text": "per liter or greater gives a diagnosis of diabetes."
+},
+{
+"start": 338.8,
+"end": 344.8,
+"text": "In the oral glucose tolerance test, the two hour postload glucose of less than 7.8 millimoles"
+},
+{
+"start": 344.8,
+"end": 347.08,
+"text": "per liter is normal."
+},
+{
+"start": 347.08,
+"end": 354.16,
+"text": "7.8 to 11.1 millimoles per liter suggests impaired glucose tolerance and greater than"
+},
+{
+"start": 354.16,
+"end": 359.78,
+"text": "11.1 millimoles per liter is diagnostic of diabetes."
+},
+{
+"start": 359.78,
+"end": 366.96,
+"text": "What is the clinical relevance of impaired fasting glucose and impaired glucose tolerance?"
+},
+{
+"start": 366.96,
+"end": 373.2,
+"text": "Impaired fasting glucose and impaired glucose tolerance is thought to be a pre-diabetic condition."
+},
+{
+"start": 373.2,
+"end": 379.16,
+"text": "These patients are at high risk of developing diabetes and are also at risk of hypertension"
+},
+{
+"start": 379.16,
+"end": 382.72,
+"text": "and cardiovascular complications."
+},
+{
+"start": 382.72,
+"end": 387.24,
+"text": "Patients with impaired fasting glucose and impaired glucose tolerance should be closely"
+},
+{
+"start": 387.24,
+"end": 391.96,
+"text": "monitored and should receive all the same lifestyle and dietary advice that is offered"
+},
+{
+"start": 391.96,
+"end": 399.88,
+"text": "to diabetics so that they can reduce their risk of developing diabetes and its complications."
+},
+{
+"start": 399.88,
+"end": 402.4,
+"text": "What is insulin?"
+},
+{
+"start": 402.4,
+"end": 408.2,
+"text": "You should be able to draw a schematic diagram of the A and B chains with a C peptide and"
+},
+{
+"start": 408.2,
+"end": 411.56,
+"text": "the disulfide bridges."
+},
+{
+"start": 411.56,
+"end": 416.08,
+"text": "Insulin is a polypeptide hormone which is produced in the beta cells of the eyelets of"
+},
+{
+"start": 416.08,
+"end": 418.64,
+"text": "langer hands in the pancreas."
+},
+{
+"start": 418.64,
+"end": 426.08,
+"text": "The molecule contains 51 amino acids organized as two chains, A and B. These are joined"
+},
+{
+"start": 426.08,
+"end": 429.92,
+"text": "by two disulfide bridges."
+},
+{
+"start": 429.92,
+"end": 435.08,
+"text": "Insulin is formed by the removal of a C peptide from pro-insulin."
+},
+{
+"start": 435.08,
+"end": 438.84,
+"text": "What are the actions of insulin?"
+},
+{
+"start": 438.84,
+"end": 441.6,
+"text": "Insulin is a powerful anabolic hormone."
+},
+{
+"start": 441.6,
+"end": 447.16,
+"text": "It is secreted when the body is in a well fed state and its actions are therefore related"
+},
+{
+"start": 447.16,
+"end": 452.12,
+"text": "to the breakdown of energy containing molecules."
+},
+{
+"start": 452.12,
+"end": 459.56,
+"text": "The actions include increasing glucose uptake by muscle and fat, increasing fat and protein"
+},
+{
+"start": 459.56,
+"end": 466.12,
+"text": "synthesis and increasing the potassium uptake by cells."
+},
+{
+"start": 466.12,
+"end": 474.04,
+"text": "It decreases glycogen breakdown and gluconeogenesis, it decreases fat and protein breakdown and"
+},
+{
+"start": 474.04,
+"end": 479.32,
+"text": "it decreases ketone body synthesis by the liver."
+},
+{
+"start": 488.76,
+"end": 494.16,
+"text": "What drugs are used to reduce blood sugar in diabetes mellitus?"
+},
+{
+"start": 494.16,
+"end": 499.88,
+"text": "These groups of drugs are used to treat and reduce the blood sugar levels in diabetes."
+},
+{
+"start": 499.88,
+"end": 506.04,
+"text": "These include insulin which can be administered intravenously or subcutaneously and is available"
+},
+{
+"start": 506.04,
+"end": 510.16,
+"text": "as short, medium and long acting preparations."
+},
+{
+"start": 510.16,
+"end": 514.12,
+"text": "The other drugs are all oral preparations."
+},
+{
+"start": 514.12,
+"end": 517.92,
+"text": "The self-anile ureas such as glycloside."
+},
+{
+"start": 517.92,
+"end": 521.44,
+"text": "But by guanites such as metformin."
+},
+{
+"start": 521.44,
+"end": 528.92,
+"text": "The thiosolidininodee dunes such as rosyglitizone and acabas."
+},
+{
+"start": 528.92,
+"end": 533.4,
+"text": "Tell me about the self-anile urea group of drugs."
+},
+{
+"start": 533.4,
+"end": 539.3,
+"text": "Self-anile ureas are drugs which are used to control blood sugar in type 2 diabetes."
+},
+{
+"start": 539.3,
+"end": 545.24,
+"text": "They work by displacing insulin from the beta cells of the eyelets of langerhans in the pancreas,"
+},
+{
+"start": 545.24,
+"end": 550.28,
+"text": "making it more available and are therefore not useful in type 1 diabetics whose beta"
+},
+{
+"start": 550.28,
+"end": 555.24,
+"text": "cell destruction leads to an absolute deficiency of insulin."
+},
+{
+"start": 555.24,
+"end": 564.12,
+"text": "Long time, self-anile urea use may also reduce peripheral resistance to insulin."
+},
+{
+"start": 564.12,
+"end": 570.88,
+"text": "Examples of self-anile ureas are glycloside and globenclamide, they are known as second"
+},
+{
+"start": 570.88,
+"end": 575.76,
+"text": "generation agents, and have a half-life of 8 to 12 hours."
+},
+{
+"start": 575.76,
+"end": 582.2,
+"text": "The most well-known first generation self-anile urea is chlorpropromide which has a much longer"
+},
+{
+"start": 582.2,
+"end": 586.04,
+"text": "half-life of 40 hours."
+},
+{
+"start": 586.04,
+"end": 592.08,
+"text": "Self-anile ureas are well absorbed and have oral bioavailability of about 80%."
+},
+{
+"start": 592.08,
+"end": 597.32,
+"text": "They are bound to albumin in the plasma and are extensively metabolised in the liver to"
+},
+{
+"start": 597.32,
+"end": 601.92,
+"text": "inactive metabolites which are then excreted in the urine."
+},
+{
+"start": 601.92,
+"end": 607.4,
+"text": "The only exception to this is chlorpropromide which is predominantly excreted unchanged"
+},
+{
+"start": 607.4,
+"end": 612.68,
+"text": "in the urine and therefore has a prolonged half-life in renal failure."
+},
+{
+"start": 612.68,
+"end": 617.16,
+"text": "It's probably worth mentioning that self-anile ureas are generally considered not to cause"
+},
+{
+"start": 617.16,
+"end": 619.28,
+"text": "hypoglycemic events."
+},
+{
+"start": 619.28,
+"end": 625.52,
+"text": "However, agents with longer half-lives do have a risk of this, particularly in the elderly."
+},
+{
+"start": 625.52,
+"end": 630.8,
+"text": "This is especially true of chlorpropromide in view of its renal elimination."
+},
+{
+"start": 630.8,
+"end": 636.12,
+"text": "How do bighuanides work?"
+},
+{
+"start": 636.12,
+"end": 641.36,
+"text": "Metformin is the only bighuanide available in the United Kingdom and it is also used to"
+},
+{
+"start": 641.36,
+"end": 643.88,
+"text": "treat type 2 diabetes."
+},
+{
+"start": 643.88,
+"end": 652.32,
+"text": "Bighuanides work by decreasing gluconeogenesis and by increasing peripheral insulin utilisation."
+},
+{
+"start": 652.32,
+"end": 657.28,
+"text": "They are also thought to delay uptake of glucose from the gut."
+},
+{
+"start": 657.28,
+"end": 663.2,
+"text": "Metformin is absorbed slowly and has an oral bioavailability of 60%."
+},
+{
+"start": 663.2,
+"end": 669.92,
+"text": "It is not bound by plasma proteins and is excreted unchanged in the urine, making its action significantly"
+},
+{
+"start": 669.92,
+"end": 672.8,
+"text": "prolonged in renal failure."
+},
+{
+"start": 672.8,
+"end": 679.44,
+"text": "Bighuanides can precipitate severe lactic acidosis, especially if taking in renal impairment and"
+},
+{
+"start": 679.44,
+"end": 683.2,
+"text": "it can also cause hypose."
+},
+{
+"start": 683.2,
+"end": 689.48,
+"text": "How do you nistize a sick diabetic patient for an amputation of an infected leg?"
+},
+{
+"start": 689.48,
+"end": 694.8,
+"text": "This clinical question should be approached in the same way as all clinical virus, considering"
+},
+{
+"start": 694.8,
+"end": 699.76,
+"text": "carefully pre, intra and post-operative issues."
+},
+{
+"start": 699.76,
+"end": 704.96,
+"text": "The examiner may want you to talk purely about your chosen anesthetic technique, however"
+},
+{
+"start": 704.96,
+"end": 710.32,
+"text": "it is always worth starting by discussing the importance of pre-operative assessment"
+},
+{
+"start": 710.32,
+"end": 715.4,
+"text": "and optimisation, especially as the condition of the patient will dictate what technique you"
+},
+{
+"start": 715.4,
+"end": 718.8,
+"text": "do eventually decide to use."
+},
+{
+"start": 718.8,
+"end": 724.28,
+"text": "I would consider carefully pre-intra and post-operative issues to this case and would want to discuss"
+},
+{
+"start": 724.28,
+"end": 727.88,
+"text": "the management and get help from a senior colleague."
+},
+{
+"start": 727.88,
+"end": 732.0,
+"text": "Initially it is important to get a history of the diabetes, how long the patient has had"
+},
+{
+"start": 732.0,
+"end": 737.32,
+"text": "it, how well it is controlled, and what microvascular and macrovascular complications"
+},
+{
+"start": 737.32,
+"end": 739.48,
+"text": "they may have from it."
+},
+{
+"start": 739.48,
+"end": 744.6,
+"text": "How often the patient checks their blood sugar, what it normally runs at, and what their last"
+},
+{
+"start": 744.6,
+"end": 747.68,
+"text": "hemoglobin alpha 1c was."
+},
+{
+"start": 747.68,
+"end": 753.12,
+"text": "It is also useful to know which healthcare professionals manage their diabetes."
+},
+{
+"start": 753.12,
+"end": 757.92,
+"text": "If it is left to the practiceness, they are probably very easy to control."
+},
+{
+"start": 757.92,
+"end": 762.2,
+"text": "If they see a diabetologist it is likely to be more complex."
+},
+{
+"start": 762.2,
+"end": 765.92,
+"text": "If on the other hand they don't see anyone, then they will always be suspicious of poor"
+},
+{
+"start": 765.92,
+"end": 771.04,
+"text": "control and have undiagnosed complications."
+},
+{
+"start": 771.04,
+"end": 776.28,
+"text": "After taking a full medical and anesthetic history, as I would for any other case, I would examine"
+},
+{
+"start": 776.28,
+"end": 781.08,
+"text": "the patient, making careful note of their blood pressure, looking for any evidence of cardiovascular"
+},
+{
+"start": 781.08,
+"end": 786.76,
+"text": "or cerebrovascular disease, and assessing for both autonomic and sensory neuropathies,"
+},
+{
+"start": 786.76,
+"end": 790.12,
+"text": "and any evidence of stiff joint syndrome."
+},
+{
+"start": 790.12,
+"end": 796.56,
+"text": "I would want to see an ECG and would have a very low threshold for requesting an echocardiogram."
+},
+{
+"start": 796.56,
+"end": 801.44,
+"text": "Important blood tests would include full blood count, renal and hepatic function tests, and"
+},
+{
+"start": 801.44,
+"end": 804.16,
+"text": "a clotting screen."
+},
+{
+"start": 804.16,
+"end": 809.76,
+"text": "In this case the requirement for amputation suggests peripheral vascular disease, and also possibly"
+},
+{
+"start": 809.76,
+"end": 814.68,
+"text": "peripheral sensory neuropathy, having allowed the infection to develop to the extent that"
+},
+{
+"start": 814.68,
+"end": 815.68,
+"text": "it has."
+},
+{
+"start": 816.16,
+"end": 820.48,
+"text": "And it is therefore almost certain that the patient will have cardiovascular disease and"
+},
+{
+"start": 820.48,
+"end": 823.24,
+"text": "that their diabetes is advanced."
+},
+{
+"start": 823.24,
+"end": 828.44,
+"text": "This needs to be taken into account when determining the most appropriate form of anesthesia."
+},
+{
+"start": 828.44,
+"end": 834.88,
+"text": "He is sick, he has got an infective leg, and he is likely to have complications."
+},
+{
+"start": 834.88,
+"end": 840.16,
+"text": "And therefore I think he would benefit from the least aggressive anesthetic possible."
+},
+{
+"start": 840.16,
+"end": 844.24,
+"text": "After assessing the patient thoroughly, it may be necessary to optimise his condition"
+},
+{
+"start": 844.24,
+"end": 849.88,
+"text": "prior to surgery, and the findings of the assessment will guide this."
+},
+{
+"start": 849.88,
+"end": 854.96,
+"text": "The next decision is whether to give a regional or a general anesthetic, and this can only"
+},
+{
+"start": 854.96,
+"end": 860.08,
+"text": "be made after a careful and thorough preoperative assessment."
+},
+{
+"start": 860.08,
+"end": 863.76,
+"text": "Personally I would choose."
+},
+{
+"start": 863.76,
+"end": 868.76,
+"text": "At this point you need to say what you personally would do and why."
+},
+{
+"start": 868.76,
+"end": 873.6,
+"text": "If you want to do a spinal, assuming there are no contraindications, then this is perfectly"
+},
+{
+"start": 873.6,
+"end": 879.4,
+"text": "acceptable, and indeed probably what the majority of anesthesia would do in this case."
+},
+{
+"start": 879.4,
+"end": 883.84,
+"text": "If you would want to give a general anesthetic, and you can justify your reasons for doing so,"
+},
+{
+"start": 883.84,
+"end": 885.88,
+"text": "then this would also be fine."
+},
+{
+"start": 885.88,
+"end": 891.12,
+"text": "Either way, you need to consider the safety of the patient during the anesthetic, and therefore"
+},
+{
+"start": 891.12,
+"end": 896.32,
+"text": "talk about intraoperative monitoring and the need for invasive monitoring, appropriate doses"
+},
+{
+"start": 896.32,
+"end": 903.12,
+"text": "of anesthetic drugs, and how you will control the blood glucose during the procedure."
+},
+{
+"start": 903.12,
+"end": 907.72,
+"text": "Stoperatively this patient should be managed on a high dependency unit, where he can be"
+},
+{
+"start": 907.72,
+"end": 914.12,
+"text": "closely monitored to minimise the risk of further complications."
+},
+{
+"start": 914.12,
+"end": 922.12,
+"text": "What complications of diabetes have an effect on the administration of anesthesia?"
+},
+{
+"start": 922.12,
+"end": 926.84,
+"text": "Diabetes is a multi-system disorder, and as a result can affect most organ systems of"
+},
+{
+"start": 926.84,
+"end": 928.88,
+"text": "the body."
+},
+{
+"start": 928.88,
+"end": 934.24,
+"text": "Genes of diabetes can be classified as macrovascular and microvascular."
+},
+{
+"start": 934.24,
+"end": 939.72,
+"text": "They arise not only as a result of chronic hyperglycemia, but also due to poorly controlled"
+},
+{
+"start": 939.72,
+"end": 941.56,
+"text": "hypertension."
+},
+{
+"start": 941.56,
+"end": 946.44,
+"text": "It is for this reason that good blood pressure control is imperative in the day-to-day management"
+},
+{
+"start": 946.44,
+"end": 949.24,
+"text": "of diabetes."
+},
+{
+"start": 949.24,
+"end": 955.0,
+"text": "Macrovascular complications include hypertension, ischemic heart disease, and cerebrovascular"
+},
+{
+"start": 955.0,
+"end": 957.76,
+"text": "disease."
+},
+{
+"start": 957.76,
+"end": 963.6,
+"text": "The complications can be broken down into nephropathy, neuropathy, which can be both"
+},
+{
+"start": 963.6,
+"end": 967.52,
+"text": "autonomic and peripheral, and retinopathy."
+},
+{
+"start": 967.52,
+"end": 972.76,
+"text": "In addition, some patients get what is known as stiff joint syndrome, which can have implications"
+},
+{
+"start": 972.76,
+"end": 975.72,
+"text": "for the anesthetist."
+},
+{
+"start": 975.72,
+"end": 981.4,
+"text": "All of these complications have an effect on the administration of anesthesia, either by dictating"
+},
+{
+"start": 981.4,
+"end": 987.04,
+"text": "the technique of anesthetic used, or by making it a higher risk event."
+},
+{
+"start": 987.04,
+"end": 992.48,
+"text": "This should be on optimizing the patient pre-operatively and on minimizing the risk of"
+},
+{
+"start": 992.48,
+"end": 996.28,
+"text": "further complications arising during the perioperative period."
+}
+]

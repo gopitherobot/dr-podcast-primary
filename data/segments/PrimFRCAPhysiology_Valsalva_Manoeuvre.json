@@ -1,0 +1,382 @@
+[
+{
+"start": 0.0,
+"end": 12.24,
+"text": "The valsava manoeuvre. Where are the vasomotor centres in the central nervous system?"
+},
+{
+"start": 12.24,
+"end": 18.56,
+"text": "This question is mainly anatomical. Your answer may therefore be brief."
+},
+{
+"start": 18.56,
+"end": 24.0,
+"text": "The vasomotor centres are located in the reticular formation in the medulla and bulber parts of"
+},
+{
+"start": 24.0,
+"end": 31.6,
+"text": "the pons. They consist of a pressor area in the ventrolateral medulla and a depressor area"
+},
+{
+"start": 31.6,
+"end": 39.6,
+"text": "in the ventromedial medulla. The balance between pressor-mediated vasoconstriction, tachycardia"
+},
+{
+"start": 39.6,
+"end": 45.44,
+"text": "and inotropy and the depressor-mediated inhibition of the sympathetic outflow"
+},
+{
+"start": 45.44,
+"end": 53.44,
+"text": "effect produces the vasomotor tone. What influences the vasomotor centres?"
+},
+{
+"start": 54.0,
+"end": 60.48,
+"text": "You can now indicate your more advanced knowledge."
+},
+{
+"start": 60.48,
+"end": 68.8,
+"text": "Higher centres, including the hypothalamus, cerebral cortex and limbic system, exert influence on the vasomotor centres."
+},
+{
+"start": 68.8,
+"end": 77.8,
+"text": "Furthermore, inhibitory connections travel from the nucleus tractus solitarius in the medulla to the pressor centre."
+},
+{
+"start": 78.12,
+"end": 85.88,
+"text": "The nucleus tractus solitarius is the sensory nucleus for both the glossopharyngeal and vagus nerves."
+},
+{
+"start": 85.88,
+"end": 92.6,
+"text": "The glossopharyngeal nerve transmits afferent impulses from the carotid sinus baroreceptors"
+},
+{
+"start": 92.6,
+"end": 98.92,
+"text": "and the carotid body chemoreceptors, whilst the vagus nerve carries afferent signals"
+},
+{
+"start": 98.92,
+"end": 104.76,
+"text": "from the aortic arch-chemo receptors and baroreceptors."
+},
+{
+"start": 105.24,
+"end": 110.44,
+"text": "How does the body sense acute changes in blood pressure?"
+},
+{
+"start": 110.44,
+"end": 115.4,
+"text": "This question probably needs you to focus on the carotid and aortic body baroreceptors,"
+},
+{
+"start": 115.4,
+"end": 122.6,
+"text": "but it is worth mentioning the other receptor involved to convince the examiner of your extended knowledge."
+},
+{
+"start": 122.6,
+"end": 128.92,
+"text": "Specialised groups of nerve endings called baroreceptors sense changes in blood pressure."
+},
+{
+"start": 128.92,
+"end": 133.56,
+"text": "They consist of stretch receptors located in the walls of blood vessels and the heart"
+},
+{
+"start": 133.64,
+"end": 139.4,
+"text": "and are stimulated by a distension. When the interluminal pressure increases,"
+},
+{
+"start": 139.4,
+"end": 144.6,
+"text": "the frequency of the impulses discharged by the baroreceptors also increases."
+},
+{
+"start": 146.28,
+"end": 149.96,
+"text": "Baroreceptors not only respond to changes in the pressure magnitude,"
+},
+{
+"start": 149.96,
+"end": 157.64,
+"text": "but also the rate of change of the pressure. When stimulated, the baroreceptors exert an"
+},
+{
+"start": 157.64,
+"end": 163.64,
+"text": "inhibitory influence on the pressure centre, thus leading to vasodilotation and bradycardia."
+},
+{
+"start": 165.4,
+"end": 169.88,
+"text": "The location of the baroreceptors determines whether they are high or low pressure stretch"
+},
+{
+"start": 169.88,
+"end": 176.76,
+"text": "receptors. The high pressure receptors are located in the aortic arch and the carotid sinus."
+},
+{
+"start": 177.8,
+"end": 185.0,
+"text": "Those in the carotid sinus are more sensitive. Baroreceptors are also located in the atria,"
+},
+{
+"start": 185.0,
+"end": 193.56,
+"text": "ventricles and pulmonary vessels. Chemoreceptors both central and peripheral also have a small"
+},
+{
+"start": 193.56,
+"end": 200.84,
+"text": "impact on the regulation of blood pressure. How do the baroreceptors work?"
+},
+{
+"start": 203.56,
+"end": 206.44,
+"text": "Sometimes you may need to reiterate an important point."
+},
+{
+"start": 208.92,
+"end": 214.92,
+"text": "The baroreceptors in the aortic arch and carotid sinus are progressively stimulated"
+},
+{
+"start": 215.0,
+"end": 223.16,
+"text": "above a mean arterial pressure of 60mm of mercury, with a maximum effect at 180mm of mercury."
+},
+{
+"start": 224.2,
+"end": 230.52,
+"text": "Increases in blood pressure lead to increased afferent firing via the vagus nerve for the aortic"
+},
+{
+"start": 230.52,
+"end": 237.72,
+"text": "arch baroreceptors and the glossopharyngeal for the carotid sinus baroreceptors. This leads"
+},
+{
+"start": 237.8,
+"end": 245.64,
+"text": "to an increased inhibition of the vasomotor center in the medulla, causing reduced sympathetic activity"
+},
+{
+"start": 245.64,
+"end": 251.32,
+"text": "and increased excitation of the cardio inhibitory center stimulating vagal tone."
+},
+{
+"start": 252.68,
+"end": 263.08,
+"text": "These act to reduce blood pressure via systematic vasodilatation and heart rate, thus regulating the blood pressure."
+},
+{
+"start": 278.2,
+"end": 286.52,
+"text": "with chronic hypertension? In patients with chronic hypertension, the baroreceptors reset their"
+},
+{
+"start": 286.52,
+"end": 291.64,
+"text": "working range and sensitivity thus shifting the response curve to the right."
+},
+{
+"start": 298.28,
+"end": 302.76,
+"text": "This is a common question and so you will need to have an easily reproducible answer."
+},
+{
+"start": 305.16,
+"end": 310.84,
+"text": "The valsalva maneuver is the action of forced exploration against a closed glottis after full"
+},
+{
+"start": 310.92,
+"end": 317.32,
+"text": "inspiration. A pressure of 40 millimeters of mercury should be achieved and held for 10 seconds."
+},
+{
+"start": 319.88,
+"end": 323.64,
+"text": "Why is the valsalva maneuver so named and when was it first used?"
+},
+{
+"start": 326.12,
+"end": 336.12,
+"text": "The valsalva maneuver is named after Antonio valsalva, an Italian anatomist, between 1666 to 1723."
+},
+{
+"start": 336.92,
+"end": 340.68,
+"text": "It was first described when used to expel pus from the middle ear."
+},
+{
+"start": 350.52,
+"end": 355.32,
+"text": "This question would be best answered with a diagram of the phases and a description of the"
+},
+{
+"start": 355.32,
+"end": 359.32,
+"text": "physiological principles underlying the changes in heart rate and blood pressure."
+},
+{
+"start": 360.28,
+"end": 366.12,
+"text": "The observations of arterial blood pressure and heart rates show four phases."
+},
+{
+"start": 367.32,
+"end": 372.6,
+"text": "Firstly, on commencing the maneuver there is a sharp increase in intratheracic pressure."
+},
+{
+"start": 373.56,
+"end": 379.8,
+"text": "This expels blood from thoracic vessels leading to an increase in cardiac output and therefore"
+},
+{
+"start": 379.8,
+"end": 381.56,
+"text": "a transient increase in blood pressure."
+},
+{
+"start": 381.72,
+"end": 392.76,
+"text": "Secondly, as the patient maintains the maneuver, the positive intratheracic pressure is sustained."
+},
+{
+"start": 393.56,
+"end": 398.68,
+"text": "This leads to a reduction in the venous return to the heart and so a fall in blood pressure."
+},
+{
+"start": 399.96,
+"end": 403.96,
+"text": "This is sensed by the baroreceptors in the aortic arch and carotid sinus."
+},
+{
+"start": 404.92,
+"end": 412.36,
+"text": "Reduced afferent discharge is stimulatory to the vasomotor center leading to a reflex tachycardia"
+},
+{
+"start": 412.36,
+"end": 417.24,
+"text": "and vasoconstriction acting to return the blood pressure to near normal values."
+},
+{
+"start": 419.24,
+"end": 425.24,
+"text": "In the third phase the pressure is released. The venous return pools in the pulmonary vessels"
+},
+{
+"start": 425.24,
+"end": 431.88,
+"text": "due to the fall in intratheracic pressure. Thus, left ventricular preload falls."
+},
+{
+"start": 432.52,
+"end": 436.04,
+"text": "Cardiac output drops and the blood pressure decreases."
+},
+{
+"start": 437.96,
+"end": 443.56,
+"text": "Finally, the baroreceptors respond to the fall in blood pressure by reducing their"
+},
+{
+"start": 443.56,
+"end": 449.08,
+"text": "inhibitory effect on the presser center. Vase constriction and tachycardia ensue."
+},
+{
+"start": 450.44,
+"end": 456.68,
+"text": "Once venous return is restored there is an overshoot as compensatory mechanisms continue to"
+},
+{
+"start": 456.68,
+"end": 462.92,
+"text": "operate. The increased blood pressure causes a baroreceptor mediated bradycardia."
+},
+{
+"start": 465.56,
+"end": 468.52,
+"text": "Why might we use the valsalva maneuver in clinical practice?"
+},
+{
+"start": 470.92,
+"end": 474.28,
+"text": "The valsalva maneuver can be used as a test of autonomic function."
+},
+{
+"start": 475.0,
+"end": 481.16,
+"text": "It may also help terminate a supraventricular tachycardia due to the increased vagal tone"
+},
+{
+"start": 481.16,
+"end": 483.08,
+"text": "during the fourth phase of the maneuver."
+},
+{
+"start": 483.08,
+"end": 489.24,
+"text": "What abnormal responses may be seen when the valsalva maneuver is performed?"
+},
+{
+"start": 491.88,
+"end": 497.8,
+"text": "The response may show a square waveform. This is seen in cases of congestive cardiac failure,"
+},
+{
+"start": 498.44,
+"end": 505.08,
+"text": "constrictive pericarditis, cardiac tamponade and valvular heart disease when the central venous"
+},
+{
+"start": 505.08,
+"end": 511.16,
+"text": "pressure is markedly raised. The blood pressure remains high throughout the maneuver and returns"
+},
+{
+"start": 511.16,
+"end": 517.08,
+"text": "to its previous level at the end. In patients with autonomic dysfunction,"
+},
+{
+"start": 517.08,
+"end": 521.8,
+"text": "the blood pressure falls and remains low until the intratheracic pressure is released."
+},
+{
+"start": 522.84,
+"end": 526.52,
+"text": "The changes in pulse rate and overshoot are absent."
+},
+{
+"start": 528.36,
+"end": 534.6,
+"text": "Patients who are ventilated or hypovolemic will show an exaggerated fall in blood pressure"
+},
+{
+"start": 534.6,
+"end": 537.4,
+"text": "during the valsalva maneuver."
+}
+]

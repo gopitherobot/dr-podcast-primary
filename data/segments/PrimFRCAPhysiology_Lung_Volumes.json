@@ -1,0 +1,907 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Lung Volumes"
+},
+{
+"start": 5.0,
+"end": 11.0,
+"text": "Can you draw and explain the volumes and capacities of the lung?"
+},
+{
+"start": 11.0,
+"end": 17.0,
+"text": "You should be able to draw, label and add values to the spirometer trace."
+},
+{
+"start": 17.0,
+"end": 23.0,
+"text": "You should practice doing this until you are confident with it and can talk through it as you draw it."
+},
+{
+"start": 23.0,
+"end": 27.0,
+"text": "Lung Volumes can be measured using a spirometer."
+},
+{
+"start": 27.0,
+"end": 34.0,
+"text": "The tidal volume is the volume of a normal breath and in an adult is around 500 mls."
+},
+{
+"start": 34.0,
+"end": 41.0,
+"text": "The functional residual capacity is the volume of air in the lungs at the end of normal expiration"
+},
+{
+"start": 41.0,
+"end": 48.0,
+"text": "with the subject in the standing position and is around 2500 mls in a normal adult."
+},
+{
+"start": 48.0,
+"end": 54.0,
+"text": "It can be considered as the volume of air in the lungs when the elastic recoil of the lungs"
+},
+{
+"start": 54.0,
+"end": 59.0,
+"text": "is equal to the outward force of the chest wall and diaphragm tone."
+},
+{
+"start": 59.0,
+"end": 64.0,
+"text": "This is an important volume as it acts as an oxygen reserve,"
+},
+{
+"start": 64.0,
+"end": 71.0,
+"text": "maintaining oxygenation of blood passing through pulmonary capillaries during expiration or breath holding."
+},
+{
+"start": 71.0,
+"end": 77.0,
+"text": "FRC increases with subject height and is increased in males."
+},
+{
+"start": 77.0,
+"end": 88.0,
+"text": "It is important to realise that it decreases by about 1000 mls in the supine position due to the upward force of the abdominal contents."
+},
+{
+"start": 88.0,
+"end": 99.0,
+"text": "In-spiritory reserve volume is the volume that can be inspired over and above the normal tidal volume and equals about 3000 mls."
+},
+{
+"start": 99.0,
+"end": 109.0,
+"text": "In-spiritory capacity is the total volume that can be inspired above FRC and equals around 3500 mls."
+},
+{
+"start": 109.0,
+"end": 119.0,
+"text": "Vital capacity is the maximal volume that can be expired after a maximal inspiration and is around 6000 mls."
+},
+{
+"start": 119.0,
+"end": 129.0,
+"text": "Expiratory reserve volume is the additional volume that can be expired at the end of expiration and is about 1500 mls."
+},
+{
+"start": 129.0,
+"end": 141.0,
+"text": "Residual volume is the volume of air remaining in the lungs at the end of maximal expiration and is about 1000 to 1200 mls."
+},
+{
+"start": 141.0,
+"end": 146.0,
+"text": "Which volumes cannot be measured using simple spirometry?"
+},
+{
+"start": 146.0,
+"end": 154.0,
+"text": "The residual volume cannot be measured and therefore the capacities including this volume in them can also not be measured."
+},
+{
+"start": 154.0,
+"end": 160.0,
+"text": "These are the total lung capacity and the functional residual capacity."
+},
+{
+"start": 160.0,
+"end": 165.0,
+"text": "What is the difference between a volume and a capacity?"
+},
+{
+"start": 165.0,
+"end": 169.0,
+"text": "A capacity is the sum of two or more volumes."
+},
+{
+"start": 169.0,
+"end": 176.0,
+"text": "Therefore a volume is directly measured whereas a capacity is deduced from the measured volumes."
+},
+{
+"start": 176.0,
+"end": 186.0,
+"text": "For example the vital capacity is the sum of the expiratory reserve volume, the tidal volume and the in-spiritory reserve volume."
+},
+{
+"start": 186.0,
+"end": 192.0,
+"text": "What do you understand about the pressure volume relationship with the lung?"
+},
+{
+"start": 192.0,
+"end": 195.0,
+"text": "To answer this question you should draw a pressure volume curve."
+},
+{
+"start": 195.0,
+"end": 203.0,
+"text": "Again you should practice doing this and labelling the axes appropriately so you can reproduce it efficiently and talk it through as you draw it."
+},
+{
+"start": 203.0,
+"end": 210.0,
+"text": "Learn to draw both the pressure volume curve of the lung and chest wall and pressure volume loop."
+},
+{
+"start": 210.0,
+"end": 217.0,
+"text": "The pressure volume relationship of the lung can be demonstrated using a sigmoid shaped curve."
+},
+{
+"start": 217.0,
+"end": 226.0,
+"text": "As you can see from the curve it demonstrates a non-linear relationship and the curves differ between inspiration and expiration."
+},
+{
+"start": 226.0,
+"end": 234.0,
+"text": "The initial flat part of the curve shows that as intraplural pressure falls there is initially little volume gain."
+},
+{
+"start": 234.0,
+"end": 240.0,
+"text": "Then a large pressure drop results in a small increase in lung volume until a certain point."
+},
+{
+"start": 240.0,
+"end": 248.0,
+"text": "When the curve becomes steeper and small pressure drops result in a large volume increase as the lung starts to fill."
+},
+{
+"start": 248.0,
+"end": 256.0,
+"text": "Once the alveoli are full the curve flattens out again as higher pressures are required to achieve further volume change."
+},
+{
+"start": 256.0,
+"end": 261.0,
+"text": "The curve for inflation and deflation of the lung are different."
+},
+{
+"start": 261.0,
+"end": 266.0,
+"text": "This is known as hysteresis and is due to the effects of surface tension."
+},
+{
+"start": 266.0,
+"end": 275.0,
+"text": "It shows that higher pressures are needed to expand the lung to a given volume in inspiration than in expiration."
+},
+{
+"start": 275.0,
+"end": 279.0,
+"text": "What is compliance?"
+},
+{
+"start": 279.0,
+"end": 288.0,
+"text": "If you have already drawn the pressure volume curve then this question should be easy to answer as the curve will help you to explain compliance."
+},
+{
+"start": 289.0,
+"end": 296.0,
+"text": "It is the slope of the pressure volume curve and the normal value is 200mm per centimetres water."
+},
+{
+"start": 296.0,
+"end": 304.0,
+"text": "As the pressure volume curve demonstrates in the normal range of pressures between minus 5 and minus 10 centimetres of water,"
+},
+{
+"start": 304.0,
+"end": 311.0,
+"text": "the lung is very compliant as there is a large volume change per unit pressure change."
+},
+{
+"start": 311.0,
+"end": 321.0,
+"text": "The flatter part of the curve shows that as the expanding pressures are greater, the compliance falls as there is less volume change."
+},
+{
+"start": 321.0,
+"end": 325.0,
+"text": "What types of compliance are there?"
+},
+{
+"start": 325.0,
+"end": 332.0,
+"text": "Lung compliance is divided into two components, static compliance and dynamic compliance."
+},
+{
+"start": 332.0,
+"end": 339.0,
+"text": "Static compliance is the change in volume per unit pressure change when gas flow has ceased."
+},
+{
+"start": 339.0,
+"end": 345.0,
+"text": "In other words, the alveolar stretchability is measured at a steady state."
+},
+{
+"start": 345.0,
+"end": 354.0,
+"text": "This is done by a subject inhaling a fixed volume and relaxing against a closed airway while intraplural pressure is measured."
+},
+{
+"start": 354.0,
+"end": 362.0,
+"text": "The normal value is 200mm water for lung and a similar value for thoracic cage compliance."
+},
+{
+"start": 362.0,
+"end": 375.0,
+"text": "The compliance measurements for total compliance of the respiratory system are related as 1 over total compliance is equal to 1 over thoracic compliance plus 1 over lung compliance,"
+},
+{
+"start": 375.0,
+"end": 379.0,
+"text": "which equals 1 over 200 plus 1 over 200."
+},
+{
+"start": 379.0,
+"end": 386.0,
+"text": "So the total compliance for the respiratory system is 100mm per centimetre water."
+},
+{
+"start": 386.0,
+"end": 395.0,
+"text": "Dynamic compliance is a measure of volume change per unit pressure change that occurs in normal breathing with no breath holding."
+},
+{
+"start": 395.0,
+"end": 405.0,
+"text": "This is calculated from the pressure and volume measurements at end inspiration and end expiration when no gas flows at the mouth."
+},
+{
+"start": 405.0,
+"end": 411.0,
+"text": "What conditions may result in increased or reduced compliance?"
+},
+{
+"start": 411.0,
+"end": 418.0,
+"text": "Compliance may be increased in old age and emphysema due to destruction of lung elastic tissue."
+},
+{
+"start": 418.0,
+"end": 425.0,
+"text": "It may be reduced in pulmonary edema or hypertension, pulmonary fibrosis and chronic bronchitis."
+},
+{
+"start": 425.0,
+"end": 434.0,
+"text": "It is reduced at extremes of lung volume and in the apices and bases of normal lungs in erect subjects."
+},
+{
+"start": 434.0,
+"end": 438.0,
+"text": "Describe the role of surfactant in the lung."
+},
+{
+"start": 438.0,
+"end": 445.0,
+"text": "Surfactant is a material that lines the alveoli reducing their surface tension and increasing lung compliance."
+},
+{
+"start": 445.0,
+"end": 451.0,
+"text": "It helps to prevent alveoli collapsing at low lung volumes."
+},
+{
+"start": 451.0,
+"end": 455.0,
+"text": "How is Laplace's law relevant?"
+},
+{
+"start": 455.0,
+"end": 462.0,
+"text": "Laplace's law states pressure gradient across the wall of a tube equals tension over radius."
+},
+{
+"start": 462.0,
+"end": 469.0,
+"text": "And it states pressure gradient across the wall of a sphere equals two times the tension over the radius."
+},
+{
+"start": 469.0,
+"end": 478.0,
+"text": "This demonstrates how as the radius of the alveoli falls on expiration, the pressure across the wall rises"
+},
+{
+"start": 478.0,
+"end": 483.0,
+"text": "and so alveoli would tend to collapse if the surface tension remained constant."
+},
+{
+"start": 483.0,
+"end": 493.0,
+"text": "Surfactant protects against this by both lowering the surface tension and varying the surface tension depending on the distention of the alveoli."
+},
+{
+"start": 493.0,
+"end": 502.0,
+"text": "In distended alveoli, the surface tension increases and in contracted alveoli it decreases."
+},
+{
+"start": 502.0,
+"end": 507.0,
+"text": "What is closing capacity?"
+},
+{
+"start": 507.0,
+"end": 512.0,
+"text": "Closing capacity is the lung volume at which airways close."
+},
+{
+"start": 512.0,
+"end": 517.0,
+"text": "It is equal to the residual volume plus the closing volume."
+},
+{
+"start": 517.0,
+"end": 526.0,
+"text": "In healthy young subjects, the closing capacity is less than the FRC, so airway closure does not occur in normal breathing."
+},
+{
+"start": 526.0,
+"end": 533.0,
+"text": "Closing capacity increases with age, increased intratheracic pressure and smoking."
+},
+{
+"start": 533.0,
+"end": 545.0,
+"text": "In neonates, infants, the supine person aged 40 and the standing person aged 65, the closing capacity is equal to FRC."
+},
+{
+"start": 545.0,
+"end": 555.0,
+"text": "Once closing capacity exceeds FRC, there is airway closure and gas trapping in normal breathing."
+},
+{
+"start": 568.0,
+"end": 572.0,
+"text": "How can closing capacity be measured?"
+},
+{
+"start": 572.0,
+"end": 581.0,
+"text": "Closing capacity can be measured using Fowler's method, which is also used to measure anatomical dead space."
+},
+{
+"start": 581.0,
+"end": 585.0,
+"text": "Explain Fowler's method."
+},
+{
+"start": 585.0,
+"end": 589.0,
+"text": "Learn to draw Fowler's method and do so if you're asked this question."
+},
+{
+"start": 589.0,
+"end": 598.0,
+"text": "If you understand it properly, it is not difficult to draw, but it will be difficult to explain without a graph."
+},
+{
+"start": 598.0,
+"end": 602.0,
+"text": "Fowler's method is a single breath nitrogen washout."
+},
+{
+"start": 602.0,
+"end": 611.0,
+"text": "A subject breathes normal air, then takes a vital capacity breath from normal end expiration of 100% oxygen."
+},
+{
+"start": 611.0,
+"end": 617.0,
+"text": "They then expire slowly to maximal expiration, which is residual volume."
+},
+{
+"start": 617.0,
+"end": 624.0,
+"text": "Exhaled nitrogen concentration is measured and plotted against volume of expired gas."
+},
+{
+"start": 624.0,
+"end": 633.0,
+"text": "There are four phases. Phase one is air from the anatomical dead space where there will be no nitrogen."
+},
+{
+"start": 633.0,
+"end": 642.0,
+"text": "Phase two is a mixture of dead space gas and alveolar gas, and the midpoint represents the anatomical dead space."
+},
+{
+"start": 642.0,
+"end": 651.0,
+"text": "Nitrogen levels begin to rise to reach a plateau for phase three, which is when the alveolar gas and the nitrogen present in the alveolar"
+},
+{
+"start": 651.0,
+"end": 656.0,
+"text": "before the oxygen breath was taken is expired."
+},
+{
+"start": 656.0,
+"end": 666.0,
+"text": "The plateau has a slight upward slope. Phase four is seen at closing capacity as lower alveolar and airways collapse."
+},
+{
+"start": 666.0,
+"end": 675.0,
+"text": "This shows a sudden increase in nitrogen exhaled as the gas exhaled comes only from upper airways due to closure of the lower airways."
+},
+{
+"start": 675.0,
+"end": 681.0,
+"text": "This is because during normal ventilation, the upper lung is ventilated more."
+},
+{
+"start": 681.0,
+"end": 688.0,
+"text": "So, at the start of the oxygen breath, these upper airways were already full with nitrogen-containing air."
+},
+{
+"start": 688.0,
+"end": 701.0,
+"text": "Most inspired oxygen, therefore, entered the lower alveoli as they started smaller, so when they collapsed, the nitrogen-rich gas from upper airways is exhaled."
+},
+{
+"start": 702.0,
+"end": 709.0,
+"text": "You mentioned anatomical dead space. Can you tell me more about another sort of dead space?"
+},
+{
+"start": 709.0,
+"end": 713.0,
+"text": "Define and classify."
+},
+{
+"start": 713.0,
+"end": 719.0,
+"text": "Dead space is the volume of inspired air that takes no part in gas exchange."
+},
+{
+"start": 719.0,
+"end": 723.0,
+"text": "It is classified into anatomical and alveolar dead space."
+},
+{
+"start": 723.0,
+"end": 736.0,
+"text": "Anatomical dead space, measured by Fowler's method, comprises the upper part of the respiratory tract, not lined with respiratory epithelium, therefore unable to participate in gas exchange."
+},
+{
+"start": 736.0,
+"end": 745.0,
+"text": "Alveolar dead space is the ventilated alveoli that should normally contribute to gas exchange, but are not doing so because perfusion is impaired."
+},
+{
+"start": 745.0,
+"end": 750.0,
+"text": "It is an area of ventilation perfusion mismatch."
+},
+{
+"start": 750.0,
+"end": 759.0,
+"text": "Physiological dead space is anatomical dead space plus alveolar dead space and is measured using the Bohr equation."
+},
+{
+"start": 759.0,
+"end": 768.0,
+"text": "The normal physiological dead space is 2 to 3 mils per kilo and equals about 30% of the tidal volume."
+},
+{
+"start": 768.0,
+"end": 772.0,
+"text": "Can it derive the Bohr equation?"
+},
+{
+"start": 773.0,
+"end": 778.0,
+"text": "This is a relatively common question and you should learn the Bohr equation and be able to derive it."
+},
+{
+"start": 778.0,
+"end": 782.0,
+"text": "You need to practice deriving it on paper so you can do it swiftly."
+},
+{
+"start": 782.0,
+"end": 788.0,
+"text": "If you put each step in words, then you will understand it more easily and be able to demonstrate this understanding in the exam."
+},
+{
+"start": 788.0,
+"end": 792.0,
+"text": "Practice doing this in front of other people."
+},
+{
+"start": 793.0,
+"end": 802.0,
+"text": "The Bohr equation expresses the ratio of the volume of dead space to tidal volume as equal to the alveolar partial pressure of carbon dioxide"
+},
+{
+"start": 802.0,
+"end": 812.0,
+"text": "minus the partial pressure of carbon dioxide in mixed expired gas, divided by the alveolar partial pressure of carbon dioxide."
+},
+{
+"start": 812.0,
+"end": 819.0,
+"text": "The principle underlying it is that all CO2 expired comes from the lung alveolar gas."
+},
+{
+"start": 819.0,
+"end": 828.0,
+"text": "Dead space is the part of the tidal volume that doesn't eliminate CO2, therefore CO2 is used as a functional indicator."
+},
+{
+"start": 828.0,
+"end": 839.0,
+"text": "Firstly, we know that tidal volume, or VT, is the sum of alveolar, or VA, and dead space, or VD volumes."
+},
+{
+"start": 839.0,
+"end": 850.0,
+"text": "Therefore, alveolar volume is tidal volume minus dead space volume, or VA equals VT minus VD."
+},
+{
+"start": 850.0,
+"end": 866.0,
+"text": "Secondly, we know the proportion of CO2 in the tidal volume, or VTCO2, is equal to both alveolar volume, VA, multiplied by fractional alveolar concentration of CO2, FACO2,"
+},
+{
+"start": 866.0,
+"end": 875.0,
+"text": "and tidal volume by fractional CO2 content in mixed and expiratory gases, or FECO2."
+},
+{
+"start": 875.0,
+"end": 889.0,
+"text": "Therefore, these two are equal, so VA multiplied by FACO2 is equal to VT times by FECO2."
+},
+{
+"start": 889.0,
+"end": 901.0,
+"text": "We already said that VA equals VT minus VD, so this can be substituted into the equation and the ratio of dead space to tidal volume calculated."
+},
+{
+"start": 901.0,
+"end": 907.0,
+"text": "The normal range is 0.2 to 0.35."
+},
+{
+"start": 907.0,
+"end": 911.0,
+"text": "What is the work of breathing?"
+},
+{
+"start": 911.0,
+"end": 917.0,
+"text": "The work of breathing is the work required to move the lung and chest wall."
+},
+{
+"start": 917.0,
+"end": 924.0,
+"text": "In normal breathing, the muscles of inspiration do all the work and expiration is passive."
+},
+{
+"start": 924.0,
+"end": 933.0,
+"text": "The forces that have to be overcome to expand the lung are divided into elastic forces and non-elastic forces."
+},
+{
+"start": 933.0,
+"end": 940.0,
+"text": "The non-elastic forces are also called frictional forces and encompass airway and tissue resistance."
+},
+{
+"start": 940.0,
+"end": 946.0,
+"text": "Half of the work of the inspiratory muscles is in overcoming the non-elastic forces."
+},
+{
+"start": 946.0,
+"end": 954.0,
+"text": "The other half is in overcoming the elastic forces, which is then stored as potential energy in the lung tissue."
+},
+{
+"start": 954.0,
+"end": 965.0,
+"text": "This potential energy is released on expiration as the elastic tissue returns to its resting state and it is used to overcome frictional forces."
+},
+{
+"start": 966.0,
+"end": 975.0,
+"text": "In increased airways resistance, or increased respiratory rate, the work of expiration may exceed the potential energy stored,"
+},
+{
+"start": 975.0,
+"end": 980.0,
+"text": "so expiratory muscles are recruited and expiration becomes active."
+},
+{
+"start": 980.0,
+"end": 992.0,
+"text": "When the lung is inflated to larger volumes, or compliance is low, there will be more work required to overcome the elastic forces and so more energy stored at the end of inspiration."
+},
+{
+"start": 993.0,
+"end": 1002.0,
+"text": "The work done to overcome the non-elastic forces is lost as heat. This is increased in rapid respiratory rates or high airways resistance."
+},
+{
+"start": 1002.0,
+"end": 1011.0,
+"text": "The work of breathing can be demonstrated using pressure volume curves of the lung on inspiration and expiration."
+},
+{
+"start": 1011.0,
+"end": 1016.0,
+"text": "You should learn these pressure volume curves and the areas relevant to the work of breathing."
+},
+{
+"start": 1016.0,
+"end": 1021.0,
+"text": "Practice drawing and explaining them."
+},
+{
+"start": 1021.0,
+"end": 1025.0,
+"text": "How is alveolar ventilation controlled?"
+},
+{
+"start": 1025.0,
+"end": 1029.0,
+"text": "Alveolar ventilation is controlled by feedback loops."
+},
+{
+"start": 1029.0,
+"end": 1036.0,
+"text": "The system of control can be thought of in terms of a control center, which is the medullary respiratory center,"
+},
+{
+"start": 1036.0,
+"end": 1047.0,
+"text": "effectors, which are the respiratory muscles, and sensors feeding information to the central control, which are chemoreceptors and other types of receptor."
+},
+{
+"start": 1047.0,
+"end": 1054.0,
+"text": "The respiratory center lies in the ponds and medulla and consists of three groups of neurons."
+},
+{
+"start": 1054.0,
+"end": 1065.0,
+"text": "The medulla-resenter, in the reticular formation below the floor of the fourth ventricle, which has a dorsal respiratory group, thought to be responsible for inspiration,"
+},
+{
+"start": 1065.0,
+"end": 1071.0,
+"text": "and a largely dormant ventral group, thought to be responsible for exploration."
+},
+{
+"start": 1071.0,
+"end": 1080.0,
+"text": "The other two groups of neurons make up the apneustic center in the lower ponds and the pneumataxic center in the upper ponds."
+},
+{
+"start": 1080.0,
+"end": 1084.0,
+"text": "Their exact involvement in respiration is not clear."
+},
+{
+"start": 1084.0,
+"end": 1094.0,
+"text": "When the respiratory center is appropriately stimulated, it coordinates synchronized activity from the muscles of respiration, which are the diaphragm,"
+},
+{
+"start": 1094.0,
+"end": 1101.0,
+"text": "the intercostal muscles, the abdominal muscles, and the accessory muscles, such as sternocleidomastoid."
+},
+{
+"start": 1101.0,
+"end": 1108.0,
+"text": "These muscle groups increase their work and ventilation is increased appropriately."
+},
+{
+"start": 1108.0,
+"end": 1115.0,
+"text": "Tell me more about the chemoreceptors and other sources of input to the respiratory center."
+},
+{
+"start": 1115.0,
+"end": 1121.0,
+"text": "The afferent input into the respiratory center comes from a number of sources."
+},
+{
+"start": 1121.0,
+"end": 1124.0,
+"text": "Central chemoreceptors play an important role."
+},
+{
+"start": 1124.0,
+"end": 1130.0,
+"text": "They respond mostly to hydrogen ion concentration in brain extracellular fluid."
+},
+{
+"start": 1130.0,
+"end": 1135.0,
+"text": "This is influenced by arterial partial pressure of carbon dioxide."
+},
+{
+"start": 1135.0,
+"end": 1140.0,
+"text": "These chemoreceptors are situated near the ventral surface of the medulla."
+},
+{
+"start": 1140.0,
+"end": 1150.0,
+"text": "If ventilation is decreased, PA CO2 will rise and an increased amount of CO2 diffuses across the blood-brain barrier."
+},
+{
+"start": 1150.0,
+"end": 1158.0,
+"text": "This liberates more hydrogen ions, which diffuse into the extracellular fluid and stimulate the chemoreceptors."
+},
+{
+"start": 1158.0,
+"end": 1166.0,
+"text": "This process is enhanced by the vasodilatation that accompanies increased arterial pressures of carbon dioxide."
+},
+{
+"start": 1166.0,
+"end": 1177.0,
+"text": "Hydrogen ions and bicarbonate ions are unable to cross the blood-brain barrier, so it is increased PA CO2 that acts on central chemoreceptors."
+},
+{
+"start": 1178.0,
+"end": 1189.0,
+"text": "This is a very sensitive mechanism for increasing ventilation in response to raised CO2 because the pH of CSF is usually 7.32,"
+},
+{
+"start": 1189.0,
+"end": 1195.0,
+"text": "and there is less protein buffering than in plasma, so smaller pH changes are detected."
+},
+{
+"start": 1195.0,
+"end": 1203.0,
+"text": "In a chronically raised PA CO2, such as in COPD, compensatory changes occur,"
+},
+{
+"start": 1203.0,
+"end": 1208.0,
+"text": "and bicarbonate ions are actively transported across the blood-brain barrier."
+},
+{
+"start": 1208.0,
+"end": 1215.0,
+"text": "Peripheral chemoreceptors are situated in the carotid bodies and the aortic arch."
+},
+{
+"start": 1215.0,
+"end": 1219.0,
+"text": "The carotid bodies contain two types of glomer cells."
+},
+{
+"start": 1219.0,
+"end": 1225.0,
+"text": "Type I cells are rich in dopamine and are close to the end of the carotid sinus nerve."
+},
+{
+"start": 1225.0,
+"end": 1232.0,
+"text": "The glomer cells are affected by raised partial pressure of carbon dioxide and decreased pH."
+},
+{
+"start": 1232.0,
+"end": 1238.0,
+"text": "Although pH has no effect on the aortic arch chemoreceptors."
+},
+{
+"start": 1238.0,
+"end": 1244.0,
+"text": "Peripheral chemoreceptors also mount a response to low partial pressure of oxygen,"
+},
+{
+"start": 1244.0,
+"end": 1247.0,
+"text": "and are the only receptors responsible for this response."
+},
+{
+"start": 1247.0,
+"end": 1257.0,
+"text": "Overall, the peripheral chemoreceptors are only responsible for 20% of the body's response to a raised partial pressure of carbon dioxide,"
+},
+{
+"start": 1257.0,
+"end": 1260.0,
+"text": "with the rest being due to the central chemoreceptors."
+},
+{
+"start": 1260.0,
+"end": 1265.0,
+"text": "However, it is the peripheral chemoreceptors that act fastest."
+},
+{
+"start": 1265.0,
+"end": 1273.0,
+"text": "Other receptors that feed information to the respiratory center include lung stretch receptors in bronchial smooth muscle,"
+},
+{
+"start": 1273.0,
+"end": 1282.0,
+"text": "which transmit signals in the vagus with large amounts of distension causing an increased expiratory time and reduced respiratory rate."
+},
+{
+"start": 1282.0,
+"end": 1285.0,
+"text": "This is the herring bure reflex."
+},
+{
+"start": 1285.0,
+"end": 1295.0,
+"text": "Irritant receptors lie between airway epithelial cells and cause bronchoconstriction and hyperventilation in response to noxious gases."
+},
+{
+"start": 1295.0,
+"end": 1309.0,
+"text": "J or juxtapillary receptors are non-myelinated C fibers in the alveolar walls that respond to circulatory changes and can cause shallow, fast breathing and apnea."
+},
+{
+"start": 1309.0,
+"end": 1316.0,
+"text": "There are other receptors in the nose and upper airways that respond to mechanical and chemical stimuli."
+},
+{
+"start": 1316.0,
+"end": 1325.0,
+"text": "Joint and muscle receptors are also thought to influence ventilation by stimulation of the respiratory center when limbs move, such as in exercise."
+},
+{
+"start": 1325.0,
+"end": 1334.0,
+"text": "Arterial baron receptors decrease ventilation when they increase blood pressure, and pain and temperature receptors can also influence ventilation."
+},
+{
+"start": 1334.0,
+"end": 1344.0,
+"text": "To a certain degree, ventilation is under voluntary control from higher centers, and cortical input can override brainstem control centers."
+},
+{
+"start": 1344.0,
+"end": 1351.0,
+"text": "The limbic system and hypothalamus also have input in extreme emotional states."
+}
+]

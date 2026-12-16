@@ -1,0 +1,407 @@
+[
+{
+"start": 0.0,
+"end": 9.76,
+"text": "Oxygen measurement. How can we measure the fractional concentration of oxygen in a gas"
+},
+{
+"start": 9.76,
+"end": 17.96,
+"text": "mixture? Classify or die. When there are a number of techniques make sure you know most"
+},
+{
+"start": 17.96,
+"end": 22.64,
+"text": "about the commonest one and say this first in your list as this is the one the examiners"
+},
+{
+"start": 22.64,
+"end": 29.16,
+"text": "will probably expect you to know most about. The fractional concentration of oxygen in"
+},
+{
+"start": 29.16,
+"end": 35.32,
+"text": "a gas mixture can be measured using physical methods that are specific for oxygen measurement"
+},
+{
+"start": 35.32,
+"end": 42.48,
+"text": "and also using non-specific methods. Physical methods specific for oxygen measurement"
+},
+{
+"start": 42.48,
+"end": 53.72,
+"text": "include the clark or polarographic electrode, the fuel cell and paramagnetic analysis. Non-specific"
+},
+{
+"start": 53.72,
+"end": 59.12,
+"text": "methods for measuring the fractional concentration of any gas in a mixture include mass-specific"
+},
+{
+"start": 59.12,
+"end": 69.36,
+"text": "spectrometry. How does the clock polarographic electrode work? Draw a diagram as you are speaking."
+},
+{
+"start": 69.36,
+"end": 76.84,
+"text": "This will convey loads of information in a short space of time and demonstrate sound understanding."
+},
+{
+"start": 76.84,
+"end": 84.4,
+"text": "The clark electrode consists of a platinum cathode and a silver, silver chloride anode."
+},
+{
+"start": 84.4,
+"end": 90.2,
+"text": "The cathode and anode are suspended in a potassium chloride electrolyte solution and"
+},
+{
+"start": 90.2,
+"end": 96.44,
+"text": "the whole apparatus is enclosed in a cylinder which has a gas permeable plastic membrane covering"
+},
+{
+"start": 96.44,
+"end": 104.28,
+"text": "its end. A potential difference of 0.6 volts is applied between the electrodes and current"
+},
+{
+"start": 104.28,
+"end": 111.4,
+"text": "flow is measured. At the anode, silver reacts with the potassium chloride electrolyte solution"
+},
+{
+"start": 111.4,
+"end": 118.4,
+"text": "to produce silver chloride and liberate electrons. It's useful to write down the chemical reactions"
+},
+{
+"start": 118.4,
+"end": 125.52,
+"text": "taking place at the anode and cathode on your diagram. At the cathode, oxygen combines"
+},
+{
+"start": 125.52,
+"end": 133.92,
+"text": "with electrons and water to produce hydroxyl ions. The equation for this reaction is oxygen"
+},
+{
+"start": 133.92,
+"end": 143.0,
+"text": "plus four electrons plus two water molecules goes to four hydroxyl ions. This reaction"
+},
+{
+"start": 143.0,
+"end": 148.0,
+"text": "is the same as that occurring in the mitochondria of our cells at the end of the respiratory"
+},
+{
+"start": 148.0,
+"end": 154.44,
+"text": "chain. Therefore, the more oxygen there is available, the greater the number of electrons"
+},
+{
+"start": 154.44,
+"end": 160.4,
+"text": "that can be taken up at the cathode and the greater current flow in the circuit. So the"
+},
+{
+"start": 160.44,
+"end": 168.44,
+"text": "oxygen tension at the platinum cathode determines current flow through the cell. What are the"
+},
+{
+"start": 168.44,
+"end": 174.96,
+"text": "limitations of a clark electrode? There are a number of limitations with a clark"
+},
+{
+"start": 174.96,
+"end": 182.28,
+"text": "electrode. Firstly, the electrode is temperature sensitive and should be kept at 37 degrees"
+},
+{
+"start": 182.28,
+"end": 188.44,
+"text": "c. The plastic membrane covering the end of the electrode can easily become blocked with"
+},
+{
+"start": 188.44,
+"end": 195.44,
+"text": "protein deposits from blood samples. It may also be contaminated or punctured and therefore"
+},
+{
+"start": 195.44,
+"end": 202.76,
+"text": "needs to be checked and replaced regularly. In the presence of halothane, the clark electrode"
+},
+{
+"start": 202.76,
+"end": 209.08,
+"text": "can give false high readings for the oxygen tension in a gas sample. But this can be avoided"
+},
+{
+"start": 209.08,
+"end": 214.08,
+"text": "by using an electrode membrane that is impermeable to halothane."
+},
+{
+"start": 215.08,
+"end": 222.08,
+"text": "How is the clark electrode calibrated? It is calibrated using standard gas mixtures."
+},
+{
+"start": 224.08,
+"end": 231.08,
+"text": "How does a fuel cell work? The fuel cell works in a similar manner to the clark electrode,"
+},
+{
+"start": 231.08,
+"end": 239.08,
+"text": "but it produces its own potential difference, hence its name. Essentially, the fuel cell consists"
+},
+{
+"start": 239.08,
+"end": 245.32,
+"text": "of a lead anode and a gold mesh cathode, which are suspended in a potassium hydroxide"
+},
+{
+"start": 245.32,
+"end": 252.72,
+"text": "electrolyte solution. The anode and cathode are connected in a circuit that also contains"
+},
+{
+"start": 252.72,
+"end": 259.72,
+"text": "a sensor and a display. The whole apparatus is enclosed in a cylinder with an oxygen permeable"
+},
+{
+"start": 259.72,
+"end": 266.48,
+"text": "membrane covering its end. Again, it is useful to draw a basic diagram"
+},
+{
+"start": 266.48,
+"end": 273.48,
+"text": "of the fuel cell and annotate with the chemical reactions occurring at each electrode."
+},
+{
+"start": 273.48,
+"end": 280.28,
+"text": "At the anode, lead combines with hydroxyl ions from the potassium hydroxide electrolyte solution"
+},
+{
+"start": 280.28,
+"end": 287.52,
+"text": "to produce lead oxide, water and liberate electrons. The equation for this reaction"
+},
+{
+"start": 287.52,
+"end": 299.52,
+"text": "is lead plus two hydroxyl ions goes to lead oxide plus two water molecules plus two electrons."
+},
+{
+"start": 299.52,
+"end": 307.52,
+"text": "At the cathode, oxygen combines with these electrons and water to produce hydroxyl ions."
+},
+{
+"start": 307.52,
+"end": 314.52,
+"text": "The equation for this reaction is oxygen plus four electrons plus two water molecules goes"
+},
+{
+"start": 314.52,
+"end": 323.52,
+"text": "to four hydroxyl ions. This generates a flow of electrons or current through the circuit,"
+},
+{
+"start": 323.52,
+"end": 329.52,
+"text": "which is proportional to the partial pressure of oxygen in the gas sample. If more oxygen"
+},
+{
+"start": 329.52,
+"end": 337.52,
+"text": "is available, more electrons will be taken up by the cathode. The fuel cell therefore"
+},
+{
+"start": 337.52,
+"end": 346.52,
+"text": "produces its own voltage and acts like a battery. However, like any other battery, its shelf life is limited."
+},
+{
+"start": 346.52,
+"end": 353.52,
+"text": "This largely depends on the duration of exposure of the fuel cell to oxygen."
+},
+{
+"start": 363.52,
+"end": 367.52,
+"text": "How do you calibrate a fuel cell?"
+},
+{
+"start": 367.52,
+"end": 379.52,
+"text": "A fuel cell is calibrated for 21% oxygen by exposing it to room air. It is then exposed to 100% oxygen."
+},
+{
+"start": 379.52,
+"end": 383.52,
+"text": "What are the advantages of a fuel cell?"
+},
+{
+"start": 383.52,
+"end": 387.52,
+"text": "It is compact and does not require a power supply."
+},
+{
+"start": 387.52,
+"end": 392.52,
+"text": "What are the disadvantages of a fuel cell?"
+},
+{
+"start": 392.52,
+"end": 406.52,
+"text": "There are a number of disadvantages with a fuel cell. Firstly, it has a relatively slow response time in the region of 20 seconds and cannot be used for breath by breath analysis."
+},
+{
+"start": 406.52,
+"end": 418.52,
+"text": "It has a limited lifespan of around 6 to 12 months and its accuracy may be affected by nitrous oxide unless special cells are used."
+},
+{
+"start": 418.52,
+"end": 424.52,
+"text": "What is the principle employed in a paramagnetic oxygen analyzer?"
+},
+{
+"start": 424.52,
+"end": 430.52,
+"text": "Each oxygen molecule contains two unpaired electrons in its outer shell."
+},
+{
+"start": 430.52,
+"end": 436.52,
+"text": "As a result of this, oxygen is attracted towards a magnetic field."
+},
+{
+"start": 436.52,
+"end": 448.52,
+"text": "Substances attracted towards a magnetic field are referred to as paramagnetic whereas those repelled by a magnetic field are referred to as diamagnetic."
+},
+{
+"start": 448.52,
+"end": 455.52,
+"text": "Nitrogen and most other gases employed in anesthesia are weakly diamagnetic."
+},
+{
+"start": 455.52,
+"end": 464.52,
+"text": "However, oxygen and nitric oxide are paramagnetic due to the unpaired electrons in the outer shells of these molecules."
+},
+{
+"start": 464.52,
+"end": 472.52,
+"text": "This principle can be employed in measuring the fractional concentration of oxygen in a gas mixture."
+},
+{
+"start": 472.52,
+"end": 477.52,
+"text": "How does a paramagnetic oxygen analyzer work?"
+},
+{
+"start": 477.52,
+"end": 482.52,
+"text": "Once again, it is very helpful if you can draw a basic diagram."
+},
+{
+"start": 482.52,
+"end": 492.52,
+"text": "Essentially, a paramagnetic oxygen analyzer contains two nitrogen-filled glass spheres in a gas-tight chamber."
+},
+{
+"start": 492.52,
+"end": 498.52,
+"text": "These are joined by a bar which is suspended on a vertical wire within a magnetic field."
+},
+{
+"start": 498.52,
+"end": 505.52,
+"text": "As oxygen is introduced into the analyzer, it is attracted towards the magnetic field."
+},
+{
+"start": 505.52,
+"end": 513.52,
+"text": "This causes displacement of the glass spheres which in turn rotates the bar against the torque of the wire."
+},
+{
+"start": 513.52,
+"end": 521.52,
+"text": "The degree of rotation of the bar is proportional to the number of oxygen molecules present."
+},
+{
+"start": 521.52,
+"end": 528.52,
+"text": "This may be measured by observing the deflection of a beam of light reflected by a mirror mounted on the wire"
+},
+{
+"start": 528.52,
+"end": 537.52,
+"text": "or by measuring the current required to prevent rotation when passing through a coil mounted on the bar."
+},
+{
+"start": 537.52,
+"end": 542.52,
+"text": "What are the advantages of a paramagnetic oxygen analyzer?"
+},
+{
+"start": 542.52,
+"end": 548.52,
+"text": "The newer paramagnetic oxygen analyzers are very accurate and highly sensitive."
+},
+{
+"start": 548.52,
+"end": 557.52,
+"text": "This is because they have an alternating magnetic field at a frequency of 110 Hz and a reference chamber."
+},
+{
+"start": 557.52,
+"end": 567.52,
+"text": "The membrane which vibrates between the two chambers produces an acoustic alternating pressure wave which is calibrated against gas concentration."
+},
+{
+"start": 567.52,
+"end": 578.52,
+"text": "These features make the newer devices much less prone to drift and to error due to small pressure changes and also give a faster response time."
+},
+{
+"start": 578.52,
+"end": 584.52,
+"text": "They have a rapid response time allowing breath to breath oxygen analysis."
+},
+{
+"start": 584.52,
+"end": 591.52,
+"text": "Therefore both inspired and expired oxygen concentrations can be measured."
+},
+{
+"start": 591.52,
+"end": 596.52,
+"text": "What are the disadvantages of a paramagnetic oxygen analyzer?"
+},
+{
+"start": 596.52,
+"end": 605.52,
+"text": "The accuracy of a paramagnetic analyzer may be affected by the presence of nitrous oxide or water vapor in the gas sample."
+},
+{
+"start": 605.52,
+"end": 613.52,
+"text": "Water vapor may be eliminated by passing the gas sample through silica gel before entering the analysis cell."
+}
+]

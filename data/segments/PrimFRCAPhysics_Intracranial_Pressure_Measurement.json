@@ -1,0 +1,767 @@
+[
+{
+"start": 0.0,
+"end": 5.48,
+"text": "Intracranial pressure measurement."
+},
+{
+"start": 5.48,
+"end": 11.36,
+"text": "This podcast is complemented by listening to the cerebral circulation, the blood brain barrier"
+},
+{
+"start": 11.36,
+"end": 14.92,
+"text": "and CSF production."
+},
+{
+"start": 14.92,
+"end": 19.36,
+"text": "What is the Monroe-Kelly doctrine?"
+},
+{
+"start": 19.36,
+"end": 24.6,
+"text": "The Monroe-Kelly doctrine states that the skull is a closed box, therefore any increase"
+},
+{
+"start": 24.6,
+"end": 30.28,
+"text": "in one of the components within it must result in a decrease in one of the other components"
+},
+{
+"start": 30.28,
+"end": 33.04,
+"text": "for the pressure to remain constant."
+},
+{
+"start": 33.04,
+"end": 38.68,
+"text": "A small increase in one of the components, without compensation, can produce large changes in"
+},
+{
+"start": 38.68,
+"end": 45.8,
+"text": "intracranial pressure, resulting in reduced blood flow to the brain and then hypoxia."
+},
+{
+"start": 45.8,
+"end": 51.36,
+"text": "The three components within the skull include 1.5 kilograms of brain tissue, which makes"
+},
+{
+"start": 51.36,
+"end": 60.92,
+"text": "up 80 to 85 percent, 50 to 120 mils of cerebral spinal fluid, CSF, which makes up 5 to 12"
+},
+{
+"start": 60.92,
+"end": 69.04,
+"text": "percent and 50 to 70 mils of blood, which makes up the remaining 5 to 7 percent."
+},
+{
+"start": 69.04,
+"end": 74.62,
+"text": "What is normal intracranial pressure, ICP?"
+},
+{
+"start": 74.62,
+"end": 80.0,
+"text": "Normal intracranial pressure is 8 to 12 millimeters of mercury when supine."
+},
+{
+"start": 80.0,
+"end": 85.32,
+"text": "Intra-cranial pressure is related directly to intratheracic pressure and has a normal"
+},
+{
+"start": 85.32,
+"end": 87.56,
+"text": "respiratory swing."
+},
+{
+"start": 87.56,
+"end": 95.12,
+"text": "It is increased by coughing, straining and positive end expiratory pressure."
+},
+{
+"start": 95.12,
+"end": 102.04,
+"text": "Please do a graph of the relationship between ICP and intracranial volume."
+},
+{
+"start": 102.04,
+"end": 105.28,
+"text": "Make sure you begin all graphs by labelling the axis."
+},
+{
+"start": 105.28,
+"end": 111.32,
+"text": "For this graph it will be ICP in millimeters of mercury on the y-axis and intracranial volume"
+},
+{
+"start": 111.32,
+"end": 112.84,
+"text": "on the x-axis."
+},
+{
+"start": 112.84,
+"end": 117.84,
+"text": "The graph should show a slow rise in pressure at first as the volume increases reflecting"
+},
+{
+"start": 117.84,
+"end": 120.52,
+"text": "initial intracranial compliance."
+},
+{
+"start": 120.52,
+"end": 125.56,
+"text": "The pressure then suddenly rises exponentially with a small increase in volume as the skull"
+},
+{
+"start": 125.56,
+"end": 129.24,
+"text": "can no longer accommodate it."
+},
+{
+"start": 129.24,
+"end": 134.96,
+"text": "What happens initially to compensate for a rise in ICP?"
+},
+{
+"start": 134.96,
+"end": 141.68,
+"text": "The principal buffers for increased volumes include both CSF and to a lesser extent blood"
+},
+{
+"start": 141.68,
+"end": 143.76,
+"text": "volume."
+},
+{
+"start": 143.76,
+"end": 147.36,
+"text": "Initially there is movement of CSF into the spinal canal."
+},
+{
+"start": 147.36,
+"end": 152.0,
+"text": "There is also an increase in the venous absorption of CSF."
+},
+{
+"start": 152.0,
+"end": 158.16,
+"text": "Venus sinuses are then compressed, reducing the total amount of blood present."
+},
+{
+"start": 158.16,
+"end": 162.76,
+"text": "Eventually these compensatory mechanisms will be overwhelmed."
+},
+{
+"start": 162.76,
+"end": 168.92,
+"text": "The rise in intracranial pressure will start to exceed cerebral perfusion pressure, CPP,"
+},
+{
+"start": 168.92,
+"end": 172.72,
+"text": "and impede cerebral blood flow."
+},
+{
+"start": 172.72,
+"end": 179.44,
+"text": "Unless cerebral perfusion pressure is increased or intracranial pressure reduced, this will"
+},
+{
+"start": 179.44,
+"end": 181.68,
+"text": "cause ischemia."
+},
+{
+"start": 181.68,
+"end": 183.76,
+"text": "Remember the equation."
+},
+{
+"start": 183.76,
+"end": 192.52,
+"text": "Cerebral perfusion pressure equals mean arterial pressure minus intracranial pressure."
+},
+{
+"start": 192.52,
+"end": 197.56,
+"text": "What are the clinical features of a raised ICP?"
+},
+{
+"start": 197.56,
+"end": 203.68,
+"text": "The signs and symptoms of raised intracranial pressure include headache, nausea and vomiting,"
+},
+{
+"start": 203.68,
+"end": 207.36,
+"text": "papilladema and reduced consciousness."
+},
+{
+"start": 207.36,
+"end": 212.12,
+"text": "In addition, infants may have a bulging fontanelle."
+},
+{
+"start": 212.12,
+"end": 216.52,
+"text": "Symptoms are usually worse first thing in the morning and exacerbated by bending down"
+},
+{
+"start": 216.52,
+"end": 218.92,
+"text": "or straining."
+},
+{
+"start": 218.92,
+"end": 224.08,
+"text": "In severe cases, raised intracranial pressure causes cerebral herniation."
+},
+{
+"start": 224.08,
+"end": 229.96,
+"text": "This most commonly affects the brainstem which is forced out through the frame and magnum."
+},
+{
+"start": 229.96,
+"end": 234.08,
+"text": "This stretches the cranial nerves and coning occurs."
+},
+{
+"start": 234.08,
+"end": 239.68,
+"text": "This causes hypertension and bradycardia, referred to as the cushing reflex, and is"
+},
+{
+"start": 239.68,
+"end": 242.68,
+"text": "a pre-terminal sign."
+},
+{
+"start": 242.68,
+"end": 248.16,
+"text": "Once the body is no longer able to maintain the cushing reflex, hypotension, apnea and"
+},
+{
+"start": 248.16,
+"end": 254.4,
+"text": "fixed dilated pupils will follow inevitably, resulting in death."
+},
+{
+"start": 254.4,
+"end": 258.64,
+"text": "What are the causes of raised ICP?"
+},
+{
+"start": 258.64,
+"end": 264.08,
+"text": "This can be caused by an increase in the amount of one or more of the three components."
+},
+{
+"start": 264.08,
+"end": 270.44,
+"text": "It can be due to an increase in CSF resulting from blockage, obstruction to absorption or"
+},
+{
+"start": 270.44,
+"end": 272.32,
+"text": "overproduction."
+},
+{
+"start": 272.32,
+"end": 274.96,
+"text": "This is termed hydrocephalus."
+},
+{
+"start": 274.96,
+"end": 278.44,
+"text": "The brain tissue itself can swell and cause mass effect."
+},
+{
+"start": 278.44,
+"end": 284.8,
+"text": "This can be caused by a tumour, edema, contusions or abscesses."
+},
+{
+"start": 284.8,
+"end": 289.72,
+"text": "It can be due to an increase in blood from hemorrhage or venous obstruction."
+},
+{
+"start": 289.72,
+"end": 296.64,
+"text": "Hemorrhage can be extra-dural, sub-dural, subarachnoid or intracereable in location."
+},
+{
+"start": 296.64,
+"end": 301.8,
+"text": "Venous obstruction can be caused by venous sinus thrombrosis."
+},
+{
+"start": 301.8,
+"end": 307.16,
+"text": "There is also a condition called benign intracranial hypertension, which causes raised intracranial"
+},
+{
+"start": 307.16,
+"end": 311.12,
+"text": "pressure of unknown cause."
+},
+{
+"start": 311.12,
+"end": 317.12,
+"text": "What non-pharmacological methods are used to reduce ICP?"
+},
+{
+"start": 317.12,
+"end": 319.04,
+"text": "This is a key question."
+},
+{
+"start": 319.04,
+"end": 323.8,
+"text": "Try to work through your management logically so that you don't miss anything else."
+},
+{
+"start": 323.8,
+"end": 330.28,
+"text": "It may help to think about what you do when you get ready to transfer a head injury patient."
+},
+{
+"start": 330.28,
+"end": 335.0,
+"text": "The principles of treating raised intracranial pressure are to maintain oxygenation to the"
+},
+{
+"start": 335.0,
+"end": 339.48,
+"text": "brain tissue and prevent secondary brain injury."
+},
+{
+"start": 339.48,
+"end": 343.52,
+"text": "Treatment should therefore be aimed at both decreasing intracranial pressure and optimizing"
+},
+{
+"start": 343.52,
+"end": 346.12,
+"text": "cerebral perfusion pressure."
+},
+{
+"start": 346.12,
+"end": 351.64,
+"text": "A raised intracranial pressure can be reduced with careful attention to ventilation, drainage"
+},
+{
+"start": 351.64,
+"end": 353.6,
+"text": "and posture."
+},
+{
+"start": 353.6,
+"end": 360.28,
+"text": "In certain cases, immediate neurosurgery may be the only definite treatment, so prompt"
+},
+{
+"start": 360.28,
+"end": 365.68,
+"text": "diagnosis is crucial in all neurological emergencies."
+},
+{
+"start": 365.68,
+"end": 374.0,
+"text": "Ventilation should aim to maintain PCO2 at low to normal levels between 4.5 to 5 kilopascals."
+},
+{
+"start": 374.0,
+"end": 379.2,
+"text": "This causes vasoconstriction, thus reducing intracranial pressure."
+},
+{
+"start": 379.2,
+"end": 382.6,
+"text": "This is best achieved by increasing the respiratory rate."
+},
+{
+"start": 382.6,
+"end": 388.88,
+"text": "However, hypocapnea should be avoided as it can result in inadequate oxygen delivery"
+},
+{
+"start": 388.88,
+"end": 390.72,
+"text": "to the brain."
+},
+{
+"start": 390.72,
+"end": 397.12,
+"text": "This is because hypotension causes cerebral vasoconstriction."
+},
+{
+"start": 397.12,
+"end": 401.16,
+"text": "Optimum venous drainage should be ensured by keeping the head in the midline position,"
+},
+{
+"start": 401.16,
+"end": 408.48,
+"text": "nursing the patient at 30 degrees head up and removing tight-fitting tube ties and net collars."
+},
+{
+"start": 408.48,
+"end": 413.88,
+"text": "Prevent respiratory pressure should only be used when absolutely necessary for improving"
+},
+{
+"start": 413.88,
+"end": 418.8,
+"text": "oxygenation as it can impede venous drainage."
+},
+{
+"start": 418.8,
+"end": 424.16,
+"text": "Cooling has been advocated in order to reduce cerebral metabolic rate but has not been"
+},
+{
+"start": 424.16,
+"end": 429.4,
+"text": "shown to improve mortality in patients with raised intracranial pressure and is therefore"
+},
+{
+"start": 429.4,
+"end": 434.72,
+"text": "not recommended unless patients are pyrexial."
+},
+{
+"start": 434.72,
+"end": 438.28,
+"text": "Cerebral perfusion pressure should be maintained at all times."
+},
+{
+"start": 438.28,
+"end": 443.44,
+"text": "In some cases of raised intracranial pressure, the patient's autonomic system will stimulate"
+},
+{
+"start": 443.44,
+"end": 447.52,
+"text": "the cardiovascular system and increase the mean arterial pressure."
+},
+{
+"start": 447.52,
+"end": 454.28,
+"text": "However, in most cases, the mean arterial pressure needs to be maintained by the use of vasoactive"
+},
+{
+"start": 454.28,
+"end": 457.56,
+"text": "substances and adequate hydration."
+},
+{
+"start": 457.56,
+"end": 462.04,
+"text": "The most commonly used agent is noradrenaline."
+},
+{
+"start": 462.04,
+"end": 467.28,
+"text": "Surgery should always be considered when there is a rise in intracranial pressure, even where"
+},
+{
+"start": 467.28,
+"end": 472.28,
+"text": "this surgery has previously not been deemed appropriate, as new problems such as hydrocephalus"
+},
+{
+"start": 472.28,
+"end": 474.12,
+"text": "can develop."
+},
+{
+"start": 474.12,
+"end": 480.52,
+"text": "The main surgical interventions include surgical decompression of hematomas or abscesses, debulking"
+},
+{
+"start": 480.52,
+"end": 488.72,
+"text": "of tumours, drainage of CSF, and in extreme cases, craniectomy."
+},
+{
+"start": 498.16,
+"end": 503.52,
+"text": "What are the effects of anesthetic agents on ICP?"
+},
+{
+"start": 503.52,
+"end": 507.64,
+"text": "Many anesthetic drugs are used to control intracranial pressure."
+},
+{
+"start": 507.64,
+"end": 512.92,
+"text": "Intravenous induction agents such as propofol, itomidate, and thiopentone cause a dose-dependent"
+},
+{
+"start": 512.92,
+"end": 520.56,
+"text": "decrease in intracereable pressure, cerebral blood flow, and cerebral metabolic rate."
+},
+{
+"start": 520.56,
+"end": 525.48,
+"text": "Intravenal is the most commonly used with thiopentone only being used in refractory"
+},
+{
+"start": 525.48,
+"end": 528.96,
+"text": "rises in intracranial pressure."
+},
+{
+"start": 528.96,
+"end": 535.04,
+"text": "Bentodiazepines decrease cerebral metabolic rate and blood flow, but do not markedly"
+},
+{
+"start": 535.04,
+"end": 538.08,
+"text": "alter intracranial pressure."
+},
+{
+"start": 538.08,
+"end": 544.08,
+"text": "Opiates do not decrease intracranial pressure, but in large doses decrease cerebral metabolic"
+},
+{
+"start": 544.08,
+"end": 546.64,
+"text": "rate."
+},
+{
+"start": 546.64,
+"end": 551.4,
+"text": "Remuscular blockers do not alter intracranial pressure, but are useful when intracranial"
+},
+{
+"start": 551.4,
+"end": 556.04,
+"text": "pressure is exacerbated by coughing or straining."
+},
+{
+"start": 556.04,
+"end": 561.08,
+"text": "Sucksimethonium causes a transient increase in intracranial pressure which can be attenuated"
+},
+{
+"start": 561.08,
+"end": 564.64,
+"text": "by intravenous anesthetic drugs."
+},
+{
+"start": 564.64,
+"end": 571.0,
+"text": "Volatile anesthetics increase intracranial pressure due to cerebral vasodilatation, although this"
+},
+{
+"start": 571.0,
+"end": 575.8,
+"text": "is slightly offset by a reduction in cerebral metabolic rate."
+},
+{
+"start": 575.8,
+"end": 582.06,
+"text": "They are therefore best avoided in neurosurgery, however they can be used at very low doses"
+},
+{
+"start": 582.06,
+"end": 585.48,
+"text": "with a mac of less than one."
+},
+{
+"start": 585.48,
+"end": 592.12,
+"text": "Nitrous oxide causes both vasodilatation and increases cerebral metabolic rate and therefore"
+},
+{
+"start": 592.12,
+"end": 595.4,
+"text": "increases intracranial pressure."
+},
+{
+"start": 595.4,
+"end": 603.56,
+"text": "Ketamine also increases cerebral metabolic rate and intracranial pressure and is not used."
+},
+{
+"start": 603.56,
+"end": 608.84,
+"text": "How does manitol help reduce ICP?"
+},
+{
+"start": 608.84,
+"end": 611.12,
+"text": "Manitol is an osmotic diuretic."
+},
+{
+"start": 611.12,
+"end": 617.2,
+"text": "It is filtered and not reabsorbed by the kidney and therefore causes a diuresis."
+},
+{
+"start": 617.2,
+"end": 622.12,
+"text": "This has the knock effect of withdrawing water from the intracellular fluid and interstitial"
+},
+{
+"start": 622.12,
+"end": 625.8,
+"text": "spaces, thus reducing brain volume."
+},
+{
+"start": 625.8,
+"end": 633.68,
+"text": "It also acts as a free radical scavenger and reduces cerebospinal fluid production."
+},
+{
+"start": 633.68,
+"end": 642.64,
+"text": "The recommended dose of manitol is 0.5 to 1 ml per kilogram of a 20% solution."
+},
+{
+"start": 642.64,
+"end": 648.68,
+"text": "What anti-convulsive is commonly used in patients with raised ICP?"
+},
+{
+"start": 648.68,
+"end": 651.96,
+"text": "Fenetone is often used to prevent convulsions."
+},
+{
+"start": 651.96,
+"end": 656.44,
+"text": "It is a membrane stabilizer which acts by decreasing sodium and calcium influx during"
+},
+{
+"start": 656.44,
+"end": 658.32,
+"text": "depolarization."
+},
+{
+"start": 658.32,
+"end": 662.92,
+"text": "It has a narrow therapeutic window and levels need to be checked regularly."
+},
+{
+"start": 662.92,
+"end": 668.84,
+"text": "It is an enzyme inducer and has many side effects which can be divided into idiosyncratic"
+},
+{
+"start": 668.84,
+"end": 671.6,
+"text": "and dose-related."
+},
+{
+"start": 671.6,
+"end": 678.44,
+"text": "Idiocentric side effects include gum hyperplasia, herseutism, acne, blood dyscrasias and dose-related"
+},
+{
+"start": 678.44,
+"end": 687.52,
+"text": "side effects include hypotension, nausea and vomiting, headache, confusion and drowsiness."
+},
+{
+"start": 687.52,
+"end": 691.64,
+"text": "How can ICP be monitored?"
+},
+{
+"start": 691.64,
+"end": 694.8,
+"text": "Intracranial pressure is usually measured continuously."
+},
+{
+"start": 694.8,
+"end": 699.84,
+"text": "Ideally this is done in conjunction with mean arterial pressure so that a derived reading"
+},
+{
+"start": 699.84,
+"end": 704.44,
+"text": "of several perfusion pressure can be continuously displayed."
+},
+{
+"start": 704.44,
+"end": 707.32,
+"text": "It may be measured in a number of ways."
+},
+{
+"start": 707.32,
+"end": 715.16,
+"text": "An extra-dural fiber-optic probe can be inserted between the dura and the skull via a burhole."
+},
+{
+"start": 715.16,
+"end": 721.12,
+"text": "The advantages of this method is that it is easy to position and has a low infection rate."
+},
+{
+"start": 721.12,
+"end": 727.8,
+"text": "However, CSF drainage is not possible and it is liable to drift."
+},
+{
+"start": 727.8,
+"end": 730.48,
+"text": "A subarachnoid bolt can be used."
+},
+{
+"start": 730.48,
+"end": 736.32,
+"text": "This is also inserted via a burhole, it is easy to position and is more accurate but"
+},
+{
+"start": 736.32,
+"end": 739.92,
+"text": "it has high infection rates."
+},
+{
+"start": 739.92,
+"end": 745.0,
+"text": "An external ventricular drain can be inserted during craniotomy."
+},
+{
+"start": 745.0,
+"end": 752.08,
+"text": "This allows both the drainage of CSF and can be transduced to measure intracranial pressure."
+},
+{
+"start": 752.08,
+"end": 759.44,
+"text": "It is associated with infection rates in the range of 3 to 5 percent which is considerably"
+},
+{
+"start": 759.44,
+"end": 762.88,
+"text": "higher than other measures."
+},
+{
+"start": 762.88,
+"end": 770.0,
+"text": "The most commonly used device is the fiber-optic probe except where drainage of CSF is required"
+},
+{
+"start": 770.0,
+"end": 773.48,
+"text": "when an external ventricular drain is inserted."
+}
+]

@@ -1,0 +1,797 @@
+[
+{
+"start": 0.0,
+"end": 13.16,
+"text": "This is always a difficult topic, and one which many candidates fear. However, it is"
+},
+{
+"start": 13.16,
+"end": 17.72,
+"text": "incredibly important you know it. You will gain more from this podcast if you have a"
+},
+{
+"start": 17.72,
+"end": 22.92,
+"text": "good image of the well-documented left ventricular and aortic pressure curves in your head when"
+},
+{
+"start": 22.92,
+"end": 36.72,
+"text": "listening. Describe the cardiac cycle. Remember, be logical. Start at the beginning and move"
+},
+{
+"start": 36.72,
+"end": 42.32,
+"text": "through the cycle in a well-structured logical manner. It is imperative that you draw a diagram"
+},
+{
+"start": 42.32,
+"end": 48.08,
+"text": "as you talk through the cycle. Remember to make your diagram big enough to be clear and easily"
+},
+{
+"start": 48.08,
+"end": 56.8,
+"text": "interpreted. Always label the axes and include an appropriate scale. The cardiac cycle describes"
+},
+{
+"start": 56.8,
+"end": 62.64,
+"text": "the events that occur during one heartbeat. There are two phases, diastole and sisterly."
+},
+{
+"start": 62.64,
+"end": 72.92,
+"text": "Diastole can be further divided into four stages, isovolumetric relaxation, rapid ventricular filling,"
+},
+{
+"start": 73.64,
+"end": 83.88,
+"text": "slow ventricular filling and atrial contraction. Cysterly has two stages, isovolumetric contraction"
+},
+{
+"start": 83.88,
+"end": 92.44,
+"text": "and ejection. The start of the cycle is generally accepted to be towards the end of diastole when"
+},
+{
+"start": 92.44,
+"end": 99.84,
+"text": "the atrial and ventricular pressures are both low and the whole heart is relaxed. The atrial"
+},
+{
+"start": 99.84,
+"end": 104.72,
+"text": "pressures are slightly higher than ventricular pressure, so the atrial ventricular valves"
+},
+{
+"start": 104.72,
+"end": 111.32,
+"text": "are open and blood flows slowly from the atrial to the ventricle. This is called the"
+},
+{
+"start": 111.32,
+"end": 118.4,
+"text": "slow ventricular filling phase. During diastole, the pressure in the aorta and the pulmonary"
+},
+{
+"start": 118.4,
+"end": 126.6,
+"text": "vessels slowly decreases as blood moves into the vascular system. In late diastole, the"
+},
+{
+"start": 126.64,
+"end": 133.4,
+"text": "sino atrial node discharges and initiates atrial cysterly. This is shown as the P-wave"
+},
+{
+"start": 133.4,
+"end": 140.92,
+"text": "on the ECG. During atrial cysterly, the atrial contracts and forces the remainder of the blood"
+},
+{
+"start": 140.92,
+"end": 148.92,
+"text": "from the atrial into the ventricle, producing a small rise in ventricular pressure. At rest,"
+},
+{
+"start": 148.92,
+"end": 155.08,
+"text": "atrial contraction only contributes to one-fifth of ventricular pressure filling because 80%"
+},
+{
+"start": 155.08,
+"end": 161.8,
+"text": "is already passed into the ventricle due to venous pressure. There are no valves in"
+},
+{
+"start": 161.8,
+"end": 168.36,
+"text": "superior and inferior vena cava, so when the atrium contracts, there is a small pressure"
+},
+{
+"start": 168.36,
+"end": 177.8,
+"text": "wave in the great veins. This is called the a-wave on the CVP trace. End diastolic ventricular"
+},
+{
+"start": 177.8,
+"end": 187.44,
+"text": "volume is 130 mils when standing and 160 mils when lying. The end diastolic pressure is"
+},
+{
+"start": 187.44,
+"end": 194.44,
+"text": "less than 10 millimetres of mercury and is higher in the left than the right ventricle."
+},
+{
+"start": 194.44,
+"end": 202.88,
+"text": "At the beginning of cysterly, the ventricles contract and ventricular pressure rises dramatically,"
+},
+{
+"start": 202.88,
+"end": 208.56,
+"text": "producing the atrial ventricular valves to close, producing the first heart sound. The"
+},
+{
+"start": 208.56,
+"end": 216.72,
+"text": "onset of ventricular cystly is at the same time as the a-wave of the ECG. Whilst the pressure"
+},
+{
+"start": 216.72,
+"end": 221.68,
+"text": "within the ventricle is still developing, there is a period when the atrial ventricular and"
+},
+{
+"start": 221.68,
+"end": 228.0,
+"text": "semilunar valves are closed. As the pressure in the air-water and pulmonary arteries is still"
+},
+{
+"start": 228.0,
+"end": 234.96,
+"text": "greater than that of the ventricles. This is called the izo volumetric contraction,"
+},
+{
+"start": 235.76,
+"end": 242.16,
+"text": "as the volume of blood in the ventricle does not change. During this phase, blood is forced"
+},
+{
+"start": 242.16,
+"end": 249.44,
+"text": "against the AV valve and it bulges back into the atria. This produces the C-wave in the atrial"
+},
+{
+"start": 249.44,
+"end": 256.4,
+"text": "pressure wave. Eventually, the pressure in the ventricles exceeds the pressure in the"
+},
+{
+"start": 256.4,
+"end": 261.52,
+"text": "a-water and the pulmonary arteries, so the semilunar valves open and blood is ejected."
+},
+{
+"start": 262.72,
+"end": 269.36,
+"text": "Aortic pressure rises from a diastolic low of 80 millimetres of mercury to 120 millimetres"
+},
+{
+"start": 269.36,
+"end": 275.84,
+"text": "of mercury during left ventricular cysterly. Pulmonary artery pressure rises from 8 millimetres"
+},
+{
+"start": 275.84,
+"end": 282.0,
+"text": "of mercury during diastly to 25 millimetres of mercury at cysterly during right ventricular"
+},
+{
+"start": 282.08,
+"end": 288.72,
+"text": "ejection. The flow from the ventricles is initially very rapid, but as the contraction"
+},
+{
+"start": 288.72,
+"end": 296.8,
+"text": "wanes, ejection is reduced. In late cysterly, the ventricles repolarize and begin to relax."
+},
+{
+"start": 297.68,
+"end": 304.4,
+"text": "This forms the T-wave on the ECG. The pressure in the ventricle is soon less than that in the aorta"
+},
+{
+"start": 304.96,
+"end": 309.84,
+"text": "and pulmonary arteries, but the blood continues to flow out of the ventricle because of the"
+},
+{
+"start": 309.92,
+"end": 316.64,
+"text": "momentum created during the rapid ejection phase. Eventually, the flow briefly reverses"
+},
+{
+"start": 316.64,
+"end": 323.76,
+"text": "forcing the semilunar valves to close and the second heartbeat. At this point, there is a"
+},
+{
+"start": 323.76,
+"end": 329.2,
+"text": "slight increase in the aortic pressure called the dichrotic notch. The amount of blood ejected"
+},
+{
+"start": 329.2,
+"end": 335.36,
+"text": "is called the stroke volume. This is normally 70 mils, with 60 mils remaining in the ventricle."
+},
+{
+"start": 336.16,
+"end": 341.92,
+"text": "The ejection fraction is the stroke volume divided by the end diastolic ventricular volume."
+},
+{
+"start": 343.36,
+"end": 350.56,
+"text": "In this case, it would be 70 over 130. During the rapid ejection phase of ventricular systerly,"
+},
+{
+"start": 350.56,
+"end": 356.72,
+"text": "the pressures in the atria drop to zero or negative values. This is because the ventricular"
+},
+{
+"start": 356.72,
+"end": 363.68,
+"text": "contraction pulls the atria ventricular valve downwards and consequently lengthens and increases"
+},
+{
+"start": 363.76,
+"end": 369.92,
+"text": "the volume of the atria. After this, the pressure in the atria gradually rises as blood is returned"
+},
+{
+"start": 369.92,
+"end": 377.84,
+"text": "from the systemic circulation. Closure of the aortic and pulmonary valves marks the end"
+},
+{
+"start": 377.84,
+"end": 385.28,
+"text": "of ventricular systerly and the ventricle rapidly relaxes. Initially, the atria ventricular valves"
+},
+{
+"start": 385.28,
+"end": 392.16,
+"text": "remain closed as the pressure in the ventricles is still higher than the atrium. This phase is called"
+},
+{
+"start": 392.24,
+"end": 399.04,
+"text": "isovolumetric relaxation. Meanwhile, the atrial pressure gradually increases"
+},
+{
+"start": 399.04,
+"end": 405.12,
+"text": "due to filling from the great veins. When the ventricles have relaxed sufficiently that the"
+},
+{
+"start": 405.12,
+"end": 410.32,
+"text": "pressure in the ventricles is less than that of the atria, the AV valves open and"
+},
+{
+"start": 410.32,
+"end": 417.28,
+"text": "loved moves rapidly into the ventricles down the pressure gradient. This is the rapid ventricular"
+},
+{
+"start": 417.28,
+"end": 425.28,
+"text": "filling phase of diastole. Describe the left ventricular pressure curve."
+},
+{
+"start": 429.12,
+"end": 433.28,
+"text": "This is a similar question but we felt it would be helpful for you to listen to the answers"
+},
+{
+"start": 433.28,
+"end": 439.28,
+"text": "of this question too as it is often asked. Candidates often get confused between pressure"
+},
+{
+"start": 439.28,
+"end": 445.44,
+"text": "time curves and pressure volume loop. Remember to listen carefully to the question again you"
+},
+{
+"start": 445.44,
+"end": 447.6,
+"text": "must draw a diagram when answering this question."
+},
+{
+"start": 451.12,
+"end": 456.88,
+"text": "During diastole, the pressure in the ventricle is low. When the atrial contraction occurs there"
+},
+{
+"start": 456.88,
+"end": 461.76,
+"text": "is a small rise in ventricular pressure as blood is forced from the atria into the ventricle."
+},
+{
+"start": 463.2,
+"end": 467.68,
+"text": "At the onset of systerly, when the ventricles start to contract the pressure in the ventricles"
+},
+{
+"start": 467.68,
+"end": 474.8,
+"text": "rise rapidly although the pressure is still less than the aortic pressure so the aortic valve"
+},
+{
+"start": 474.8,
+"end": 480.64,
+"text": "remains closed. This phase of the cycle is called the isovolumetric ventricular contraction."
+},
+{
+"start": 481.76,
+"end": 487.12,
+"text": "Before long the pressure in the ventricle exceeds that of the aorta so the aortic valve opens and"
+},
+{
+"start": 487.12,
+"end": 493.44,
+"text": "blood is ejected into the aorta. Ventricular ejection consists of a rapid ejection phase"
+},
+{
+"start": 493.44,
+"end": 500.08,
+"text": "followed by a prolonged reduced ejection phase. In late systerly the ventricle repolarizes"
+},
+{
+"start": 500.16,
+"end": 506.72,
+"text": "and begins to relax so the pressure drops. When the pressure drops below the aortic pressure"
+},
+{
+"start": 507.36,
+"end": 512.56,
+"text": "initially blood continues to flow from the ventricle due to the momentum of the rapid ventricular"
+},
+{
+"start": 512.56,
+"end": 519.12,
+"text": "ejection phase. Before long the blood briefly changes direction and forces the aortic valve"
+},
+{
+"start": 519.12,
+"end": 525.52,
+"text": "closed. This symbolizes the end of systerly. The pressure in the ventricle continues to fall"
+},
+{
+"start": 525.52,
+"end": 531.84,
+"text": "during the isovolumetric ventricular relaxation phase of diastole. When the pressure in the"
+},
+{
+"start": 531.84,
+"end": 536.4,
+"text": "ventricle falls below that of the atria the atria ventricular valve opens."
+},
+{
+"start": 538.48,
+"end": 543.68,
+"text": "The pressure in the ventricle then rises alongside the rapid refilling of the ventricle."
+},
+{
+"start": 544.48,
+"end": 550.88,
+"text": "This is assisted by elastic recoil of the ventricle, virtually sucking the blood from the atrium into"
+},
+{
+"start": 550.88,
+"end": 559.76,
+"text": "the ventricle. Remember folks this material belongs to dr podcast limited and if you copy"
+},
+{
+"start": 559.76,
+"end": 564.8,
+"text": "it to sell it or distribute it on amongst your friends you'll be breaking the law and could be"
+},
+{
+"start": 564.8,
+"end": 573.36,
+"text": "prosecuted. How does the left ventricular pressure curve compare to the aortic pressure curve?"
+},
+{
+"start": 573.44,
+"end": 584.48,
+"text": "During diastole the aortic pressures slowly decline as blood flows from the aorta into the"
+},
+{
+"start": 584.48,
+"end": 591.04,
+"text": "systemic vascular system. At the end of diastole the pressure in the aorta is at its lowest at"
+},
+{
+"start": 591.04,
+"end": 596.88,
+"text": "80 millimetres of mercury. When the aortic valve opens at the beginning of the ventricular ejection"
+},
+{
+"start": 597.6,
+"end": 603.68,
+"text": "the aortic pressure rapidly increases to a pressure of about 120 millimetres of mercury"
+},
+{
+"start": 603.68,
+"end": 610.24,
+"text": "as blood flows from the ventricle into the aorta. In late sistli when the ventricle repolarizes"
+},
+{
+"start": 610.24,
+"end": 616.72,
+"text": "and begins to relax the pressure in the aorta also declines but is maintained by the elasticity"
+},
+{
+"start": 616.72,
+"end": 622.56,
+"text": "of the stretched arterial walls and the presence of peripheral resistance to flow by the arterials."
+},
+{
+"start": 623.52,
+"end": 628.4,
+"text": "When the pressure in the left ventricle drops below that of the aorta the aortic valve closes."
+},
+{
+"start": 629.92,
+"end": 635.36,
+"text": "The incisura is produced in the aortic waveform by the closure of the aortic valve."
+},
+{
+"start": 639.44,
+"end": 642.48,
+"text": "When do the aortic and mitral valves open and close?"
+},
+{
+"start": 643.36,
+"end": 652.48,
+"text": "The atria ventricular valve closes at the end of diastole when the pressure in the ventricle"
+},
+{
+"start": 652.48,
+"end": 658.32,
+"text": "exceeds the pressure in the atrium. There is then a short period called the isovolumetric ventricular"
+},
+{
+"start": 658.32,
+"end": 664.08,
+"text": "contraction when the AV and the semilunar valves are both closed. When the pressure in the"
+},
+{
+"start": 664.08,
+"end": 669.6,
+"text": "ventricle exceeds that of the aorta the aortic valve opens and blood is ejected from the ventricle"
+},
+{
+"start": 669.6,
+"end": 675.2,
+"text": "into the aorta. When the pressure in the aorta exceeds the pressure in the ventricle the aortic"
+},
+{
+"start": 675.2,
+"end": 681.68,
+"text": "valve will close again. Again there is a short period when both the mitral and the aortic valves"
+},
+{
+"start": 681.68,
+"end": 689.12,
+"text": "are closed. This is called the isovolumetric relaxation phase. When the ventricle is relaxed"
+},
+{
+"start": 689.12,
+"end": 694.16,
+"text": "to the extent that the pressure in the atria is higher than that of the ventricle the AV"
+},
+{
+"start": 694.56,
+"end": 698.24,
+"text": "valve will again open. This induces atrial systole."
+},
+{
+"start": 702.32,
+"end": 704.72,
+"text": "Describe the pressure volume loop for the ventricle."
+},
+{
+"start": 709.28,
+"end": 714.4,
+"text": "Remember to listen carefully to the question and do not get confused between pressure volume loops"
+},
+{
+"start": 714.4,
+"end": 723.36,
+"text": "and pressure time curves. If the ventricular pressure is plotted against the volume a loop"
+},
+{
+"start": 723.36,
+"end": 729.12,
+"text": "is generated the area of which represents the work performed often called stroke work."
+},
+{
+"start": 730.56,
+"end": 736.4,
+"text": "In addition the pressure volume relationship at the end of systole reflects the contractile"
+},
+{
+"start": 736.4,
+"end": 741.52,
+"text": "properties of the ventricle. Whilst the pressure volume relationship at the end of diastole"
+},
+{
+"start": 742.08,
+"end": 746.08,
+"text": "depends on passive properties or the stiffness of the ventricle."
+},
+{
+"start": 746.96,
+"end": 755.2,
+"text": "The ventricular pressure volume curves have four segments. The isovolumetric contraction, ventricular"
+},
+{
+"start": 755.2,
+"end": 764.16,
+"text": "ejection, isovolumetric relaxation and diastolic ventricular filling. In a normal heart the"
+},
+{
+"start": 764.16,
+"end": 771.6,
+"text": "pressure volume loop is roughly rectangular for the left ventricle. At the end diastolic points"
+},
+{
+"start": 771.68,
+"end": 777.04,
+"text": "the atria ventricular and the aortic valves are closed so blood can either enter or leave the"
+},
+{
+"start": 777.04,
+"end": 784.48,
+"text": "ventricle. The ventricle begins to contract in the phase called isovolumetric contraction"
+},
+{
+"start": 785.28,
+"end": 790.8,
+"text": "increasing the pressure within the ventricle. When the aortic valve opens blood is ejected"
+},
+{
+"start": 790.8,
+"end": 796.56,
+"text": "from the ventricle into the aorta accompanied by a falling volume in the ventricle and initially"
+},
+{
+"start": 797.36,
+"end": 803.84,
+"text": "arise then fall in pressure. Maximum pressure in the left ventricle in the healthy heart"
+},
+{
+"start": 803.84,
+"end": 812.08,
+"text": "is about 120mm to mercury. After the aortic valve has closed the isovolumetric relaxation"
+},
+{
+"start": 812.08,
+"end": 818.72,
+"text": "phase occurs when the pressure in the ventricle dramatically falls. The flatter portion at the"
+},
+{
+"start": 818.72,
+"end": 824.64,
+"text": "base of the loop represents the rest of diastole. The rapid ventricular filling when the"
+},
+{
+"start": 824.72,
+"end": 831.68,
+"text": "atria ventricular waves valves open followed by the slow ventricular filling phase which causes"
+},
+{
+"start": 831.68,
+"end": 838.0,
+"text": "slow and steady increase in pressure and volume and then atria contraction which causes a further"
+},
+{
+"start": 838.0,
+"end": 844.72,
+"text": "increase in volume and pressure. Diastly ends in the end diastolic point with the closure of"
+},
+{
+"start": 844.72,
+"end": 851.2,
+"text": "the atria ventricular valve. The pressure volume loop in the right ventricle is more"
+},
+{
+"start": 851.2,
+"end": 858.0,
+"text": "triangular than the left. This is because contraction of the right ventricle is not synchronised"
+},
+{
+"start": 858.0,
+"end": 865.04,
+"text": "starting at the inflow tract and in a peristaltic manner reaching the outflow tract after delay"
+},
+{
+"start": 865.04,
+"end": 874.0,
+"text": "of 50ms. What happens to the pressure volume loop in an ischemic heart?"
+},
+{
+"start": 874.32,
+"end": 883.68,
+"text": "In ischemia the pressure volume loop appears to lean to the right. During the isovolumetric"
+},
+{
+"start": 883.68,
+"end": 889.12,
+"text": "contraction of cystole there is early lengthening of the ventricular fibres that is not normally seen."
+},
+{
+"start": 890.0,
+"end": 897.04,
+"text": "This is caused by bulging of the area of ischemic muscle. Hence during the isovolumetric contraction"
+},
+{
+"start": 897.04,
+"end": 903.36,
+"text": "not only does the pressure increase but the volume 2 is increased making the loop lean to the right."
+},
+{
+"start": 904.8,
+"end": 910.32,
+"text": "During the isovolumetric relaxation phase of diastly there is a post-systolic shortening of"
+},
+{
+"start": 910.32,
+"end": 915.52,
+"text": "the ventricular muscle fibres caused by active shortening or elastic recoil of the ventricle"
+},
+{
+"start": 915.52,
+"end": 921.04,
+"text": "with profound ischemia. This reduces the volume as well as the pressure within the ventricle."
+},
+{
+"start": 922.96,
+"end": 926.4,
+"text": "How is the pressure volume loop affected by an increase in preload?"
+},
+{
+"start": 928.88,
+"end": 933.04,
+"text": "First define preload. To show the examiner you have a good level of understanding."
+},
+{
+"start": 933.6,
+"end": 936.56,
+"text": "Then move on to describe how it affects the pressure volume loop."
+},
+{
+"start": 939.12,
+"end": 944.4,
+"text": "In the heart preload is defined as the end diastolic volume which is the volume that"
+},
+{
+"start": 944.4,
+"end": 951.68,
+"text": "produces the initial stretch of the markardium prior to its contraction. An increase in preload"
+},
+{
+"start": 951.68,
+"end": 957.36,
+"text": "increases the end diastolic volume which increases the end diastolic fiber length of the ventricular"
+},
+{
+"start": 957.36,
+"end": 964.48,
+"text": "muscle. This increases the velocity of the muscle shortening for a given afterload and"
+},
+{
+"start": 964.48,
+"end": 971.76,
+"text": "injects more blood from the ventricle. Thus for a constant contractility in afterload increasing"
+},
+{
+"start": 971.76,
+"end": 978.16,
+"text": "the preload increases the stroke volume. This makes the pressure volume loop wider than normal."
+},
+{
+"start": 978.96,
+"end": 981.68,
+"text": "The end systolic ventricular volume remains the same."
+},
+{
+"start": 981.92,
+"end": 986.48,
+"text": "How does afterload affect the pressure volume loop?"
+},
+{
+"start": 988.88,
+"end": 993.92,
+"text": "Afterload is the force that opposes the contraction of cardiac muscle and the"
+},
+{
+"start": 993.92,
+"end": 1000.96,
+"text": "ejection of blood from the ventricle. Increasing afterload increases the end systolic ventricular"
+},
+{
+"start": 1000.96,
+"end": 1008.32,
+"text": "volume and hence a reduction in stroke volume. The end diastolic volume does not alter."
+},
+{
+"start": 1009.12,
+"end": 1014.0,
+"text": "The pressure volume loop however is consequently taller and thinner."
+},
+{
+"start": 1015.92,
+"end": 1018.96,
+"text": "How is the pressure volume loop affected by contractility?"
+},
+{
+"start": 1021.12,
+"end": 1026.16,
+"text": "Contractility is defined as the intrinsic ability of the cardiac fibers to shorten"
+},
+{
+"start": 1026.8,
+"end": 1033.52,
+"text": "independent of preload and afterload. When afterload is altered and the pressure volume loop is"
+},
+{
+"start": 1033.6,
+"end": 1038.4,
+"text": "moved a line can be drawn between the two end systolic points of both loops."
+},
+{
+"start": 1039.28,
+"end": 1046.8,
+"text": "This line is called the end systolic pressure volume line or the ESPV line and the gradient"
+},
+{
+"start": 1046.8,
+"end": 1053.52,
+"text": "represents the contractility. An increase in myocardial contractility increases the"
+},
+{
+"start": 1053.52,
+"end": 1060.4,
+"text": "gradient of the slope of the ESPV and is associated with a widening of the pressure volume loop."
+},
+{
+"start": 1061.36,
+"end": 1067.2,
+"text": "Unlike the widening of the pressure volume loop caused by increasing preload which moves the"
+},
+{
+"start": 1067.2,
+"end": 1073.12,
+"text": "end diastolic point to the right and hence widens the pressure volume loop by increasing the right"
+},
+{
+"start": 1073.12,
+"end": 1079.76,
+"text": "border. Increasing the contractility widens the pressure volume loop by shifting the end systolic"
+},
+{
+"start": 1079.76,
+"end": 1081.76,
+"text": "point to the left."
+}
+]

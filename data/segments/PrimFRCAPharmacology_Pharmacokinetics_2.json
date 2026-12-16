@@ -1,0 +1,1112 @@
+[
+{
+"start": 0.0,
+"end": 13.2,
+"text": "What do you understand by the compartment model for drug distribution?"
+},
+{
+"start": 13.2,
+"end": 17.64,
+"text": "The compartment models work on the fact that the body is divided into a number of hypothetical"
+},
+{
+"start": 17.64,
+"end": 23.44,
+"text": "compartments, with each compartment different in size and different in the transfer rate"
+},
+{
+"start": 23.44,
+"end": 25.04,
+"text": "for each drug."
+},
+{
+"start": 25.04,
+"end": 29.96,
+"text": "The compartment models are used to help understand the changes in plasma concentration over time."
+},
+{
+"start": 30.96,
+"end": 37.64,
+"text": "We often talk about one, two and three compartment models."
+},
+{
+"start": 37.64,
+"end": 42.24,
+"text": "What do you mean by a one compartment model?"
+},
+{
+"start": 42.24,
+"end": 47.16,
+"text": "A one compartment model makes the assumption that when a drug is administered it is all"
+},
+{
+"start": 47.16,
+"end": 50.26,
+"text": "evenly dispersed within one body compartment."
+},
+{
+"start": 50.26,
+"end": 54.6,
+"text": "The drug is then eliminated from this one compartment in an exponential manner."
+},
+{
+"start": 54.6,
+"end": 59.78,
+"text": "In reality a one compartment model is an oversimplification and never occurs in clinical"
+},
+{
+"start": 59.78,
+"end": 62.78,
+"text": "practice."
+},
+{
+"start": 62.78,
+"end": 67.02,
+"text": "What do you mean by an exponential?"
+},
+{
+"start": 67.02,
+"end": 69.7,
+"text": "Keep your answer to basic mathematics."
+},
+{
+"start": 69.7,
+"end": 74.1,
+"text": "When talking about exponential functions you must mention and draw exponential growth"
+},
+{
+"start": 74.1,
+"end": 75.86,
+"text": "and decay curves."
+},
+{
+"start": 75.86,
+"end": 81.26,
+"text": "Try and give examples of when both occur in nature."
+},
+{
+"start": 81.26,
+"end": 86.9,
+"text": "Exponential functions occur commonly when looking at the behaviour of physiological systems."
+},
+{
+"start": 86.9,
+"end": 93.26,
+"text": "Exponential functions take the form y equals e to the power x, where e is a fixed base"
+},
+{
+"start": 93.26,
+"end": 96.62,
+"text": "and could be any positive real number."
+},
+{
+"start": 96.62,
+"end": 101.1,
+"text": "Exponential functions are characterised by the fact that their rate of growth is proportional"
+},
+{
+"start": 101.1,
+"end": 102.74,
+"text": "to their value."
+},
+{
+"start": 102.74,
+"end": 108.86,
+"text": "If y equal e to the power x is plotted you get a nonlinear curve which rises rapidly at"
+},
+{
+"start": 108.86,
+"end": 113.38,
+"text": "an increasing rate and where the gradient of the curve is proportional to the height"
+},
+{
+"start": 113.38,
+"end": 115.18,
+"text": "of the curve."
+},
+{
+"start": 115.18,
+"end": 118.62,
+"text": "This curve is called an exponential growth curve."
+},
+{
+"start": 118.62,
+"end": 123.22,
+"text": "This is seen in the early stages of growth in bacterial and cell cultures."
+},
+{
+"start": 123.22,
+"end": 131.02,
+"text": "The exponential growth will only remain until availability of the food supply limits the growth."
+},
+{
+"start": 131.02,
+"end": 137.02,
+"text": "If y equals e to the power negative x is plotted you produce a falling curve where the"
+},
+{
+"start": 137.02,
+"end": 140.82,
+"text": "gradient is again proportional to the height of the curve."
+},
+{
+"start": 140.82,
+"end": 146.1,
+"text": "This curve is called the exponential decay curve and they occur in drug wash out curves"
+},
+{
+"start": 146.1,
+"end": 150.46,
+"text": "where the concentration of the drug that remains in the bloodstream is proportional to the"
+},
+{
+"start": 150.46,
+"end": 154.98,
+"text": "rate of drug excreted from the body."
+},
+{
+"start": 154.98,
+"end": 159.14,
+"text": "What is the volume of distribution of a drug?"
+},
+{
+"start": 159.14,
+"end": 164.18,
+"text": "The volume of distribution is the apparent volume into which the drug disperses."
+},
+{
+"start": 164.18,
+"end": 169.38,
+"text": "It reflects the distribution of the drug throughout the body."
+},
+{
+"start": 169.38,
+"end": 174.18,
+"text": "What are the factors which affect the volume of distribution?"
+},
+{
+"start": 174.18,
+"end": 178.98,
+"text": "The volume of distribution is affected by the lipid solubility of the drug."
+},
+{
+"start": 178.98,
+"end": 183.54,
+"text": "Drugs which are highly lipid soluble have a large volume of distribution while drugs which"
+},
+{
+"start": 183.54,
+"end": 189.22,
+"text": "are extremely lipid insoluble have a very small volume of distribution as they are unable"
+},
+{
+"start": 189.22,
+"end": 190.86,
+"text": "to leave the blood."
+},
+{
+"start": 190.86,
+"end": 195.82,
+"text": "The volume of distribution is all influenced by the degree of protein binding, the amount"
+},
+{
+"start": 195.82,
+"end": 202.18,
+"text": "of tissue protein binding and the regional blood flow to the tissues."
+},
+{
+"start": 202.18,
+"end": 208.9,
+"text": "In a single compartment model how can you calculate the volume of distribution?"
+},
+{
+"start": 208.9,
+"end": 213.86,
+"text": "The volume of distribution does not necessarily correspond to a physiological or anatomical"
+},
+{
+"start": 213.86,
+"end": 217.18,
+"text": "volume so it cannot be measured clinically."
+},
+{
+"start": 217.18,
+"end": 221.74,
+"text": "It can however be calculated simply from knowledge of the dose administered and to the"
+},
+{
+"start": 221.74,
+"end": 225.9,
+"text": "plasma concentration occurring immediately after administration."
+},
+{
+"start": 225.9,
+"end": 229.86,
+"text": "This makes sense because if you know how much of the drug you have given and you know the"
+},
+{
+"start": 229.86,
+"end": 233.98,
+"text": "concentration of the drug when it has been dispersed through the unknown volume it is"
+},
+{
+"start": 233.98,
+"end": 237.06,
+"text": "easy then to calculate the size of this volume."
+},
+{
+"start": 237.06,
+"end": 243.34,
+"text": "So to summarize the volume of distribution is equal to the dose administered divided by the"
+},
+{
+"start": 243.34,
+"end": 247.02,
+"text": "plasma concentration at time zero."
+},
+{
+"start": 247.02,
+"end": 255.18,
+"text": "It can also be extrapolated from a log concentration time curve after intravenous administration."
+},
+{
+"start": 255.18,
+"end": 259.46,
+"text": "What is the clearance of a drug?"
+},
+{
+"start": 259.46,
+"end": 264.74,
+"text": "Clearance is used to describe the amount of plasma cleared of the drug per unit time."
+},
+{
+"start": 264.74,
+"end": 270.42,
+"text": "The normal units of clearance are milliliters per minute."
+},
+{
+"start": 270.42,
+"end": 276.3,
+"text": "Using the clearance how can you calculate the actual rate of elimination?"
+},
+{
+"start": 276.3,
+"end": 280.86,
+"text": "The actual rate of elimination of a drug depends not only on how much plasma is cleared"
+},
+{
+"start": 280.86,
+"end": 287.22,
+"text": "of that drug per minute but also what the plasma concentration of the drug is at a given time."
+},
+{
+"start": 287.22,
+"end": 292.86,
+"text": "Therefore the clearance multiplied by the plasma concentration at a given time is equal"
+},
+{
+"start": 292.86,
+"end": 295.02,
+"text": "to the rate of elimination."
+},
+{
+"start": 295.02,
+"end": 304.3,
+"text": "So to summarize rate of drug elimination equals clearance multiplied by plasma concentration."
+},
+{
+"start": 314.3,
+"end": 318.9,
+"text": "What is the elimination half life?"
+},
+{
+"start": 318.9,
+"end": 324.78,
+"text": "The half life describes the relationship between plasma concentration and time."
+},
+{
+"start": 324.78,
+"end": 331.1,
+"text": "The half life is the time taken for the plasma concentrations to drop by 50% of its initial"
+},
+{
+"start": 331.1,
+"end": 332.5,
+"text": "value."
+},
+{
+"start": 332.5,
+"end": 337.54,
+"text": "After four half lives the concentration has fallen by 94%."
+},
+{
+"start": 337.54,
+"end": 346.86,
+"text": "And by five half lives the plasma concentration has dropped by 96.8% of its original concentration."
+},
+{
+"start": 346.86,
+"end": 352.22,
+"text": "How is a time constant different to the half life?"
+},
+{
+"start": 352.22,
+"end": 359.3,
+"text": "First define what a time constant is and then state how it is different to a half life."
+},
+{
+"start": 359.3,
+"end": 364.7,
+"text": "The time constant is the time it would take for the plasma concentration to drop to zero"
+},
+{
+"start": 364.7,
+"end": 367.54,
+"text": "if the initial rate of elimination continued."
+},
+{
+"start": 367.54,
+"end": 373.22,
+"text": "It is extrapolated from the curve of a graph plotting plasma concentration against time."
+},
+{
+"start": 373.22,
+"end": 378.22,
+"text": "We know that in reality the initial rate of elimination does not continue but decreases"
+},
+{
+"start": 378.22,
+"end": 380.34,
+"text": "in an exponential manner."
+},
+{
+"start": 380.34,
+"end": 386.66,
+"text": "Therefore after one time constant the plasma concentration has actually only fallen to 37%"
+},
+{
+"start": 386.66,
+"end": 389.5,
+"text": "of its initial concentration."
+},
+{
+"start": 389.5,
+"end": 395.18,
+"text": "After the second time constant this reduced concentration drops to a further 37% which"
+},
+{
+"start": 395.18,
+"end": 399.02,
+"text": "is 13.5% of the initial value."
+},
+{
+"start": 399.02,
+"end": 404.62,
+"text": "Therefore a time constant is the time taken for the drug plasma concentration to drop to"
+},
+{
+"start": 404.62,
+"end": 407.78,
+"text": "37% of its initial value."
+},
+{
+"start": 407.78,
+"end": 412.34,
+"text": "While in contrast the half life is the time taken for the plasma concentration to drop"
+},
+{
+"start": 412.34,
+"end": 415.34,
+"text": "by 50% of its original value."
+},
+{
+"start": 415.34,
+"end": 423.3,
+"text": "The half life is equal to 0.693 times the time constant."
+},
+{
+"start": 423.3,
+"end": 428.38,
+"text": "If you require a certain plasma concentration for a drug to be therapeutic how do you calculate"
+},
+{
+"start": 428.38,
+"end": 432.14,
+"text": "a suitable loading dose?"
+},
+{
+"start": 432.14,
+"end": 437.34,
+"text": "In a one compartment model in addition to knowledge of the desired plasma concentration you need"
+},
+{
+"start": 437.34,
+"end": 442.62,
+"text": "to know the volume of distribution in order to calculate the loading dose."
+},
+{
+"start": 442.62,
+"end": 446.78,
+"text": "Then you know the volume of fluid the drug will enter and you know what plasma concentration"
+},
+{
+"start": 446.78,
+"end": 447.94,
+"text": "you want."
+},
+{
+"start": 447.94,
+"end": 453.74,
+"text": "A simple multiplication of these two values tells you how much drug you need to give."
+},
+{
+"start": 453.74,
+"end": 458.94,
+"text": "Therefore the loading dose is calculated by the desired plasma concentration multiplied"
+},
+{
+"start": 458.94,
+"end": 463.26,
+"text": "by the volume of distribution."
+},
+{
+"start": 463.26,
+"end": 469.06,
+"text": "How do you calculate the amount needed to maintain the plasma concentration?"
+},
+{
+"start": 469.06,
+"end": 473.34,
+"text": "To maintain that plasma level you need to continuously replace the amount of drug which"
+},
+{
+"start": 473.34,
+"end": 475.82,
+"text": "is removed from the body per minute."
+},
+{
+"start": 475.82,
+"end": 481.62,
+"text": "Therefore to maintain a steady state the rate of infusion needs to equal the rate of elimination."
+},
+{
+"start": 481.62,
+"end": 486.62,
+"text": "We have already mentioned that the rate of elimination and hence the rate of infusion is"
+},
+{
+"start": 486.62,
+"end": 490.86,
+"text": "given by multiplying the clearance by the plasma concentration."
+},
+{
+"start": 490.86,
+"end": 495.26,
+"text": "This will tell us how fast to give the infusion."
+},
+{
+"start": 495.26,
+"end": 499.38,
+"text": "If no loading dose is given how long will it take for the infusion dose to reach steady"
+},
+{
+"start": 499.38,
+"end": 502.34,
+"text": "state?"
+},
+{
+"start": 502.34,
+"end": 507.22,
+"text": "If no loading dose is given and the rate of infusion started as determined by clearance"
+},
+{
+"start": 507.22,
+"end": 513.42,
+"text": "multiplied by concentration it will take 5 half-lives or 3 time constants to reach steady"
+},
+{
+"start": 513.42,
+"end": 514.42,
+"text": "state."
+},
+{
+"start": 514.42,
+"end": 522.26,
+"text": "Therefore it will take 5 half-lives before the drug is continuously at a therapeutic range."
+},
+{
+"start": 522.26,
+"end": 529.26,
+"text": "Why can some drugs be given as repeated doses whilst others must be given as an infusion?"
+},
+{
+"start": 529.26,
+"end": 534.5,
+"text": "If a drug has a wide therapeutic range without causing toxicity then it can be given in repeated"
+},
+{
+"start": 534.5,
+"end": 535.82,
+"text": "doses."
+},
+{
+"start": 535.82,
+"end": 540.54,
+"text": "The first dose will bring the plasma concentration up into the therapeutic range which will then"
+},
+{
+"start": 540.54,
+"end": 543.38,
+"text": "drop to the minimal therapeutic level."
+},
+{
+"start": 543.38,
+"end": 548.26,
+"text": "At this point the next dose is given to bring the plasma concentration back well into the"
+},
+{
+"start": 548.26,
+"end": 550.46,
+"text": "therapeutic range."
+},
+{
+"start": 550.46,
+"end": 555.78,
+"text": "After one half-life the plasma concentration will be half the initial concentration as"
+},
+{
+"start": 555.78,
+"end": 560.82,
+"text": "long as this concentration is still in the therapeutic range then the dose frequency is"
+},
+{
+"start": 560.82,
+"end": 564.34,
+"text": "equal to the elimination half-life."
+},
+{
+"start": 564.34,
+"end": 569.1,
+"text": "Some drugs have a very narrow therapeutic range with a high risk of toxicity."
+},
+{
+"start": 569.1,
+"end": 573.7,
+"text": "For these drugs it is not possible for them to be given as repeated doses and they must"
+},
+{
+"start": 573.7,
+"end": 577.26,
+"text": "be given as an infusion."
+},
+{
+"start": 577.26,
+"end": 581.26,
+"text": "What is the two-compartment model?"
+},
+{
+"start": 581.26,
+"end": 586.66,
+"text": "The two-compartment model has two distinct compartments, the central compartment, the"
+},
+{
+"start": 586.66,
+"end": 592.02,
+"text": "plasma and the peripheral compartment which represents the tissues."
+},
+{
+"start": 592.02,
+"end": 596.58,
+"text": "The drug enters and is eliminated from the central compartment and although the drug is"
+},
+{
+"start": 596.58,
+"end": 602.34,
+"text": "redistributed to the peripheral compartment it cannot be eliminated directly from this compartment"
+},
+{
+"start": 602.34,
+"end": 607.1,
+"text": "and must first return to the central compartment."
+},
+{
+"start": 607.1,
+"end": 611.98,
+"text": "When a drug is given into the central compartment there is a rapid decline due to a distribution"
+},
+{
+"start": 611.98,
+"end": 617.14,
+"text": "into the peripheral compartment until an equilibrium between the two is reached."
+},
+{
+"start": 617.14,
+"end": 621.54,
+"text": "There is then a slower decline as the drug is eliminated from the body."
+},
+{
+"start": 621.54,
+"end": 626.46,
+"text": "During this time the drug is redistributed from the peripheral compartment back into the plasma"
+},
+{
+"start": 626.46,
+"end": 628.14,
+"text": "for elimination."
+},
+{
+"start": 628.14,
+"end": 632.14,
+"text": "This phase is called terminal elimination."
+},
+{
+"start": 632.14,
+"end": 637.5,
+"text": "This of the time log plasma concentration curves shows that two exponential processes"
+},
+{
+"start": 637.5,
+"end": 643.34,
+"text": "are involved, one for distribution and one for terminal elimination."
+},
+{
+"start": 643.34,
+"end": 650.06,
+"text": "The slope of these curves represents the rate constant for each of the two processes."
+},
+{
+"start": 650.06,
+"end": 655.62,
+"text": "The reciprocal of the rate constant is the time constant and from the time constant we can"
+},
+{
+"start": 655.62,
+"end": 660.46,
+"text": "derive the distribution and the terminal elimination half-life."
+},
+{
+"start": 661.46,
+"end": 666.66,
+"text": "How is this different from the three compartment model?"
+},
+{
+"start": 666.66,
+"end": 672.14,
+"text": "Like with the two compartment model the three compartment model consists of a central compartment"
+},
+{
+"start": 672.14,
+"end": 676.74,
+"text": "into which the drug is infused and from which excretion can occur."
+},
+{
+"start": 676.74,
+"end": 681.9,
+"text": "In addition there are two further compartments with which the drug can be exchanged."
+},
+{
+"start": 681.9,
+"end": 686.78,
+"text": "The second compartment generally accounts for the well perfused tissues whilst the third"
+},
+{
+"start": 686.78,
+"end": 690.38,
+"text": "compartment compartment consists of poorly perfused tissues."
+},
+{
+"start": 690.38,
+"end": 695.9,
+"text": "Therefore the pharmacokinetics of the second compartment is much faster than the third."
+},
+{
+"start": 695.9,
+"end": 702.7,
+"text": "Analysis of the time log plasma concentration curves will now show three exponential processes."
+},
+{
+"start": 702.7,
+"end": 708.14,
+"text": "One for distribution into the second compartment, one for distribution into the third compartment"
+},
+{
+"start": 708.14,
+"end": 711.26,
+"text": "and the final one for terminal elimination."
+},
+{
+"start": 711.26,
+"end": 715.46,
+"text": "Most of our anaesthetic agents represent a three compartment model where they initially"
+},
+{
+"start": 715.46,
+"end": 723.14,
+"text": "enter the plasma before being redistributed into muscle and then later into fat."
+},
+{
+"start": 723.14,
+"end": 728.1,
+"text": "What is the context sensitive half-life?"
+},
+{
+"start": 728.1,
+"end": 733.78,
+"text": "When an infusion is given it will initially pass into the central compartment, the plasma."
+},
+{
+"start": 733.78,
+"end": 740.42,
+"text": "It is then quickly moved into the second compartment and more slowly moved into the third compartment."
+},
+{
+"start": 740.42,
+"end": 744.94,
+"text": "When the infusion is stopped the drug will continue to be distributed into second and"
+},
+{
+"start": 744.94,
+"end": 747.06,
+"text": "third compartments."
+},
+{
+"start": 747.06,
+"end": 751.46,
+"text": "In addition the drug will also be metabolised and excreted."
+},
+{
+"start": 751.46,
+"end": 755.66,
+"text": "The drug will continue to be redistributed into the second and third compartment until"
+},
+{
+"start": 755.66,
+"end": 758.62,
+"text": "equilibrium occurs."
+},
+{
+"start": 758.62,
+"end": 764.34,
+"text": "When equilibrium is reached the only way of removing the drug is by metabolism and excretion as"
+},
+{
+"start": 764.34,
+"end": 770.02,
+"text": "the drug cannot move against a concentration gradient into the tissues."
+},
+{
+"start": 770.02,
+"end": 774.42,
+"text": "Metabolism causes a reduction in the plasma concentration and hence the drug concentration"
+},
+{
+"start": 774.42,
+"end": 776.42,
+"text": "in the central compartment."
+},
+{
+"start": 776.42,
+"end": 781.78,
+"text": "This will cause a reverse concentration gradient and the drug is redistributed from the peripheral"
+},
+{
+"start": 781.78,
+"end": 787.34,
+"text": "tissues back into the plasma, maintaining the plasma concentration well beyond the end of"
+},
+{
+"start": 787.34,
+"end": 789.02,
+"text": "the infusion."
+},
+{
+"start": 789.02,
+"end": 793.86,
+"text": "The time taken for the drug concentration to fall by half at the end of an infusion which"
+},
+{
+"start": 793.86,
+"end": 800.38,
+"text": "was designed to maintain a constant concentration is called the context sensitive half-life."
+},
+{
+"start": 800.38,
+"end": 805.22,
+"text": "The context is the length of the infusion."
+},
+{
+"start": 805.22,
+"end": 812.42,
+"text": "How do the plasma concentration and the effect site concentration change during an infusion?"
+},
+{
+"start": 812.42,
+"end": 818.54,
+"text": "At induction the plasma concentration is greater than the effect site concentration."
+},
+{
+"start": 818.54,
+"end": 823.86,
+"text": "During maintenance the plasma and effect site concentrations are equal and at emergence the"
+},
+{
+"start": 823.86,
+"end": 830.42,
+"text": "effect site concentration is greater than the plasma concentration."
+},
+{
+"start": 830.42,
+"end": 837.02,
+"text": "Are you aware of any drugs that have a fairly constant context sensitive half-life?"
+},
+{
+"start": 837.02,
+"end": 841.9,
+"text": "Remifentanyl is a fentanyl derivative that unlike most anesthetic agents has a relatively"
+},
+{
+"start": 841.9,
+"end": 847.5,
+"text": "constant context sensitive half-life over a wide range of infusion durations."
+},
+{
+"start": 847.5,
+"end": 851.58,
+"text": "This means that a patient can be maintained on a remifentanyl infusion for a long period"
+},
+{
+"start": 851.58,
+"end": 854.94,
+"text": "of time without the drug accumulating."
+},
+{
+"start": 854.94,
+"end": 859.34,
+"text": "When the infusion is stopped the clinical effects will rapidly disappear."
+},
+{
+"start": 859.34,
+"end": 863.34,
+"text": "This means that the patient can be given prolonged infusions of remifentanyl for analgesia"
+},
+{
+"start": 863.34,
+"end": 869.98,
+"text": "during surgery but will wake up rapidly when it is no longer needed."
+},
+{
+"start": 869.98,
+"end": 875.66,
+"text": "What does Tiva stand for and what are its advantages?"
+},
+{
+"start": 875.66,
+"end": 881.46,
+"text": "Tiva stands for total intravenous anesthesia in which only intravenous anesthetic agents"
+},
+{
+"start": 881.46,
+"end": 882.78,
+"text": "are used."
+},
+{
+"start": 882.78,
+"end": 888.5,
+"text": "If Tiva is used you avoid using volatile agents and therefore avoid the complications such"
+},
+{
+"start": 888.5,
+"end": 894.42,
+"text": "as post-operative nausea and vomiting, distension of fluid-filled spaces, post-operative diffusion"
+},
+{
+"start": 894.42,
+"end": 898.66,
+"text": "hypoxemia and the production of fluoride ions."
+},
+{
+"start": 898.66,
+"end": 903.54,
+"text": "Tiva can also be used when inhaled agents should be avoided such as in patients at risk"
+},
+{
+"start": 903.62,
+"end": 908.34,
+"text": "of malignant hypothermia or when it may be difficult to administer volatile agents such"
+},
+{
+"start": 908.34,
+"end": 912.22,
+"text": "as during bronchoscopy."
+},
+{
+"start": 912.22,
+"end": 917.06,
+"text": "Tell me about target-controlled infusions."
+},
+{
+"start": 917.06,
+"end": 922.18,
+"text": "The target-controlled infusion system uses a computer-controlled infusion pump that allows"
+},
+{
+"start": 922.18,
+"end": 928.78,
+"text": "the anesthetist to select a target blood concentration required for a certain effect such as sedation"
+},
+{
+"start": 928.78,
+"end": 930.54,
+"text": "or anesthesia."
+},
+{
+"start": 930.62,
+"end": 936.06,
+"text": "The microprocessor is pre-programmed with the pharmacokinetic model specific for that drug"
+},
+{
+"start": 936.06,
+"end": 940.62,
+"text": "such as the three-compartment model of propofol pharmacokinetics."
+},
+{
+"start": 940.62,
+"end": 945.42,
+"text": "The pump continuously calculates the distribution and elimination of the intravenous anesthetic"
+},
+{
+"start": 945.42,
+"end": 952.54,
+"text": "agent and successively adjusts the infusion rate to maintain a predicted plasma drug concentration."
+},
+{
+"start": 952.54,
+"end": 958.26,
+"text": "The anesthetist initially inputs the desired induction and maintenance target plasma concentrations"
+},
+{
+"start": 958.26,
+"end": 962.82,
+"text": "and the TCI pump will then work out the dose that needs to be given to maintain the target"
+},
+{
+"start": 962.82,
+"end": 964.22,
+"text": "levels."
+},
+{
+"start": 964.22,
+"end": 969.66,
+"text": "If it is a highly stimulating point of surgery, a new target plasma concentration can be entered"
+},
+{
+"start": 969.66,
+"end": 973.3,
+"text": "and a small bolus is automatically delivered to the patient."
+},
+{
+"start": 973.3,
+"end": 978.9,
+"text": "Equally, if a lower plasma concentration level is set, the infusion will automatically stop"
+},
+{
+"start": 978.9,
+"end": 984.5,
+"text": "for a short period of time to allow the level to drop to the desired new concentration."
+},
+{
+"start": 984.5,
+"end": 989.42,
+"text": "At which point the infusion will restart at a slower rate."
+},
+{
+"start": 989.42,
+"end": 994.1,
+"text": "The TCI pumps will also inform you of the decrement time, which is an estimate of the"
+},
+{
+"start": 994.1,
+"end": 1001.02,
+"text": "time it will take for the patient to wake up if the infusion stops at that point."
+},
+{
+"start": 1001.02,
+"end": 1006.3,
+"text": "What do you mean by first and zero order kinetics?"
+},
+{
+"start": 1006.3,
+"end": 1010.22,
+"text": "These terms are used to describe the elimination of drugs from the body."
+},
+{
+"start": 1010.22,
+"end": 1016.22,
+"text": "In first order kinetics, a constant proportion of the drug is removed per unit time."
+},
+{
+"start": 1016.22,
+"end": 1021.1,
+"text": "So the rate of elimination is proportional to the amount of the drug present in the body."
+},
+{
+"start": 1021.1,
+"end": 1025.42,
+"text": "The majority of drugs are eliminated in this way, as there is a relative excess of enzymes"
+},
+{
+"start": 1025.42,
+"end": 1028.66,
+"text": "compared with a substrate."
+},
+{
+"start": 1028.66,
+"end": 1033.62,
+"text": "Zero order kinetics is where a constant amount of the drug is eliminated per unit time."
+},
+{
+"start": 1033.62,
+"end": 1039.18,
+"text": "So despite the plasma concentration of the drug, the same amount is eliminated per unit time."
+},
+{
+"start": 1039.18,
+"end": 1044.22,
+"text": "This is often called saturation kinetics, because the enzymes become saturated and cannot"
+},
+{
+"start": 1044.22,
+"end": 1047.86,
+"text": "be influenced by substrate concentration."
+},
+{
+"start": 1047.86,
+"end": 1053.7,
+"text": "Several drugs at high doses will convert to zero order kinetics, including phenetoen,"
+},
+{
+"start": 1053.7,
+"end": 1059.54,
+"text": "salicylates, theophiline and thiopentone."
+},
+{
+"start": 1059.54,
+"end": 1065.22,
+"text": "Describe the graphs which depict first and zero order kinetics."
+},
+{
+"start": 1065.22,
+"end": 1070.82,
+"text": "If time is plotted on the x-axis, with plasma concentration on the y-axis, the graph for"
+},
+{
+"start": 1070.82,
+"end": 1076.74,
+"text": "first order kinetics will be a negative exponential curve, whilst that for zero kinetics will"
+},
+{
+"start": 1076.74,
+"end": 1078.14,
+"text": "show a linear relationship."
+}
+]

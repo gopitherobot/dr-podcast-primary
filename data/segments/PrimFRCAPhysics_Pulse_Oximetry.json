@@ -1,0 +1,557 @@
+[
+{
+"start": 0.0,
+"end": 13.28,
+"text": "You may be shown a pulse oximeter in an Oscar scenario and asked what it is, or you could"
+},
+{
+"start": 13.28,
+"end": 17.16,
+"text": "be asked about it in a vivor question."
+},
+{
+"start": 17.16,
+"end": 22.56,
+"text": "The pulse oximeter is a device used to determine arterial oxygen saturation."
+},
+{
+"start": 22.56,
+"end": 30.28,
+"text": "It measures the percentage of hemoglobin saturated with oxygen in the arterial blood."
+},
+{
+"start": 30.28,
+"end": 35.08,
+"text": "What are the components of the pulse oximeter?"
+},
+{
+"start": 35.08,
+"end": 40.94,
+"text": "Pulse oximeters are normally probes which can be placed on a finger, toe, nose or ear."
+},
+{
+"start": 40.94,
+"end": 47.84,
+"text": "The probes consist of two high intensity monochromatic light emitting diodes on one side and a photo"
+},
+{
+"start": 47.84,
+"end": 50.04,
+"text": "detector on the other."
+},
+{
+"start": 50.04,
+"end": 55.56,
+"text": "The photo detector is connected to an electronic processor which uses the output to produce a"
+},
+{
+"start": 55.56,
+"end": 59.28,
+"text": "pulsatile waveform."
+},
+{
+"start": 59.28,
+"end": 62.56,
+"text": "What is Beer's Law?"
+},
+{
+"start": 62.56,
+"end": 67.08,
+"text": "This is an important law you should know well."
+},
+{
+"start": 67.08,
+"end": 73.32,
+"text": "Beer's Law states that the absorption of radiation decreases exponentially as the concentration"
+},
+{
+"start": 73.32,
+"end": 77.24,
+"text": "of a substance increases."
+},
+{
+"start": 77.24,
+"end": 80.68,
+"text": "What is Lambert's Law?"
+},
+{
+"start": 80.68,
+"end": 85.76,
+"text": "This is also an important law you should know well."
+},
+{
+"start": 85.76,
+"end": 91.2,
+"text": "Lambert's Law states that the intensity of transmitted light decreases exponentially as"
+},
+{
+"start": 91.2,
+"end": 97.12,
+"text": "the distance traveled through the substance increases."
+},
+{
+"start": 97.12,
+"end": 103.04,
+"text": "Describe the principles underlying the working of the pulse oximeter."
+},
+{
+"start": 103.04,
+"end": 107.52,
+"text": "Beer Lambert's principle underlies the working of the pulse oximeter."
+},
+{
+"start": 107.52,
+"end": 112.72,
+"text": "The two laws are combined to describe the absorption of monochromatic light by a substance through"
+},
+{
+"start": 112.72,
+"end": 114.76,
+"text": "which it passes."
+},
+{
+"start": 114.76,
+"end": 121.32,
+"text": "It states that light absorption decreases exponentially as the concentration and distance of a substance"
+},
+{
+"start": 121.32,
+"end": 123.36,
+"text": "increases."
+},
+{
+"start": 123.36,
+"end": 129.08,
+"text": "It is these laws and the different absorption spectrums of oxy and deoxy hemoglobin that"
+},
+{
+"start": 129.08,
+"end": 134.24,
+"text": "allow arterial oxygen saturations to be calculated."
+},
+{
+"start": 134.24,
+"end": 138.0,
+"text": "How does the pulse oximeter work?"
+},
+{
+"start": 138.0,
+"end": 143.6,
+"text": "The light emitting diodes on one side of the probe emit light at particular wavelengths."
+},
+{
+"start": 143.6,
+"end": 149.44,
+"text": "One emits light in the red wavelength at 660 nanometers and the other emits light in the"
+},
+{
+"start": 149.44,
+"end": 153.48,
+"text": "infrared wavelength at 940 nanometers."
+},
+{
+"start": 154.48,
+"end": 160.28,
+"text": "The diodes are switched on and off in sequence, then paused with both off."
+},
+{
+"start": 160.28,
+"end": 164.44,
+"text": "This sequence is repeated hundreds of times a second."
+},
+{
+"start": 164.44,
+"end": 169.6,
+"text": "This frequency of repetition allows the pulse oximeter to detect changes in the signal caused"
+},
+{
+"start": 169.6,
+"end": 172.8,
+"text": "by arterial pulsations."
+},
+{
+"start": 172.8,
+"end": 179.44,
+"text": "The light passes through the finger or ear and the photo detector picks up the signal."
+},
+{
+"start": 179.44,
+"end": 186.24,
+"text": "The light of the light gets absorbed by the arterial blood, venous blood and the tissues."
+},
+{
+"start": 186.24,
+"end": 191.76,
+"text": "The light absorbed by blood depends on the amount of oxy and deoxy hemoglobin present in"
+},
+{
+"start": 191.76,
+"end": 196.96,
+"text": "the blood and the wavelength of the light."
+},
+{
+"start": 196.96,
+"end": 201.52,
+"text": "It would help to explain your answer to draw the graph showing the absorption of light according"
+},
+{
+"start": 201.52,
+"end": 207.12,
+"text": "to its wavelength and the curves for oxy and deoxy hemoglobin plotted."
+},
+{
+"start": 207.12,
+"end": 213.36,
+"text": "Run this graph and practice drawing it so you can do it quickly and crackly."
+},
+{
+"start": 213.36,
+"end": 220.56,
+"text": "The absorbance of oxy hemoglobin and deoxy hemoglobin is different at wavelengths of 660 nanometers"
+},
+{
+"start": 220.56,
+"end": 223.56,
+"text": "and 940 nanometers."
+},
+{
+"start": 223.56,
+"end": 230.08,
+"text": "At 660 nanometers in the red region, the absorbance of oxy hemoglobin is lower than that"
+},
+{
+"start": 230.08,
+"end": 232.64,
+"text": "of deoxy hemoglobin."
+},
+{
+"start": 232.64,
+"end": 238.96,
+"text": "Whereas at 940 nanometers in the infrared region, the absorbance of deoxy hemoglobin"
+},
+{
+"start": 238.96,
+"end": 242.84,
+"text": "is lower than that of oxy hemoglobin."
+},
+{
+"start": 242.84,
+"end": 248.64,
+"text": "The light emitting diodes emit light at these particular wavelengths to allow the photo detector"
+},
+{
+"start": 248.64,
+"end": 255.2,
+"text": "to compare the absorbances and therefore calculate the oxygen saturation."
+},
+{
+"start": 255.2,
+"end": 261.8,
+"text": "The pores with both diodes off allows the photo detector and processor to pick up any ambient"
+},
+{
+"start": 261.8,
+"end": 266.76,
+"text": "light signal and compensate for this in their calculations."
+},
+{
+"start": 266.76,
+"end": 273.32,
+"text": "The pulsatile component of the signal is analyzed and the non-pulsatile component ignored so"
+},
+{
+"start": 273.32,
+"end": 279.6,
+"text": "the absorbance of light by the venous blood and tissues is eliminated from the calculation."
+},
+{
+"start": 279.6,
+"end": 286.32,
+"text": "The signal is processed in the electronic processor and a pulsed waveform produced showing arterial"
+},
+{
+"start": 286.32,
+"end": 290.32,
+"text": "oxygen saturations."
+},
+{
+"start": 290.32,
+"end": 294.28,
+"text": "What is an isobestic point?"
+},
+{
+"start": 294.28,
+"end": 299.6,
+"text": "The graph showing absorbance against wavelength for oxy and deoxy hemoglobin would help you"
+},
+{
+"start": 299.6,
+"end": 303.96,
+"text": "to illustrate your answer more clearly."
+},
+{
+"start": 303.96,
+"end": 309.08,
+"text": "An isobestic point is the point at which two substances absorb a certain wavelength of"
+},
+{
+"start": 309.08,
+"end": 312.02,
+"text": "light to the same extent."
+},
+{
+"start": 312.02,
+"end": 319.08,
+"text": "In the case of oxy and deoxy hemoglobin, the isobestic points occur at 519 nanometers"
+},
+{
+"start": 319.08,
+"end": 325.4,
+"text": "in the red spectrum and 805 nanometers in the infrared spectrum."
+},
+{
+"start": 325.4,
+"end": 332.36,
+"text": "At these wavelengths, oxy and deoxy hemoglobin absorb the same amount of light."
+},
+{
+"start": 332.36,
+"end": 338.16,
+"text": "The isobestic point can be used as a reference where absorption of light is independent of"
+},
+{
+"start": 338.16,
+"end": 340.92,
+"text": "the degree of saturation."
+},
+{
+"start": 340.92,
+"end": 345.2,
+"text": "Old oximeters use this principle."
+},
+{
+"start": 345.2,
+"end": 349.72,
+"text": "What are the advantages of the pulsed oximeter?"
+},
+{
+"start": 349.72,
+"end": 357.76,
+"text": "The pulsed oximeter is non-invasive, safe, continuous and reliable in detecting arterial"
+},
+{
+"start": 357.76,
+"end": 360.44,
+"text": "oxygen saturations."
+},
+{
+"start": 360.44,
+"end": 366.52,
+"text": "It is simple to apply and interpret and can be used in the majority of settings."
+},
+{
+"start": 366.52,
+"end": 374.2,
+"text": "It is an excellent tool to pick up hypoxemia early allowing prompt treatment."
+},
+{
+"start": 374.2,
+"end": 379.12,
+"text": "What are the limitations of the pulsed oximeter?"
+},
+{
+"start": 379.12,
+"end": 382.88,
+"text": "There are several limitations of pulsed oximeters."
+},
+{
+"start": 382.88,
+"end": 389.24,
+"text": "The range of accuracy is give or take 2% between 70 to 100%."
+},
+{
+"start": 389.24,
+"end": 395.4,
+"text": "Below 70% the readings are less accurate and they are inaccurate below 50%."
+},
+{
+"start": 395.4,
+"end": 399.68,
+"text": "This is because the measurements are plotted against a curve which was determined by taking"
+},
+{
+"start": 399.68,
+"end": 406.56,
+"text": "measurements of arterial saturations from healthy volunteers so the lower readings had to be"
+},
+{
+"start": 406.56,
+"end": 409.64,
+"text": "extrapolated."
+},
+{
+"start": 409.64,
+"end": 415.28,
+"text": "Hypopofusion, low cardiac output and peripheral vasoconstriction affect the pulsed oximeter"
+},
+{
+"start": 415.28,
+"end": 416.96,
+"text": "readings."
+},
+{
+"start": 416.96,
+"end": 422.36,
+"text": "This is because the pulsatile element of the signal which is sensed is only between 1 to"
+},
+{
+"start": 422.44,
+"end": 428.48,
+"text": "5% of the total signal so if the arteries of those are constricted this is even smaller"
+},
+{
+"start": 428.48,
+"end": 431.76,
+"text": "making it less accurate."
+},
+{
+"start": 431.76,
+"end": 436.48,
+"text": "Atrial fibrillation and other arrhythmias can affect the readings."
+},
+{
+"start": 436.48,
+"end": 439.72,
+"text": "The oximeter measures oxygen saturations."
+},
+{
+"start": 439.72,
+"end": 443.48,
+"text": "It does not measure oxygen delivery to the tissues."
+},
+{
+"start": 443.48,
+"end": 449.36,
+"text": "It is also important to remember large changes in arterial, partial pressure of oxygen may"
+},
+{
+"start": 449.36,
+"end": 454.72,
+"text": "occur with only small changes in oxygen saturations due to the shape of the oxygen"
+},
+{
+"start": 454.72,
+"end": 457.76,
+"text": "dissociation curve."
+},
+{
+"start": 457.76,
+"end": 463.96,
+"text": "Excessive movement can interfere with readings and excessive ambient light also causes inaccuracy."
+},
+{
+"start": 463.96,
+"end": 471.12,
+"text": "Diothermy causes interference, nail varnish or skin discoloration can cause inaccuracies"
+},
+{
+"start": 471.12,
+"end": 476.52,
+"text": "although skin colour does not affect the readings."
+},
+{
+"start": 476.52,
+"end": 479.72,
+"text": "The venous pulsation causes inaccuracy."
+},
+{
+"start": 479.72,
+"end": 486.12,
+"text": "The pulsoximeter will assume any pulsator flow is arterial therefore in cases with pulsatile"
+},
+{
+"start": 486.12,
+"end": 491.08,
+"text": "venous flow the saturations may be underestimated."
+},
+{
+"start": 491.08,
+"end": 498.32,
+"text": "This may occur in impaired venous return such as high airway pressures."
+},
+{
+"start": 498.32,
+"end": 503.72,
+"text": "Carbon monoxide poisoning can result in false high readings of the pulsoximeter."
+},
+{
+"start": 503.72,
+"end": 510.64,
+"text": "This is because carboxyhemoglobin has an absorption spectrum similar to that of oxyhemoglobin"
+},
+{
+"start": 510.64,
+"end": 515.68,
+"text": "so the probe is unable to distinguish between the two."
+},
+{
+"start": 515.68,
+"end": 520.32,
+"text": "A number of factors can cause a falsely low saturation reading."
+},
+{
+"start": 520.32,
+"end": 527.4,
+"text": "These include methemoglobin and intravenous dyes such as indocyanin green and methylene"
+},
+{
+"start": 527.4,
+"end": 530.32,
+"text": "blue."
+},
+{
+"start": 530.32,
+"end": 539.28,
+"text": "This such as hyperbilirubinemia, fetal hemoglobin, anemia and polycythemia do not have any effect"
+},
+{
+"start": 539.28,
+"end": 542.36,
+"text": "on the accuracy of readings."
+},
+{
+"start": 542.36,
+"end": 548.24,
+"text": "The pulsoximeter probes can cause pressure source and burns if used continuously and sites"
+},
+{
+"start": 548.24,
+"end": 552.88,
+"text": "must be regularly inspected and altered."
+},
+{
+"start": 558.2,
+"end": 565.44,
+"text": "or distribute it on amongst your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 565.44,
+"end": 571.92,
+"text": "Is the pulsoximeter a fast or slow monitor of oxygen saturation?"
+},
+{
+"start": 571.92,
+"end": 576.24,
+"text": "The pulsoximeter averages the readings every 10 to 20 seconds."
+},
+{
+"start": 576.24,
+"end": 583.88,
+"text": "This makes it a slow monitor of oxygen saturations as it is unable to detect acute desaturations."
+},
+{
+"start": 583.88,
+"end": 589.92,
+"text": "The response time is even longer when the finger probe is used and can be more than 60 seconds."
+}
+]

@@ -1,0 +1,647 @@
+[
+{
+"start": 0.0,
+"end": 25.44,
+"text": "It is hard to give a clear and concise definition of metabolism and it is often something that"
+},
+{
+"start": 25.44,
+"end": 27.88,
+"text": "candidates haven't thought much about."
+},
+{
+"start": 27.88,
+"end": 34.96,
+"text": "Take a few seconds to think and then try to keep your answer as simple as possible."
+},
+{
+"start": 34.96,
+"end": 39.68,
+"text": "Metabolism is the physical and chemical changes that occur within an organism which includes"
+},
+{
+"start": 39.68,
+"end": 44.12,
+"text": "alteration of molecules and transfer of energy."
+},
+{
+"start": 44.12,
+"end": 51.24,
+"text": "It involves anabolism or building up of substances for structural maintenance and growth and catabolism"
+},
+{
+"start": 51.24,
+"end": 55.64,
+"text": "or breaking down of molecules to extract energy."
+},
+{
+"start": 55.64,
+"end": 62.96,
+"text": "The main macronutrients involved in these processes are carbohydrates, fats and proteins."
+},
+{
+"start": 62.96,
+"end": 69.2,
+"text": "Once ingested, the macronutrients are broken down by digestive enzymes to smaller molecules"
+},
+{
+"start": 69.2,
+"end": 75.16,
+"text": "which are metabolized by many different pathways."
+},
+{
+"start": 75.16,
+"end": 79.08,
+"text": "Carbohydrates are the energy source for immediate use."
+},
+{
+"start": 79.08,
+"end": 84.36,
+"text": "Fats are the longer term store and proteins the building blocks for tissues making up the"
+},
+{
+"start": 84.36,
+"end": 88.64,
+"text": "structure of the body."
+},
+{
+"start": 88.64,
+"end": 93.32,
+"text": "Define the basal metabolic rate."
+},
+{
+"start": 93.32,
+"end": 99.64,
+"text": "The basal metabolic rate is the amount of energy used per unit time in a subject at standardized"
+},
+{
+"start": 99.64,
+"end": 106.48,
+"text": "conditions at mental and physical rest in an environmental temperature and fasted for 12"
+},
+{
+"start": 106.48,
+"end": 107.48,
+"text": "hours."
+},
+{
+"start": 107.48,
+"end": 115.68,
+"text": "In a healthy adult, it is about 70 to 100 kilocalories per hour."
+},
+{
+"start": 115.68,
+"end": 120.84,
+"text": "Where does the circulating glucose come from?"
+},
+{
+"start": 120.84,
+"end": 126.76,
+"text": "Glucose comes from three main sources, the dietary intake of carbohydrates, the breakdown"
+},
+{
+"start": 126.76,
+"end": 132.68,
+"text": "of glycogen in the process glycogenolysis and from the generation of glucose from smaller"
+},
+{
+"start": 132.76,
+"end": 137.96,
+"text": "precursor molecules in the process gluconeogenesis."
+},
+{
+"start": 137.96,
+"end": 143.96,
+"text": "Tell me more about glycogen."
+},
+{
+"start": 143.96,
+"end": 150.8,
+"text": "When glucose is in the activated form, glucose 6 phosphate can be converted to glucose 1 phosphate"
+},
+{
+"start": 150.8,
+"end": 152.72,
+"text": "and stored as glycogen."
+},
+{
+"start": 152.72,
+"end": 156.92,
+"text": "This is called glycogenesis."
+},
+{
+"start": 156.92,
+"end": 162.08,
+"text": "Glycogen is a branched polymer of glucose and is the major storage form of carbohydrate"
+},
+{
+"start": 162.08,
+"end": 164.2,
+"text": "in the body."
+},
+{
+"start": 164.2,
+"end": 170.48,
+"text": "There is roughly 325 grams of glycogen in the body and this is split between skeletal muscle"
+},
+{
+"start": 170.48,
+"end": 174.52,
+"text": "and the liver in the ratio of 3 to 1."
+},
+{
+"start": 174.52,
+"end": 179.68,
+"text": "When glucose is required, enzymes cleave the terminal glucose molecule from the glycogen"
+},
+{
+"start": 179.68,
+"end": 181.08,
+"text": "chain."
+},
+{
+"start": 181.08,
+"end": 184.68,
+"text": "This is called glycogenolysis."
+},
+{
+"start": 184.68,
+"end": 190.28,
+"text": "The storage and retrieval of glucose to and from glycogen is very energy efficient."
+},
+{
+"start": 203.6,
+"end": 207.68,
+"text": "What is gluconeogenesis?"
+},
+{
+"start": 207.68,
+"end": 213.8,
+"text": "Gluconeogenesis is an important process where glucose is synthesized from non carbohydrate"
+},
+{
+"start": 213.8,
+"end": 215.96,
+"text": "substances."
+},
+{
+"start": 215.96,
+"end": 223.0,
+"text": "These substrates are derived from fats and proteins and examples include lactate, pyruvate,"
+},
+{
+"start": 223.0,
+"end": 226.36,
+"text": "glycerol and amino acids."
+},
+{
+"start": 226.36,
+"end": 231.48,
+"text": "Lactate is derived in muscles during exercise."
+},
+{
+"start": 231.48,
+"end": 237.72,
+"text": "Glycerol is released from fat tissue and alanine derived from muscle is converted into pyruvate"
+},
+{
+"start": 237.72,
+"end": 239.28,
+"text": "in the liver."
+},
+{
+"start": 239.28,
+"end": 245.24,
+"text": "The conversion of pyruvate into glucose is not a simple reverse of glycolysis and it"
+},
+{
+"start": 245.24,
+"end": 248.92,
+"text": "involves many intermediate stages."
+},
+{
+"start": 248.92,
+"end": 254.6,
+"text": "The importance of gluconeogenesis is to allow the maintenance of plasma glucose for tissues"
+},
+{
+"start": 254.6,
+"end": 259.96,
+"text": "that rely on glucose as an energy source."
+},
+{
+"start": 259.96,
+"end": 264.72,
+"text": "Gluconeogenesis predominantly occurs in the liver but it can also occur to a smaller extent"
+},
+{
+"start": 264.72,
+"end": 267.72,
+"text": "in the kidneys."
+},
+{
+"start": 267.72,
+"end": 278.4,
+"text": "Glucone and glucocortigoids promote gluconeogenesis whilst insulin inhibits it."
+},
+{
+"start": 278.4,
+"end": 283.8,
+"text": "What are the main pathways of carbohydrate metabolism?"
+},
+{
+"start": 283.8,
+"end": 287.68,
+"text": "In this question they are trying to ascertain if you have a clear understanding about the"
+},
+{
+"start": 287.68,
+"end": 294.28,
+"text": "three pathways of carbohydrate metabolism, glycolysis, the citric acid cycle and the hexose"
+},
+{
+"start": 294.28,
+"end": 298.52,
+"text": "monophosphate shunt."
+},
+{
+"start": 298.52,
+"end": 301.36,
+"text": "Glucose is the basic unit of carbohydrates."
+},
+{
+"start": 301.36,
+"end": 307.84,
+"text": "However, the active form of glucose is glucose 6-phosphate which is produced in a reaction"
+},
+{
+"start": 307.84,
+"end": 313.08,
+"text": "catalyzed by two different enzymes depending on the site."
+},
+{
+"start": 313.08,
+"end": 319.08,
+"text": "Hexokinase catalyzes the reaction in tissue cells and glucokinase catalyzes the reaction"
+},
+{
+"start": 319.08,
+"end": 321.84,
+"text": "in liver cells."
+},
+{
+"start": 321.84,
+"end": 328.4,
+"text": "Glucose 6-phosphate can be metabolized by three pathways, most importantly glycolysis"
+},
+{
+"start": 328.4,
+"end": 336.96,
+"text": "and the citric acid cycle and less importantly the hexose monophosphate shunt."
+},
+{
+"start": 336.96,
+"end": 340.88,
+"text": "What is glycolysis?"
+},
+{
+"start": 340.88,
+"end": 346.0,
+"text": "You will not be expected to know all the intermediate steps in glycolysis."
+},
+{
+"start": 346.0,
+"end": 351.32,
+"text": "Just remember the key facts that glucose 6-phosphate is converted to pyruvate and two molecules"
+},
+{
+"start": 351.32,
+"end": 356.32,
+"text": "of ATP are generated."
+},
+{
+"start": 356.32,
+"end": 363.24,
+"text": "Glycolysis is also called the ebden myohof pathway and occurs in the cytoplasm of the cell."
+},
+{
+"start": 363.24,
+"end": 369.68,
+"text": "The main function of glycolysis is to produce pyruvate which then undergoes oxidation to"
+},
+{
+"start": 369.68,
+"end": 375.44,
+"text": "astarcoenzyme A and can then enter the citric acid cycle."
+},
+{
+"start": 375.44,
+"end": 382.12,
+"text": "There are seven intermediate stages of glycolysis which lead to the breakdown of glucose 6-phosphate"
+},
+{
+"start": 382.12,
+"end": 386.48,
+"text": "into two molecules of pyruvate."
+},
+{
+"start": 386.48,
+"end": 393.76,
+"text": "Pyruvate is a triose sugar, therefore has three carbon molecules and under aerobic conditions"
+},
+{
+"start": 393.76,
+"end": 398.2,
+"text": "as previously mentioned will enter the citric acid cycle."
+},
+{
+"start": 398.2,
+"end": 403.56,
+"text": "Under anaerobic conditions on the other hand, pyruvate goes on to form lactate which is"
+},
+{
+"start": 403.56,
+"end": 406.48,
+"text": "less energy efficient."
+},
+{
+"start": 406.48,
+"end": 413.24,
+"text": "Glycolysis produces four molecules of ATP for one glucose molecule but two are used in"
+},
+{
+"start": 413.24,
+"end": 420.56,
+"text": "the process so the net gain is only two molecules of ATP."
+},
+{
+"start": 420.56,
+"end": 425.36,
+"text": "Tell me about the citric acid cycle."
+},
+{
+"start": 425.36,
+"end": 430.04,
+"text": "The citric acid cycle is very complicated and the examiners aren't expecting you to be able"
+},
+{
+"start": 430.04,
+"end": 433.28,
+"text": "to name all the different molecules within the cycle."
+},
+{
+"start": 433.28,
+"end": 438.0,
+"text": "There are four main molecules that you should remember which are key in the cycle."
+},
+{
+"start": 438.0,
+"end": 449.28,
+"text": "They are the citrate C6, alpha-ketoglutarate C5, succinate C4 and oxaloacetate C4."
+},
+{
+"start": 449.28,
+"end": 453.4,
+"text": "It will be much easier to explain if you draw a diagram."
+},
+{
+"start": 453.4,
+"end": 457.68,
+"text": "Citrate should be in the 12 o'clock position of the cycle, alpha-ketoglutarate in the"
+},
+{
+"start": 457.68,
+"end": 463.72,
+"text": "three o'clock position, succinate at six o'clock and oxaloacetate in the nine o'clock"
+},
+{
+"start": 463.72,
+"end": 464.72,
+"text": "position."
+},
+{
+"start": 464.72,
+"end": 474.44,
+"text": "Remember, the acetyl-CoA enters the cycle to produce citrate when it joins with oxaloacetate."
+},
+{
+"start": 474.44,
+"end": 478.44,
+"text": "The citric acid cycle occurs in the mitochondria."
+},
+{
+"start": 478.44,
+"end": 483.92,
+"text": "It is the process that leads to the majority of ATP production."
+},
+{
+"start": 483.92,
+"end": 490.64,
+"text": "Acetyl-CoA is transported across the inner mitochondrial membrane and oxidatively decarboxylated"
+},
+{
+"start": 490.64,
+"end": 498.24,
+"text": "to acetyl-Coanzyme A. Acetyl-Coanzyme A is essentially an activated acetyl group, therefore"
+},
+{
+"start": 498.24,
+"end": 501.52,
+"text": "has two carbon molecules."
+},
+{
+"start": 501.52,
+"end": 508.44,
+"text": "Acetyl-Coanzyme A enters the citric acid cycle and combines with oxaloacetate to make citrate"
+},
+{
+"start": 508.44,
+"end": 511.72,
+"text": "which has six carbon molecules."
+},
+{
+"start": 511.72,
+"end": 518.04,
+"text": "These subsequent reactions take place which produces alpha-ketoglutarate with five carbon"
+},
+{
+"start": 518.04,
+"end": 520.12,
+"text": "atoms."
+},
+{
+"start": 520.12,
+"end": 527.48,
+"text": "After two further reactions, another carbon molecule is cleaved off and succinate is produced."
+},
+{
+"start": 527.48,
+"end": 533.8,
+"text": "Three further reactions then take place, resulting in the regeneration of oxaloacetate which then"
+},
+{
+"start": 533.8,
+"end": 537.24,
+"text": "reenters the citric acid cycle."
+},
+{
+"start": 537.24,
+"end": 544.12,
+"text": "These reactions produce carbon dioxide and are coupled with the reduction of NAD to NADH"
+},
+{
+"start": 544.12,
+"end": 547.96,
+"text": "and FAD to FADH2."
+},
+{
+"start": 547.96,
+"end": 554.04,
+"text": "These act as intermediate energy storage compounds and can carry electrons to the electron transfer"
+},
+{
+"start": 554.04,
+"end": 558.4,
+"text": "chain in the inner membrane of the mitochondria."
+},
+{
+"start": 558.4,
+"end": 563.56,
+"text": "In the electron transfer chain, the electrons are transferred through a series of carriers"
+},
+{
+"start": 563.56,
+"end": 566.72,
+"text": "from high to lower potentials."
+},
+{
+"start": 566.72,
+"end": 576.44,
+"text": "NADH is oxidized to NAD and ATP is formed by the phosphorylation of ADP to ATP."
+},
+{
+"start": 576.44,
+"end": 581.76,
+"text": "This process is called oxidative phosphorylation."
+},
+{
+"start": 581.76,
+"end": 587.92,
+"text": "In the final reaction in the electron transfer chain, oxygen is involved where it is reduced"
+},
+{
+"start": 587.92,
+"end": 590.2,
+"text": "to produce water."
+},
+{
+"start": 590.28,
+"end": 599.28,
+"text": "36 molecules of ATP are eventually synthesized for each glucose molecule."
+},
+{
+"start": 599.28,
+"end": 604.56,
+"text": "Tell me briefly what the hexose monophosphate shunt is."
+},
+{
+"start": 604.56,
+"end": 613.92,
+"text": "The hexose monophosphate shunt is an alternative pathway to glycolysis, producing pentose sugars"
+},
+{
+"start": 613.92,
+"end": 618.28,
+"text": "which are essential for nucleotide synthesis."
+},
+{
+"start": 618.28,
+"end": 625.96,
+"text": "It does not use ATP or oxygen, it is also sometimes called the pentose phosphate pathway."
+},
+{
+"start": 625.96,
+"end": 632.36,
+"text": "How fats metabolized?"
+},
+{
+"start": 632.36,
+"end": 638.28,
+"text": "Fats are digested and broken down by lipases into fatty acids and glycerol."
+},
+{
+"start": 638.28,
+"end": 646.04,
+"text": "These products pass to the liver and are either stored in adipose tissue or become oxidized."
+},
+{
+"start": 646.04,
+"end": 651.48,
+"text": "Fatty acids undergo beta oxidation to form acetyl coenzyme A which enters the citric"
+},
+{
+"start": 651.48,
+"end": 654.6,
+"text": "acid cycle within the mitochondria."
+},
+{
+"start": 654.6,
+"end": 660.4,
+"text": "Short and medium chain fatty acids directly enter the mitochondria but long chain fatty"
+},
+{
+"start": 660.4,
+"end": 667.24,
+"text": "acids have to be bound to carnitine before crossing the inner mitochondrial membrane."
+},
+{
+"start": 667.24,
+"end": 675.32,
+"text": "When large amounts of acetyl coa become available, ketone bodies, acetoacetic acid and beta hydroxybuteric"
+},
+{
+"start": 675.32,
+"end": 678.48,
+"text": "acid are formed in the liver."
+},
+{
+"start": 678.48,
+"end": 683.84,
+"text": "They occur in starvation and pathologically in diabetes."
+},
+{
+"start": 683.84,
+"end": 691.0,
+"text": "Acetoacetic acid is two acetyl coenzyme A molecules condensed and gets converted to beta"
+},
+{
+"start": 691.0,
+"end": 694.84,
+"text": "hydroxybutyrate and acetone."
+},
+{
+"start": 694.84,
+"end": 702.44,
+"text": "Fatty acids can also be synthesized from acetyl coa in response to a high glucose load."
+},
+{
+"start": 702.44,
+"end": 705.64,
+"text": "This process is stimulated by insulin."
+},
+{
+"start": 705.64,
+"end": 711.68,
+"text": "This process known as lipogenesis occurs mostly in the liver and adipose tissue within the"
+},
+{
+"start": 711.68,
+"end": 713.84,
+"text": "cytosol."
+},
+{
+"start": 713.84,
+"end": 719.44,
+"text": "Fatty acids reach a certain size then combine with glycerol to form triglyceride."
+}
+]

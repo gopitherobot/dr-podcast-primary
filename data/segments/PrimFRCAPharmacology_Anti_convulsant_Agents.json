@@ -1,0 +1,702 @@
+[
+{
+"start": 0.0,
+"end": 12.28,
+"text": "For more detailed information about benzodiazepines, please listen to the specific benzodiazepine"
+},
+{
+"start": 12.28,
+"end": 15.28,
+"text": "podcast."
+},
+{
+"start": 15.28,
+"end": 21.92,
+"text": "What are the mechanisms of action of the commonly used anti-convulsants?"
+},
+{
+"start": 21.92,
+"end": 27.14,
+"text": "Epileptic seizures occur as a result of repetitive neuronal discharges of neurons in the central"
+},
+{
+"start": 27.14,
+"end": 29.08,
+"text": "nervous system."
+},
+{
+"start": 29.08,
+"end": 33.58,
+"text": "Broadly speaking, anti-convulsant drugs act by two mechanisms to prevent these neuronal"
+},
+{
+"start": 33.58,
+"end": 35.12,
+"text": "discharges."
+},
+{
+"start": 35.12,
+"end": 40.54,
+"text": "They either act on sodium channels or by increasing the activation of GABA receptors."
+},
+{
+"start": 40.54,
+"end": 45.76,
+"text": "Drugs which affect sodium channels act either by blocking the inactive fast sodium channels"
+},
+{
+"start": 45.76,
+"end": 49.5,
+"text": "or by stabilizing the presynaptic sodium channels."
+},
+{
+"start": 49.5,
+"end": 54.68,
+"text": "Phenotone is an example of a drug which blocks inactive fast sodium channels."
+},
+{
+"start": 54.68,
+"end": 59.64,
+"text": "It is the fast sodium channels that are responsible for depolarization during the propagation"
+},
+{
+"start": 59.64,
+"end": 61.2,
+"text": "of an action potential."
+},
+{
+"start": 61.2,
+"end": 66.58,
+"text": "Therefore, by blocking these channels, Phenotone prevents further generation of action potentials"
+},
+{
+"start": 66.58,
+"end": 69.26,
+"text": "which are central to seizure activity."
+},
+{
+"start": 69.26,
+"end": 74.8,
+"text": "The mottrigine, on the other hand, stabilizes the presynaptic sodium channels, thus preventing"
+},
+{
+"start": 74.8,
+"end": 78.98,
+"text": "the release of excitatory neurotransmitters."
+},
+{
+"start": 78.98,
+"end": 83.84,
+"text": "Drugs which affect GABA can be further subclassified into three types."
+},
+{
+"start": 83.84,
+"end": 89.24,
+"text": "Drugs which facilitate GABA, drugs which are GABA agonists, and drugs which inhibit GABA"
+},
+{
+"start": 89.24,
+"end": 91.08,
+"text": "transaminase."
+},
+{
+"start": 91.08,
+"end": 96.68,
+"text": "The benzodiazepines and barbiturates both facilitate the effects of GABA by opening the"
+},
+{
+"start": 96.68,
+"end": 99.38,
+"text": "chloride channel in the GABA receptor."
+},
+{
+"start": 99.38,
+"end": 104.68,
+"text": "This allows chloride ions to flow down their concentration gradient into the cell, making"
+},
+{
+"start": 104.68,
+"end": 109.28,
+"text": "it hyperpolarized and therefore much less excitable."
+},
+{
+"start": 109.84,
+"end": 115.6,
+"text": "Vigabatrin, both act to prevent the breakdown of GABA by inhibiting GABA transaminase, the"
+},
+{
+"start": 115.6,
+"end": 120.76,
+"text": "enzyme that normally catalyzes the breakdown of GABA."
+},
+{
+"start": 120.76,
+"end": 124.68,
+"text": "Tell me more about Phenotone."
+},
+{
+"start": 124.68,
+"end": 128.56,
+"text": "When asked to talk about a drug, you must have a good, logical format that you can apply"
+},
+{
+"start": 128.56,
+"end": 133.84,
+"text": "to any drug which will help you structure your answer."
+},
+{
+"start": 133.84,
+"end": 137.16,
+"text": "Phenotone is an anti-convolcent which has been used for many years in the treatment of"
+},
+{
+"start": 137.2,
+"end": 143.76,
+"text": "grand mal seizures, partial seizures, status epilepticus and trigeminal neuralgia."
+},
+{
+"start": 143.76,
+"end": 149.24,
+"text": "Phenotone also has type 1b anti-arithmic properties and is used especially for de joxin"
+},
+{
+"start": 149.24,
+"end": 151.48,
+"text": "induced arrhythmias."
+},
+{
+"start": 151.48,
+"end": 156.2,
+"text": "The site of action of Phenotone is the fast sodium channels which are responsible for depolarization"
+},
+{
+"start": 156.2,
+"end": 158.24,
+"text": "of an action potential."
+},
+{
+"start": 158.24,
+"end": 162.48,
+"text": "Because it binds to sodium channels, when they are in the refractory period after opening,"
+},
+{
+"start": 162.48,
+"end": 166.6,
+"text": "it is most effective at blocking cells that are firing at a high frequency."
+},
+{
+"start": 166.6,
+"end": 172.76,
+"text": "This allows the action of Phenotone to discriminate between epileptic and physiological activity."
+},
+{
+"start": 172.76,
+"end": 178.2,
+"text": "Phenotone can be given orally or by intravenous administration but must not be given by intramuscular"
+},
+{
+"start": 178.2,
+"end": 179.48,
+"text": "injection."
+},
+{
+"start": 179.48,
+"end": 184.28,
+"text": "It has a narrow therapeutic window so levels must be carefully monitored."
+},
+{
+"start": 184.28,
+"end": 190.64,
+"text": "Idios in Cratic side effects include herseutism, gum hyperplasia, acne, coarsening of facial"
+},
+{
+"start": 190.64,
+"end": 195.32,
+"text": "features, peripheral neuropathy and megalobastic anemia."
+},
+{
+"start": 195.32,
+"end": 202.04,
+"text": "The high doses Phenotone will cause ataxia, nystagmus, parasthesia and slurred speech."
+},
+{
+"start": 202.04,
+"end": 206.8,
+"text": "Phenotone also has pteratogenic effects such as craniofacial abnormalities, growth and"
+},
+{
+"start": 206.8,
+"end": 210.16,
+"text": "mental retardation and limb and cardiac defects."
+},
+{
+"start": 210.16,
+"end": 214.24,
+"text": "There is significant risk of drug interactions with the use of Phenotone because it induces"
+},
+{
+"start": 214.24,
+"end": 220.44,
+"text": "the hepatic oxidase enzymes that are responsible for the metabolism of warfarin, benzodiazepines"
+},
+{
+"start": 220.44,
+"end": 223.44,
+"text": "and the oral contraceptive pill."
+},
+{
+"start": 223.44,
+"end": 229.84,
+"text": "Doctors such as metronisol, chloramphenical and isonizid inhibit the metabolism Phenotone."
+},
+{
+"start": 229.84,
+"end": 236.8,
+"text": "The oral bioavailability of Phenotone is approximately 90% and it is 90% protein bound."
+},
+{
+"start": 236.8,
+"end": 241.88,
+"text": "It is metabolised in the liver and inactive metabolites excreted in the urine."
+},
+{
+"start": 241.88,
+"end": 247.16,
+"text": "It undergoes saturation kinetics at a dose just above the therapeutic range."
+},
+{
+"start": 247.16,
+"end": 252.48,
+"text": "Therefore, it normally follows first-order kinetics but at high doses follow zero-order kinetics"
+},
+{
+"start": 252.48,
+"end": 257.64,
+"text": "due to the saturation of the enzyme systems."
+},
+{
+"start": 257.64,
+"end": 262.64,
+"text": "What do you know about sodium valproate?"
+},
+{
+"start": 262.64,
+"end": 267.48,
+"text": "Sodium valproate is an anti-convulsant which is used for petty mal seizures, myochronic"
+},
+{
+"start": 267.48,
+"end": 273.04,
+"text": "epilepsy and for the management of chronic pain, especially trigeminal neuralgia."
+},
+{
+"start": 273.04,
+"end": 278.36,
+"text": "Sodium valproate stabilises inactive fast sodium channels in a similar manner to Phenotone but"
+},
+{
+"start": 278.36,
+"end": 284.84,
+"text": "it also stimulates central GABA inhibitory pathways by inhibiting GABA transaminase."
+},
+{
+"start": 284.84,
+"end": 290.4,
+"text": "Sodium valproate is normally well tolerated but can cause nausea and gastric irritation,"
+},
+{
+"start": 290.4,
+"end": 296.04,
+"text": "thrombocytopenia, transient hair loss and neurotubed defects."
+},
+{
+"start": 296.04,
+"end": 301.24,
+"text": "Sodium valproate is normally well tolerated but can cause nausea and gastric irritation,"
+},
+{
+"start": 301.24,
+"end": 305.68,
+"text": "thrombocytopenia, transient hair loss and neural tube defects."
+},
+{
+"start": 305.68,
+"end": 311.04,
+"text": "It is well absorbed orally and approximately 90% is protein-bound, it is metabolised in"
+},
+{
+"start": 311.04,
+"end": 315.92,
+"text": "the liver and excreted reenly."
+},
+{
+"start": 315.92,
+"end": 321.28,
+"text": "What are the effects of anti-convulsants in pregnancy?"
+},
+{
+"start": 321.28,
+"end": 326.4,
+"text": "Most anti-convulsants carry a risk of neural tube defects, teratogenicity and coagulation"
+},
+{
+"start": 326.4,
+"end": 331.24,
+"text": "disorders of newborn, however the greatest risk to the mother and the baby are if convulsions"
+},
+{
+"start": 331.24,
+"end": 332.68,
+"text": "reoccur."
+},
+{
+"start": 332.68,
+"end": 337.76,
+"text": "The mother must undergo counselling, antenatal screening, folate supplements and pre-delivery"
+},
+{
+"start": 337.76,
+"end": 340.28,
+"text": "vitamin K should be considered."
+},
+{
+"start": 340.28,
+"end": 346.24,
+"text": "Lemotrigine is one of the neuroanticonvulsants which is considered safer in pregnancy."
+},
+{
+"start": 346.24,
+"end": 351.84,
+"text": "How would you manage a patient with status epilepticus?"
+},
+{
+"start": 351.84,
+"end": 356.56,
+"text": "Start by giving a brief definition of status epilepticus, then move on to simple general"
+},
+{
+"start": 356.56,
+"end": 360.4,
+"text": "management measures such as A, B and C."
+},
+{
+"start": 360.4,
+"end": 365.68,
+"text": "This describe possible pharmacological methods."
+},
+{
+"start": 365.68,
+"end": 370.68,
+"text": "Status epilepticus is a continuous or rapidly repeating convulsion which has persisted for"
+},
+{
+"start": 370.68,
+"end": 375.12,
+"text": "longer than 30 minutes without the patient regaining consciousness."
+},
+{
+"start": 375.12,
+"end": 379.24,
+"text": "General management of status epilepticus consists of rapid assessment of the airway, breathing"
+},
+{
+"start": 379.24,
+"end": 381.4,
+"text": "and circulation."
+},
+{
+"start": 381.4,
+"end": 385.24,
+"text": "Oxygen should be given, an IV access gained."
+},
+{
+"start": 385.24,
+"end": 388.16,
+"text": "Tracheal intubation may become necessary."
+},
+{
+"start": 388.16,
+"end": 392.0,
+"text": "Current of blood pressure, pulse, oxygen, saturation and temperature should be carried"
+},
+{
+"start": 392.0,
+"end": 393.72,
+"text": "out where possible."
+},
+{
+"start": 393.72,
+"end": 397.76,
+"text": "Ten milligrams of IV diazepam should be given as first line treatment."
+},
+{
+"start": 397.76,
+"end": 401.8,
+"text": "This dose can be repeated after 10 minutes if the seizure has not terminated."
+},
+{
+"start": 401.8,
+"end": 407.2,
+"text": "In addition, Venetone at a dose of 15 milligrams per kilogram can be given to try and terminate"
+},
+{
+"start": 407.2,
+"end": 408.52,
+"text": "the seizure."
+},
+{
+"start": 408.52,
+"end": 412.56,
+"text": "If the patient remains resistant to these measures, then they will need to be given anesthesia"
+},
+{
+"start": 412.56,
+"end": 420.84,
+"text": "with thiopentone or propofol and will require transfer to a specialist unit with EEG monitoring."
+},
+{
+"start": 426.04,
+"end": 433.16,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 433.16,
+"end": 437.56,
+"text": "Gabapentin was initially introduced as an anti-convulsant, but what is it most commonly"
+},
+{
+"start": 437.56,
+"end": 441.04,
+"text": "used for now?"
+},
+{
+"start": 441.04,
+"end": 445.68,
+"text": "Gabapentin is used extensively in the management of chronic neuropathic pain."
+},
+{
+"start": 445.68,
+"end": 450.92,
+"text": "It is also used in the management of trigeminal neuralgia and post-hopetic neuralgia."
+},
+{
+"start": 450.92,
+"end": 454.48,
+"text": "It is an amino acid which is a structural analogue of GABA."
+},
+{
+"start": 454.48,
+"end": 458.76,
+"text": "Although it is structurally related to GABA, it does not interact with GABA receptors."
+},
+{
+"start": 458.76,
+"end": 463.48,
+"text": "Instead, it is thought to bind to modulate voltage sensitive calcium channels."
+},
+{
+"start": 463.48,
+"end": 467.84,
+"text": "The mechanism of action of Gabapentin is not completely understood and it is thought"
+},
+{
+"start": 467.84,
+"end": 472.62,
+"text": "that it may also increase the synthesis of GABA in the brain, inhibit the excitatory"
+},
+{
+"start": 472.62,
+"end": 478.68,
+"text": "neurotransmitter glutamate, increase serotonin levels and inhibit voltage-dependent sodium"
+},
+{
+"start": 478.68,
+"end": 481.64,
+"text": "channels."
+},
+{
+"start": 481.64,
+"end": 487.92,
+"text": "What considerations do you have to take when an anesthetizing and epileptic patient?"
+},
+{
+"start": 487.92,
+"end": 493.48,
+"text": "Classify your answer into the preoperative, intraoperative and postoperative considerations"
+},
+{
+"start": 493.48,
+"end": 496.68,
+"text": "that you would make."
+},
+{
+"start": 496.68,
+"end": 501.24,
+"text": "In the preoperative period, in addition to the normal preoperative assessment, a careful"
+},
+{
+"start": 501.24,
+"end": 506.24,
+"text": "history of the nature, timing and frequency of seizures should be recorded."
+},
+{
+"start": 506.24,
+"end": 511.4,
+"text": "A thorough drug history should be taken with the timings of anti-convulsants recorded."
+},
+{
+"start": 511.4,
+"end": 516.2,
+"text": "The anesthetist must ensure that the patient continues to take all of their anti-convulsant"
+},
+{
+"start": 516.2,
+"end": 519.36,
+"text": "treatment right up to the time of surgery."
+},
+{
+"start": 519.36,
+"end": 523.68,
+"text": "If possible, regional anesthetic technique should be considered to allow early or am"
+},
+{
+"start": 523.68,
+"end": 526.0,
+"text": "in tape postoperatively."
+},
+{
+"start": 526.0,
+"end": 530.68,
+"text": "In the intraoperative period, caution should be taken not to hyperventilate the patient,"
+},
+{
+"start": 530.68,
+"end": 534.88,
+"text": "as hypocapnea will lower the seizure threshold potential."
+},
+{
+"start": 534.88,
+"end": 540.72,
+"text": "Conveniently, all currently used anesthetic agents anti-convulsant at therapeutic doses."
+},
+{
+"start": 540.72,
+"end": 546.48,
+"text": "Thyapentin is an especially powerful anti-convulsant and should be considered for induction of anesthesia."
+},
+{
+"start": 546.48,
+"end": 551.0,
+"text": "When choosing a muscle relaxant, you should use a benzylquinolinium such as Atrocurium"
+},
+{
+"start": 551.0,
+"end": 556.72,
+"text": "as the common anti-convulsants such as Venetone, Carbomazepine and the barbiturates,"
+},
+{
+"start": 556.72,
+"end": 562.16,
+"text": "a hepatic enzyme induces, which will lead to rapid metabolism of the amino storoidal muscle"
+},
+{
+"start": 562.16,
+"end": 566.76,
+"text": "relaxants such as Vecuronium and Rochuronium."
+},
+{
+"start": 566.76,
+"end": 571.52,
+"text": "Antiometics that cause dystonias such as prochlorperazine, metaclopromide and Dropyridol"
+},
+{
+"start": 571.52,
+"end": 572.96,
+"text": "should be avoided."
+},
+{
+"start": 572.96,
+"end": 575.92,
+"text": "On dansatron and cyclazine are safe to use."
+},
+{
+"start": 575.92,
+"end": 580.72,
+"text": "In the postoperative period, oral intake should be re-instituted early to avoid missing"
+},
+{
+"start": 580.72,
+"end": 582.96,
+"text": "their anti-convulsant doses."
+},
+{
+"start": 582.96,
+"end": 588.2,
+"text": "If oral or nasogastric therapy is not possible, parenteral anti-convulsant therapy should be"
+},
+{
+"start": 588.2,
+"end": 591.12,
+"text": "started."
+},
+{
+"start": 591.12,
+"end": 597.2,
+"text": "What do you know about the use of propofol in epileptic patients?"
+},
+{
+"start": 597.2,
+"end": 601.52,
+"text": "Although propofol is well known to be associated with abnormal movements on both induction"
+},
+{
+"start": 601.52,
+"end": 607.32,
+"text": "and emergence of anesthesia, EEG studies have failed to show epileptiform activity during"
+},
+{
+"start": 607.32,
+"end": 608.78,
+"text": "these episodes."
+},
+{
+"start": 608.78,
+"end": 613.06,
+"text": "It is thought that epileptics are prone to seizures during rapid emergence from propofol"
+},
+{
+"start": 613.06,
+"end": 614.06,
+"text": "anesthesia."
+},
+{
+"start": 614.06,
+"end": 618.58,
+"text": "However, it has also been reported that propofol is effective in status epilepticus in the"
+},
+{
+"start": 618.58,
+"end": 620.66,
+"text": "intensive care setting."
+},
+{
+"start": 620.66,
+"end": 625.34,
+"text": "In general, caution is advised in administering propofol to patients with poorly controlled"
+},
+{
+"start": 625.34,
+"end": 629.1,
+"text": "epilepsy and induction with thiopentone recommended."
+},
+{
+"start": 629.1,
+"end": 634.9,
+"text": "If propofol has to be used, the co-administration with a benzodiazepine may reduce its potential"
+},
+{
+"start": 634.9,
+"end": 640.1,
+"text": "to produce abnormal movements and reduce the potential for post-operative seizures."
+}
+]

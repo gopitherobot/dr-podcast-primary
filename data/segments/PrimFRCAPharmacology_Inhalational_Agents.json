@@ -1,0 +1,1037 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Inhalational Agents"
+},
+{
+"start": 5.0,
+"end": 10.0,
+"text": "List the properties of an ideal inhalational agent"
+},
+{
+"start": 10.0,
+"end": 14.0,
+"text": "Classify, classify and classify."
+},
+{
+"start": 14.0,
+"end": 22.0,
+"text": "This answer can be categorized into pharmaceutical, physical, pharmacokinetic and pharmacodynamic properties."
+},
+{
+"start": 22.0,
+"end": 27.0,
+"text": "For physical properties, think of it sitting on a shelf in the anesthetic room."
+},
+{
+"start": 27.0,
+"end": 34.0,
+"text": "For pharmacodynamic properties, it may be worth categorizing into systems."
+},
+{
+"start": 34.0,
+"end": 47.0,
+"text": "Physical properties, liquid at room temperature, high saturated vapor pressure for easy vaporization, low latent heat of vaporization,"
+},
+{
+"start": 47.0,
+"end": 54.0,
+"text": "low specific heat capacity, chemically stable in light and heat,"
+},
+{
+"start": 54.0,
+"end": 60.0,
+"text": "inert when in contact with metal, rubber and soda lime,"
+},
+{
+"start": 60.0,
+"end": 77.0,
+"text": "not flammable or explosive, long shelf life, inexpensive, no preservatives, environmentally friendly, non-irritant pleasant smell."
+},
+{
+"start": 77.0,
+"end": 97.0,
+"text": "Pharmacokinetic properties, low blood gas partition coefficient, i.e. fast effect, high oil gas partition coefficient, low minimum alveolar concentration, minimal metabolism,"
+},
+{
+"start": 97.0,
+"end": 112.0,
+"text": "pharmacodynamic properties, central nervous system, smooth rapid induction, only affects the central nervous system, rapidly reversible anesthetic effect,"
+},
+{
+"start": 112.0,
+"end": 124.0,
+"text": "no increase in cerebral blood flow or intracranial pressure, some analgesic properties, not epileptogenic,"
+},
+{
+"start": 124.0,
+"end": 132.0,
+"text": "cardiovascular system, no cardiovascular depression or sensitization to catecholamines,"
+},
+{
+"start": 132.0,
+"end": 139.0,
+"text": "respiratory system, bronchodilation, no respiratory depression,"
+},
+{
+"start": 139.0,
+"end": 147.0,
+"text": "musculoskeletal, muscle relaxation, non-trigger for malignant hypothermia,"
+},
+{
+"start": 147.0,
+"end": 160.0,
+"text": "gastrointestinal, anti-emetic, renal hepatic and hematological, no adverse renal hepatic or hematological effect,"
+},
+{
+"start": 160.0,
+"end": 174.0,
+"text": "other, no effects on the gravid uterus, not pteratogenic or carcinogenic, even in a chronic low dose, no interactions."
+},
+{
+"start": 174.0,
+"end": 185.0,
+"text": "While the agents in use today demonstrate many favourable characteristics, no single agent has all the desirable properties mentioned."
+},
+{
+"start": 185.0,
+"end": 192.0,
+"text": "What properties of an inhalational agent determine the onset and potency?"
+},
+{
+"start": 192.0,
+"end": 202.0,
+"text": "The onset is determined by the blood gas partition coefficient, the lower the blood gas solubility, the faster the onset of action."
+},
+{
+"start": 202.0,
+"end": 214.0,
+"text": "The potency is determined by the oil gas partition coefficient, the higher the oil gas partition coefficient, the more potent the agent."
+},
+{
+"start": 214.0,
+"end": 220.0,
+"text": "What is the significance of the blood gas partition coefficient?"
+},
+{
+"start": 220.0,
+"end": 235.0,
+"text": "A definition of the blood gas partition coefficient is the ratio of the amount of anesthetic in blood to that in gas when the two phases are of equal volume and in equilibrium with each other at 37 degrees C."
+},
+{
+"start": 235.0,
+"end": 244.0,
+"text": "There is a paradoxical association between the blood gas partition coefficient and the speed of induction of inhalational agents."
+},
+{
+"start": 244.0,
+"end": 252.0,
+"text": "Poorly soluble inhalational agents exert a higher partial pressure in the blood and therefore have a faster onset of action."
+},
+{
+"start": 252.0,
+"end": 263.0,
+"text": "Conversely, highly soluble agents will rapidly enter the blood but will only exert a low partial pressure and therefore will have a slower onset of action."
+},
+{
+"start": 263.0,
+"end": 273.0,
+"text": "The anesthetic effects are related to the partial pressure in the blood and consequently in the brain and not to the absolute amount present."
+},
+{
+"start": 273.0,
+"end": 302.0,
+"text": "In ascending order, the blood gas partition coefficients of the inhalational agents in current use are xenon 0.17, there's fluorine 0.42, nitrous oxide 0.47, siva fluorine 0.68, isofluorine 1.4, en fluorine 1.9 and halothane 2.3."
+},
+{
+"start": 302.0,
+"end": 316.0,
+"text": "The onset of action of an agent is not only related to the blood gas partition coefficient but is also influenced by the MAC and other factors such as alveolar ventilation and respiratory irritability."
+},
+{
+"start": 316.0,
+"end": 331.0,
+"text": "For example, des fluorine whilst having a low blood gas partition coefficient of around 0.4 is of limited use as an agent for gaseous induction due to its profound ability to irritate the respiratory tract."
+},
+{
+"start": 331.0,
+"end": 340.0,
+"text": "Also of note is that an agent associated with a rapid speed of onset of anesthesia will have a rapid recovery."
+},
+{
+"start": 340.0,
+"end": 349.0,
+"text": "Draw the relationship of inspired concentration against the alveolar concentration for a volatile anesthetic agent."
+},
+{
+"start": 349.0,
+"end": 354.0,
+"text": "This relates to the blood gas partition coefficient."
+},
+{
+"start": 355.0,
+"end": 366.0,
+"text": "After prolonged administration of inhalational agents, the partial pressure of agent within the alveoli equilibrates with that in the arterial blood and subsequently the brain."
+},
+{
+"start": 366.0,
+"end": 374.0,
+"text": "This is steady state but for most inhalational agents it is rarely achieved as the process takes many hours."
+},
+{
+"start": 374.0,
+"end": 388.0,
+"text": "The time taken to reach steady state or a ratio of alveolar concentration to inspired concentration of 1 varies between the different agents and depends on their blood gas partition coefficient."
+},
+{
+"start": 388.0,
+"end": 400.0,
+"text": "Agents with a low partition coefficient such as des fluorine reach equilibrium more quickly than agents with a high blood gas partition coefficient."
+},
+{
+"start": 401.0,
+"end": 407.0,
+"text": "The graph that needs to be drawn has time in minutes on the x-axis from 0 to 60."
+},
+{
+"start": 407.0,
+"end": 413.0,
+"text": "On the y-axis is the fractional alveolar to fractional inspired ratio from 0 to 1."
+},
+{
+"start": 413.0,
+"end": 416.0,
+"text": "Different curves can be drawn for different agents."
+},
+{
+"start": 416.0,
+"end": 423.0,
+"text": "Nitrous oxide is the most rapid followed by des fluorine, cevo fluorine, iso fluorine and lastly halovane."
+},
+{
+"start": 423.0,
+"end": 429.0,
+"text": "If extrapolated, the curves will all eventually join at 360 minutes."
+},
+{
+"start": 430.0,
+"end": 436.0,
+"text": "What factors influence the speed at which inhalational agents approach equilibrium?"
+},
+{
+"start": 436.0,
+"end": 448.0,
+"text": "The rate at which inhalational agents approach equilibrium is determined by factors relating to the physiology of the patient and factors specific to the agents themselves."
+},
+{
+"start": 448.0,
+"end": 459.0,
+"text": "A high-inspired concentration of the agent results in a rapid increase in the partial pressure of agent in the alveoli and consequently a rapid onset of action."
+},
+{
+"start": 459.0,
+"end": 469.0,
+"text": "Similarly, if the alveolar ventilation is increased, the alveolar partial pressure of agent will rise faster leading to a more rapid induction of anesthesia."
+},
+{
+"start": 470.0,
+"end": 482.0,
+"text": "However, if the functional residual capacity is large, the inspired concentration of agent is essentially diluted which has the opposite effects in reducing the rate of onset of anesthesia."
+},
+{
+"start": 482.0,
+"end": 487.0,
+"text": "The cardiac output also influences the kinetics of volatile agents."
+},
+{
+"start": 487.0,
+"end": 498.0,
+"text": "When the cardiac output is low, there is more time for the partial pressure of volatile agent in the alveoli to equilibrate with that of the arterial blood and so increasing the onset of action."
+},
+{
+"start": 499.0,
+"end": 512.0,
+"text": "On the other hand, the concentration gradient between the alveolus and the blood is maintained in situations where the cardiac output is increased, resulting in a slower rise in alveolar partial pressure."
+},
+{
+"start": 512.0,
+"end": 522.0,
+"text": "Other factors that influence the speed of equilibration of inhalational agents include the concentration effect and the second gas effect."
+},
+{
+"start": 523.0,
+"end": 533.0,
+"text": "The basis of these mechanisms can be explained by the fact that nitrous oxide is 20 times more soluble in blood than oxygen or nitrogen."
+},
+{
+"start": 533.0,
+"end": 542.0,
+"text": "If a high concentration of nitrous oxide is introduced into the alveoli, there will be a rapid rate of uptake into the pulmonary capillaries."
+},
+{
+"start": 542.0,
+"end": 552.0,
+"text": "This results in a reduction in the volume of the alveoli as nitrous oxide is extracted faster than nitrogen enters the alveolus in the opposite direction."
+},
+{
+"start": 552.0,
+"end": 560.0,
+"text": "Consequently, the fractional concentration of any gases left in the alveoli will be increased."
+},
+{
+"start": 560.0,
+"end": 563.0,
+"text": "This is known as the concentration effect."
+},
+{
+"start": 564.0,
+"end": 576.0,
+"text": "When inhalational agents are co-administered with high concentrations of nitrous oxide, this concentration effect will result in a higher alveolar partial pressure of inhalational agent."
+},
+{
+"start": 576.0,
+"end": 587.0,
+"text": "In addition to this, the extraction of alveolar gas also results in augmented ventilation as tracheal gas containing inhalational agent is drawn into the alveoli."
+},
+{
+"start": 587.0,
+"end": 597.0,
+"text": "These mechanisms will increase the rate of equilibration of the alveolar fraction to the inspired fraction of inhalational agent and so will increase its onset of action."
+},
+{
+"start": 597.0,
+"end": 600.0,
+"text": "This is what is meant by the second gas effect."
+},
+{
+"start": 602.0,
+"end": 606.0,
+"text": "What is the significance of the oil gas partition coefficient?"
+},
+{
+"start": 607.0,
+"end": 611.0,
+"text": "If you have learnt it, draw the graph to illustrate this answer."
+},
+{
+"start": 611.0,
+"end": 625.0,
+"text": "On the x-axis, put the log oil to gas partition coefficient at 37 degrees, marking 1 at the intercept with the y-axis and then 10, 100 and 1000 as the scale along the bottom."
+},
+{
+"start": 625.0,
+"end": 634.0,
+"text": "On the y-axis, put log Mach as a percentage from 0.1 at the intercept with the x-axis and then 1, 10 and 100."
+},
+{
+"start": 635.0,
+"end": 638.0,
+"text": "It is an inversely proportional straight line relationship."
+},
+{
+"start": 639.0,
+"end": 653.0,
+"text": "Mark along this line the positions of commonly used agents, starting with nitrous oxide at the top, xenon, des fluorine in the middle, followed by cevo fluorine, en fluorine, isofluorine and lastly halothane."
+},
+{
+"start": 654.0,
+"end": 659.0,
+"text": "Inhalational agents act in different ways at the level of the central nervous system."
+},
+{
+"start": 660.0,
+"end": 668.0,
+"text": "Direct interaction with the neuronal cell membrane is very possible, but indirect action via second messenger production is also likely."
+},
+{
+"start": 669.0,
+"end": 678.0,
+"text": "The high correlation between lipid solubility and anesthetic potency suggests that inhalational agents have a hydrophobic site of action."
+},
+{
+"start": 679.0,
+"end": 698.0,
+"text": "The Mayor Overton hypothesis describes the correlation between lipid solubility, oil gas partition coefficient, and potency, Mach, and suggests that anesthesia occurs when a sufficient number of inhalational agent molecules dissolve in the lipid bilayer of the neuronal cell membrane."
+},
+{
+"start": 699.0,
+"end": 706.0,
+"text": "If the hypothesis were true, the product of the oil gas partition coefficient and Mach would be constant."
+},
+{
+"start": 707.0,
+"end": 712.0,
+"text": "This does not seem to be the case, particularly with a newer inhalational agents."
+},
+{
+"start": 713.0,
+"end": 722.0,
+"text": "Also, many substances with high lipid solubility have no anesthetic effect, and some larger molecules with high lipid solubility are less potent."
+},
+{
+"start": 723.0,
+"end": 730.0,
+"text": "Isofluorine and en fluorine are structural isomers and have similar oil gas partition coefficients."
+},
+{
+"start": 731.0,
+"end": 740.0,
+"text": "However, the Mach for isofluorine is 1.17, and only approximately 70% of that for en fluorine, 1.68."
+},
+{
+"start": 741.0,
+"end": 745.0,
+"text": "Therefore, it would appear that there are other factors influencing anesthetic potency."
+},
+{
+"start": 748.0,
+"end": 755.0,
+"text": "How does isofluorine, cevofluorine, and desfluorine comply with the criteria for an ideal inhalational agent?"
+},
+{
+"start": 756.0,
+"end": 767.0,
+"text": "The way that this question is structured means that the subject tends to be discussed at quite a superficial level, although you will need to be prepared to explain some of the concepts in more detail."
+},
+{
+"start": 768.0,
+"end": 778.0,
+"text": "It may be best answered by drawing a comparison table, but alternatively can be answered by discussing each agent separately, with particular emphasis on their advantages and disadvantages."
+},
+{
+"start": 779.0,
+"end": 788.0,
+"text": "Again, the answer should be classified which can be done by starting with the physical properties, and then discussing the pharmacokinetics and pharmacodynamics."
+},
+{
+"start": 790.0,
+"end": 800.0,
+"text": "Isofluorine is a liquid at room temperature, and is chemically stable in light. It has a saturated vapor pressure of 32 kilopascals at 20 degrees C."
+},
+{
+"start": 801.0,
+"end": 805.0,
+"text": "It is inert when in contact with metal, but is readily soluble in rubber."
+},
+{
+"start": 806.0,
+"end": 814.0,
+"text": "It is not flammable in normal anesthetic conditions, and contains no stabilizers or preservatives. It is also relatively cheap."
+},
+{
+"start": 815.0,
+"end": 824.0,
+"text": "However, it does have a pungent smell, which may cause upper airway irritability, coughing and breath holding, so is rarely used for inhalational inductions."
+},
+{
+"start": 825.0,
+"end": 829.0,
+"text": "It may react with dry soda lime, producing carbon monoxide."
+},
+{
+"start": 830.0,
+"end": 843.0,
+"text": "With regard to pharmacokinetics, it has a blood gas partition coefficient of 1.4, an oil gas partition coefficient of 98, and a low Mach of 1.17."
+},
+{
+"start": 844.0,
+"end": 852.0,
+"text": "Only 0.2% is metabolized, and none of the products has been linked to toxicity. It is safe in pregnancy."
+},
+{
+"start": 853.0,
+"end": 864.0,
+"text": "Sivafluorine is also a liquid at room temperature, and is stable in light. It has a saturated vapor pressure of 22 kilopascals at 20 degrees C."
+},
+{
+"start": 865.0,
+"end": 873.0,
+"text": "It has a low solubility in rubber and plastics. It is non flammable, and the commercial preparation contains no additives or stabilizers."
+},
+{
+"start": 874.0,
+"end": 883.0,
+"text": "However, in contrast to isofluorine, it is non-irritant to the airways, and has a pleasant odour, which makes it a good agent for inhalational inductions."
+},
+{
+"start": 884.0,
+"end": 891.0,
+"text": "It also has a low blood gas partition coefficient of 0.7, and a relatively low Mach of 2."
+},
+{
+"start": 892.0,
+"end": 898.0,
+"text": "Due to this marked insolubility in blood, it produces a rapid induction and emergence from anesthesia."
+},
+{
+"start": 899.0,
+"end": 910.0,
+"text": "However, it is relatively expensive, and is unstable in the presence of moist soda lime, producing small amounts of a potentially toxic substance called compound A."
+},
+{
+"start": 911.0,
+"end": 922.0,
+"text": "It undergoes hepatic metabolism to a greater extent than all the other commonly used inhalational agents, at approximately 3 to 5%, but little or no renal metabolism."
+},
+{
+"start": 923.0,
+"end": 945.0,
+"text": "Desfluorine is a liquid at room temperature, and should be protected from light. It has a boiling point of 23.5 degrees C, and a saturated vapor pressure of 89 kilopascals at 20 degrees C, which makes it extremely volatile, and therefore unsuitable for administration via a conventional vaporizer."
+},
+{
+"start": 946.0,
+"end": 957.0,
+"text": "Desfluorine is administered by the electronic TEC-6 vaporizer, which heats the liquid to 39 degrees C at a saturated vapor pressure of 200 kilopascals."
+},
+{
+"start": 958.0,
+"end": 963.0,
+"text": "It contains no additives, and is flammable at a concentration of 17%."
+},
+{
+"start": 964.0,
+"end": 971.0,
+"text": "It has a low oil gas partition coefficient of 29, and a high Mach of 6.6."
+},
+{
+"start": 972.0,
+"end": 981.0,
+"text": "Its low blood gas partition coefficient of 0.47 allows rapid alteration in the depth of anesthesia, and a fast recovery."
+},
+{
+"start": 982.0,
+"end": 995.0,
+"text": "However, like isofluorine, it has a pungent odour that causes coughing and breath-holding, and in addition, can cause excessive secretions and apnea, so it is not an ideal agent for induction of anesthesia."
+},
+{
+"start": 995.0,
+"end": 1004.0,
+"text": "Due to its CHF2 groups, it may react with dry soda lime in a similar manner to isofluorine, producing carbon monoxide."
+},
+{
+"start": 1005.0,
+"end": 1013.0,
+"text": "Only 0.02% of an administered dose is metabolized, so its potential to produce toxic effects is minimal."
+},
+{
+"start": 1014.0,
+"end": 1027.0,
+"text": "With regard to their pharmacodynamics, all these agents cause dose-dependent respiratory depression, with a decreasing tidal volume and variable agent-specific effects on respiratory rate."
+},
+{
+"start": 1028.0,
+"end": 1036.0,
+"text": "They all cause bronchodilatation. All have effects on the cardiovascular system, but none so marked as to prevent their use."
+},
+{
+"start": 1037.0,
+"end": 1049.0,
+"text": "Isofluorine and desfluorine cause a fall in systemic vascular resistance and mean arterial pressure, a rise in heart rate, and a reasonably well-maintained cardiac output."
+},
+{
+"start": 1050.0,
+"end": 1061.0,
+"text": "Sivafluorine causes dose-dependent cardiovascular depression, with reduced systemic vascular resistance, reduced mean arterial pressure, and reduced contractility."
+},
+{
+"start": 1062.0,
+"end": 1072.0,
+"text": "All these agents decrease cerebral vascular resistance and cerebral metabolic rate, and they all increase cerebral blood flow and intracranial pressure."
+},
+{
+"start": 1073.0,
+"end": 1085.0,
+"text": "None are epileptogenic, unlike enfluorine. All cause dose-related uterine relaxation, and are potential triggers for malignant hyperthermia."
+},
+{
+"start": 1086.0,
+"end": 1090.0,
+"text": "What's the clinical effects of isofluorine?"
+},
+{
+"start": 1091.0,
+"end": 1106.0,
+"text": "A question has previously been asked on specific effects of isofluorine on blood pressure, SVR, cardiac output, blood flow in different organs, cerebral metabolic rate of oxygen, and steel phenomenon in coronary blood flow."
+},
+{
+"start": 1107.0,
+"end": 1113.0,
+"text": "It is best to categorize this answer into systems to show some ordering of your thoughts."
+},
+{
+"start": 1114.0,
+"end": 1116.0,
+"text": "Cardiovascular System"
+},
+{
+"start": 1116.0,
+"end": 1124.0,
+"text": "The principal cardiovascular effect of isofluorine is that of a marked decrease in systemic vascular resistance."
+},
+{
+"start": 1124.0,
+"end": 1131.0,
+"text": "In combination with its mild negative inotropic effects, this results in a decrease in mean arterial pressure."
+},
+{
+"start": 1131.0,
+"end": 1138.0,
+"text": "The consequent reflex tachycardia suggests that the carotid sinus reflex is unaffected."
+},
+{
+"start": 1138.0,
+"end": 1143.0,
+"text": "It results in only modest decreases in contractility and cardiac output."
+},
+{
+"start": 1144.0,
+"end": 1154.0,
+"text": "It has been suggested that isofluorine causes coronary steel by dilating normal coronary arteries, which diverts blood away from stenosed arterials."
+},
+{
+"start": 1155.0,
+"end": 1167.0,
+"text": "However, more recent studies have suggested that isofluorine is no more of a culprit than any other agent in this regard, and that if coronary perfusion is maintained, coronary steel does not occur."
+},
+{
+"start": 1169.0,
+"end": 1171.0,
+"text": "Respiratory System"
+},
+{
+"start": 1172.0,
+"end": 1177.0,
+"text": "Like other inhalational agents, isofluorine is a respiratory depressant."
+},
+{
+"start": 1178.0,
+"end": 1183.0,
+"text": "It causes a decrease in tidal volume, but has minimal effect on respiratory rate."
+},
+{
+"start": 1184.0,
+"end": 1191.0,
+"text": "It decreases the ventilatory response to hypoxia and hypercapnia, and PaCO2 rises."
+},
+{
+"start": 1192.0,
+"end": 1196.0,
+"text": "It has a pungent smell, and causes irritation to the airways."
+},
+{
+"start": 1196.0,
+"end": 1202.0,
+"text": "It may also cause breath holding, coughing, and an increase in bronchial secretions."
+},
+{
+"start": 1203.0,
+"end": 1207.0,
+"text": "Despite these effects, it does cause some bronchodilation."
+},
+{
+"start": 1208.0,
+"end": 1210.0,
+"text": "Central Nervous System"
+},
+{
+"start": 1210.0,
+"end": 1216.0,
+"text": "Isofluorine reduces cerebral oxygen requirement, with minimal increase in cerebral blood flow."
+},
+{
+"start": 1217.0,
+"end": 1222.0,
+"text": "At concentrations up to one Mac, cerebral auto-regulation is maintained."
+},
+{
+"start": 1223.0,
+"end": 1232.0,
+"text": "At concentrations above one Mac, isofluorine increases cerebral blood flow, leading to an increase in intracranial pressure."
+},
+{
+"start": 1233.0,
+"end": 1239.0,
+"text": "Genetoyurinary isofluorine causes dose-dependent uterine relaxation."
+},
+{
+"start": 1241.0,
+"end": 1244.0,
+"text": "What is your favorite inhalational agent?"
+},
+{
+"start": 1245.0,
+"end": 1247.0,
+"text": "Sivafluorine"
+},
+{
+"start": 1248.0,
+"end": 1251.0,
+"text": "How is this agent metabolized?"
+},
+{
+"start": 1253.0,
+"end": 1263.0,
+"text": "Approximately 3-5% of absorbed sivafluorine undergoes hepatic metabolism by cytochrome P450, isoform 2e1,"
+},
+{
+"start": 1264.0,
+"end": 1269.0,
+"text": "producing hexafluoroisopropanol and inorganic fluoride ions."
+},
+{
+"start": 1271.0,
+"end": 1274.0,
+"text": "What type of compound is compound A?"
+},
+{
+"start": 1276.0,
+"end": 1281.0,
+"text": "It is pentafluoroisopropenylfluoromethyl ether, which is a vinyl ester."
+},
+{
+"start": 1282.0,
+"end": 1294.0,
+"text": "Its chemical structure is CH2F, single bond O, single bond C, CF3, double bond CF2."
+},
+{
+"start": 1296.0,
+"end": 1298.0,
+"text": "What are its effects on man?"
+},
+{
+"start": 1300.0,
+"end": 1311.0,
+"text": "Dose-dependent, renal, hepatic and cerebral damage has been noted in rats, but this has never been seen in man, despite millions of administrations."
+},
+{
+"start": 1313.0,
+"end": 1317.0,
+"text": "Why is it nephrotoxic to animals, but not humans?"
+},
+{
+"start": 1319.0,
+"end": 1331.0,
+"text": "Animal studies have found that the lethal concentration of compound A in rats is 300 to 400 parts per million, after exposure to sivafluorine for 3 hours."
+},
+{
+"start": 1332.0,
+"end": 1341.0,
+"text": "A nephrotoxicity threshold of 150 to 200 parts per million in humans has been inferred from results of such studies."
+},
+{
+"start": 1342.0,
+"end": 1355.0,
+"text": "Compound A concentrations found clinically in humans are considerably less than those that cause toxicity in animals, with a peak of less than 20 parts per million after 5 hours, even at low flow rates."
+},
+{
+"start": 1356.0,
+"end": 1361.0,
+"text": "Furthermore, these levels are not associated with deranged renal function tests."
+},
+{
+"start": 1375.0,
+"end": 1380.0,
+"text": "Which compounds form carbon monoxide with dry soda lime, and why?"
+},
+{
+"start": 1381.0,
+"end": 1392.0,
+"text": "Carbon monoxide production has occurred when inhalational agents containing the CHF2 group are passed over dry warm soda lime or barolime."
+},
+{
+"start": 1393.0,
+"end": 1402.0,
+"text": "This was established following reports of carbon monoxide release from circle systems that had been left with dry gas circulating over the weekend period."
+},
+{
+"start": 1403.0,
+"end": 1410.0,
+"text": "The inhalational agents implicated include isofluorine, enfluorine and desfluorine."
+},
+{
+"start": 1412.0,
+"end": 1416.0,
+"text": "What are the effects of enfluorine on hepatic blood flow and renal blood flow?"
+},
+{
+"start": 1419.0,
+"end": 1428.0,
+"text": "Enfluorine decreases the renal blood flow and glomerular filtration rate, resulting in the production of a small volume of concentrated urine."
+},
+{
+"start": 1429.0,
+"end": 1438.0,
+"text": "Enfluorine has also been shown to decrease hepatic blood flow and may cause hepatotoxicity in those sensitized to halogenated anesthetics."
+},
+{
+"start": 1439.0,
+"end": 1444.0,
+"text": "The risk of this is smaller than with halothane due to its lower rate of metabolism."
+},
+{
+"start": 1446.0,
+"end": 1448.0,
+"text": "What causes halothane hepatitis?"
+},
+{
+"start": 1451.0,
+"end": 1457.0,
+"text": "There are two types of hepatic damage observed with the use of halothane, both of which appear to be unrelated,"
+},
+{
+"start": 1459.0,
+"end": 1469.0,
+"text": "Type 1 hepato toxicity is self-limiting, often subclinical and has an instance of 25-30% following administration of halothane."
+},
+{
+"start": 1470.0,
+"end": 1477.0,
+"text": "It is associated with mild transient increases in hepatic transaminases and altered post-operative drug metabolism."
+},
+{
+"start": 1478.0,
+"end": 1484.0,
+"text": "It is probably caused by reductive metabolism of halothane as a result of hepatic hypoxia."
+},
+{
+"start": 1485.0,
+"end": 1493.0,
+"text": "It does not occur with the use of other inhalational agents because they are metabolized to a lesser extent than halothane and via different mechanisms."
+},
+{
+"start": 1495.0,
+"end": 1502.0,
+"text": "Type 2 hepato toxicity is very uncommon and takes the form of massive century lobular liver sound necrosis,"
+},
+{
+"start": 1503.0,
+"end": 1505.0,
+"text": "leaving to forminant liver failure."
+},
+{
+"start": 1506.0,
+"end": 1512.0,
+"text": "Clinical findings include jaundice, fever and markedly elevated hepatic transaminase levels."
+},
+{
+"start": 1513.0,
+"end": 1517.0,
+"text": "It has a high mortality which varies between 30 and 70%."
+},
+{
+"start": 1518.0,
+"end": 1530.0,
+"text": "The mechanism appears to be immune-mediated and initially involves oxidative metabolism of halothane to an intermediate compound called trifluoroacetylchloride, TFA."
+},
+{
+"start": 1531.0,
+"end": 1540.0,
+"text": "This may act as a Hapton binding covalent-litre hepatic proteins and forming a Hapton protein complex which induces antibody formation."
+},
+{
+"start": 1541.0,
+"end": 1552.0,
+"text": "Type 2 hepato toxicity may occur in genetically susceptible individuals and is seen after repeated exposure to halothane with short time periods in between exposures."
+},
+{
+"start": 1553.0,
+"end": 1560.0,
+"text": "Other risk factors include obesity, hypoxemia, female sex and middle age."
+},
+{
+"start": 1561.0,
+"end": 1566.0,
+"text": "It is a diagnosis of exclusion and all other causes of hepatic damage must be sought."
+},
+{
+"start": 1567.0,
+"end": 1578.0,
+"text": "The Committee on Safety of Medicines in 1986 recommended that halothane should be avoided if there was a history of previous adverse reactions to halothane."
+},
+{
+"start": 1579.0,
+"end": 1586.0,
+"text": "If there had been previous exposure within three months unless there is an overriding clinical indication for its use."
+},
+{
+"start": 1587.0,
+"end": 1593.0,
+"text": "And if there was a history of unexplained jaundice or pyrexia after previous exposure to halothane."
+},
+{
+"start": 1596.0,
+"end": 1599.0,
+"text": "What uses might Exenon have in anesthesia?"
+},
+{
+"start": 1601.0,
+"end": 1605.0,
+"text": "Exenon fulfills many of the criteria for an ideal inhalational agent."
+},
+{
+"start": 1606.0,
+"end": 1612.0,
+"text": "It is an inert, odourless noble gas manufactured by the fractional distillation of air."
+},
+{
+"start": 1613.0,
+"end": 1625.0,
+"text": "It has no occupational or environmental hazards and makes up 0.0087% of the earth's atmosphere or 0.87 parts per million."
+},
+{
+"start": 1626.0,
+"end": 1629.0,
+"text": "It is not flammable and does not support combustion."
+},
+{
+"start": 1630.0,
+"end": 1641.0,
+"text": "It has a Mach of 71% and a very low blood gas partition coefficient of 0.14 resulting in an extremely rapid onset and offset of action."
+},
+{
+"start": 1642.0,
+"end": 1646.0,
+"text": "It is non-irritant the respiratory tract and is compatible with soda lime."
+},
+{
+"start": 1647.0,
+"end": 1651.0,
+"text": "It is not metabolised in the body and is eliminated via the lungs."
+},
+{
+"start": 1652.0,
+"end": 1662.0,
+"text": "Unlike the other inhalational agents Zenon reduces the respiratory rate and increases tidal volume and consequently minute volume remains unchanged."
+},
+{
+"start": 1663.0,
+"end": 1669.0,
+"text": "It has a higher density and viscosity than nitrous oxide but this appears to have little clinical significance."
+},
+{
+"start": 1670.0,
+"end": 1674.0,
+"text": "Even in high concentrations it does not appear to result in diffusion hypoxia."
+},
+{
+"start": 1675.0,
+"end": 1682.0,
+"text": "However, like nitrous oxide, it does appear to be associated with post-operative nausea and vomiting."
+},
+{
+"start": 1683.0,
+"end": 1691.0,
+"text": "Zenon is very cardiostable with no myocardial sensitisation to catacolamines and unaltered contractility."
+},
+{
+"start": 1692.0,
+"end": 1697.0,
+"text": "It produces unconsciousness and has significant analgesic properties."
+},
+{
+"start": 1698.0,
+"end": 1703.0,
+"text": "It also causes a degree of muscle relaxation at concentrations over 60%."
+},
+{
+"start": 1704.0,
+"end": 1706.0,
+"text": "It is not a trigger for malignant type ethermia."
+},
+{
+"start": 1707.0,
+"end": 1713.0,
+"text": "However, Zenon does increase cerebral blood flow and it is therefore not recommended for use in neuroanesthesia."
+},
+{
+"start": 1714.0,
+"end": 1724.0,
+"text": "It can be used to enhance CT brain images and radio labelled Zenon may be used to measure organ blood flow and ventilation in VQ scanning."
+},
+{
+"start": 1725.0,
+"end": 1733.0,
+"text": "Its use has unfortunately been limited by its massive cost of production which is 2000 fold greater than that of nitrous oxide."
+},
+{
+"start": 1734.0,
+"end": 1740.0,
+"text": "In addition, there are no appropriately designed anesthetic machines available for use with Zenon."
+},
+{
+"start": 1741.0,
+"end": 1749.0,
+"text": "There is difficulty in monitoring its inspired and expired concentrations and there is still a lack of experience in its use."
+},
+{
+"start": 1751.0,
+"end": 1753.0,
+"text": "What do you know about helium?"
+},
+{
+"start": 1754.0,
+"end": 1757.0,
+"text": "Helium is a light inert gas."
+},
+{
+"start": 1758.0,
+"end": 1762.0,
+"text": "It is present in air and in natural gas from which it is extracted."
+},
+{
+"start": 1762.0,
+"end": 1769.0,
+"text": "It is supplied as 100% helium in brown cylinders at 137 bar."
+},
+{
+"start": 1770.0,
+"end": 1782.0,
+"text": "It is also available as heliox, which is 79% helium and 21% oxygen presented in brown bodied cylinders with brown and white quartered shoulders at the same pressure."
+},
+{
+"start": 1783.0,
+"end": 1785.0,
+"text": "It does not support combustion."
+},
+{
+"start": 1786.0,
+"end": 1795.0,
+"text": "Helium's most useful property is that it has a lower density and hence specific gravity than oxygen, nitrogen and air."
+},
+{
+"start": 1796.0,
+"end": 1801.0,
+"text": "Therefore, if flow is turbulent the velocity will be higher when heliox is used."
+},
+{
+"start": 1802.0,
+"end": 1810.0,
+"text": "For example, in upper airway obstruction heliox reduces the work of breathing and increases alveolar oxygen supply."
+},
+{
+"start": 1811.0,
+"end": 1824.0,
+"text": "It is less useful in lower airway obstruction such as asthma because peripheral flow is mainly laminar and therefore depends on viscosity, which is greater for heliox than for nitrogen oxygen mixtures."
+},
+{
+"start": 1825.0,
+"end": 1829.0,
+"text": "However, it may be of some benefit where flow is turbulent."
+},
+{
+"start": 1830.0,
+"end": 1837.0,
+"text": "Helium oxygen mixtures are also used for deep-sea diving to avoid nitrogen narcosis."
+},
+{
+"start": 1838.0,
+"end": 1847.0,
+"text": "The typical squeaky voice associated with breathing these mixtures is due to their lower density which produces higher frequency vocal sounds."
+},
+{
+"start": 1848.0,
+"end": 1853.0,
+"text": "Helium can be used to measure lung volumes because of its very low solubility."
+}
+]

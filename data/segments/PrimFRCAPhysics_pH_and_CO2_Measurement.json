@@ -1,0 +1,487 @@
+[
+{
+"start": 0.0,
+"end": 10.44,
+"text": "This podcast covers the pH and severing house electrode. For more information on"
+},
+{
+"start": 10.44,
+"end": 16.92,
+"text": "capnography please listen to the podcast called capnography. How are pH and"
+},
+{
+"start": 16.92,
+"end": 23.52,
+"text": "hydrogen ion concentration related? Start your answer by stating the relationship"
+},
+{
+"start": 23.52,
+"end": 28.44,
+"text": "between pH and hydrogen ion concentration and writing the equation down for the"
+},
+{
+"start": 28.44,
+"end": 33.6,
+"text": "examiners. If you can remember, next give examples of hydrogen ion"
+},
+{
+"start": 33.6,
+"end": 41.08,
+"text": "concentration as a certain pH. The pH is the negative logarithm to the base 10 of"
+},
+{
+"start": 41.08,
+"end": 46.88,
+"text": "the hydrogen ion concentration. This means that for a decrease in the pH of one"
+},
+{
+"start": 46.88,
+"end": 53.0,
+"text": "unit there is a tenfold increase in the hydrogen ion concentration. For example,"
+},
+{
+"start": 53.0,
+"end": 59.24,
+"text": "a pH of 9 is a hydrogen concentration of one nanomole per liter. Whilst a pH of 8"
+},
+{
+"start": 59.24,
+"end": 65.52,
+"text": "is a hydrogen concentration of 10 nanomoles per liter and a pH of 7 is a hydrogen"
+},
+{
+"start": 65.52,
+"end": 72.76,
+"text": "concentration of 100 nanomoles per liter. The normal blood pH is 7.4 which"
+},
+{
+"start": 72.76,
+"end": 80.24,
+"text": "represents a hydrogen ion concentration of 40 nanomoles per liter. How do we"
+},
+{
+"start": 80.24,
+"end": 86.88,
+"text": "measure the pH of a given blood sample? You may find it helpful to draw a simple"
+},
+{
+"start": 86.88,
+"end": 91.64,
+"text": "diagram while describing how the pH electrode works."
+},
+{
+"start": 91.64,
+"end": 99.2,
+"text": "Artorial blood gas machines measure arterial pH by using a pH electrode. The pH"
+},
+{
+"start": 99.2,
+"end": 104.24,
+"text": "electrode consists of two electrodes, a measuring electrode and a reference"
+},
+{
+"start": 104.32,
+"end": 110.28,
+"text": "electrode. The measuring electrode is made of silver, silver chloride which is"
+},
+{
+"start": 110.28,
+"end": 116.88,
+"text": "surrounded by a buffer solution in a glass casing. The bulb of the glass at the"
+},
+{
+"start": 116.88,
+"end": 122.68,
+"text": "tip of the electrode is made of special pH sensitive glass which is in direct"
+},
+{
+"start": 122.68,
+"end": 128.88,
+"text": "contact with the arterial blood sample. The reference electrode is made of mercury"
+},
+{
+"start": 128.92,
+"end": 135.44,
+"text": "and mercury chloride and is surrounded by a potassium chloride solution. The"
+},
+{
+"start": 135.44,
+"end": 140.36,
+"text": "potassium chloride solution is in contact with the arterial blood sample via a"
+},
+{
+"start": 140.36,
+"end": 146.72,
+"text": "membrane. The reference electrode maintains a constant potential despite"
+},
+{
+"start": 146.72,
+"end": 153.48,
+"text": "changes in the arterial pH. At the measuring electrode, hydrogens move through"
+},
+{
+"start": 153.48,
+"end": 158.44,
+"text": "the hydrogen sensitive glass but the pH remains the same because of the"
+},
+{
+"start": 158.48,
+"end": 165.32,
+"text": "action of the inner buffer solution. However, a pH gradient does exist between"
+},
+{
+"start": 165.32,
+"end": 171.76,
+"text": "the buffer solution and the blood sample. This gradient produces an electrical"
+},
+{
+"start": 171.76,
+"end": 177.96,
+"text": "potential difference. The two electrodes create an electrical circuit so the"
+},
+{
+"start": 177.96,
+"end": 183.32,
+"text": "potential may be measured and converted to a direct reading of hydrogen ion"
+},
+{
+"start": 197.04,
+"end": 203.96,
+"text": "electrode calibrated? The pH electrode is calibrated with two different buffer"
+},
+{
+"start": 203.96,
+"end": 209.68,
+"text": "solutions each containing a known concentration of hydrogen ions. The first"
+},
+{
+"start": 209.76,
+"end": 214.4,
+"text": "buffer solution has a pH which is the same as the buffer solution inside the"
+},
+{
+"start": 214.4,
+"end": 220.84,
+"text": "measuring electrode and is taken as zero. The second buffer solution is used as a"
+},
+{
+"start": 220.84,
+"end": 226.52,
+"text": "reference against which the blood pH is measured. What are the potential"
+},
+{
+"start": 226.52,
+"end": 233.24,
+"text": "problems with the pH electrode? The pH electrode must be kept at a constant"
+},
+{
+"start": 233.24,
+"end": 239.08,
+"text": "temperature to ensure it is accurate. This is because hypothermia increases the"
+},
+{
+"start": 239.08,
+"end": 244.72,
+"text": "solubility of carbon dioxide and therefore the PaCO2 is proportionally"
+},
+{
+"start": 244.72,
+"end": 251.64,
+"text": "reduced which results in an increased pH. Therefore the electrodes and the blood"
+},
+{
+"start": 251.64,
+"end": 255.64,
+"text": "channel are surrounded by a thermal control system to maintain the"
+},
+{
+"start": 255.64,
+"end": 261.94,
+"text": "temperature at 37 degrees Celsius. In addition, the electrodes must be"
+},
+{
+"start": 261.94,
+"end": 266.52,
+"text": "carefully maintained to ensure that they remain accurate. There must not be any"
+},
+{
+"start": 266.56,
+"end": 271.48,
+"text": "holes in the membrane and the electrodes need to be cleaned regularly to remove"
+},
+{
+"start": 271.48,
+"end": 277.88,
+"text": "any protein material which might accumulate on it. What is the principle"
+},
+{
+"start": 277.88,
+"end": 284.72,
+"text": "behind the severing house electrode? This is not a difficult question although it"
+},
+{
+"start": 284.72,
+"end": 289.68,
+"text": "may throw you off balance initially. All the examiners want you to say is that"
+},
+{
+"start": 289.68,
+"end": 294.36,
+"text": "the CO2 electrode is based on the pH electrode because the partial pressure of"
+},
+{
+"start": 294.36,
+"end": 298.68,
+"text": "carbon dioxide is related to the hydrogen ion concentration. Write the"
+},
+{
+"start": 298.68,
+"end": 304.6,
+"text": "equation down as you give the answer. The severing house electrode is a modified"
+},
+{
+"start": 304.6,
+"end": 310.16,
+"text": "pH electrode and is used to measure carbon dioxide partial pressure. It is"
+},
+{
+"start": 310.16,
+"end": 314.84,
+"text": "based on hydrogen ion measurement because carbon dioxide reacts with water to"
+},
+{
+"start": 314.84,
+"end": 319.48,
+"text": "produce carbonic acid which in turn dissociates into hydrogen ions and by"
+},
+{
+"start": 319.48,
+"end": 324.74,
+"text": "carbonate. Therefore the partial pressure of carbon dioxide is related to the"
+},
+{
+"start": 324.74,
+"end": 332.32,
+"text": "hydrogen ion concentration produced. How does the severing house electrode work?"
+},
+{
+"start": 332.32,
+"end": 339.6,
+"text": "Your answer shall be supplemented by a simple clear diagram. The severing house"
+},
+{
+"start": 339.6,
+"end": 344.12,
+"text": "electrode consists of two electrodes, a glass electrode and a silver"
+},
+{
+"start": 344.12,
+"end": 348.88,
+"text": "silver chloride reference electrode. The glass electrode is made of hydrogen"
+},
+{
+"start": 348.88,
+"end": 353.56,
+"text": "sensitive glass and is covered in a nylon mesh which is coated in a thin"
+},
+{
+"start": 353.56,
+"end": 359.12,
+"text": "film of bicarbonate solution. Both electrodes are contained within a plastic"
+},
+{
+"start": 359.12,
+"end": 363.36,
+"text": "membrane which is in contact with the blood sample and is permeable to"
+},
+{
+"start": 363.36,
+"end": 368.92,
+"text": "carbon dioxide but impermeable to blood cells, plasma and hydrogen ions."
+},
+{
+"start": 368.92,
+"end": 373.96,
+"text": "Carbon dioxide diffuses from the blood sample through the plastic membrane"
+},
+{
+"start": 373.96,
+"end": 378.52,
+"text": "into the nylon mesh which is impregnated with bicarbonate solution and"
+},
+{
+"start": 378.52,
+"end": 384.2,
+"text": "combines with water to produce hydrogen ions and bicarbonate. The glass"
+},
+{
+"start": 384.2,
+"end": 388.24,
+"text": "electrode measures the change in hydrogen ions which is proportional to the"
+},
+{
+"start": 388.24,
+"end": 395.88,
+"text": "change in carbon dioxide tension. What are the advantages and disadvantages of the"
+},
+{
+"start": 395.88,
+"end": 401.8,
+"text": "severing house electrode? The advantages of the severing house electrode are that"
+},
+{
+"start": 401.8,
+"end": 407.72,
+"text": "it is both accurate and stable. However, a disadvantage of the severing house"
+},
+{
+"start": 407.72,
+"end": 412.36,
+"text": "electrode is that the response time is approximately two to three minutes which"
+},
+{
+"start": 412.36,
+"end": 418.16,
+"text": "is slower than the pH electrode. This is because the calm dioxide must have time"
+},
+{
+"start": 418.16,
+"end": 422.8,
+"text": "to diffuse through the plastic membrane and react with water to produce hydrogen"
+},
+{
+"start": 422.8,
+"end": 428.36,
+"text": "ions and bicarbonate. The reaction can be sped up by the addition of carbonic"
+},
+{
+"start": 428.36,
+"end": 434.42,
+"text": "and hydrates. In addition, like the pH electrode, the severing house"
+},
+{
+"start": 434.42,
+"end": 439.0,
+"text": "electrode will become inaccurate if the plastic membrane is damaged, therefore"
+},
+{
+"start": 439.0,
+"end": 444.04,
+"text": "the electrode must be carefully maintained. It is also essential that the"
+},
+{
+"start": 444.04,
+"end": 448.96,
+"text": "severing house electrode is maintained at 37 degrees Celsius and calibrated"
+},
+{
+"start": 448.96,
+"end": 454.84,
+"text": "with two different gas mixtures of known partial pressures of carbon dioxide."
+},
+{
+"start": 455.16,
+"end": 460.76,
+"text": "How can the arterial carbon dioxide concentration be measured in vivo?"
+},
+{
+"start": 460.76,
+"end": 465.76,
+"text": "Transcutaneous severing house electrodes are available to measure"
+},
+{
+"start": 465.76,
+"end": 471.16,
+"text": "calm dioxide concentration in vivo. The severing house electrode must be"
+},
+{
+"start": 471.16,
+"end": 476.32,
+"text": "modified slightly for it to function as a transcutaneous electrode. These"
+},
+{
+"start": 476.32,
+"end": 481.04,
+"text": "modifications include the addition of a heating element and a thermistor to the"
+},
+{
+"start": 481.04,
+"end": 486.8,
+"text": "electrode so that the skin can be heated to a temperature of between 40 and 42"
+},
+{
+"start": 486.8,
+"end": 493.24,
+"text": "degrees Celsius. This increases capillary blood flow, calm dioxide production, and"
+},
+{
+"start": 493.24,
+"end": 499.32,
+"text": "calm dioxide solubility. It is worth remembering that the transcutaneous"
+},
+{
+"start": 499.32,
+"end": 505.64,
+"text": "calmed dioxide is usually higher than the arterial calmed dioxide. An advantage of"
+},
+{
+"start": 505.64,
+"end": 510.04,
+"text": "the transcutaneous calmed dioxide electrode is that it allows continuous"
+},
+{
+"start": 510.08,
+"end": 515.36,
+"text": "measurement of calm dioxide concentration. However, it does carry a risk of skin"
+},
+{
+"start": 515.36,
+"end": 521.16,
+"text": "burns. The response time is slow and the correlation between transcutaneous and"
+},
+{
+"start": 521.16,
+"end": 527.68,
+"text": "arterial values is variable. Another way to measure calm dioxide"
+},
+{
+"start": 527.68,
+"end": 533.52,
+"text": "concentration in vivo is to use an intravascular probe. These include a"
+},
+{
+"start": 533.52,
+"end": 537.92,
+"text": "miniature calm dioxide electrode that can be inserted through an arterial"
+},
+{
+"start": 538.0,
+"end": 544.28,
+"text": "cannula. The calm dioxide concentration could also be estimated from the"
+},
+{
+"start": 544.28,
+"end": 549.64,
+"text": "end tidal calm dioxide measurement. In normal individuals, the end tidal"
+},
+{
+"start": 549.64,
+"end": 554.56,
+"text": "calmed dioxide usually measures half a kilopascal less than the arterial"
+},
+{
+"start": 554.56,
+"end": 560.8,
+"text": "calmed dioxide concentration. Although, in respiratory disease, the magnitude of"
+},
+{
+"start": 560.8,
+"end": 564.52,
+"text": "the difference of end tidal and arterial calm dioxide concentration"
+},
+{
+"start": 564.52,
+"end": 567.48,
+"text": "increases."
+}
+]

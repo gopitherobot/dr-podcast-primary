@@ -1,0 +1,392 @@
+[
+{
+"start": 0.0,
+"end": 10.52,
+"text": "Anticholinesterases. What types of acetylcholine receptors are there?"
+},
+{
+"start": 10.52,
+"end": 17.0,
+"text": "There are two types of acetylcholine receptors, nicotinic and muscarinic. Muscarinic receptors"
+},
+{
+"start": 17.0,
+"end": 22.6,
+"text": "are G protein coupled receptors which act via secondary messengers, whereas nicotinic receptors"
+},
+{
+"start": 22.6,
+"end": 26.88,
+"text": "are ligand-gated iron channels."
+},
+{
+"start": 26.88,
+"end": 32.2,
+"text": "Describe the structure of the nicotinic receptor."
+},
+{
+"start": 32.2,
+"end": 36.6,
+"text": "Your answer here should start with a diagram showing the structure. As you draw it, you"
+},
+{
+"start": 36.6,
+"end": 41.84,
+"text": "can detail the different components as they are described here."
+},
+{
+"start": 41.84,
+"end": 47.28,
+"text": "Nicotinic receptors are made up of five subunits arranged to form a central channel."
+},
+{
+"start": 47.28,
+"end": 56.12,
+"text": "The subunits consist of two alpha, one beta, one gamma and one delta subunit. The delta"
+},
+{
+"start": 56.12,
+"end": 60.56,
+"text": "is replaced by an epsilon subunit in the fetus."
+},
+{
+"start": 60.56,
+"end": 66.36,
+"text": "The acetylcholine binding sites are on the two alpha subunits of the receptor. Once acetylcholine"
+},
+{
+"start": 66.36,
+"end": 71.2,
+"text": "binds to these binding sites, they cause a conformational change which causes the central"
+},
+{
+"start": 71.2,
+"end": 76.32,
+"text": "channel to open. The channel then allows the passage of sodium ions and other cations"
+},
+{
+"start": 76.32,
+"end": 82.12,
+"text": "which cause depolarization and generate an action potential."
+},
+{
+"start": 82.12,
+"end": 86.56,
+"text": "How is acetylcholine formed?"
+},
+{
+"start": 86.56,
+"end": 91.2,
+"text": "Aestylcholine is an acetyl ester of choline. It is synthesized in the cytoplasm of nerve"
+},
+{
+"start": 91.2,
+"end": 98.08,
+"text": "endings from acetylcholine and choline. The reaction is catalyzed by the enzyme choline"
+},
+{
+"start": 98.08,
+"end": 105.3,
+"text": "acetyltransferase. Aestylcholine is produced in the mitochondria and choline is actively"
+},
+{
+"start": 105.3,
+"end": 113.42,
+"text": "taken up into the nerve after being obtained from diet and also synthesis in the liver."
+},
+{
+"start": 113.42,
+"end": 118.7,
+"text": "What happens to acetylcholine after its synthesis?"
+},
+{
+"start": 118.7,
+"end": 125.02,
+"text": "Aestylcholine is transported into synaptic v-scores by an ATPase where it is stored until"
+},
+{
+"start": 125.02,
+"end": 131.86,
+"text": "it is released in response to an action potential. Each v-score contains 10,000 acetylcholine molecules"
+},
+{
+"start": 131.86,
+"end": 136.98,
+"text": "and about 200 v-scores are released after every action potential. Once the acetylcholine"
+},
+{
+"start": 136.98,
+"end": 142.5,
+"text": "is released, it enters into the synapse and binds to the post-synaptic acetylcholine receptors"
+},
+{
+"start": 142.5,
+"end": 148.02,
+"text": "in order to propagate the action potential. After binding to the post-synaptic receptor,"
+},
+{
+"start": 148.02,
+"end": 152.98,
+"text": "the acetylcholine molecule is hydrolyzed by acetylcholine esterase to form choline and"
+},
+{
+"start": 152.98,
+"end": 156.26,
+"text": "acetate."
+},
+{
+"start": 156.26,
+"end": 161.98,
+"text": "Draw a schematic diagram of the acetylcholine esterase enzyme. What are the binding sites"
+},
+{
+"start": 161.98,
+"end": 165.42,
+"text": "called?"
+},
+{
+"start": 165.42,
+"end": 171.42,
+"text": "Aestylcholine esterase is the enzyme which breaks down acetylcholine. It has an esteratic and"
+},
+{
+"start": 171.42,
+"end": 177.66,
+"text": "an anionic binding site. The anionic site binds with a positively charged quaternary"
+},
+{
+"start": 177.66,
+"end": 184.18,
+"text": "ammonium end and the esteratic site binds to the acetate end."
+},
+{
+"start": 184.18,
+"end": 192.46,
+"text": "Tell me about acetylcholine esterase inhibitors. What uses do they have in clinical practice?"
+},
+{
+"start": 192.46,
+"end": 197.9,
+"text": "Aestylcholine esterase inhibitors are also known as anticholine esterases. They antagonize"
+},
+{
+"start": 197.9,
+"end": 203.42,
+"text": "the acetylcholine esterase enzyme and therefore make acetylcholine available at the neuromuscular"
+},
+{
+"start": 203.42,
+"end": 208.7,
+"text": "junction for a longer period of time, which prolongs its effects. The effects of acetylcholine"
+},
+{
+"start": 208.7,
+"end": 213.62,
+"text": "esterase inhibitors are not specific to the neuromuscular junction and therefore the effects"
+},
+{
+"start": 213.62,
+"end": 219.46,
+"text": "of increased acetylcholine concentrations are also seen on the autonomic nervous system."
+},
+{
+"start": 219.46,
+"end": 225.22,
+"text": "Parasympathetic effects include bradycardia which can be profound and it is therefore common"
+},
+{
+"start": 225.22,
+"end": 232.18,
+"text": "to give an anticholineergic drug at the same time as giving an acetylcholine esterase inhibitor."
+},
+{
+"start": 232.18,
+"end": 236.1,
+"text": "Aestylcholine esterase inhibitors are useful in clinical practice in situations where there"
+},
+{
+"start": 236.1,
+"end": 241.9,
+"text": "is not enough acetylcholine. Therefore preventing its breakdown and making more available at"
+},
+{
+"start": 241.94,
+"end": 247.5,
+"text": "the neuromuscular junction is a beneficial thing. Examples of clinical uses for acetylcholine"
+},
+{
+"start": 247.5,
+"end": 252.7,
+"text": "esterase inhibitors are reversal of neuromuscular blockade during anesthesia and treatment of"
+},
+{
+"start": 252.7,
+"end": 256.3,
+"text": "myasthenia gravis."
+},
+{
+"start": 266.46,
+"end": 271.74,
+"text": "How does Neostigmine act to reverse neuromuscular block?"
+},
+{
+"start": 271.74,
+"end": 277.26,
+"text": "Neostigmine is an acetylcholine esterase inhibitor. It is used to increase acetylcholine concentrations"
+},
+{
+"start": 277.26,
+"end": 283.82,
+"text": "at the neuromuscular junction by preventing its breakdown by acetylcholine esterase. Neostigmine"
+},
+{
+"start": 283.82,
+"end": 289.06,
+"text": "is an ordinary amine and is structurally similar to acetylcholine. It can therefore bind"
+},
+{
+"start": 289.06,
+"end": 295.46,
+"text": "to acetylcholine esterase. The cationic part of Neostigmine binds to the anionic site and"
+},
+{
+"start": 295.46,
+"end": 300.74,
+"text": "the terminal carbon atom binds to the esteratic site. The phenol group which is in the middle"
+},
+{
+"start": 300.74,
+"end": 305.86,
+"text": "of the Neostigmine molecule breaks away leaving both binding sites of the acetylcholine esterase"
+},
+{
+"start": 305.86,
+"end": 311.38,
+"text": "enzyme being occupied by fragments. This impairs the ability of acetylcholine esterase to metabolise"
+},
+{
+"start": 311.38,
+"end": 317.74,
+"text": "acetylcholine allowing acetylcholine to accumulate and displace the non-depolarizing muscle relaxant"
+},
+{
+"start": 317.74,
+"end": 323.54,
+"text": "which is competitively bound to the acetylcholine receptor. In doing so, neuromuscular transmission"
+},
+{
+"start": 323.54,
+"end": 331.02,
+"text": "is restored and paralysis is reversed. Can you classify the acetylcholine esterase inhibitors?"
+},
+{
+"start": 331.02,
+"end": 338.34,
+"text": "Astylcholine esterases can be classified according to their structure or their mechanism of action."
+},
+{
+"start": 338.34,
+"end": 344.9,
+"text": "When considering mechanisms of action, there are three groups of drugs. The first group are those"
+},
+{
+"start": 344.9,
+"end": 350.34,
+"text": "that cause easily reversible inhibition of the acetylcholine esterase enzyme. The only drug in"
+},
+{
+"start": 350.34,
+"end": 356.18,
+"text": "this group is edrifonium which is used to perform a diagnostic test for myoslinogravus. It rapidly"
+},
+{
+"start": 356.18,
+"end": 362.74,
+"text": "and transiently improves muscle power. The second group are those that form a carbamelated enzyme"
+},
+{
+"start": 362.74,
+"end": 368.74,
+"text": "complex with acetylcholine esterase enzyme. These include both Neostigmine and puridisticmine."
+},
+{
+"start": 369.3,
+"end": 375.86,
+"text": "These work by reacting with acetylcholine esterase. When they do this, they form a carbamelated complex."
+},
+{
+"start": 376.42,
+"end": 382.02,
+"text": "This does get hydrolyzed just as acetylcholine does, however it happens much more slowly and"
+},
+{
+"start": 382.02,
+"end": 387.94,
+"text": "therefore prevents the hydrolysis of acetylcholine itself for longer. The above two groups are"
+},
+{
+"start": 387.94,
+"end": 394.42,
+"text": "structurally similar and are quaternary ammonium compounds. The final group are those that cause"
+},
+{
+"start": 394.42,
+"end": 399.78,
+"text": "irreversible inactivation of acetylcholine esterase. These are organophosphates which,"
+},
+{
+"start": 399.78,
+"end": 405.22,
+"text": "due to their mechanism of action, have no role in clinical practice but are used as insecticides"
+},
+{
+"start": 405.3,
+"end": 413.62,
+"text": "and chemical weapons. How do organophosphates work and how can you treat organophosphate poisoning?"
+},
+{
+"start": 415.7,
+"end": 420.42,
+"text": "Organophosphates phosphorylate the esteratic site of the acetylcholine esterase enzyme."
+},
+{
+"start": 420.98,
+"end": 426.42,
+"text": "This inhibits the actions of the enzyme. The enzyme complex is very stable and resistant to"
+},
+{
+"start": 426.42,
+"end": 431.62,
+"text": "hydrolysis, unlike the carbamelated complex formed when Neostigmine attaches to the enzyme."
+},
+{
+"start": 431.7,
+"end": 439.7,
+"text": "Toxic effects include muscle weakness, polyneuropathy, respiratory failure and cholineergic crisis,"
+},
+{
+"start": 439.7,
+"end": 446.02,
+"text": "which includes both muscarinic and nicotinic effects. In practice, treatment of organophosphate"
+},
+{
+"start": 446.02,
+"end": 451.38,
+"text": "poisoning relies upon the production of a new acetylcholine esterase enzyme. Supportive treatment"
+},
+{
+"start": 451.38,
+"end": 456.66,
+"text": "is required in the meantime and may include ventilation. Atropine can be given to counteract"
+},
+{
+"start": 456.66,
+"end": 462.1,
+"text": "the muscarinic effects, and praladoxine is a specific drug which promotes hydrolysis of the"
+},
+{
+"start": 462.1,
+"end": 471.54,
+"text": "phosphorylated enzyme complex."
+}
+]

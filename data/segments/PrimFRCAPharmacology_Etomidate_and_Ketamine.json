@@ -1,0 +1,527 @@
+[
+{
+"start": 0.0,
+"end": 9.0,
+"text": "Intravenous induction agents, ketamine and it will accommodate."
+},
+{
+"start": 9.0,
+"end": 13.0,
+"text": "What is atomidate?"
+},
+{
+"start": 13.0,
+"end": 19.0,
+"text": "Automidate is a carboxylated imidazole at derivative and an ester."
+},
+{
+"start": 19.0,
+"end": 24.0,
+"text": "What does an ample of atomidate contain?"
+},
+{
+"start": 24.0,
+"end": 29.0,
+"text": "It is a clear colourless solution of 20mg atomidate in 10ml,"
+},
+{
+"start": 29.0,
+"end": 37.0,
+"text": "i.e. 2mg per ml, or a 0.2% solution of 35% propylene glycol in water."
+},
+{
+"start": 37.0,
+"end": 43.0,
+"text": "It has been formulated in propylene glycol to improve the stability of the solution."
+},
+{
+"start": 43.0,
+"end": 47.0,
+"text": "The pH of the aqueous solution is 8.1."
+},
+{
+"start": 47.0,
+"end": 51.0,
+"text": "It is a pure R in antimyr."
+},
+{
+"start": 51.0,
+"end": 55.0,
+"text": "What are the side effects of atomidate?"
+},
+{
+"start": 55.0,
+"end": 59.0,
+"text": "These can be classified into systems."
+},
+{
+"start": 59.0,
+"end": 65.0,
+"text": "Automidate certainly does have some favourable properties, but due to its side effect profile,"
+},
+{
+"start": 65.0,
+"end": 70.0,
+"text": "it has only a limited place in anesthetic practice."
+},
+{
+"start": 70.0,
+"end": 72.0,
+"text": "Central nervous system."
+},
+{
+"start": 72.0,
+"end": 74.0,
+"text": "During induction of anesthesia,"
+},
+{
+"start": 74.0,
+"end": 80.0,
+"text": "atomidate may cause involuntary muscle movements, hypertonus and tremor."
+},
+{
+"start": 80.0,
+"end": 88.0,
+"text": "A fifth of patients demonstrate generalised epileptiform EEG activity following its use."
+},
+{
+"start": 88.0,
+"end": 92.0,
+"text": "It causes a reduction in intraocular and intracranial pressure,"
+},
+{
+"start": 92.0,
+"end": 97.0,
+"text": "cerebral blood flow and cerebral oxygen consumption."
+},
+{
+"start": 97.0,
+"end": 100.0,
+"text": "Cardiovascular system."
+},
+{
+"start": 100.0,
+"end": 103.0,
+"text": "Automidate is known for its relative cardiovascular stability,"
+},
+{
+"start": 103.0,
+"end": 107.0,
+"text": "and has therefore been used in patients with shock,"
+},
+{
+"start": 107.0,
+"end": 111.0,
+"text": "cardiovascular disease and in the elderly population."
+},
+{
+"start": 111.0,
+"end": 115.0,
+"text": "It may produce a slight reduction in systemic vascular resistance,"
+},
+{
+"start": 115.0,
+"end": 121.0,
+"text": "but it has little effect on myocardial oxygen supply and consumption."
+},
+{
+"start": 121.0,
+"end": 123.0,
+"text": "Respiratory system."
+},
+{
+"start": 123.0,
+"end": 128.0,
+"text": "There is a dose-dependent reduction of tidal volume and respiratory rate."
+},
+{
+"start": 128.0,
+"end": 132.0,
+"text": "Transient coughing and hiccuping are common."
+},
+{
+"start": 132.0,
+"end": 134.0,
+"text": "Alimentary system."
+},
+{
+"start": 134.0,
+"end": 140.0,
+"text": "Automidate is emetogenic and increases the incidence of post-operative nausea and vomiting."
+},
+{
+"start": 140.0,
+"end": 142.0,
+"text": "Endocrine."
+},
+{
+"start": 142.0,
+"end": 148.0,
+"text": "Automidate is a potent inhibitor of steroidogenesis in the adrenal cortex."
+},
+{
+"start": 148.0,
+"end": 154.0,
+"text": "Adrenal 11-beta hydroxylase and 17 alpha hydroxylase enzymes are inhibited,"
+},
+{
+"start": 154.0,
+"end": 158.0,
+"text": "which catalyze many of their actions in the biosynthetic pathways"
+},
+{
+"start": 158.0,
+"end": 161.0,
+"text": "from cholesterol to hydrocortizone."
+},
+{
+"start": 161.0,
+"end": 165.0,
+"text": "This results in a reduction in cortisol and aldosterone synthesis"
+},
+{
+"start": 165.0,
+"end": 168.0,
+"text": "for 24 hours following its administration."
+},
+{
+"start": 168.0,
+"end": 172.0,
+"text": "This effect has been seen after both a single dose and an infusion."
+},
+{
+"start": 172.0,
+"end": 177.0,
+"text": "The use of atomidate infusions for the sedation of critically ill patients"
+},
+{
+"start": 177.0,
+"end": 180.0,
+"text": "is associated with an increased mortality."
+},
+{
+"start": 180.0,
+"end": 185.0,
+"text": "Pain on injection is experienced in 25-50% of patients."
+},
+{
+"start": 185.0,
+"end": 189.0,
+"text": "Automidate has significant antiplatelet activities."
+},
+{
+"start": 189.0,
+"end": 192.0,
+"text": "Venus thrombosis may occur."
+},
+{
+"start": 192.0,
+"end": 199.0,
+"text": "Automidate may also precipitate a porphyryic crisis in patients with porphyrya."
+},
+{
+"start": 209.0,
+"end": 213.0,
+"text": "Why is it painful on injection?"
+},
+{
+"start": 213.0,
+"end": 219.0,
+"text": "25-50% of patients who receive the drug experience pain on injection,"
+},
+{
+"start": 219.0,
+"end": 223.0,
+"text": "which is thought to be due to the propylene glycol solvent."
+},
+{
+"start": 223.0,
+"end": 227.0,
+"text": "The incidence of this is reduced by the addition of lignicane."
+},
+{
+"start": 227.0,
+"end": 231.0,
+"text": "However, the newer preparation automidates lipuro,"
+},
+{
+"start": 231.0,
+"end": 236.0,
+"text": "which is a lipid emulsion, appears to be less irritant on injection."
+},
+{
+"start": 236.0,
+"end": 240.0,
+"text": "Tell me about ketamine."
+},
+{
+"start": 240.0,
+"end": 244.0,
+"text": "When faced with a question like this, start with the uses of the drug,"
+},
+{
+"start": 244.0,
+"end": 248.0,
+"text": "then talk about its chemical structure in class, how it is presented,"
+},
+{
+"start": 248.0,
+"end": 252.0,
+"text": "its main actions and mode of action and what dose should be used."
+},
+{
+"start": 252.0,
+"end": 256.0,
+"text": "Then you can talk about the pharmacokinetics and pharmacodynamics of the drug,"
+},
+{
+"start": 256.0,
+"end": 261.0,
+"text": "and finally any special points."
+},
+{
+"start": 261.0,
+"end": 264.0,
+"text": "Ketamine is used for the induction of anesthesia,"
+},
+{
+"start": 264.0,
+"end": 267.0,
+"text": "traditionally in high-risk, shocked patients."
+},
+{
+"start": 267.0,
+"end": 273.0,
+"text": "It may also be used as the single agent for maintenance during procedures involving burns,"
+},
+{
+"start": 273.0,
+"end": 280.0,
+"text": "trauma and radiotherapy in children, because of its alleged preservation of airway reflexes."
+},
+{
+"start": 280.0,
+"end": 284.0,
+"text": "For the same reason, it is also used in field anesthesia."
+},
+{
+"start": 284.0,
+"end": 290.0,
+"text": "It has local anesthetic properties and has been used in spinal and epidural anesthesia."
+},
+{
+"start": 290.0,
+"end": 295.0,
+"text": "It can be beneficial in the treatment of some forms of neuropathic pain,"
+},
+{
+"start": 295.0,
+"end": 301.0,
+"text": "and in the management of severe unresponsive asthma."
+},
+{
+"start": 301.0,
+"end": 304.0,
+"text": "Ketamine is a phencyclidine derivative."
+},
+{
+"start": 304.0,
+"end": 313.0,
+"text": "It is presented as a colourless solution containing 10, 50 or 100 milligrams per mil of ketamine hydrochloride,"
+},
+{
+"start": 313.0,
+"end": 318.0,
+"text": "with one in 10,000 benzothonium chloride as a preservative."
+},
+{
+"start": 318.0,
+"end": 325.0,
+"text": "Commercially available ketamine is a racemic mixture of two isomers, with similar pharmacokinetic properties."
+},
+{
+"start": 325.0,
+"end": 331.0,
+"text": "However, the S plus isomer is two to four times as potent as the R minus isomer,"
+},
+{
+"start": 331.0,
+"end": 335.0,
+"text": "and less psychoactive with a more rapid recovery."
+},
+{
+"start": 335.0,
+"end": 343.0,
+"text": "Ketamine has a pH of 3.5 to 5.5 and a pKa of 7.5."
+},
+{
+"start": 343.0,
+"end": 351.0,
+"text": "It is a non-competitive antagonist of the L-glutamate NMDA receptor in the central nervous system."
+},
+{
+"start": 351.0,
+"end": 356.0,
+"text": "Glutamate is the major excitatory neurotransmitter in the brain."
+},
+{
+"start": 356.0,
+"end": 362.0,
+"text": "It also interacts with opioid receptors, acting as an antagonist at mu receptors"
+},
+{
+"start": 362.0,
+"end": 369.0,
+"text": "and a partial agonist at Kappa OP2 and Delta OP1 receptors."
+},
+{
+"start": 369.0,
+"end": 377.0,
+"text": "For induction, the IV dose is 1 to 2 milligrams per kilogram, administered over a period of 60 seconds."
+},
+{
+"start": 377.0,
+"end": 383.0,
+"text": "The onset of action occurs within 30 seconds, and duration of action is 5 to 10 minutes."
+},
+{
+"start": 383.0,
+"end": 389.0,
+"text": "Supplemental IV doses of 0.5 milligrams per kilogram can be given."
+},
+{
+"start": 389.0,
+"end": 396.0,
+"text": "The IM dose is 10 milligrams per kilogram, with an onset of action of 2 to 8 minutes,"
+},
+{
+"start": 396.0,
+"end": 399.0,
+"text": "and a duration of action of 10 to 20 minutes."
+},
+{
+"start": 399.0,
+"end": 408.0,
+"text": "For sedation, the dose is 2 milligrams per kilogram IM, or 10 milligram increments intravenously."
+},
+{
+"start": 408.0,
+"end": 416.0,
+"text": "Ketamine is well absorbed after oral or intramuscular administration, and has an oral bioavailability of 20%."
+},
+{
+"start": 416.0,
+"end": 420.0,
+"text": "It is only 25% protein bound."
+},
+{
+"start": 420.0,
+"end": 423.0,
+"text": "The volume of distribution is 3 liters per kilo,"
+},
+{
+"start": 423.0,
+"end": 427.0,
+"text": "and the distribution half-life is 11 minutes."
+},
+{
+"start": 427.0,
+"end": 436.0,
+"text": "Recovery is therefore mainly due to redistribution from brain to peripheral tissues."
+},
+{
+"start": 436.0,
+"end": 442.0,
+"text": "It is metabolised in the liver to weakly active metabolites, namely noreketamine,"
+},
+{
+"start": 442.0,
+"end": 446.0,
+"text": "which has 30% of the potency of the parent compound."
+},
+{
+"start": 446.0,
+"end": 451.0,
+"text": "This is further metabolised to conjugates and is excreted in the urine."
+},
+{
+"start": 451.0,
+"end": 460.0,
+"text": "The clearance is 17 mils per kilo per minute, and the elimination half-life is approximately 3 hours."
+},
+{
+"start": 460.0,
+"end": 467.0,
+"text": "Ketamine provides a smooth induction of anesthesia, but is slower than other agents at about 90 seconds."
+},
+{
+"start": 467.0,
+"end": 474.0,
+"text": "It causes an increase in heart rate, blood pressure, central venous pressure, and cardiac output,"
+},
+{
+"start": 474.0,
+"end": 481.0,
+"text": "as a result of an increase in sympathetic tone, and blockade of noradrenaline uptake by sympathetic nerve endings."
+},
+{
+"start": 481.0,
+"end": 488.0,
+"text": "It is contraindicated in severe ischemic heart disease and hyperattention."
+},
+{
+"start": 488.0,
+"end": 491.0,
+"text": "Ketamine is a respiratory stimulant."
+},
+{
+"start": 491.0,
+"end": 501.0,
+"text": "It causes relative preservation of laryngeal reflexes, and bronchodilatation via a direct action and sympathetic effect."
+},
+{
+"start": 501.0,
+"end": 509.0,
+"text": "Ketamine produces a state of disassociative anesthesia, which has a combination of profound analgesia with light sleep."
+},
+{
+"start": 509.0,
+"end": 516.0,
+"text": "The cerebral blood flow, cerebral metabolic rate, and intraocular pressure are all increased."
+},
+{
+"start": 516.0,
+"end": 521.0,
+"text": "It may cause vivid dreams and emergence phenomena such as hallucinations."
+},
+{
+"start": 521.0,
+"end": 528.0,
+"text": "These are less common in the young and the elderly, and may be reduced if the patient is left undisturbed in the recovery period,"
+},
+{
+"start": 528.0,
+"end": 532.0,
+"text": "or by pre-medication with benzodiazepines."
+},
+{
+"start": 532.0,
+"end": 537.0,
+"text": "There is an increased instance of post-operative nausea and vomiting."
+},
+{
+"start": 537.0,
+"end": 544.0,
+"text": "Salivation is also increased, and anti-silogog pre-medication is recommended prior to its use."
+},
+{
+"start": 544.0,
+"end": 547.0,
+"text": "Ketamine increases uterine tone."
+},
+{
+"start": 547.0,
+"end": 555.0,
+"text": "Pain on injection, especially when using the intramuscular root, may be alleviated by adding lignocaine."
+}
+]

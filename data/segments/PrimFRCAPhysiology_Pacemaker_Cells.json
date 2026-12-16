@@ -1,0 +1,417 @@
+[
+{
+"start": 0.0,
+"end": 6.0,
+"text": "What are pacemaker cells?"
+},
+{
+"start": 6.0,
+"end": 11.0,
+"text": "What are pacemaker cells?"
+},
+{
+"start": 11.0,
+"end": 19.0,
+"text": "Pacemaker cells are specialist cardiac muscle cells that underglow slow depolarization,"
+},
+{
+"start": 19.0,
+"end": 23.0,
+"text": "leading to the initiation of an action potential."
+},
+{
+"start": 23.0,
+"end": 27.0,
+"text": "This property is known as automaticity."
+},
+{
+"start": 27.0,
+"end": 36.0,
+"text": "Spontaneous depolarization results from a slow increase in the permeability of the pacemaker cell membrane to sodium ions,"
+},
+{
+"start": 36.0,
+"end": 41.0,
+"text": "accompanied by a reduction in potassium permeability."
+},
+{
+"start": 41.0,
+"end": 47.0,
+"text": "As a result, the intracellular concentration of sodium ions gradually increases,"
+},
+{
+"start": 47.0,
+"end": 53.0,
+"text": "bringing the membrane potential towards the threshold potential for depolarization."
+},
+{
+"start": 53.0,
+"end": 58.0,
+"text": "Pacemaker cells also exhibit a property known as rhythmicity,"
+},
+{
+"start": 58.0,
+"end": 65.0,
+"text": "the ability to maintain a regular discharge rate of action potentials."
+},
+{
+"start": 65.0,
+"end": 70.0,
+"text": "Where are pacemaker cells found?"
+},
+{
+"start": 70.0,
+"end": 74.0,
+"text": "Pacemaker cells are found in the conducting system of the heart."
+},
+{
+"start": 74.0,
+"end": 79.0,
+"text": "This is composed of the sino-atrial node, the atio-ventricular node,"
+},
+{
+"start": 79.0,
+"end": 86.0,
+"text": "the bundle of hiss, and the bundle branch system of pekinje fibers."
+},
+{
+"start": 86.0,
+"end": 92.0,
+"text": "Describe the anatomy of the conducting system of the heart."
+},
+{
+"start": 92.0,
+"end": 95.0,
+"text": "It will be really helpful if you can draw a diagram here."
+},
+{
+"start": 95.0,
+"end": 99.0,
+"text": "This will convey lots of information in a short space of time,"
+},
+{
+"start": 99.0,
+"end": 104.0,
+"text": "and it demonstrates a really good understanding."
+},
+{
+"start": 104.0,
+"end": 111.0,
+"text": "The sino-atrial node is situated at the junction of the superior vena cava and the right atrium."
+},
+{
+"start": 111.0,
+"end": 116.0,
+"text": "Pacemaker cells in this area normally discharge more rapidly than the rest of the heart,"
+},
+{
+"start": 116.0,
+"end": 120.0,
+"text": "thus setting the rate of contraction."
+},
+{
+"start": 120.0,
+"end": 129.0,
+"text": "From here, action potentials are conducted to the atio-ventricular node via three bundles of atrial fibers."
+},
+{
+"start": 129.0,
+"end": 139.0,
+"text": "The anterior, or barkman bundle, the middle, the wanker bark bundle, and the posterior, the thoral tracts."
+},
+{
+"start": 139.0,
+"end": 146.0,
+"text": "The atio-ventricular node lies in the atrial septum, just above the opening of the coronary sinus."
+},
+{
+"start": 146.0,
+"end": 152.0,
+"text": "Normally, it is the only means of conduction between the atia and the ventricles."
+},
+{
+"start": 152.0,
+"end": 160.0,
+"text": "The atio-ventricular node also gives rise to the bundle of hiss, which descends across the interventricular septum"
+},
+{
+"start": 160.0,
+"end": 164.0,
+"text": "and then divides into right and left bundle branches."
+},
+{
+"start": 164.0,
+"end": 171.0,
+"text": "Perkinje fibers spread from the ends of the bundle branches to the rest of the ventricles."
+},
+{
+"start": 171.0,
+"end": 179.0,
+"text": "The action potential is conducted from the atio-ventricular node down the root described."
+},
+{
+"start": 189.0,
+"end": 194.0,
+"text": "Discuss the autonomic innovation of the heart."
+},
+{
+"start": 194.0,
+"end": 201.0,
+"text": "The autonomic innovation of the heart arises from the vagus nerve, providing parasympathetic fibers,"
+},
+{
+"start": 201.0,
+"end": 207.0,
+"text": "and sympathetic nerves from the cervical and upper thoracic sympathetic ganglia."
+},
+{
+"start": 207.0,
+"end": 216.0,
+"text": "These autonomic nerve fibers are arranged in the superficial and deep cardiac plexi."
+},
+{
+"start": 216.0,
+"end": 223.0,
+"text": "The sino atrial and atio-ventricular nodes receive both vagal and sympathetic innovation."
+},
+{
+"start": 223.0,
+"end": 233.0,
+"text": "Vagal fibers are cardio inhibitory, slowing the rate of conduction of action potentials through the atio-ventricular node."
+},
+{
+"start": 233.0,
+"end": 245.0,
+"text": "Sympathetic fibers are cardio-acceleratory, increasing the rate of conduction of action potentials through the atio-ventricular node."
+},
+{
+"start": 245.0,
+"end": 250.0,
+"text": "Can you describe the pacemaker action potential?"
+},
+{
+"start": 250.0,
+"end": 256.0,
+"text": "Draw a diagram as this will help you convey lots of information in a short space of time."
+},
+{
+"start": 256.0,
+"end": 262.0,
+"text": "When drawing a graph, as in this case, remember to label the axes and include units."
+},
+{
+"start": 262.0,
+"end": 268.0,
+"text": "As you talk around the diagram, start in a logical place so that events follow through."
+},
+{
+"start": 268.0,
+"end": 275.0,
+"text": "When describing the pacemaker action potential, a logical place to start is Phase 4."
+},
+{
+"start": 275.0,
+"end": 281.0,
+"text": "The pacemaker action potential can be described as a slow response action potential."
+},
+{
+"start": 281.0,
+"end": 285.0,
+"text": "It has three distinct phases."
+},
+{
+"start": 285.0,
+"end": 288.0,
+"text": "Phase 4, the resting phase."
+},
+{
+"start": 288.0,
+"end": 297.0,
+"text": "Phase 0, rapid depolarization, and phase 3, repolarization."
+},
+{
+"start": 297.0,
+"end": 305.0,
+"text": "Unlike neurons and the rest of the markardium, pacemaker cells do not have a stable resting membrane potential."
+},
+{
+"start": 305.0,
+"end": 315.0,
+"text": "Rather, they have a slowly decaying membrane potential and demonstrate spontaneous diastolic depolarization."
+},
+{
+"start": 315.0,
+"end": 327.0,
+"text": "This is due to the fact that during Phase 4, the resting phase of the action potential, there is an increased permeability of the pacemaker cell membrane to sodium and calcium ions."
+},
+{
+"start": 327.0,
+"end": 338.0,
+"text": "Sodium ions, and to a lesser extent, calcium ions therefore diffuse across the cell membrane and into the cell along a concentration gradient."
+},
+{
+"start": 338.0,
+"end": 343.0,
+"text": "This has been called the inward sodium funny current."
+},
+{
+"start": 343.0,
+"end": 355.0,
+"text": "As a result, the pacemaker cell membrane potential slowly increases, the inside of the cell becoming more positive with respect to the outside."
+},
+{
+"start": 355.0,
+"end": 366.0,
+"text": "The membrane potential is most negative at minus 60 millivolts at maximum diastolic depolarization at the beginning of Phase 4."
+},
+{
+"start": 366.0,
+"end": 379.0,
+"text": "From this point, the membrane potential slowly increases to reach a threshold potential of minus 40 millivolts when depolarization is triggered and Phase 0 begins."
+},
+{
+"start": 379.0,
+"end": 386.0,
+"text": "At threshold potential, T-type calcium channels open in the pacemaker cell membrane."
+},
+{
+"start": 386.0,
+"end": 393.0,
+"text": "This leads to a rapid influx of calcium ions into the cell, resulting in depolarization."
+},
+{
+"start": 393.0,
+"end": 400.0,
+"text": "The membrane potential rises to reach a peak of plus 20 millivolts."
+},
+{
+"start": 400.0,
+"end": 413.0,
+"text": "Repolarization, Phase 3, then occurs due to potassium ion efflux, slowly returning the membrane potential down towards minus 60 millivolts."
+},
+{
+"start": 413.0,
+"end": 424.0,
+"text": "At the beginning of Phase 4, membrane pumps exchange sodium and calcium ions for potassium ions, which move back into the cell."
+},
+{
+"start": 424.0,
+"end": 433.0,
+"text": "The distribution of ions across the cell membrane is hence reset so that the whole process can begin again."
+},
+{
+"start": 433.0,
+"end": 440.0,
+"text": "How does the pacemaker action potential differ from that in cardiac myocytes?"
+},
+{
+"start": 441.0,
+"end": 448.0,
+"text": "In order to answer this question, you should draw one graph with both action potentials on it."
+},
+{
+"start": 448.0,
+"end": 453.0,
+"text": "There are a number of differences between the pacemaker and the cardiac action potential."
+},
+{
+"start": 453.0,
+"end": 461.0,
+"text": "Pacemaker cells demonstrate spontaneous diastolic depolarization, whereas cardiac myocytes do not."
+},
+{
+"start": 461.0,
+"end": 473.0,
+"text": "In Phase 4, the membrane potential is less negative in a pacemaker cell compared with cardiac myocytes, which have a resting membrane potential of minus 90 millivolts."
+},
+{
+"start": 473.0,
+"end": 477.0,
+"text": "The pacemaker cell has one of minus 60 millivolts."
+},
+{
+"start": 477.0,
+"end": 483.0,
+"text": "The threshold potential is also less negative in pacemaker cells."
+},
+{
+"start": 483.0,
+"end": 490.0,
+"text": "The slope of Phase 0 depolarization is less steep in pacemaker cells than in cardiac myocytes."
+},
+{
+"start": 490.0,
+"end": 500.0,
+"text": "Depolarization in cardiac myocytes results from the opening of fast sodium channels, and rapid influx of sodium ions into the cell."
+},
+{
+"start": 500.0,
+"end": 513.0,
+"text": "The influx of sodium ions and hence depolarization is more rapid than that observed with the influx of calcium ions through T-type calcium channels in pacemaker cells."
+},
+{
+"start": 513.0,
+"end": 518.0,
+"text": "Pacemaker action potential repolarization is a single phase, Phase 3."
+},
+{
+"start": 518.0,
+"end": 531.0,
+"text": "Cardiac myocytes display early rapid repolarization, Phase 1, a plateau phase, Phase 2, and final rapid depolarization, Phase 3."
+},
+{
+"start": 531.0,
+"end": 537.0,
+"text": "What factors affect the discharge rate of pacemaker cells?"
+},
+{
+"start": 537.0,
+"end": 543.0,
+"text": "The discharge rate of pacemaker cells is predominantly controlled by the autonomic nervous system."
+},
+{
+"start": 543.0,
+"end": 548.0,
+"text": "This control is affected by changes in the characteristics of the action potential."
+},
+{
+"start": 548.0,
+"end": 557.0,
+"text": "An increase in the slope of Phase 4 will reduce the time taken to reach threshold potential and hence depolarization."
+},
+{
+"start": 557.0,
+"end": 562.0,
+"text": "This will therefore increase the discharge rate from the pacemaker cell."
+},
+{
+"start": 562.0,
+"end": 575.0,
+"text": "Likewise, a decrease in the slope of Phase 4 will increase the time taken to reach threshold potential depolarization and hence reduce the discharge rate from the pacemaker cell."
+},
+{
+"start": 575.0,
+"end": 580.0,
+"text": "Threshold potential may also affect the discharge rate of pacemaker cells."
+},
+{
+"start": 580.0,
+"end": 591.0,
+"text": "If it becomes less negative, the time taken to reach threshold and hence depolarization will increase, thereby therefore slowing the rate of discharge."
+},
+{
+"start": 592.0,
+"end": 600.0,
+"text": "In addition, if the pacemaker cell membrane becomes hyperpolarized, the membrane potential becomes more negative."
+},
+{
+"start": 600.0,
+"end": 606.0,
+"text": "The time taken to reach threshold potential will be longer and the discharge rate will decrease."
+},
+{
+"start": 606.0,
+"end": 614.0,
+"text": "The vagus nerve is cardio-inhibitry by this method through the actions of a star choline."
+}
+]

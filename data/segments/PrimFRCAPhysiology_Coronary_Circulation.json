@@ -1,0 +1,707 @@
+[
+{
+"start": 0.0,
+"end": 13.0,
+"text": "This subject might appear in the MCQ, the Viver, or the Oscar as a diagram to label."
+},
+{
+"start": 13.0,
+"end": 17.44,
+"text": "An understanding of the anatomy and physiology of the coronary circulation is vital to all"
+},
+{
+"start": 17.44,
+"end": 20.12,
+"text": "any cysts."
+},
+{
+"start": 20.12,
+"end": 24.32,
+"text": "What is the blood flow to the myocardium?"
+},
+{
+"start": 24.32,
+"end": 32.12,
+"text": "The heart receives a total of 5% of the cardiac output, which equates to 250mms per minute."
+},
+{
+"start": 32.12,
+"end": 38.32,
+"text": "During exercise, blood flow may increase by up to 5 times."
+},
+{
+"start": 38.32,
+"end": 43.44,
+"text": "Can you describe the anatomy of the coronary circulation?"
+},
+{
+"start": 43.44,
+"end": 48.16,
+"text": "In a Viver, this question is probably best answered verbally, unless you have practiced"
+},
+{
+"start": 48.16,
+"end": 51.64,
+"text": "drawing a diagram that is easy to produce quickly."
+},
+{
+"start": 51.64,
+"end": 58.56,
+"text": "In an Oscar, this might present as a diagram or coronary angiogram to label."
+},
+{
+"start": 58.56,
+"end": 63.16,
+"text": "Let's split it up into the arterial supply first."
+},
+{
+"start": 63.16,
+"end": 69.44,
+"text": "The coronary arteries arise from the ascending aorta, just superior to the aortic valve."
+},
+{
+"start": 69.44,
+"end": 75.52,
+"text": "The left coronary artery arises from the posterior aortic sinus and passes lateral to the pulmonary"
+},
+{
+"start": 75.52,
+"end": 81.24,
+"text": "trunk to reach the left at atroventricular groove."
+},
+{
+"start": 81.24,
+"end": 87.92,
+"text": "It soon divides into two branches, the left anterior descending and the circumflex."
+},
+{
+"start": 87.92,
+"end": 92.84,
+"text": "The left anterior descending branch then continues along the interventricular groove"
+},
+{
+"start": 92.84,
+"end": 95.48,
+"text": "to the apex of the heart."
+},
+{
+"start": 95.48,
+"end": 100.36,
+"text": "It then turns around the inferior border of the heart to anastomose with the posterior"
+},
+{
+"start": 100.36,
+"end": 104.96,
+"text": "interventricular branch of the right coronary artery."
+},
+{
+"start": 104.96,
+"end": 110.76,
+"text": "In many patients, the anterior descending branch has a diagonal branch that descends"
+},
+{
+"start": 110.76,
+"end": 114.88,
+"text": "on the stonocostal surface of the heart."
+},
+{
+"start": 114.88,
+"end": 119.72,
+"text": "The smaller circumflex branch of the left coronary artery follows the atroventricular"
+},
+{
+"start": 119.72,
+"end": 126.92,
+"text": "groove around the posterior surface of the heart and commonly anastomoses with the terminal"
+},
+{
+"start": 126.92,
+"end": 130.36,
+"text": "end of the right coronary artery."
+},
+{
+"start": 130.36,
+"end": 136.92,
+"text": "The circumflex has a marginal branch that follows the left margin of the heart."
+},
+{
+"start": 136.92,
+"end": 142.84,
+"text": "The left coronary artery supplies most of the left ventricle, the left atrium and the"
+},
+{
+"start": 142.84,
+"end": 145.96,
+"text": "atroventricular septum."
+},
+{
+"start": 145.96,
+"end": 152.4,
+"text": "It also supplies some of the right atrium and may supply the sinoechial node."
+},
+{
+"start": 152.4,
+"end": 159.6,
+"text": "The right coronary artery arises from the anterior aortic sinus and passes between the pulmonary"
+},
+{
+"start": 159.6,
+"end": 166.32,
+"text": "trunk and the right atrium to descend in the atroventricular groove at the inferior border"
+},
+{
+"start": 166.32,
+"end": 172.44,
+"text": "of the heart, the right marginal artery branches towards the apex of the heart."
+},
+{
+"start": 172.44,
+"end": 177.56,
+"text": "The right coronary artery then turns to follow the posterior interventricular groove on the"
+},
+{
+"start": 177.56,
+"end": 180.28,
+"text": "posterior aspect of the heart."
+},
+{
+"start": 180.28,
+"end": 185.84,
+"text": "Its largest branch, the posterior interventricular artery, then heads towards the apex of the"
+},
+{
+"start": 185.84,
+"end": 191.64,
+"text": "heart and the anastomoses with the left anterior descending artery."
+},
+{
+"start": 191.64,
+"end": 197.4,
+"text": "The continuation of the right coronary artery continues to anastomose with the circumflex"
+},
+{
+"start": 197.4,
+"end": 199.12,
+"text": "artery."
+},
+{
+"start": 199.12,
+"end": 206.24,
+"text": "The right coronary artery supplies sinoechial node in 60% of people and the atroventricular"
+},
+{
+"start": 206.24,
+"end": 209.28,
+"text": "node in 90% of people."
+},
+{
+"start": 209.28,
+"end": 214.88,
+"text": "It also supplies the right atrium and ventricle and the posterior inferior portion of the"
+},
+{
+"start": 214.88,
+"end": 217.04,
+"text": "left ventricle."
+},
+{
+"start": 217.04,
+"end": 222.12,
+"text": "And some people it supplies variable parts of the left atrium and the interventricular"
+},
+{
+"start": 222.12,
+"end": 224.68,
+"text": "septum."
+},
+{
+"start": 224.68,
+"end": 228.0,
+"text": "And now the venous drainage."
+},
+{
+"start": 228.0,
+"end": 231.12,
+"text": "The venous drainage of the heart is complex."
+},
+{
+"start": 231.12,
+"end": 237.76,
+"text": "One third of the drainage is via small veins called the anterior cardiac veins that flow directly"
+},
+{
+"start": 237.76,
+"end": 240.72,
+"text": "into the right atrium."
+},
+{
+"start": 240.72,
+"end": 245.76,
+"text": "Nearly all the remaining drainage is via the coronary sinus which is located in the right"
+},
+{
+"start": 245.84,
+"end": 250.84,
+"text": "atrium by the opening of the inferior vena cava."
+},
+{
+"start": 250.84,
+"end": 256.28,
+"text": "Chibuches of this sinus include the great and left marginal veins which follow the course"
+},
+{
+"start": 256.28,
+"end": 261.76,
+"text": "of the left coronary artery and the right marginal, middle and small veins that follow"
+},
+{
+"start": 261.76,
+"end": 264.52,
+"text": "the course of the right coronary artery."
+},
+{
+"start": 264.52,
+"end": 273.52,
+"text": "A small proportion of the venous drainage is via the phobesian veins spelled T-H-E-B-E-S-I-A-N."
+},
+{
+"start": 273.56,
+"end": 279.16,
+"text": "These drain directly into the left side of the heart."
+},
+{
+"start": 279.16,
+"end": 285.04,
+"text": "Does all of the heart muscle obtain its blood supply from the coronary arteries?"
+},
+{
+"start": 285.04,
+"end": 285.88,
+"text": "No."
+},
+{
+"start": 285.88,
+"end": 292.72,
+"text": "The inner one millimetre of the ventricles obtains blood via diffusion."
+},
+{
+"start": 292.72,
+"end": 296.6,
+"text": "What are the sinuses of valsalva?"
+},
+{
+"start": 296.6,
+"end": 300.32,
+"text": "You are doing well if this is asked."
+},
+{
+"start": 300.32,
+"end": 305.68,
+"text": "The sinuses of valsalva are small out buckets of the aortic wall in proximity to the coronary"
+},
+{
+"start": 305.68,
+"end": 312.52,
+"text": "sinuses and they produce eddy currents preventing the aortic valve cusps from obscuring the"
+},
+{
+"start": 312.52,
+"end": 316.16,
+"text": "coronary sinuses."
+},
+{
+"start": 316.16,
+"end": 321.2,
+"text": "Can you link the coronary circulation to the leads of an ECG?"
+},
+{
+"start": 321.2,
+"end": 325.64,
+"text": "This question is testing your ability to link your theoretical knowledge to an investigation"
+},
+{
+"start": 325.64,
+"end": 327.32,
+"text": "we use every day."
+},
+{
+"start": 327.32,
+"end": 331.52,
+"text": "Try and answer it concisely showing that you are confident with the anatomy and use of"
+},
+{
+"start": 331.52,
+"end": 334.44,
+"text": "the investigation."
+},
+{
+"start": 334.44,
+"end": 339.48,
+"text": "The leads of an ECG view different surfaces of the heart which is supplied by different"
+},
+{
+"start": 339.48,
+"end": 341.8,
+"text": "arteries."
+},
+{
+"start": 341.8,
+"end": 346.52,
+"text": "Leads 2, 3 and AVF view the inferior surface of the heart."
+},
+{
+"start": 346.52,
+"end": 351.52,
+"text": "Leads V1 to V4 view the anterior surface."
+},
+{
+"start": 351.52,
+"end": 357.28,
+"text": "Leads 1, AVL, V5 and V6 view the lateral surface."
+},
+{
+"start": 357.36,
+"end": 363.12,
+"text": "And V1 and AVR view the right ation and the cavity of the left ventricle."
+},
+{
+"start": 363.12,
+"end": 369.76,
+"text": "Antroseptal changes indicate disease of the left anterior descending artery."
+},
+{
+"start": 369.76,
+"end": 377.48,
+"text": "Isolated inferior in farks, that is, changes in leads 2, 3 and AVF are usually associated"
+},
+{
+"start": 377.48,
+"end": 382.88,
+"text": "with disease in the right coronary or distal circumflex artery."
+},
+{
+"start": 382.96,
+"end": 389.2,
+"text": "Disease in the proximal circumflex artery is often associated with a lateral infarct pattern"
+},
+{
+"start": 389.2,
+"end": 395.8,
+"text": "that is, in leads 1, AVL, V5 and V6."
+},
+{
+"start": 395.8,
+"end": 402.36,
+"text": "Right ventricular infarction is indicated by signs of inferior infarction associated with"
+},
+{
+"start": 402.36,
+"end": 407.28,
+"text": "ST segment elevation in lead V1."
+},
+{
+"start": 407.28,
+"end": 413.08,
+"text": "How does oxygen consumption in the heart differ from skeletal muscle?"
+},
+{
+"start": 413.08,
+"end": 415.48,
+"text": "Myocardial oxygen consumption is high."
+},
+{
+"start": 415.48,
+"end": 423.84,
+"text": "In fact, 65% of arterial oxygen is extracted at rest compared to 25% in skeletal muscle."
+},
+{
+"start": 423.84,
+"end": 428.8,
+"text": "Therefore, any increased myocardial metabolic demand must be matched by an increased blood"
+},
+{
+"start": 428.8,
+"end": 430.52,
+"text": "flow."
+},
+{
+"start": 430.52,
+"end": 436.6,
+"text": "Oxygen consumption of the heart at rest is equal to 35 mLs per minute."
+},
+{
+"start": 436.6,
+"end": 443.12,
+"text": "This can rise to 150 mLs per minute during exercise and is almost entirely due to an increase"
+},
+{
+"start": 443.12,
+"end": 446.24,
+"text": "in blood flow."
+},
+{
+"start": 446.24,
+"end": 451.24,
+"text": "What are the factors that control the blood supply to the heart?"
+},
+{
+"start": 451.24,
+"end": 455.64,
+"text": "This question can be answered in a similar format to all blood supply questions with the following"
+},
+{
+"start": 455.64,
+"end": 457.12,
+"text": "structure."
+},
+{
+"start": 457.12,
+"end": 462.52,
+"text": "Specific factors to the organ, auto-regulation and metabolites, autonomic nervous system"
+},
+{
+"start": 462.52,
+"end": 464.12,
+"text": "and drugs."
+},
+{
+"start": 464.12,
+"end": 469.24,
+"text": "Try and list the factors before then continuing in more depth."
+},
+{
+"start": 469.24,
+"end": 474.36,
+"text": "The blood flow to the heart is dependent on contraction of the myocardium during the cardiac"
+},
+{
+"start": 474.36,
+"end": 478.8,
+"text": "cycle and the patency of the coronary vessels."
+},
+{
+"start": 478.8,
+"end": 485.72,
+"text": "It is also reliant on auto-regulation, metabolites and the autonomic nervous system."
+},
+{
+"start": 485.72,
+"end": 490.92,
+"text": "Blood fiscosity plays a role in flow."
+},
+{
+"start": 490.92,
+"end": 497.2,
+"text": "Can you explain the effects of the cardiac cycle on blood flow to the heart?"
+},
+{
+"start": 497.2,
+"end": 501.64,
+"text": "During contraction of the myocardium, the left coronary vessels are compressed leading to a"
+},
+{
+"start": 501.64,
+"end": 504.0,
+"text": "cessation of blood flow."
+},
+{
+"start": 504.0,
+"end": 507.96,
+"text": "It is important to note that flow occurs during diastole-only."
+},
+{
+"start": 507.96,
+"end": 512.44,
+"text": "This is in contrast to the right coronary vessels, where flow occurs throughout the cardiac"
+},
+{
+"start": 512.44,
+"end": 517.24,
+"text": "cycle due to the lower transmural pressure gradients."
+},
+{
+"start": 517.24,
+"end": 524.92,
+"text": "Since diastole increases in heart rate, coronary blood flow may be compromised by tachycardia."
+},
+{
+"start": 524.92,
+"end": 530.24,
+"text": "What other mechanisms are important in controlling the blood supply to the heart?"
+},
+{
+"start": 530.24,
+"end": 535.6,
+"text": "The patency of the coronary arteries and collateral vessels is vital to the blood flow to the heart"
+},
+{
+"start": 535.6,
+"end": 539.76,
+"text": "and may be affected by embolism, spasm or stenosis."
+},
+{
+"start": 539.76,
+"end": 545.68,
+"text": "Also, auto-regulation operates to maintain coronary perfusion pressure."
+},
+{
+"start": 545.68,
+"end": 550.52,
+"text": "Military perfusion pressure can be described as the difference between the aortic end diastolic"
+},
+{
+"start": 550.52,
+"end": 555.04,
+"text": "pressure and the left ventricular end diastolic pressure."
+},
+{
+"start": 555.04,
+"end": 561.12,
+"text": "Sudden changes in coronary perfusion pressure between 60 and 180 millimetres of mercury will"
+},
+{
+"start": 561.12,
+"end": 567.76,
+"text": "be counteracted by vasodilatation or constriction to maintain flow."
+},
+{
+"start": 568.08,
+"end": 578.08,
+"text": "Furthermore, metabolites including adenine, nucleotides, potassium, prostaglandins, hydrogen ions,"
+},
+{
+"start": 578.08,
+"end": 584.64,
+"text": "lactic acid or calm dioxide released from myocardial cells have been suggested to play a role in"
+},
+{
+"start": 584.64,
+"end": 590.56,
+"text": "auto-regulation and matching the delivery of oxygen to the demands of the myocardium."
+},
+{
+"start": 590.56,
+"end": 595.6,
+"text": "The autonomic nervous system has some effect on the coronary blood flow."
+},
+{
+"start": 595.68,
+"end": 602.96,
+"text": "Activation of the sympathetic stimulation leads to cronotropy and inotropy and therefore"
+},
+{
+"start": 602.96,
+"end": 606.56,
+"text": "increases the metabolic demands of the heart."
+},
+{
+"start": 606.56,
+"end": 612.0,
+"text": "Vasodilatation mediated by beta adrenoceptors allows an increase in blood flow to meet these"
+},
+{
+"start": 612.0,
+"end": 613.68,
+"text": "requirements."
+},
+{
+"start": 613.68,
+"end": 619.28,
+"text": "In contrast, alpha adrenoceptors can cause vasoconstriction."
+},
+{
+"start": 619.28,
+"end": 625.28,
+"text": "Stimulation of the parasympathetic nervous system causes vasodilatation and bradycardia."
+},
+{
+"start": 625.36,
+"end": 629.12,
+"text": "An increase in blood viscosity will reduce blood flow to the myocardium."
+},
+{
+"start": 630.88,
+"end": 635.84,
+"text": "Can you suggest methods of increasing coronary blood flow in patients with ischemic heart disease?"
+},
+{
+"start": 637.92,
+"end": 642.32,
+"text": "Drugs such as glyceral trinitrate are known to cause coronary vasodilatation."
+},
+{
+"start": 643.2,
+"end": 647.92,
+"text": "Beta blockers act to slow the heart rate and will therefore increase the time allowed for"
+},
+{
+"start": 647.92,
+"end": 653.68,
+"text": "diastole. In a situation of coronary embolism and myocardial infarction,"
+},
+{
+"start": 653.68,
+"end": 659.36,
+"text": "anti-thrombotic agents such as streptokinase will break down thrombus, thus improving flow."
+},
+{
+"start": 660.32,
+"end": 667.6,
+"text": "Coronary angioplasty and bypass grafting may also act to improve or bypass areas of inadequate flow."
+},
+{
+"start": 669.92,
+"end": 672.56,
+"text": "What methods do you know of to measure coronary blood flow?"
+},
+{
+"start": 674.88,
+"end": 679.68,
+"text": "Questions concerning measurements of blood flow to an organ are common and it is important to have"
+},
+{
+"start": 679.68,
+"end": 682.96,
+"text": "an answer ready. The FIC principle can often be applied."
+},
+{
+"start": 684.96,
+"end": 688.08,
+"text": "The FIC principle can be applied to measure coronary blood flow."
+},
+{
+"start": 689.04,
+"end": 695.04,
+"text": "The principle describes the fact that the amount of tracer substance taken up by an organ is equal"
+},
+{
+"start": 695.04,
+"end": 700.72,
+"text": "to the product of the blood flow through it and the concentration difference of the substance across"
+},
+{
+"start": 700.72,
+"end": 706.72,
+"text": "it. Thus the flow is equal to the uptake of a substance divided by the arteriovenous difference."
+},
+{
+"start": 707.6,
+"end": 713.12,
+"text": "This method can be performed using nitrous oxide or argon and requires coronary sinus"
+},
+{
+"start": 713.12,
+"end": 716.32,
+"text": "catheterization for estimation of venous concentration."
+},
+{
+"start": 717.52,
+"end": 721.68,
+"text": "Thermodilution techniques allow estimation of coronary sinus flow."
+},
+{
+"start": 723.2,
+"end": 728.88,
+"text": "Thalium scanning may indicate differences in regional flow as made coronary angiography."
+}
+]

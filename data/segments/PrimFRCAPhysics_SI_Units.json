@@ -1,0 +1,602 @@
+[
+{
+"start": 0.0,
+"end": 11.32,
+"text": "There are many definitions to be learnt in this topic. I know it's going to be tedious"
+},
+{
+"start": 11.32,
+"end": 16.6,
+"text": "but there's no option. Listen again and again until the definitions roll off your tongue"
+},
+{
+"start": 16.6,
+"end": 21.06,
+"text": "with ease. They are frequently asked at the beginning of a question and you will not be"
+},
+{
+"start": 21.06,
+"end": 26.4,
+"text": "off to a good start if you cannot comfortably remember them. Once this material is covered"
+},
+{
+"start": 26.4,
+"end": 32.4,
+"text": "there are some examples of the types of question you are most likely to be asked."
+},
+{
+"start": 32.4,
+"end": 37.4,
+"text": "What are the fundamental SI units?"
+},
+{
+"start": 37.4,
+"end": 45.4,
+"text": "A mnemonic to help remember the base units is SMAC with two M's and two K's."
+},
+{
+"start": 45.4,
+"end": 54.4,
+"text": "There are seven fundamental or base SI units. S for seconds as the unit of time. M for metres,"
+},
+{
+"start": 54.4,
+"end": 61.4,
+"text": "the unit of length, M for moles, the unit of amount of substance, A for amperes, the unit"
+},
+{
+"start": 61.4,
+"end": 69.4,
+"text": "of electrical current, C for candela, the unit of luminous intensity, K for kelvin, the unit"
+},
+{
+"start": 69.4,
+"end": 76.4,
+"text": "of temperature and finally K for kilograms, the unit of mass."
+},
+{
+"start": 76.4,
+"end": 81.4,
+"text": "Do you know the origins of the base SI units?"
+},
+{
+"start": 81.4,
+"end": 88.4,
+"text": "A second is based on frequency of radiation emitted from cesium-133. A metre is the length"
+},
+{
+"start": 88.4,
+"end": 95.4,
+"text": "light travels in a vacuum during a specific fraction of a second. The mole is the amount"
+},
+{
+"start": 95.4,
+"end": 103.4,
+"text": "of substance which contains as many elementary particles as there are atoms in 0.012 kg"
+},
+{
+"start": 103.4,
+"end": 110.4,
+"text": "of carbon 12. An ampere is the current which produces a force of two times ten to the"
+},
+{
+"start": 110.4,
+"end": 118.4,
+"text": "minus seven newtons per metre between two conductors, one metre apart in a vacuum."
+},
+{
+"start": 118.4,
+"end": 126.4,
+"text": "The candela is the luminous intensity of a perfect black body at a specified high temperature."
+},
+{
+"start": 126.4,
+"end": 136.4,
+"text": "The kelvin is the fraction one over 273.16 of the thermodynamic temperature of the triple"
+},
+{
+"start": 136.4,
+"end": 143.4,
+"text": "point of water. Remember the triple point of water is the point at which water, water"
+},
+{
+"start": 143.4,
+"end": 151.4,
+"text": "vapour and ice all exist in equilibrium. A kilogram is defined by the international prototype"
+},
+{
+"start": 151.4,
+"end": 159.4,
+"text": "kilogram held at Cevre near Paris. All units but the kilogram are based on physical properties"
+},
+{
+"start": 160.4,
+"end": 167.4,
+"text": "of defined systems which are reproducible over time. The kilogram is based on a prototype"
+},
+{
+"start": 167.4,
+"end": 172.4,
+"text": "which is at risk of changing over time."
+},
+{
+"start": 172.4,
+"end": 177.4,
+"text": "What are the derived SI units?"
+},
+{
+"start": 177.4,
+"end": 182.4,
+"text": "Although it is unlikely you will be asked this particular question in a viva, it is useful"
+},
+{
+"start": 182.4,
+"end": 188.4,
+"text": "to try and learn which are derived SI units and it can be a common MCQ question. The"
+},
+{
+"start": 188.4,
+"end": 192.4,
+"text": "definitions of any units may be asked."
+},
+{
+"start": 192.4,
+"end": 198.4,
+"text": "Derived units are those expressed in terms of multiplication or division of fundamental units."
+},
+{
+"start": 198.4,
+"end": 204.4,
+"text": "Some derived units are further combined to give other units. They are easier to consider"
+},
+{
+"start": 204.4,
+"end": 209.4,
+"text": "as derived electrical units and derived non-electrical units."
+},
+{
+"start": 209.4,
+"end": 216.4,
+"text": "There are four derived electrical units. They are the volt, the unit of electrical"
+},
+{
+"start": 216.4,
+"end": 223.4,
+"text": "potential. One volt is the difference of electrical potential between two points of a conductor"
+},
+{
+"start": 223.4,
+"end": 228.4,
+"text": "carrying a constant current of one ampere when the power dissipated between these points is"
+},
+{
+"start": 228.4,
+"end": 231.4,
+"text": "one watt."
+},
+{
+"start": 231.4,
+"end": 237.4,
+"text": "OAM is the unit of electrical resistance. If a potential of one volt is applied across a"
+},
+{
+"start": 237.4,
+"end": 244.4,
+"text": "conductor and produces a current of one ampere, the resistance of this conductor is one OAM."
+},
+{
+"start": 244.4,
+"end": 249.4,
+"text": "OAM is the unit of charge or quantity of electricity."
+},
+{
+"start": 249.4,
+"end": 256.4,
+"text": "One OAM is the quantity of electricity transported in one second by a current of one ampere."
+},
+{
+"start": 256.4,
+"end": 265.4,
+"text": "Farad is the unit of capacitance. A capacitor has one farad of capacitance if a potential"
+},
+{
+"start": 265.4,
+"end": 273.4,
+"text": "difference of one volt is present across its plates when a charge of one OAM is held by them."
+},
+{
+"start": 273.4,
+"end": 280.4,
+"text": "There are seven derived non-electrical units. They are the Hertz, which is a unit of frequency."
+},
+{
+"start": 280.4,
+"end": 288.4,
+"text": "One Hertz is a frequency of one cycle per second. Newton is the unit of force."
+},
+{
+"start": 288.4,
+"end": 296.4,
+"text": "A force of one Newton will give a mass of one kilogram and acceleration of one meter per second per second."
+},
+{
+"start": 296.4,
+"end": 303.4,
+"text": "The Pascal is a unit of pressure. A Pascal is the pressure of one Newton per square meter."
+},
+{
+"start": 303.4,
+"end": 311.4,
+"text": "The Joule is a unit of energy or work. A Joule is the energy expended when the point of application"
+},
+{
+"start": 311.4,
+"end": 318.4,
+"text": "of a force of one Newton moves through one meter in the direction of the force."
+},
+{
+"start": 318.4,
+"end": 325.4,
+"text": "Electron volt is another unit of energy used for certain types of electromagnetic radiation."
+},
+{
+"start": 325.4,
+"end": 332.4,
+"text": "An electron volt is the energy required to move one electron through a potential difference of one volt in a vacuum"
+},
+{
+"start": 332.4,
+"end": 339.4,
+"text": "and equals 1.6 times 10 to the minus 19 Joules."
+},
+{
+"start": 339.4,
+"end": 348.4,
+"text": "What is the unit of power? Power is the rate of energy expenditure, so one watt is one Joule per second."
+},
+{
+"start": 348.4,
+"end": 357.4,
+"text": "Celsius is a unit of temperature. The size of one degree Celsius is identical to one degree Kelvin."
+},
+{
+"start": 357.4,
+"end": 367.4,
+"text": "The relationship is one Celsius equals one Kelvin minus 273.15."
+},
+{
+"start": 377.4,
+"end": 383.4,
+"text": "Which commonly used units are not in the SI system?"
+},
+{
+"start": 383.4,
+"end": 390.4,
+"text": "Many different units are used for measuring pressure. Pascal is the derived SI unit."
+},
+{
+"start": 390.4,
+"end": 398.4,
+"text": "Millimeters of mercury, centimeters of water and atmospheres or bar are all units of pressure commonly used,"
+},
+{
+"start": 398.4,
+"end": 404.4,
+"text": "but do not belong to the SI system. They relate to each other as follows."
+},
+{
+"start": 404.4,
+"end": 410.4,
+"text": "One kilopascal equals about 7.5 millimeters of mercury."
+},
+{
+"start": 410.4,
+"end": 421.4,
+"text": "One centimeter of water equals 98 pascals, or one kilopascal equals 10.2 centimeters of water."
+},
+{
+"start": 421.4,
+"end": 429.4,
+"text": "One standard atmosphere is 101.325 kilopascals, which is approximately one bar."
+},
+{
+"start": 429.4,
+"end": 435.4,
+"text": "One bar is therefore about 750 millimeters of mercury."
+},
+{
+"start": 435.4,
+"end": 439.4,
+"text": "Energy is measured by several units."
+},
+{
+"start": 439.4,
+"end": 444.4,
+"text": "Joule, the electron volt, are derived SI units."
+},
+{
+"start": 444.4,
+"end": 450.4,
+"text": "The calorie is another unit of energy measurement and is not an SI unit."
+},
+{
+"start": 450.4,
+"end": 455.4,
+"text": "A calorie is 4.18 Joules."
+},
+{
+"start": 455.4,
+"end": 461.4,
+"text": "Force also has more than one unit. The derived SI unit of force is Newton."
+},
+{
+"start": 461.4,
+"end": 466.4,
+"text": "The unit not in the SI system is kilogram weight."
+},
+{
+"start": 466.4,
+"end": 473.4,
+"text": "The kilogram weight, or the kilopond, is the force of gravity on the mass of one kilogram."
+},
+{
+"start": 473.4,
+"end": 478.4,
+"text": "Gravity gives acceleration of 9.81 meters per second per second,"
+},
+{
+"start": 478.4,
+"end": 486.4,
+"text": "hence one kilogram weight equals 9.81 newtons."
+},
+{
+"start": 486.4,
+"end": 493.4,
+"text": "What are the commonly used prefixes to denote multiples of SI units?"
+},
+{
+"start": 493.4,
+"end": 499.4,
+"text": "Again, this specific question is unlikely, but a test of this knowledge may come into questions,"
+},
+{
+"start": 499.4,
+"end": 504.4,
+"text": "so it is just one of those things you must learn."
+},
+{
+"start": 504.4,
+"end": 512.4,
+"text": "Starting from small to large, the commoner multiples used are pico, which is 10 to the minus 12."
+},
+{
+"start": 512.4,
+"end": 515.4,
+"text": "Nano, which is 10 to the minus 9."
+},
+{
+"start": 515.4,
+"end": 519.4,
+"text": "Micro, which is 10 to the minus 6."
+},
+{
+"start": 519.4,
+"end": 522.4,
+"text": "Millie, which is 10 to the minus 3."
+},
+{
+"start": 522.4,
+"end": 526.4,
+"text": "Kilo, which is 10 to the 3."
+},
+{
+"start": 526.4,
+"end": 529.4,
+"text": "Mega, which is 10 to the 6."
+},
+{
+"start": 529.4,
+"end": 533.4,
+"text": "And giga, which is 10 to the 9."
+},
+{
+"start": 533.4,
+"end": 538.4,
+"text": "Some questions that you are most likely to encounter will now be asked."
+},
+{
+"start": 538.4,
+"end": 543.4,
+"text": "What is standard temperature and pressure?"
+},
+{
+"start": 543.4,
+"end": 552.4,
+"text": "Standard temperature and pressure is 273.15 Kelvin, which is equivalent to nought degrees Celsius,"
+},
+{
+"start": 552.4,
+"end": 562.4,
+"text": "and 101.325 kilopascals, which is equivalent to one atmosphere, one bar, and about 750 millimeters of mercury."
+},
+{
+"start": 562.4,
+"end": 574.4,
+"text": "When expressed in SI units, STP is 273.15 K and 101.325 kilopascals."
+},
+{
+"start": 574.4,
+"end": 578.4,
+"text": "What is the definition of a mole?"
+},
+{
+"start": 578.4,
+"end": 584.4,
+"text": "A mole is the amount of substance which contains as many elementary particles as there are atoms"
+},
+{
+"start": 584.4,
+"end": 590.4,
+"text": "in nought 0.012 kilograms of carbon 12."
+},
+{
+"start": 590.4,
+"end": 594.4,
+"text": "Tell me about Avogadro's hypothesis."
+},
+{
+"start": 594.4,
+"end": 600.4,
+"text": "Avogadro's hypothesis states that equal volumes of gases at the same temperature and pressure"
+},
+{
+"start": 600.4,
+"end": 603.4,
+"text": "contain equal numbers of molecules."
+},
+{
+"start": 603.4,
+"end": 609.4,
+"text": "The molecular weights of the gases may be different, but Avogadro's hypothesis states"
+},
+{
+"start": 609.4,
+"end": 615.4,
+"text": "the number of molecules will be the same, so although the mass will be different, it is more useful"
+},
+{
+"start": 615.4,
+"end": 622.4,
+"text": "to express quantity of gas in terms of numbers of molecules, which is the mole."
+},
+{
+"start": 622.4,
+"end": 626.4,
+"text": "What is Avogadro's number?"
+},
+{
+"start": 626.4,
+"end": 632.4,
+"text": "Avogadro's number is the number of particles that are in nought 0.012 kilograms of carbon 12,"
+},
+{
+"start": 632.4,
+"end": 635.4,
+"text": "and therefore the number of particles in a mole."
+},
+{
+"start": 635.4,
+"end": 643.4,
+"text": "This number is 6.022 times 10 to the 23."
+},
+{
+"start": 643.4,
+"end": 649.4,
+"text": "What is the volume occupied by one mole of gas at STP?"
+},
+{
+"start": 649.4,
+"end": 655.4,
+"text": "One mole of any gas will occupy the same volume at the same temperature and pressure according"
+},
+{
+"start": 655.4,
+"end": 657.4,
+"text": "to Avogadro's hypothesis."
+},
+{
+"start": 657.4,
+"end": 663.4,
+"text": "This volume is 22.4 liters."
+},
+{
+"start": 663.4,
+"end": 669.4,
+"text": "What volume of oxygen, molecular weight 32, would you obtain from a full cylinder containing"
+},
+{
+"start": 669.4,
+"end": 673.4,
+"text": "a mass of 0.97 kilograms?"
+},
+{
+"start": 673.4,
+"end": 681.4,
+"text": "As the molecular weight of oxygen is 32, one mole of oxygen equals 32 grams."
+},
+{
+"start": 681.4,
+"end": 691.4,
+"text": "Therefore 32 grams of oxygen would occupy 22.4 liters volume, so 970 grams of oxygen would"
+},
+{
+"start": 691.4,
+"end": 696.4,
+"text": "occupy 22.4 times 970 divided by 32."
+},
+{
+"start": 696.4,
+"end": 705.4,
+"text": "So, at STP the volume of oxygen obtained will be 22.4 times 970 divided by 32, which equals"
+},
+{
+"start": 705.4,
+"end": 709.4,
+"text": "about 680 liters."
+},
+{
+"start": 709.4,
+"end": 714.4,
+"text": "What are the units of pressure and how are they related?"
+},
+{
+"start": 714.4,
+"end": 716.4,
+"text": "There are several units of pressure."
+},
+{
+"start": 716.4,
+"end": 719.4,
+"text": "The derived SI unit is Pascal's."
+},
+{
+"start": 719.4,
+"end": 725.4,
+"text": "Also used frequently are the millimeter of mercury, centimeter of water, atmosphere and bar."
+},
+{
+"start": 725.4,
+"end": 729.4,
+"text": "A Pascal is the pressure of one Newton per square meter."
+},
+{
+"start": 729.4,
+"end": 739.4,
+"text": "A bar is 100 kilopascals and is roughly equivalent to an atmosphere which is precisely 101.325"
+},
+{
+"start": 739.4,
+"end": 741.4,
+"text": "kilopascals."
+},
+{
+"start": 741.4,
+"end": 745.4,
+"text": "One kilopascal is equivalent to 7.5 millimeters of mercury."
+},
+{
+"start": 745.4,
+"end": 754.4,
+"text": "So one bar is 750 millimeters of mercury and one atmosphere is roughly 750 millimeters of mercury."
+},
+{
+"start": 754.4,
+"end": 759.4,
+"text": "One centimeter of water pressure is 98 Pascal's."
+},
+{
+"start": 759.4,
+"end": 764.4,
+"text": "One kilopascal equals 10.2 centimeters of water."
+}
+]

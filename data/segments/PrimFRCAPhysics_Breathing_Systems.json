@@ -1,0 +1,787 @@
+[
+{
+"start": 0.0,
+"end": 11.92,
+"text": "What is the function of a breathing system?"
+},
+{
+"start": 11.92,
+"end": 18.44,
+"text": "The basic functions of a breathing system are to maintain delivery of oxygen to a patient"
+},
+{
+"start": 18.44,
+"end": 24.08,
+"text": "and to remove carbon dioxide excreted in the alveolar gas."
+},
+{
+"start": 24.08,
+"end": 30.46,
+"text": "An anesthetic breathing system, in addition to the above, must be able to conduct inhalational"
+},
+{
+"start": 30.46,
+"end": 33.52,
+"text": "anesthetic agents to the patient."
+},
+{
+"start": 33.52,
+"end": 39.66,
+"text": "It must also enable a patient to breathe satisfactorily without significantly increasing"
+},
+{
+"start": 39.66,
+"end": 45.12,
+"text": "the work of breathing or the physiological dead space."
+},
+{
+"start": 45.12,
+"end": 49.28,
+"text": "How do you classify breathing systems?"
+},
+{
+"start": 49.28,
+"end": 53.4,
+"text": "Remember to first classify your answer."
+},
+{
+"start": 53.4,
+"end": 61.76,
+"text": "Breathing systems can be classified as open, semi-open, semi-closed or closed."
+},
+{
+"start": 61.76,
+"end": 67.84,
+"text": "With an open breathing system, the respiratory tract is open to the atmosphere and there is"
+},
+{
+"start": 67.84,
+"end": 71.0,
+"text": "no re-breathing within the system."
+},
+{
+"start": 71.0,
+"end": 75.76,
+"text": "The shimmel-boosh mask is an example of an open system."
+},
+{
+"start": 75.76,
+"end": 83.04,
+"text": "With a semi-open breathing system, anesthetic gases are carried by fresh gas but may be diluted"
+},
+{
+"start": 83.04,
+"end": 85.12,
+"text": "with room air."
+},
+{
+"start": 85.12,
+"end": 93.84,
+"text": "Hudson masks and Venturi masks are examples of semi-open breathing systems."
+},
+{
+"start": 93.84,
+"end": 100.8,
+"text": "With a semi-closed breathing system, anesthetic gases are carried by fresh gas and there is"
+},
+{
+"start": 100.8,
+"end": 104.4,
+"text": "no dilution with room air."
+},
+{
+"start": 104.4,
+"end": 110.52,
+"text": "Semi-closed breathing systems can be further subclassified into re-breathing systems without"
+},
+{
+"start": 110.52,
+"end": 120.92,
+"text": "CO2 absorption, re-breathing systems with CO2 absorption and non-re-breathing systems."
+},
+{
+"start": 120.92,
+"end": 126.28,
+"text": "Examples of semi-closed breathing systems are Professor Mapleson's classification of"
+},
+{
+"start": 126.28,
+"end": 128.52,
+"text": "breathing systems."
+},
+{
+"start": 128.52,
+"end": 135.08,
+"text": "Advantages of semi-closed breathing systems include the fact that the system is more stable."
+},
+{
+"start": 135.08,
+"end": 141.84,
+"text": "In that, if the system fills to capacity, the excess gas is simply lost via the pressure"
+},
+{
+"start": 141.84,
+"end": 143.44,
+"text": "relief valve."
+},
+{
+"start": 143.44,
+"end": 151.44,
+"text": "Also, the higher flow rates allow use of a precision out-of-circuit vaporizer."
+},
+{
+"start": 151.44,
+"end": 158.92,
+"text": "Disadvantages of a semi-closed breathing system include increased anesthetic and oxygen usage"
+},
+{
+"start": 158.92,
+"end": 162.72,
+"text": "and also increased atmospheric pollution."
+},
+{
+"start": 162.72,
+"end": 169.28,
+"text": "With a closed breathing system, the system is closed to the atmosphere on both inspiration"
+},
+{
+"start": 169.28,
+"end": 172.64,
+"text": "and expiration."
+},
+{
+"start": 172.64,
+"end": 178.96,
+"text": "Oxygen flows into the system to replace that consumed by the patient and exhaled carbon"
+},
+{
+"start": 178.96,
+"end": 183.52,
+"text": "dioxide is absorbed by the soda lime."
+},
+{
+"start": 183.52,
+"end": 190.04,
+"text": "An example of a closed breathing system is a circle system with an APL valve entirely"
+},
+{
+"start": 190.04,
+"end": 192.68,
+"text": "closed."
+},
+{
+"start": 192.72,
+"end": 198.96,
+"text": "Disadvantages of a closed breathing system include minimising anesthetic and oxygen usage"
+},
+{
+"start": 198.96,
+"end": 203.96,
+"text": "and also minimising atmospheric pollution."
+},
+{
+"start": 203.96,
+"end": 210.84,
+"text": "Disadvantages of a closed breathing system include the fact that the system is inherently complex."
+},
+{
+"start": 210.84,
+"end": 217.0,
+"text": "In that, if the fresh gas flow is not matched exactly to the patient's oxygen consumption,"
+},
+{
+"start": 217.0,
+"end": 223.16,
+"text": "the system will overfill or empty and the patient will be unable to breathe."
+},
+{
+"start": 223.16,
+"end": 229.04,
+"text": "This is why the system is seldom used completely closed."
+},
+{
+"start": 229.04,
+"end": 233.96,
+"text": "What are the features of an ideal breathing system?"
+},
+{
+"start": 233.96,
+"end": 240.12,
+"text": "The features that the ideal breathing system would demonstrate include efficient operation"
+},
+{
+"start": 240.12,
+"end": 248.04,
+"text": "for both spontaneous and controlled ventilation, low dead space and minimal resistance within"
+},
+{
+"start": 248.04,
+"end": 249.96,
+"text": "the circuit."
+},
+{
+"start": 249.96,
+"end": 255.96,
+"text": "The ideal breathing system would allow economical use of the fresh gas supply and the volatile"
+},
+{
+"start": 255.96,
+"end": 260.8,
+"text": "agent and effective removal of carbon dioxide."
+},
+{
+"start": 260.8,
+"end": 263.2,
+"text": "It would also limit pollution."
+},
+{
+"start": 263.2,
+"end": 269.6,
+"text": "It would be a lightweight system, be easy and fail safe to use and have a wide patient"
+},
+{
+"start": 269.6,
+"end": 271.72,
+"text": "application."
+},
+{
+"start": 271.72,
+"end": 278.2,
+"text": "The ideal breathing system would allow easy and reliable connection to monitoring equipment."
+},
+{
+"start": 278.2,
+"end": 284.16,
+"text": "Ideally, it would be disposable and cost effective."
+},
+{
+"start": 284.16,
+"end": 289.0,
+"text": "What factors determine rebreathing?"
+},
+{
+"start": 289.0,
+"end": 294.94,
+"text": "Rebreathing is defined as the inhalation of previously expired gases including carbon"
+},
+{
+"start": 294.94,
+"end": 298.36,
+"text": "dioxide and water vapour."
+},
+{
+"start": 298.36,
+"end": 305.58,
+"text": "It depends on the design of an individual breathing system, the mode of ventilation, i.e. spontaneous"
+},
+{
+"start": 305.58,
+"end": 314.24,
+"text": "or controlled, the patient's minute ventilation and the fresh gas flow rate."
+},
+{
+"start": 314.24,
+"end": 320.24,
+"text": "Discuss the Mapleson classification of anesthetic breathing systems."
+},
+{
+"start": 320.24,
+"end": 323.88,
+"text": "This question often comes up in both the oski and the viva."
+},
+{
+"start": 323.88,
+"end": 328.24,
+"text": "In the oski you may be shown diagrams of different breathing systems and you will be"
+},
+{
+"start": 328.24,
+"end": 336.3,
+"text": "expected to identify them and give a brief explanation of their advantages and disadvantages."
+},
+{
+"start": 336.3,
+"end": 342.86,
+"text": "The Mapleson classification refers to semi-closed rebreathing systems."
+},
+{
+"start": 342.86,
+"end": 349.1,
+"text": "It was introduced in 1954 by Professor W. Mapleson."
+},
+{
+"start": 349.1,
+"end": 359.44,
+"text": "Breathing systems are classified into Mapleson A, B, C, D, E and F according to their configuration"
+},
+{
+"start": 359.44,
+"end": 362.2,
+"text": "of several key components."
+},
+{
+"start": 362.2,
+"end": 368.88,
+"text": "These include a reservoir bag, an adjustable pressure limiting expiratory valve, flexible"
+},
+{
+"start": 368.88,
+"end": 373.28,
+"text": "tubing and a face mask."
+},
+{
+"start": 373.28,
+"end": 379.7,
+"text": "I will discuss each individual breathing system in turn, discussing its pros and cons"
+},
+{
+"start": 379.7,
+"end": 383.9,
+"text": "and suggested required fresh gas flow rates."
+},
+{
+"start": 383.9,
+"end": 387.7,
+"text": "Starting with the Mapleson A breathing system."
+},
+{
+"start": 387.7,
+"end": 391.98,
+"text": "This system is also known as the McGill circuit."
+},
+{
+"start": 391.98,
+"end": 397.86,
+"text": "It is efficient for spontaneous ventilation due to conservation of exhaled dead space gas"
+},
+{
+"start": 397.86,
+"end": 404.8,
+"text": "within the reservoir bag and the tubing and subsequent preferential venting of alveologas"
+},
+{
+"start": 404.8,
+"end": 413.06,
+"text": "containing CO2 via the APL valve due to increasing pressure within the breathing system."
+},
+{
+"start": 413.06,
+"end": 419.4,
+"text": "If the fresh gas flow is sufficiently high, all the alveologas is vented from the circuit"
+},
+{
+"start": 419.4,
+"end": 425.08,
+"text": "before the next inspiration and no rebreathing will take place."
+},
+{
+"start": 425.08,
+"end": 431.68,
+"text": "In theory, fresh gas flow could fall as low as alveolar minute ventilation."
+},
+{
+"start": 431.68,
+"end": 437.96,
+"text": "In practice, a fresh gas flow equal to total minute ventilation is used to provide a margin"
+},
+{
+"start": 437.96,
+"end": 440.0,
+"text": "of safety."
+},
+{
+"start": 440.0,
+"end": 446.12,
+"text": "The Mapleson A system can be used for controlled ventilation but is relatively inefficient due"
+},
+{
+"start": 446.12,
+"end": 449.56,
+"text": "to mixing of dead space and alveologases."
+},
+{
+"start": 449.56,
+"end": 457.32,
+"text": "A fresh gas flow of 2 to 3 times minute ventilation is required to prevent rebreathing."
+},
+{
+"start": 457.32,
+"end": 461.88,
+"text": "With the McGill system, the APL valve is near the patient."
+},
+{
+"start": 461.88,
+"end": 467.76,
+"text": "This reduces dead space but makes the circuit awkward to use, particularly when in conjunction"
+},
+{
+"start": 467.76,
+"end": 470.04,
+"text": "with scavenging."
+},
+{
+"start": 470.04,
+"end": 476.52,
+"text": "This led to the development of the LAC circuit, which is a coaxial McGill circuit."
+},
+{
+"start": 476.52,
+"end": 481.6,
+"text": "The LAC circuit delivers fresh gas flow via an outer hose."
+},
+{
+"start": 481.6,
+"end": 488.0,
+"text": "The expiratory limb is via the inner hose and the APL valve is placed next to the reservoir"
+},
+{
+"start": 488.0,
+"end": 491.44,
+"text": "bag by the common gas outlet."
+},
+{
+"start": 491.44,
+"end": 497.48,
+"text": "The circuit is therefore less cumbersome to use but there is high inspiratory resistance"
+},
+{
+"start": 497.48,
+"end": 501.28,
+"text": "and large apparatus dead space."
+},
+{
+"start": 501.28,
+"end": 507.4,
+"text": "Looking next at the Mapleson B and C breathing systems."
+},
+{
+"start": 507.4,
+"end": 513.52,
+"text": "The Waters circuit is another name for the Mapleson C system."
+},
+{
+"start": 513.52,
+"end": 519.0,
+"text": "These are practical circuits for resuscitation due to their simplicity."
+},
+{
+"start": 519.0,
+"end": 524.4,
+"text": "Both require a low pressure oxygen supply and have a low dead space."
+},
+{
+"start": 524.4,
+"end": 530.4,
+"text": "However, rebreathing of exhaled gases occurs even when very high fresh gas flow rates"
+},
+{
+"start": 530.4,
+"end": 536.2,
+"text": "are used, since inspiration is taken from the same space into which the previous breath"
+},
+{
+"start": 536.2,
+"end": 539.28,
+"text": "was expired."
+},
+{
+"start": 539.28,
+"end": 545.72,
+"text": "These circuits are unsatisfactory for anesthesia due to the high fresh gas flow rates required"
+},
+{
+"start": 545.72,
+"end": 549.2,
+"text": "but may be used for resuscitation."
+},
+{
+"start": 549.2,
+"end": 552.24,
+"text": "Moving on to the Mapleson D system."
+},
+{
+"start": 552.24,
+"end": 557.48,
+"text": "The most commonly used Mapleson D circuit is the Bane circuit."
+},
+{
+"start": 557.48,
+"end": 565.52,
+"text": "This is a coaxial Mapleson D circuit introduced in 1972 by Bane and Sporell."
+},
+{
+"start": 565.52,
+"end": 571.6,
+"text": "Fresh gas flows down the central and narrow bore tubing to the patient and exhaled gases"
+},
+{
+"start": 571.6,
+"end": 576.04,
+"text": "travel in the outer corrugated tubing."
+},
+{
+"start": 576.04,
+"end": 581.44,
+"text": "This circuit has the practical advantage it can be of unlimited length but notably the"
+},
+{
+"start": 581.44,
+"end": 586.0,
+"text": "resistance within the circuit increases with increasing length."
+},
+{
+"start": 586.0,
+"end": 591.44,
+"text": "This is important as the system is often used in the MRI scanner."
+},
+{
+"start": 591.44,
+"end": 596.84,
+"text": "The reservoir bag may be removed and replaced by a ventilator such as the Nuffield Penlon"
+},
+{
+"start": 596.84,
+"end": 598.88,
+"text": "200."
+},
+{
+"start": 598.88,
+"end": 603.48,
+"text": "Providing there is a long enough piece of tubing between the ventilator and the breathing system,"
+},
+{
+"start": 603.48,
+"end": 608.08,
+"text": "otherwise the breathing gases are diluted by the driving gas."
+},
+{
+"start": 608.08,
+"end": 614.4,
+"text": "The Mapleson D breathing system is inefficient for spontaneous ventilation, a fresh gas flow"
+},
+{
+"start": 614.4,
+"end": 618.9,
+"text": "of at least 2 to 3 times minute ventilation is required."
+},
+{
+"start": 618.9,
+"end": 624.48,
+"text": "It is relatively more efficient for controlled ventilation, a fresh gas flow of 1 to 2 times"
+},
+{
+"start": 624.48,
+"end": 627.68,
+"text": "minute ventilation is required."
+},
+{
+"start": 627.68,
+"end": 633.72,
+"text": "The Mapleson E breathing system is also known as the AERS T-Piece."
+},
+{
+"start": 633.72,
+"end": 639.04,
+"text": "This system performs in a similar way to the Mapleson D but has a smaller dead space than"
+},
+{
+"start": 639.04,
+"end": 645.64,
+"text": "other systems and because it has no valves there is less resistance to breathing."
+},
+{
+"start": 645.64,
+"end": 651.4,
+"text": "As a result it has proved very suitable for use with children, it is recommended as the"
+},
+{
+"start": 651.4,
+"end": 656.8,
+"text": "circuit of choice for children weighing less than approximately 20 kilos."
+},
+{
+"start": 656.8,
+"end": 662.48,
+"text": "The Mapleson E system is inefficient for spontaneous ventilation, a fresh gas flow of"
+},
+{
+"start": 662.48,
+"end": 666.48,
+"text": "at least 2 times minute ventilation is required."
+},
+{
+"start": 666.48,
+"end": 672.52,
+"text": "It is relatively more efficient for controlled ventilation, a fresh gas flow of 1 to 2 times"
+},
+{
+"start": 672.52,
+"end": 675.8,
+"text": "minute ventilation is required."
+},
+{
+"start": 675.8,
+"end": 681.2,
+"text": "Finally, I will discuss the Mapleson F system."
+},
+{
+"start": 681.2,
+"end": 686.72,
+"text": "This breathing circuit was not originally classified by Professor Mapleson but the term"
+},
+{
+"start": 686.72,
+"end": 694.32,
+"text": "Mapleson F is used to refer to Jackson Reese's modification of the AERS T-Piece."
+},
+{
+"start": 694.32,
+"end": 701.2,
+"text": "The Jackson Reese modification has an open bag attached to the expiratory limb."
+},
+{
+"start": 701.2,
+"end": 706.44,
+"text": "Movement of the bag can be seen during spontaneous breathing and the bag can be compressed to"
+},
+{
+"start": 706.44,
+"end": 709.28,
+"text": "provide manual ventilation."
+},
+{
+"start": 709.28,
+"end": 714.92,
+"text": "As in the bane circuit, the bag may be replaced by a mechanical ventilator designed for use"
+},
+{
+"start": 714.92,
+"end": 716.76,
+"text": "with children."
+},
+{
+"start": 716.76,
+"end": 727.48,
+"text": "Fresh gas flow rates are the same as for the Mapleson E system."
+},
+{
+"start": 727.48,
+"end": 733.04,
+"text": "Remember folks, this material belongs to Dr Podcast Ltd and if you copy it to sell it or"
+},
+{
+"start": 733.04,
+"end": 739.92,
+"text": "distribute it on amongst your friends, you will be breaking the law and could be prosecuted."
+},
+{
+"start": 739.92,
+"end": 744.0,
+"text": "What is a Humphrey circuit?"
+},
+{
+"start": 744.0,
+"end": 752.8,
+"text": "The Humphrey ADE circuit provides the ability to switch between the Mapleson A, D and E arrangements"
+},
+{
+"start": 752.8,
+"end": 755.0,
+"text": "via a switch."
+},
+{
+"start": 755.0,
+"end": 762.0,
+"text": "As discussed, the Mapleson A circuit is inefficient for controlled ventilation as is the Mapleson"
+},
+{
+"start": 762.0,
+"end": 765.68,
+"text": "D circuit for spontaneous ventilation."
+},
+{
+"start": 765.68,
+"end": 771.64,
+"text": "David Humphrey designed a single circuit that can be changed from a Mapleson A system to a"
+},
+{
+"start": 771.68,
+"end": 777.96,
+"text": "Mapleson D by moving a lever on the metallic block which connects the circuit to the fresh"
+},
+{
+"start": 777.96,
+"end": 781.16,
+"text": "gas outlet on the anesthetic machine."
+},
+{
+"start": 781.16,
+"end": 787.32,
+"text": "The reservoir bag is situated at the fresh gas inlet end of the circuit and gas is conducted"
+},
+{
+"start": 787.32,
+"end": 793.68,
+"text": "to and from the patient down the inspiratory and expiratory limbs of the circuit."
+},
+{
+"start": 793.68,
+"end": 798.92,
+"text": "Depending on the position of the control lever at the Humphrey block, gas is either passed"
+},
+{
+"start": 798.92,
+"end": 803.72,
+"text": "through the expiratory valve or the ventilator port."
+},
+{
+"start": 803.72,
+"end": 809.92,
+"text": "When the lever is up, the reservoir bag and the expiratory valve are used, creating a Mapleson"
+},
+{
+"start": 809.92,
+"end": 811.92,
+"text": "A-type circuit."
+},
+{
+"start": 811.92,
+"end": 817.96,
+"text": "When the lever is in the down position, the bag and valve are bypassed and the ventilator"
+},
+{
+"start": 817.96,
+"end": 824.44,
+"text": "port is opened, creating a Mapleson D system for controlled ventilation."
+},
+{
+"start": 824.44,
+"end": 830.2,
+"text": "If no ventilator is attached and the port is left open, the system will function like"
+},
+{
+"start": 830.2,
+"end": 834.2,
+"text": "a Mapleson E circuit."
+},
+{
+"start": 834.2,
+"end": 839.04,
+"text": "What are the basic components of a circle system?"
+},
+{
+"start": 839.04,
+"end": 845.08,
+"text": "The essential features of a circle system include a carbon dioxide absorber canister,"
+},
+{
+"start": 845.08,
+"end": 852.92,
+"text": "a reservoir bag, unidirectional inspiratory and expiratory valves, a fresh gas supply,"
+},
+{
+"start": 852.92,
+"end": 856.16,
+"text": "a pressure relief valve and connecting tubing."
+}
+]

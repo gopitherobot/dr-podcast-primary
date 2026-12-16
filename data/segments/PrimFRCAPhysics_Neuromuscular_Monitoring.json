@@ -1,0 +1,522 @@
+[
+{
+"start": 0.0,
+"end": 11.8,
+"text": "Neuro muscular monitoring. How can you monitor the neuromuscular junction?"
+},
+{
+"start": 11.8,
+"end": 18.0,
+"text": "The degree of blockade of the neuromuscular junction can be assessed by clinical observation"
+},
+{
+"start": 18.0,
+"end": 24.68,
+"text": "or more precisely by response to electrical stimulation. Clinical assessment at the end"
+},
+{
+"start": 24.68,
+"end": 30.52,
+"text": "of anesthesia allows the crude estimate of adequate neuromuscular function. The most"
+},
+{
+"start": 30.52,
+"end": 36.36,
+"text": "useful clinical indicator of adequate reversal is the ability to perform a sustained head"
+},
+{
+"start": 36.36,
+"end": 45.16,
+"text": "lift for 5 seconds. This suggests under 30% receptor blockade is present."
+},
+{
+"start": 45.16,
+"end": 50.76,
+"text": "Other indicators include the ability to generate a tidal volume of approximately 10 mils per"
+},
+{
+"start": 50.76,
+"end": 58.56,
+"text": "kilo to protrude the tongue or to maintain a sustained hand grip or finally to cough."
+},
+{
+"start": 58.56,
+"end": 67.2,
+"text": "However, these may still be possible with 50-80% of receptors blocked. Neuro muscular blockade"
+},
+{
+"start": 67.2,
+"end": 73.76,
+"text": "can also be assessed by electrical stimulation using a peripheral nerve stimulator. Monitoring"
+},
+{
+"start": 73.76,
+"end": 82.28,
+"text": "can be visual, tactile, mechanical or electrical. Discuss the components of a peripheral nerve"
+},
+{
+"start": 82.28,
+"end": 88.78,
+"text": "stimulator. The components include a battery powered stimulator"
+},
+{
+"start": 88.78,
+"end": 95.2,
+"text": "that consists of an on-off switch and a facility to deliver a variety of simulator patterns"
+},
+{
+"start": 95.2,
+"end": 101.4,
+"text": "and two electrodes, either ECG electrodes or ball electrodes, that are positioned over"
+},
+{
+"start": 101.4,
+"end": 107.32,
+"text": "the chosen peripheral nerve. What is the mechanism of action of a peripheral"
+},
+{
+"start": 107.32,
+"end": 115.12,
+"text": "nerve stimulator? The stimulation is a unipolar square waveform,"
+},
+{
+"start": 115.12,
+"end": 121.08,
+"text": "a supermaximal stimulus is used to stimulate a peripheral nerve and then the response"
+},
+{
+"start": 121.08,
+"end": 128.2,
+"text": "of the muscle supplied by this nerve is observed. The muscle contraction can be observed visually,"
+},
+{
+"start": 128.2,
+"end": 136.68,
+"text": "palpated or measured. What is a supermaximal stimulus?"
+},
+{
+"start": 136.68,
+"end": 142.6,
+"text": "It is important to eliminate variation in muscle response caused by partial depolarization of"
+},
+{
+"start": 142.6,
+"end": 148.88,
+"text": "nerve fibres. The stimulus supplied must therefore activate all the nerve fibres on"
+},
+{
+"start": 148.88,
+"end": 157.44,
+"text": "each occasion. This so-called supermaximal stimulus ensures 100% recruitment of nerve fibres"
+},
+{
+"start": 157.44,
+"end": 164.4,
+"text": "and therefore a reproducible response. What muscle groups do we commonly use to assess"
+},
+{
+"start": 164.4,
+"end": 171.12,
+"text": "neuromuscular blockade? Firstly, it is important to consider that any"
+},
+{
+"start": 171.12,
+"end": 177.0,
+"text": "assessment will only determine the function of that particular muscle group tested and"
+},
+{
+"start": 177.0,
+"end": 184.0,
+"text": "that neuromuscular blockade may vary considerably in different muscle groups. In general, the"
+},
+{
+"start": 184.0,
+"end": 190.16,
+"text": "smaller the muscle, the more sensitive it is to muscle relaxants. If the ulnar nerve"
+},
+{
+"start": 190.16,
+"end": 195.08,
+"text": "is used to assess neuromuscular blockade, electrodes are placed along the ulnar border"
+},
+{
+"start": 195.08,
+"end": 202.68,
+"text": "of the wrist and thumb adduction is assessed. The ulnar nerve is more sensitive to neuromuscular"
+},
+{
+"start": 202.68,
+"end": 209.16,
+"text": "blocking drugs than the diaphragm and vocal cords. Using the facial nerve for assessment"
+},
+{
+"start": 209.16,
+"end": 215.08,
+"text": "involves placing electrodes anterior to the tragus of the ear. An assessment of facial"
+},
+{
+"start": 215.08,
+"end": 220.84,
+"text": "muscle contraction is then made. Under estimation of the degree of blockade is common with this"
+},
+{
+"start": 220.84,
+"end": 226.84,
+"text": "site, both because of direct muscular stimulation and because the facial nerve is relatively"
+},
+{
+"start": 226.84,
+"end": 232.96,
+"text": "insensitive to neuromuscular blocking drugs. If the common perineal nerve is used to assess"
+},
+{
+"start": 232.96,
+"end": 239.0,
+"text": "neuromuscular block, the electrodes are placed lateral to the neck of the fibula and an assessment"
+},
+{
+"start": 239.0,
+"end": 248.12,
+"text": "of foot dorsiflexion is made. What types of nerve stimulation patterns are commonly used?"
+},
+{
+"start": 248.12,
+"end": 253.28,
+"text": "Start with a brief overview. You may then be asked specifically to talk about one or two"
+},
+{
+"start": 253.28,
+"end": 261.56,
+"text": "stimulation patterns in detail. Five different types of nerve stimulation patterns are commonly"
+},
+{
+"start": 261.56,
+"end": 272.2,
+"text": "used. Single twitch, tetanus stimulation, post-tetanic count, train of 4 and double burst. I will"
+},
+{
+"start": 272.2,
+"end": 279.92,
+"text": "look at these stimulation patterns in detail individually. Starting with a single twitch."
+},
+{
+"start": 279.92,
+"end": 287.92,
+"text": "This involves a square wave stimulus of 0.1 to 1 hertz of short duration i.e.1 to 0.2"
+},
+{
+"start": 287.92,
+"end": 293.84,
+"text": "milliseconds being applied to a peripheral nerve. A comparison between the measured twitch"
+},
+{
+"start": 293.84,
+"end": 300.0,
+"text": "height after relaxant administration to the control twitch height before muscle relaxation is made."
+},
+{
+"start": 300.0,
+"end": 308.36,
+"text": "There is normally no reduction in twitch height with less than 75% receptor occupancy at the"
+},
+{
+"start": 308.36,
+"end": 317.88,
+"text": "neuromuscular junction. When using tetanic stimulation, tetanus of 50 to 100 hertz is applied to detect"
+},
+{
+"start": 317.88,
+"end": 325.96,
+"text": "any residual neuromuscular block. A tetanic burst of 50 hertz for 5 seconds produces a muscle"
+},
+{
+"start": 325.96,
+"end": 334.04,
+"text": "response comparable with maximal voluntary effort. Absence of fade following this stimulus can be"
+},
+{
+"start": 334.04,
+"end": 341.64,
+"text": "interpreted as the return to full muscular power. This stimulation pattern is very unpleasant for"
+},
+{
+"start": 341.64,
+"end": 347.0,
+"text": "conscious patients and even if applied during anesthesia may leave some residual pain."
+},
+{
+"start": 347.0,
+"end": 356.52,
+"text": "Another nerve stimulator pattern commonly used is the post-tetanic count. Also known as post-tetanic"
+},
+{
+"start": 356.52,
+"end": 363.8,
+"text": "potentiation or facilitation. Intense muscle blockade can completely abolish the response to the"
+},
+{
+"start": 363.8,
+"end": 370.44,
+"text": "train of 4 count. The post-tetanic count is used to produce a response at high levels of"
+},
+{
+"start": 370.44,
+"end": 376.84,
+"text": "receptor occupancy. It works as tetanic stimulation increases the mobilization of"
+},
+{
+"start": 376.84,
+"end": 383.16,
+"text": "acetylcholine in the presynaptic membrane. Subsequent electrical stimulation will release"
+},
+{
+"start": 383.16,
+"end": 389.48,
+"text": "supernormal concentrations of acetylcholine which may be sufficient to overcome the effect of the"
+},
+{
+"start": 389.48,
+"end": 396.12,
+"text": "non-depolarizing blockade. The number of resultant twitches depends on the degree of neuromuscular"
+},
+{
+"start": 396.12,
+"end": 402.6,
+"text": "blockade present as well as the frequency, amplitude and duration of the tetanic stimulus."
+},
+{
+"start": 405.0,
+"end": 409.88,
+"text": "The train of 4 is used to assess recovery from non-depolarizing blockade."
+},
+{
+"start": 410.76,
+"end": 418.36,
+"text": "This stimulation pattern refers to 4 identical stimuli at 2 hertz, 0.5 seconds apart,"
+},
+{
+"start": 418.36,
+"end": 425.24,
+"text": "therefore of a total of 2 seconds duration. It is applied no more often than every 10 seconds."
+},
+{
+"start": 426.92,
+"end": 433.4,
+"text": "The acetylcholine receptor occupancy can be estimated based on the number of detectable twitches."
+},
+{
+"start": 434.36,
+"end": 443.24,
+"text": "4 twitches suggest less than 75% receptor blockade. 3 twitches suggest 75% blockade."
+},
+{
+"start": 444.04,
+"end": 453.08,
+"text": "2 twitches suggest 80% blockade. 1 twitch suggests 90% blockade and no twitches"
+},
+{
+"start": 453.08,
+"end": 460.04,
+"text": "suggests 100% receptor occupancy. A comparison is made between the ratios of the"
+},
+{
+"start": 460.04,
+"end": 467.08,
+"text": "fourth to the first twitch, known as the train of 4 ratio. For adequate respiratory function,"
+},
+{
+"start": 467.08,
+"end": 470.44,
+"text": "the train of 4 ratio must be greater than 70%."
+},
+{
+"start": 473.16,
+"end": 479.88,
+"text": "Finally, double burst stimulation is used again to assess recovery from non-depolarizing blockade."
+},
+{
+"start": 480.76,
+"end": 486.52,
+"text": "It allows a more accurate visual assessment than train of 4 for residual neuromuscular blockade."
+},
+{
+"start": 487.72,
+"end": 495.32,
+"text": "The stimulation pattern usually consists of 2.50 hertz tetanic stimuli, each made up of 3"
+},
+{
+"start": 495.32,
+"end": 501.72,
+"text": "square wave impulses of 20 milliseconds, applied with a 750 millisecond interval."
+},
+{
+"start": 513.8,
+"end": 517.8,
+"text": "Can it differentiate between depolarizing and non-depolarizing agents?"
+},
+{
+"start": 519.96,
+"end": 525.64,
+"text": "A drawing of response patterns following train of 4 stimulation, tetanus, and then further train"
+},
+{
+"start": 525.64,
+"end": 528.68,
+"text": "of 4 stimulation is the easiest way to answer this question."
+},
+{
+"start": 530.92,
+"end": 537.0,
+"text": "There are characteristic stimulation patterns observed with depolarizing and non-depolarizing"
+},
+{
+"start": 537.08,
+"end": 543.88,
+"text": "agents. To start, by looking at the unblocked response, the observed response with normal"
+},
+{
+"start": 543.88,
+"end": 550.28,
+"text": "neuromuscular function is equal twitches in response to single electrical pulses or train of 4."
+},
+{
+"start": 551.08,
+"end": 554.04,
+"text": "Sustained, tetanic contraction is demonstrated."
+},
+{
+"start": 555.64,
+"end": 561.8,
+"text": "With depolarizing neuromuscular block, equal but reduced twitches are seen in response to train of"
+},
+{
+"start": 561.8,
+"end": 570.76,
+"text": "4, i.e. the train of 4 ratio is 1. Sustained, but reduced, tetanic contraction is demonstrated,"
+},
+{
+"start": 570.76,
+"end": 577.16,
+"text": "with neither fade nor post-tetanic facilitation. This is known as phase 1 block."
+},
+{
+"start": 579.24,
+"end": 584.84,
+"text": "With non-depolarizing neuromuscular blockade, progressively decreasing twitches are seen with"
+},
+{
+"start": 584.92,
+"end": 592.12,
+"text": "train of 4. Tetanic contraction exhibits fade and post-tetanic facilitation is evident."
+},
+{
+"start": 592.68,
+"end": 600.12,
+"text": "This is known as phase 2 block. Notably, if repeated doses of succesimethonium are given,"
+},
+{
+"start": 600.12,
+"end": 605.16,
+"text": "the twitch response may change from a phase 1 to a phase 2 block pattern."
+},
+{
+"start": 607.48,
+"end": 610.92,
+"text": "What is the suggestive value of the TOF count prior to reversal?"
+},
+{
+"start": 611.48,
+"end": 617.24,
+"text": "You may be shown an example of a device used to monitor neuromuscular blockade,"
+},
+{
+"start": 617.8,
+"end": 621.8,
+"text": "commonly an accelerometer, and ask to discuss how it works."
+},
+{
+"start": 623.96,
+"end": 630.68,
+"text": "Train of 4 count of 3 or 4 should be present prior to administration of reversal agents."
+},
+{
+"start": 630.68,
+"end": 638.12,
+"text": "This represents 75% or less receptor occupancy of acetylcholine receptors by neuromuscular blocking"
+},
+{
+"start": 638.2,
+"end": 644.44,
+"text": "agents. What devices do you know of to accurately monitor neuromuscular blockade?"
+},
+{
+"start": 646.76,
+"end": 651.24,
+"text": "There are several devices available to accurately monitor neuromuscular blockade."
+},
+{
+"start": 651.88,
+"end": 657.96,
+"text": "These include mechanical force transducers, accelerometers, and electromiography."
+},
+{
+"start": 659.32,
+"end": 661.96,
+"text": "Looking first at mechanical force transducers,"
+},
+{
+"start": 662.84,
+"end": 669.72,
+"text": "these devices work on the principle that tetanic stimulation of peripheral nerves causes tension"
+},
+{
+"start": 669.72,
+"end": 676.2,
+"text": "to develop within the muscle. The force of this isometric contraction is measured using a strain"
+},
+{
+"start": 676.2,
+"end": 684.12,
+"text": "gauge transducer, allowing a measure of neuromuscular function. A control response prior to administration"
+},
+{
+"start": 684.12,
+"end": 691.56,
+"text": "of neuromuscular blocking drugs must be obtained. Accelerometers are electronic devices that act to"
+},
+{
+"start": 691.56,
+"end": 699.0,
+"text": "transduce acceleration into electrical potentials that can be measured and displayed. The accelerometer"
+},
+{
+"start": 699.0,
+"end": 705.88,
+"text": "is usually attached to the thumb. We know that force equals mass times acceleration,"
+},
+{
+"start": 705.88,
+"end": 710.76,
+"text": "so for a given mass of thumb the acceleration is proportional to applied force."
+},
+{
+"start": 712.44,
+"end": 718.6,
+"text": "Finally, electromiography uses EMG responses to assess neuromuscular function."
+},
+{
+"start": 719.32,
+"end": 727.4,
+"text": "This technique requires placement of five ECG dots, two stimulating, two recording and one neutral."
+},
+{
+"start": 728.28,
+"end": 733.96,
+"text": "The height of the EMG response, or the area under the response curve, can then be measured"
+},
+{
+"start": 733.96,
+"end": 744.12,
+"text": "and degree of neuromuscular blockade calculated."
+}
+]

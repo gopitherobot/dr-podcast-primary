@@ -1,0 +1,617 @@
+[
+{
+"start": 0.0,
+"end": 11.72,
+"text": "Anti-emetics. Can you explain what happens when someone vomits and how it is controlled?"
+},
+{
+"start": 11.72,
+"end": 17.52,
+"text": "Vomiting is retching followed by the expulsion of gastric contents. The abdominal muscles contract"
+},
+{
+"start": 17.52,
+"end": 23.16,
+"text": "and relax during retching, followed by sustained contraction of abdominal muscles and coordination"
+},
+{
+"start": 23.16,
+"end": 29.16,
+"text": "of intercostal muscles and muscles of the pharynx and larynx during expulsion. A large"
+},
+{
+"start": 29.16,
+"end": 35.84,
+"text": "autonomic involvement causes pallor, salivation, hypotension and sweating. This process is"
+},
+{
+"start": 35.84,
+"end": 41.32,
+"text": "controlled by efferent neurons in the medulla oblongata in an undefined area known as the"
+},
+{
+"start": 41.32,
+"end": 48.76,
+"text": "vomiting center. The control of vomiting is easier to describe if you sketch a diagram"
+},
+{
+"start": 48.76,
+"end": 56.6,
+"text": "of all the relevant areas. Practice doing this as this question is a popular one. The"
+},
+{
+"start": 56.6,
+"end": 61.52,
+"text": "vomiting center is stimulated to produce this response by a number of different afferents."
+},
+{
+"start": 61.52,
+"end": 68.36,
+"text": "These include vagal and sympathetic afferents from the GI tract which can induce vomiting if"
+},
+{
+"start": 68.36,
+"end": 74.52,
+"text": "the upper GI tract is distended or irritated. These signals are received in the area postremre"
+},
+{
+"start": 74.52,
+"end": 82.12,
+"text": "and the nucleus tractors solitary in the medulla. Serotonin or 5HT3 receptors are present in the GI"
+},
+{
+"start": 82.2,
+"end": 88.12,
+"text": "tract and if 5-hydroxytryptamine is released from enterochromaphin cells it interacts with"
+},
+{
+"start": 88.12,
+"end": 93.44,
+"text": "the 5HT3 receptors which cause stimulation of the vagal afferent nerves and can therefore"
+},
+{
+"start": 93.44,
+"end": 101.6,
+"text": "induce vomiting. Substance P from gastric mucosa may act indirectly on 5HT3 receptors to produce"
+},
+{
+"start": 101.6,
+"end": 108.36,
+"text": "the same effect. As well as stimulus from the GI tract central stimulus can result in vomiting."
+},
+{
+"start": 108.76,
+"end": 113.8,
+"text": "The chemoreceptor trigger zone plays a large role. It is in the area postremre on the"
+},
+{
+"start": 113.8,
+"end": 119.8,
+"text": "cordal floor of the fourth ventricle and functionally lies outside the blood brain barrier. There are"
+},
+{
+"start": 119.8,
+"end": 126.36,
+"text": "high concentrations of 5HT3, dopamine D2 and opioid receptors in this area of the brain."
+},
+{
+"start": 127.16,
+"end": 132.92,
+"text": "When stimulated the chemoreceptor trigger zone sends messages to the vomiting center initiating"
+},
+{
+"start": 133.0,
+"end": 140.2,
+"text": "vomiting. Motion sickness is another cause of vomiting by a different pathway. It involves"
+},
+{
+"start": 140.2,
+"end": 147.72,
+"text": "the vestibular nuclei where there are cholinergic and histamine H1 receptors. Again this area when"
+},
+{
+"start": 147.72,
+"end": 153.96,
+"text": "stimulated sends signals to the vomiting center where the action of vomiting is initiated. Higher"
+},
+{
+"start": 153.96,
+"end": 158.12,
+"text": "centers such as the limbic system can also have an effect on the vomiting center but the"
+},
+{
+"start": 158.2,
+"end": 164.52,
+"text": "mechanisms for this are unclear. In summary the vomiting is coordinated by the vomiting center"
+},
+{
+"start": 164.52,
+"end": 169.96,
+"text": "and there are several different afferent inputs. These are the chemoreceptor trigger zone,"
+},
+{
+"start": 169.96,
+"end": 174.92,
+"text": "the vestibular system, higher centers and vagal stimuli from the GI tract."
+},
+{
+"start": 176.92,
+"end": 181.08,
+"text": "Summarise a different receptors involved in initiating vomiting and their locations."
+},
+{
+"start": 183.08,
+"end": 187.64,
+"text": "The receptors involved in the initiation of vomiting are dopamine D2 receptors."
+},
+{
+"start": 188.12,
+"end": 195.8,
+"text": "5HT3 receptors, muscarinic astylcholine receptors, histamine H1 receptors and opioid receptors,"
+},
+{
+"start": 196.44,
+"end": 202.6,
+"text": "nor adrenergic receptors may also play a role. Dopamine receptors are present in the chemoreceptor"
+},
+{
+"start": 202.6,
+"end": 208.68,
+"text": "trigger zone. 5HT3 receptors are present in the upper GI tract and the chemoreceptor trigger zone."
+},
+{
+"start": 209.8,
+"end": 214.6,
+"text": "Muscarinic astylcholine receptors are present in the parasympathetic nervous system."
+},
+{
+"start": 214.68,
+"end": 217.72,
+"text": "This initiates vomiting from the distension of the upper GI tract."
+},
+{
+"start": 218.6,
+"end": 222.92,
+"text": "Also, astylcholine is important in transmission from the vestibular apparatus."
+},
+{
+"start": 223.88,
+"end": 229.16,
+"text": "Histamine receptors are present in the vestibular apparatus. Opioid receptors are present in the"
+},
+{
+"start": 229.16,
+"end": 235.8,
+"text": "chemoreceptor trigger zone. These receptors are those targeted in the treatment of nausea and vomiting"
+},
+{
+"start": 235.8,
+"end": 240.44,
+"text": "but it is likely that the actual mechanisms are not this clear cut and the precise"
+},
+{
+"start": 240.44,
+"end": 242.76,
+"text": "titan nature of all of the receptors is not known."
+},
+{
+"start": 244.84,
+"end": 246.68,
+"text": "Can you classify anti-emetics?"
+},
+{
+"start": 248.92,
+"end": 254.2,
+"text": "Anti-emetics are drugs given to treat nausea and vomiting. They can be classified according to"
+},
+{
+"start": 254.2,
+"end": 260.84,
+"text": "the receptor types at which they act. There are dopamine antagonists, 5HT3 antagonists,"
+},
+{
+"start": 260.84,
+"end": 266.04,
+"text": "anti-cholineurgics, anti-histamines and a miscellaneous group with unknown action."
+},
+{
+"start": 266.52,
+"end": 269.88,
+"text": "Tell me the drugs you know in each group."
+},
+{
+"start": 271.88,
+"end": 277.32,
+"text": "Dopamine antagonists include the phenathiazenes which are mainly used as antipsychotics and have"
+},
+{
+"start": 277.32,
+"end": 281.96,
+"text": "a minor role in the treatment of nausea and vomiting. They are divided into three groups."
+},
+{
+"start": 282.52,
+"end": 289.32,
+"text": "Propilamines such as chlorpromazine, piperadenes such as thyroidazine and piperazenes such as"
+},
+{
+"start": 289.32,
+"end": 295.88,
+"text": "prochlorparazene. Another group of drugs, the butyrafenones are dopamine antagonists."
+},
+{
+"start": 295.88,
+"end": 302.12,
+"text": "This group includes drugs such as droperidol and donperidone. Metaclopromide is also a dopamine"
+},
+{
+"start": 302.12,
+"end": 309.96,
+"text": "antagonist. 5HT3 receptor antagonists include on dansatron and granisatron. Anti-cholineurgics"
+},
+{
+"start": 309.96,
+"end": 316.76,
+"text": "include atropine, hyacene and glycopyrolate. Atropine and hyacene cross the blood-bain barrier"
+},
+{
+"start": 316.76,
+"end": 322.76,
+"text": "and therefore have anti-emetic properties but glycopyrolate doesn't. Anti-histamines used in"
+},
+{
+"start": 322.76,
+"end": 325.96,
+"text": "the treatment of nausea and vomiting are cyclosene and pro-methazine."
+},
+{
+"start": 328.6,
+"end": 330.2,
+"text": "Tell me more about on dansatron."
+},
+{
+"start": 332.36,
+"end": 337.16,
+"text": "Use a structure you are familiar with to describe any drug. The structure used in this"
+},
+{
+"start": 337.16,
+"end": 342.68,
+"text": "answer is classify the drug, describe its presentation, the roots of administration and dose,"
+},
+{
+"start": 343.32,
+"end": 350.36,
+"text": "and then moving on to its uses, mechanism of action, side effects, interactions and finally kinetics."
+},
+{
+"start": 352.68,
+"end": 357.96,
+"text": "On dansatron is a synthetic carbazole. It is presented as a clear colourless solution"
+},
+{
+"start": 357.96,
+"end": 364.12,
+"text": "for injection and can be administered orally, intramuscularly or intravenously at a dose of"
+},
+{
+"start": 364.12,
+"end": 369.56,
+"text": "four to eight milligrams. It is used in the management and prevention of nausea and vomiting,"
+},
+{
+"start": 369.64,
+"end": 372.84,
+"text": "particularly when induced by chemotherapy or radiotherapy."
+},
+{
+"start": 373.64,
+"end": 378.84,
+"text": "It is a selective 5-HT3 receptor antagonist, acting centrally and peripherally."
+},
+{
+"start": 379.56,
+"end": 384.68,
+"text": "It blocks the activation of vagal afferents from the GI tract, which appear to be stimulated by"
+},
+{
+"start": 384.68,
+"end": 390.92,
+"text": "5-HT3 receptor activation, occurring when 5-hydroxytriptophan is released in response to"
+},
+{
+"start": 390.92,
+"end": 397.32,
+"text": "imetogenic stimuli. On dansatron is a well tolerated drug and its main side effects are headache,"
+},
+{
+"start": 397.32,
+"end": 404.44,
+"text": "flushing, bradicardia and constipation. Anaphylaxis has been reported. It is rapidly absorbed and"
+},
+{
+"start": 404.44,
+"end": 412.76,
+"text": "has bioavailability of 60%. It is 76% protein-bound. It is extensively metabolised in the liver by"
+},
+{
+"start": 412.76,
+"end": 419.48,
+"text": "hydroxylation and glucuronide conjugation to inactive metabolites. It has a half-life of three hours"
+},
+{
+"start": 419.48,
+"end": 425.56,
+"text": "and its dose should be reduced in hepatic impairment. Tell me more about cyclosene."
+},
+{
+"start": 427.72,
+"end": 434.04,
+"text": "Cyclosene is a piperazine derivative. It is presented as a clear colourless solution for injection"
+},
+{
+"start": 434.04,
+"end": 439.48,
+"text": "or tablets for oral administration. It is given in doses of 50 milligrams to an adult"
+},
+{
+"start": 439.48,
+"end": 444.92,
+"text": "and 1 milligrams per kilogram for children. Cyclosene is used in the treatment of nausea"
+},
+{
+"start": 444.92,
+"end": 450.28,
+"text": "and vomiting, particularly due to general anaesthetic or opioid drugs, motion sickness or"
+},
+{
+"start": 450.36,
+"end": 456.2,
+"text": "many-air's disease. It is a histamine 1 receptor antagonist and also has some anti-muscarinic"
+},
+{
+"start": 456.2,
+"end": 462.52,
+"text": "actions which may contribute to its anti-imetic effects. The side effects of cyclosene are related"
+},
+{
+"start": 462.52,
+"end": 469.8,
+"text": "to its anti-muscarinic effects. They include atachycardia, drowsiness, dry mouth, blurred vision and"
+},
+{
+"start": 469.8,
+"end": 475.88,
+"text": "increased lower esophageal sphincter tone. It is well absorbed orally and has a high oral"
+},
+{
+"start": 475.88,
+"end": 481.88,
+"text": "bioavailability of 80%. It is metabolised in the liver to nor cyclosene. The elimination"
+},
+{
+"start": 481.88,
+"end": 490.28,
+"text": "half-life is around 10 hours. Remember folks, this material belongs to Dr. Podkast Ltd and if you"
+},
+{
+"start": 490.28,
+"end": 495.48,
+"text": "copy it to sell it or distribute it on amongst your friends you'll be breaking the law and could"
+},
+{
+"start": 495.48,
+"end": 505.72,
+"text": "be prosecuted. Tell me more about metaclopromide. Metaclopromide is a benzamide. It is presented"
+},
+{
+"start": 505.8,
+"end": 512.84,
+"text": "as tablets, a syrup or as a solution for injection and may be administered orally, intravenously or"
+},
+{
+"start": 512.84,
+"end": 518.84,
+"text": "intramusculi at a dose of 10 milligrams at hourly. It is an anti-imetic used in the treatment of"
+},
+{
+"start": 518.84,
+"end": 524.04,
+"text": "nausea and vomiting due to a variety of causes, including general anaesthetics, nopiates."
+},
+{
+"start": 524.04,
+"end": 528.68,
+"text": "It is also a prokinetic and is used in the treatment of digestive disorders such as"
+},
+{
+"start": 528.68,
+"end": 535.24,
+"text": "hyetas hernia and reflux esophagitis. Both of its actions as anti-imetic and prokinetic are"
+},
+{
+"start": 535.24,
+"end": 541.64,
+"text": "useful in the treatment of migraine. Metaclopromide acts as an anti-imetic by blocking dopamine"
+},
+{
+"start": 541.64,
+"end": 547.56,
+"text": "receptors centrally at the chemoreceptor trigger zone. Its prokinetic actions are mediated by"
+},
+{
+"start": 547.56,
+"end": 554.52,
+"text": "antagonism of peripheral dopaminergic receptors, augmentation of peripheral colonergic responses"
+},
+{
+"start": 554.52,
+"end": 560.6,
+"text": "and a direct action increasing smooth muscle tone. It also blocks 5-HT3 receptors."
+},
+{
+"start": 560.76,
+"end": 567.16,
+"text": "The side effects include extra pyramidal effects, including dystonic reactions and"
+},
+{
+"start": 567.16,
+"end": 572.68,
+"text": "neuroelectric malignant syndrome. Cardiovascular side effects, including hypotension,"
+},
+{
+"start": 572.68,
+"end": 579.88,
+"text": "antacute or bradycardias, may occur. Prolactin levels increase. Metaclopromide is well absorbed"
+},
+{
+"start": 579.88,
+"end": 586.36,
+"text": "but has variable first-pass metabolism, between 30 to 90%. It is metabolised in the liver and"
+},
+{
+"start": 586.44,
+"end": 593.24,
+"text": "excreted mainly in the urine. What's the feature of the neuroelectric malignant syndrome and how did"
+},
+{
+"start": 593.24,
+"end": 600.28,
+"text": "you treat it? The neuroelectric malignant syndrome is characterized by hyperthermia,"
+},
+{
+"start": 600.28,
+"end": 606.12,
+"text": "fluctuating conscious level, muscle rigidity and autonomic dysfunction, causing pallor,"
+},
+{
+"start": 606.12,
+"end": 613.4,
+"text": "tachycardia, sweating, labar blood pressure and urinary incontinence. It is a potentially fatal"
+},
+{
+"start": 613.48,
+"end": 618.92,
+"text": "side effect of antipsychotic drugs and metaclopromide. There is no proven effective treatment,"
+},
+{
+"start": 618.92,
+"end": 624.44,
+"text": "so the drug must be discontinued, but cooling is appropriate and bromachryptine and dantraline"
+},
+{
+"start": 624.44,
+"end": 631.08,
+"text": "have been used. What other drugs can be used anti-emetics but don't fall into any of the"
+},
+{
+"start": 631.08,
+"end": 637.64,
+"text": "categories we've discussed? Other drugs found to have anti-emetic properties include steroids."
+},
+{
+"start": 638.44,
+"end": 643.0,
+"text": "Thexamethasone has been used as an anti-emetic and chemotherapy but is currently used in"
+},
+{
+"start": 643.08,
+"end": 647.64,
+"text": "anesthesia to prevent nausea and vomiting. Its mechanism of action is not clear."
+},
+{
+"start": 648.76,
+"end": 653.88,
+"text": "Canabenoids have some anti-emetic activity and anabolone has been used as an anti-emetic"
+},
+{
+"start": 653.88,
+"end": 660.76,
+"text": "for chemotherapy. The intravenous induction agent, Properfoal, also has anti-emetic properties"
+},
+{
+"start": 660.76,
+"end": 663.8,
+"text": "and has been used in low doses to treat nausea and vomiting."
+},
+{
+"start": 664.68,
+"end": 668.52,
+"text": "Benzo diazepines have also been used in cancer chemotherapy as anti-emetics,"
+},
+{
+"start": 669.08,
+"end": 671.72,
+"text": "but their mode of action as anti-emetics is not clear."
+},
+{
+"start": 673.64,
+"end": 677.48,
+"text": "Which anti-emetics can be used safely in Parkinson's disease?"
+},
+{
+"start": 679.48,
+"end": 683.32,
+"text": "Parkinson's disease is caused by the loss of dopaminergic neurons,"
+},
+{
+"start": 683.32,
+"end": 687.88,
+"text": "so any drugs that reduced dopamine levels or blocked dopamine receptors were worse in the"
+},
+{
+"start": 687.88,
+"end": 694.12,
+"text": "condition. Therefore, dopamine antagonists should be avoided. For example, metaclopromide,"
+},
+{
+"start": 694.12,
+"end": 701.24,
+"text": "droperidol and prochloroparazine should not be used. Anticholinergic drugs that act centrally,"
+},
+{
+"start": 701.24,
+"end": 707.16,
+"text": "atropine and hyacine, should also be avoided as they can precipitate central anticholinergic"
+},
+{
+"start": 707.16,
+"end": 713.0,
+"text": "syndrome. Donperidone can be used safely, as although it is a dopamine antagonist,"
+},
+{
+"start": 713.0,
+"end": 719.72,
+"text": "it does not cross the blood-brain barrier. Five HT3 receptor antagonists and histamine"
+},
+{
+"start": 719.72,
+"end": 723.24,
+"text": "one receptor antagonists can be safely used as anti-emetics."
+},
+{
+"start": 725.24,
+"end": 729.32,
+"text": "Have you heard about NK1 receptors and their role in nausea and vomiting?"
+},
+{
+"start": 731.48,
+"end": 737.48,
+"text": "Neurokinine one receptors can be found in the GI tract. They are activated by substance P,"
+},
+{
+"start": 737.48,
+"end": 742.44,
+"text": "which is released from gastric mucosa if it becomes damaged. It is thought that they may act"
+},
+{
+"start": 742.44,
+"end": 748.12,
+"text": "in association with five HT3 receptors to trigger vagal afferents and induce formatting."
+},
+{
+"start": 748.12,
+"end": 754.28,
+"text": "The NK1 receptor is a potential target for anti-emetic therapy, which is currently being investigated."
+}
+]

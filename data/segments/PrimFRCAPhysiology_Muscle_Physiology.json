@@ -1,0 +1,877 @@
+[
+{
+"start": 0.0,
+"end": 13.48,
+"text": "Muscle physiology What different types of muscles are you aware of?"
+},
+{
+"start": 13.48,
+"end": 22.16,
+"text": "Muscle tissue is divided into three types, skeletal, cardiac and smooth muscle."
+},
+{
+"start": 22.16,
+"end": 26.48,
+"text": "What are the functions of skeletal muscle?"
+},
+{
+"start": 26.48,
+"end": 30.04,
+"text": "The primary function of skeletal muscle is movement."
+},
+{
+"start": 30.04,
+"end": 34.84,
+"text": "This includes both voluntary movements and involuntary movements."
+},
+{
+"start": 34.84,
+"end": 41.48,
+"text": "In addition, muscle contraction also fulfills some other important functions, including"
+},
+{
+"start": 41.48,
+"end": 47.08,
+"text": "the maintenance of posture, joint stability and heat production."
+},
+{
+"start": 47.08,
+"end": 52.4,
+"text": "Maintenance of muscle tone and posture is achieved by summation."
+},
+{
+"start": 52.4,
+"end": 59.84,
+"text": "The tendons of many muscles extend over joints and in this way contribute to joint stability."
+},
+{
+"start": 59.84,
+"end": 65.04,
+"text": "Heat production is an important byproduct of muscle metabolism."
+},
+{
+"start": 65.04,
+"end": 73.28,
+"text": "Skeletal muscle contraction is the body's predominant means of maintaining normothermia."
+},
+{
+"start": 73.28,
+"end": 79.28,
+"text": "What are the differences between cardiac and skeletal muscle?"
+},
+{
+"start": 79.28,
+"end": 85.14,
+"text": "In terms of their structure, skeletal muscle is uniquely striated whereas cardiac muscle"
+},
+{
+"start": 85.14,
+"end": 88.96,
+"text": "forms a functional syncytium."
+},
+{
+"start": 88.96,
+"end": 94.88,
+"text": "Skeletal muscle has motor end plates present and are more extensively developed sarcoplasmic"
+},
+{
+"start": 94.88,
+"end": 101.76,
+"text": "reticulum and also contains muscle spindles to regulate contraction."
+},
+{
+"start": 101.76,
+"end": 109.24,
+"text": "Cardiac muscle has many more mitochondria and has more capillaries in order to avoid hypoxia."
+},
+{
+"start": 109.96,
+"end": 115.68,
+"text": "In terms of functional differences, skeletal and cardiac differ in terms of their mechanism"
+},
+{
+"start": 115.68,
+"end": 118.16,
+"text": "of depolarization."
+},
+{
+"start": 118.16,
+"end": 123.64,
+"text": "In skeletal muscle, there is a nerve action potential depolarizing each muscle cell which"
+},
+{
+"start": 123.64,
+"end": 129.12,
+"text": "then spreads to the motor end plate whereas in cardiac muscle, depolarization is spread"
+},
+{
+"start": 129.12,
+"end": 136.24,
+"text": "by specialized muscle cells within the conducting system and then from cell to cell."
+},
+{
+"start": 136.24,
+"end": 141.0,
+"text": "The duration of the muscle depolarization or also varies."
+},
+{
+"start": 141.0,
+"end": 148.0,
+"text": "Skeletal muscle has short durations of depolarization, approximately 5 to 10 milliseconds, compared"
+},
+{
+"start": 148.0,
+"end": 155.52,
+"text": "to long durations for cardiac muscle, 150 to 250 milliseconds."
+},
+{
+"start": 155.52,
+"end": 161.7,
+"text": "The duration of muscle contraction is different, 7.5 to 100 milliseconds for skeletal muscle"
+},
+{
+"start": 161.7,
+"end": 167.94,
+"text": "and that's depending on the fibre type and approximately 300 milliseconds for the ventricles"
+},
+{
+"start": 167.94,
+"end": 171.14,
+"text": "with normal heart rates."
+},
+{
+"start": 171.14,
+"end": 177.98,
+"text": "In addition, the control of skeletal muscle construction is voluntary and opposed to involuntary"
+},
+{
+"start": 177.98,
+"end": 184.98,
+"text": "control by the pacemaker cells for cardiac muscle."
+},
+{
+"start": 184.98,
+"end": 189.22,
+"text": "What is a sarcomere?"
+},
+{
+"start": 189.22,
+"end": 193.44,
+"text": "You may expect to have to draw a simple diagram of a sarcomere."
+},
+{
+"start": 193.44,
+"end": 199.06,
+"text": "This is much the easiest way of describing the anatomy."
+},
+{
+"start": 199.06,
+"end": 205.46,
+"text": "A sarcomere is the basic unit of a muscle's cross-strated myofibril."
+},
+{
+"start": 205.46,
+"end": 211.02,
+"text": "Sarcomeres are multiple protein complexes composed of different filaments known as thick and"
+},
+{
+"start": 211.02,
+"end": 213.46,
+"text": "thin filaments."
+},
+{
+"start": 213.46,
+"end": 216.66,
+"text": "The thick filaments are composed of myosin."
+},
+{
+"start": 216.66,
+"end": 223.5,
+"text": "They also contain myosin binding protein C, which binds at one end to the thick filament"
+},
+{
+"start": 223.5,
+"end": 226.02,
+"text": "and at the other to actin."
+},
+{
+"start": 226.02,
+"end": 230.38,
+"text": "The thick filaments produce the dark A band."
+},
+{
+"start": 230.38,
+"end": 233.42,
+"text": "The thin filaments are composed of actin."
+},
+{
+"start": 233.42,
+"end": 241.02,
+"text": "They also involve tropomyosin, a dimer which coils itself around the core of the thin filaments."
+},
+{
+"start": 241.02,
+"end": 245.74,
+"text": "The thin filaments extend in each direction from the z-line."
+},
+{
+"start": 245.74,
+"end": 251.98,
+"text": "Where they do not overlap the thick filaments, they create the light I band."
+},
+{
+"start": 251.98,
+"end": 260.82,
+"text": "The H-zone is that portion of the A band where the thick and thin filaments do not overlap."
+},
+{
+"start": 260.82,
+"end": 265.18,
+"text": "The I bands are bisected by the z-line."
+},
+{
+"start": 265.18,
+"end": 272.26,
+"text": "The sarcomere is the area between z-lines."
+},
+{
+"start": 272.26,
+"end": 277.54,
+"text": "Remember folks, this material belongs to Dr. Podkast Ltd. and if you copy it to sell"
+},
+{
+"start": 277.54,
+"end": 285.22,
+"text": "it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 285.22,
+"end": 291.22,
+"text": "Can you explain the mechanism of muscle contraction in skeletal muscle?"
+},
+{
+"start": 291.22,
+"end": 297.38,
+"text": "This sliding filament theory is used to explain the mechanism of skeletal muscle contraction."
+},
+{
+"start": 297.38,
+"end": 302.62,
+"text": "Contraction occurs because of the sliding of the thin filaments between the thick filaments."
+},
+{
+"start": 302.62,
+"end": 309.7,
+"text": "This involves the formation of cross linkages between actin and myosin to provide the pull."
+},
+{
+"start": 309.7,
+"end": 313.62,
+"text": "These cross linkages break after some shortening."
+},
+{
+"start": 313.62,
+"end": 321.18,
+"text": "The actin then forms a new crosslink with the next myosin and further shortening occurs."
+},
+{
+"start": 321.18,
+"end": 326.62,
+"text": "This cycle continues repeatedly to cause shortening of the muscle."
+},
+{
+"start": 326.62,
+"end": 333.26,
+"text": "Each cycle shortens the muscle by approximately 1% of its original length."
+},
+{
+"start": 333.26,
+"end": 339.26,
+"text": "Therefore, in each sarcomere when a muscle contracts, the z-lines come closer together"
+},
+{
+"start": 339.26,
+"end": 343.46,
+"text": "and the width of the H-zones and the I bands decrease."
+},
+{
+"start": 343.46,
+"end": 347.78,
+"text": "But there is no change in the width of the A band."
+},
+{
+"start": 347.78,
+"end": 354.58,
+"text": "Conversely, as a muscle is stretched, the width of the H-zones and I bands increases"
+},
+{
+"start": 354.58,
+"end": 360.02,
+"text": "but there is still no change in the width of the A band."
+},
+{
+"start": 360.02,
+"end": 367.74,
+"text": "Describe the sequence of events between motor neuron excitation and muscle contraction."
+},
+{
+"start": 367.74,
+"end": 372.94,
+"text": "This is a term used to refer to the physiological process of converting an electrical stimulus"
+},
+{
+"start": 372.94,
+"end": 375.7,
+"text": "to a mechanical response."
+},
+{
+"start": 375.7,
+"end": 383.06,
+"text": "In muscle physiology, the electrical stimulus is an action potential and the mechanical response"
+},
+{
+"start": 383.06,
+"end": 385.26,
+"text": "is contraction."
+},
+{
+"start": 385.26,
+"end": 392.42,
+"text": "Initially, astarcholine, released by at the axon of motor neurons, crosses the cleft and binds"
+},
+{
+"start": 392.42,
+"end": 395.98,
+"text": "to the receptor channels on the motor end plate."
+},
+{
+"start": 395.98,
+"end": 401.18,
+"text": "An action potential is generated in response to the binding of astarcholine."
+},
+{
+"start": 401.18,
+"end": 407.22,
+"text": "This depolarizes the adjacent muscle and subsequent end plate potentials are propagated"
+},
+{
+"start": 407.22,
+"end": 412.62,
+"text": "across the surface membrane and down T-tubules of muscle cells."
+},
+{
+"start": 412.62,
+"end": 419.74,
+"text": "The action potential in T-tubules activates the voltage-gated L-type calcium channels,"
+},
+{
+"start": 419.74,
+"end": 424.02,
+"text": "also known as the dihydropyridine receptors."
+},
+{
+"start": 424.02,
+"end": 426.38,
+"text": "This has two effects."
+},
+{
+"start": 426.38,
+"end": 431.5,
+"text": "Some calcium ions enter the cytoplasm via the calcium channel and there is also a charge"
+},
+{
+"start": 431.5,
+"end": 434.9,
+"text": "movement across the membrane."
+},
+{
+"start": 434.9,
+"end": 440.94,
+"text": "This charge movement leads to the opening of the sarcoplasmic calcium ion release channels,"
+},
+{
+"start": 440.94,
+"end": 446.38,
+"text": "also known as the ryanodine receptors."
+},
+{
+"start": 446.38,
+"end": 450.9,
+"text": "Calcium ions are released from the sarcoplasmic reticulum and diffuse to the thick and thin"
+},
+{
+"start": 450.9,
+"end": 453.78,
+"text": "filaments."
+},
+{
+"start": 453.78,
+"end": 458.5,
+"text": "And bind to troponin C on the thin actin filaments."
+},
+{
+"start": 458.5,
+"end": 465.02,
+"text": "This interacts with troponin I and leads to tropomyosin being physically moved aside to"
+},
+{
+"start": 465.02,
+"end": 472.98,
+"text": "uncover cross-bridge binding sites on actin, where the myosin heads then bind."
+},
+{
+"start": 472.98,
+"end": 476.42,
+"text": "Myosin attaches to actin and forms a crosslink."
+},
+{
+"start": 476.42,
+"end": 483.94,
+"text": "The sliding of the filaments is powered by the hydrolysis of ATP by the ATPase activity"
+},
+{
+"start": 483.94,
+"end": 487.9,
+"text": "of the myosin heads."
+},
+{
+"start": 487.9,
+"end": 492.74,
+"text": "How is contraction terminated?"
+},
+{
+"start": 492.74,
+"end": 498.02,
+"text": "Contraction persists until the cytoplasmic calcium ion concentration falls."
+},
+{
+"start": 498.02,
+"end": 505.42,
+"text": "Calcium ions are then released from troponin C. Tropomyosin slips back to its blocking position"
+},
+{
+"start": 505.42,
+"end": 511.26,
+"text": "over the binding sites on actin, and actin is no longer able to interact with the myosin"
+},
+{
+"start": 511.26,
+"end": 513.3,
+"text": "heads."
+},
+{
+"start": 513.3,
+"end": 520.74,
+"text": "This occurs due to active rapid pumping of calcium ions via the calcium magnesium ATPase"
+},
+{
+"start": 520.74,
+"end": 525.62,
+"text": "pump back into the cytoplasmic reticulum."
+},
+{
+"start": 525.62,
+"end": 532.1,
+"text": "The calcium ions then diffuse to the terminal cisternae adjacent to the T-tubules, ready"
+},
+{
+"start": 532.1,
+"end": 537.98,
+"text": "to be released in the event of a further contraction."
+},
+{
+"start": 537.98,
+"end": 543.82,
+"text": "What is the source of energy for muscle metabolism?"
+},
+{
+"start": 543.82,
+"end": 549.74,
+"text": "Most muscle cells only store enough ATP for a small number of muscle contractions."
+},
+{
+"start": 549.74,
+"end": 556.54,
+"text": "While muscle cells also store glycogen, most of the energy required for contraction is derived"
+},
+{
+"start": 556.54,
+"end": 565.1,
+"text": "from phosphogens, for example creatine phosphate."
+},
+{
+"start": 565.1,
+"end": 570.46,
+"text": "What various types of skeletal muscle do you know?"
+},
+{
+"start": 570.46,
+"end": 575.98,
+"text": "I'm aware of three types of skeletal muscle."
+},
+{
+"start": 575.98,
+"end": 583.58,
+"text": "Type 1, or slow oxidative fibres, which have a slow contraction speed and a low myosin ATPase"
+},
+{
+"start": 583.58,
+"end": 585.74,
+"text": "activity."
+},
+{
+"start": 585.74,
+"end": 592.42,
+"text": "These cells are specialized for steady continuous activity and are highly resistant to fatigue."
+},
+{
+"start": 592.42,
+"end": 597.54,
+"text": "Their motor neurons are often active with a low firing frequency."
+},
+{
+"start": 597.54,
+"end": 602.86,
+"text": "These cells have a high surface to volume ratio with a good capillary supply for efficient"
+},
+{
+"start": 602.86,
+"end": 605.1,
+"text": "gas exchange."
+},
+{
+"start": 605.1,
+"end": 611.78,
+"text": "They are rich in mitochondria and myoglobin, and thus have a red appearance."
+},
+{
+"start": 611.78,
+"end": 619.94,
+"text": "They require aerobic metabolism and use fat as a preferential source of energy."
+},
+{
+"start": 619.94,
+"end": 627.42,
+"text": "Type 2 alpha, or fast oxidative glycolytic fibres, have a fast contraction speed and a"
+},
+{
+"start": 627.42,
+"end": 630.9,
+"text": "high myosin ATPase activity."
+},
+{
+"start": 630.9,
+"end": 636.38,
+"text": "They are progressively recruited when additional effort is required, but are still very resistant"
+},
+{
+"start": 636.38,
+"end": 638.58,
+"text": "to fatigue."
+},
+{
+"start": 638.58,
+"end": 642.9,
+"text": "The motor neurons show bursts of intermittent activity."
+},
+{
+"start": 642.9,
+"end": 648.14,
+"text": "These cells again have a high surface to volume ratio with a good capillary supply for efficient"
+},
+{
+"start": 648.14,
+"end": 650.46,
+"text": "gas exchange."
+},
+{
+"start": 650.46,
+"end": 655.98,
+"text": "Like type 1 fibres, they are rich in mitochondria and myoglobin."
+},
+{
+"start": 655.98,
+"end": 663.5,
+"text": "Their metabolism is aerobic, using either glucose or fats as a source of energy."
+},
+{
+"start": 663.5,
+"end": 669.54,
+"text": "Type 2B fibres, or the fast glycolytic fibres, have a fast contraction speed and a high"
+},
+{
+"start": 669.54,
+"end": 672.86,
+"text": "myosin ATPase activity."
+},
+{
+"start": 672.86,
+"end": 678.5,
+"text": "They are only recruited for brief maximal efforts and are easily fatigued."
+},
+{
+"start": 678.5,
+"end": 685.3,
+"text": "Their motor neurons try to emit occasional bursts of very high frequency impulses."
+},
+{
+"start": 685.3,
+"end": 691.22,
+"text": "These are large cells with a poor surface to volume ratio, and their limited capillary supply"
+},
+{
+"start": 691.3,
+"end": 695.7,
+"text": "slows the delivery of oxygen and removal of waste products."
+},
+{
+"start": 695.7,
+"end": 701.38,
+"text": "They have few mitochondria and little myoglobin, resulting in a white colour."
+},
+{
+"start": 701.38,
+"end": 709.18,
+"text": "They generate ATP by the anaerobic metabolism of glucose to lactic acid."
+},
+{
+"start": 709.18,
+"end": 716.74,
+"text": "Describe the neuronal pathways that are involved in the initiation of a voluntary movement."
+},
+{
+"start": 716.74,
+"end": 722.06,
+"text": "The thought that triggers voluntary movement starts from the pre-motor area."
+},
+{
+"start": 722.06,
+"end": 727.9,
+"text": "Voluntary movements start in the motor cortex, the pre-central gyrus."
+},
+{
+"start": 727.9,
+"end": 733.3,
+"text": "The impulse then descends through the internal capsule before decusating into the corticospinal"
+},
+{
+"start": 733.3,
+"end": 739.38,
+"text": "tract to the anterior horn cell and then to the alpha motor neuron."
+},
+{
+"start": 739.38,
+"end": 744.5,
+"text": "Within the corticospinal tract, there is input from the intermediate cerebellum, and"
+},
+{
+"start": 744.58,
+"end": 750.7,
+"text": "this compares motor cortex requirements to the actual movement made, and therefore modulates"
+},
+{
+"start": 750.7,
+"end": 756.58,
+"text": "cortical activity to produce a controlled movement."
+},
+{
+"start": 756.58,
+"end": 761.42,
+"text": "What is the mechanism of the knee jerk?"
+},
+{
+"start": 761.42,
+"end": 769.26,
+"text": "This comes up frequently as an MCQ question, as well as a vivor question, so be warned."
+},
+{
+"start": 769.26,
+"end": 775.18,
+"text": "The stretch reflex is a clinical and classic example of the monosynaptic reflex arc."
+},
+{
+"start": 775.18,
+"end": 779.34,
+"text": "Striking the patella tendon stretches the quadriceps tendon."
+},
+{
+"start": 779.34,
+"end": 784.34,
+"text": "This stimulates the muscle spindle afferent neuron from the spindle which passes to the"
+},
+{
+"start": 784.34,
+"end": 787.66,
+"text": "spinal cord through the dorsal root."
+},
+{
+"start": 787.66,
+"end": 792.02,
+"text": "The afferent neuron then synapses in the anterior horn with the motor neuron to that"
+},
+{
+"start": 792.02,
+"end": 793.94,
+"text": "muscle fibre."
+},
+{
+"start": 793.94,
+"end": 796.82,
+"text": "The transmitter at the synapse is glutamate."
+},
+{
+"start": 796.82,
+"end": 801.38,
+"text": "The efferent motor neuron stimulates the muscle to contract."
+},
+{
+"start": 801.38,
+"end": 807.66,
+"text": "The muscle spindle is a complex-century organ consisting of interfeusal fibres."
+},
+{
+"start": 807.66,
+"end": 812.5,
+"text": "Nerves leaving the spindle are of two types, one A, which are fast primary fibres to the"
+},
+{
+"start": 812.5,
+"end": 819.26,
+"text": "cord, and also type two fibres, slower fibres to the cerebral cortex."
+},
+{
+"start": 819.26,
+"end": 824.14,
+"text": "The motor innovation of the muscle spindle is via alpha fibres, which cause a tightening"
+},
+{
+"start": 824.14,
+"end": 826.66,
+"text": "of the interfeusal fibres."
+},
+{
+"start": 826.66,
+"end": 831.06,
+"text": "The purpose of the motor innovation of the muscle spindle is to increase both the dynamic"
+},
+{
+"start": 831.06,
+"end": 834.58,
+"text": "and static response of the muscle."
+},
+{
+"start": 834.58,
+"end": 842.18,
+"text": "Fast motor fibres, known as A fibres, are the efferent neurons responsible for muscle contraction."
+},
+{
+"start": 842.18,
+"end": 847.3,
+"text": "In addition to muscle spindles, an important component of the reflex system is the Golgi"
+},
+{
+"start": 847.3,
+"end": 849.46,
+"text": "tendon organ."
+},
+{
+"start": 849.46,
+"end": 852.94,
+"text": "These are nerve endings amongst the fascicles of a tendon."
+},
+{
+"start": 852.94,
+"end": 859.46,
+"text": "They are activated by passive stretch and active contraction of a muscle."
+},
+{
+"start": 859.46,
+"end": 866.14,
+"text": "They make intra-neuron connections which are both excitatory and inhibitory."
+},
+{
+"start": 866.14,
+"end": 870.78,
+"text": "How does smooth muscle contract?"
+},
+{
+"start": 870.78,
+"end": 874.22,
+"text": "Smooth muscle cells do not have ordered sarcomeres."
+},
+{
+"start": 874.22,
+"end": 880.7,
+"text": "T-tubules and sarcoplasmic reticulum are largely absent from smooth muscle, and here calcium"
+},
+{
+"start": 880.7,
+"end": 884.42,
+"text": "influxes mainly from the cell surface."
+},
+{
+"start": 884.42,
+"end": 891.1,
+"text": "In smooth muscle, the effect of calcium is mediated by calmodulin, a widely distributed"
+},
+{
+"start": 891.1,
+"end": 894.62,
+"text": "intracellular calcium binding protein."
+},
+{
+"start": 894.62,
+"end": 901.3,
+"text": "Calmodulin activates myosin light chain kinase and myosin phosphorylation before myosin can"
+},
+{
+"start": 901.3,
+"end": 908.82,
+"text": "bind to acting, making contraction a much slower process."
+},
+{
+"start": 908.82,
+"end": 915.1,
+"text": "What is the role of nitric oxide in vascular smooth muscle?"
+},
+{
+"start": 915.1,
+"end": 918.06,
+"text": "Nitric oxide is an important chemical messenger."
+},
+{
+"start": 918.06,
+"end": 923.94,
+"text": "It is a major determinant of the basal resting tone of vascular smooth muscle in arterials."
+},
+{
+"start": 923.94,
+"end": 931.42,
+"text": "It has very localised effects as it is a highly reactive free radical with a short half-life."
+},
+{
+"start": 931.42,
+"end": 939.18,
+"text": "Gly oxide is produced in vascular endothelium from L-arginine by nitric oxide synthase."
+},
+{
+"start": 939.18,
+"end": 945.86,
+"text": "It diffuses to vascular smooth muscle cells and stimulates guanillate cyclase leading"
+},
+{
+"start": 945.86,
+"end": 953.82,
+"text": "to the formation of cyclic GMP and ultimately to relaxation of vascular smooth muscle."
+},
+{
+"start": 953.82,
+"end": 959.74,
+"text": "It also contributes to the thrombo-resistance of the vessel wall because of its inhibition"
+},
+{
+"start": 959.74,
+"end": 962.14,
+"text": "of platelet aggregation and adhesion."
+}
+]

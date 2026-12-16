@@ -1,0 +1,392 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Neuromuscular junction."
+},
+{
+"start": 5.0,
+"end": 10.0,
+"text": "What is the neuromuscular junction?"
+},
+{
+"start": 10.0,
+"end": 19.0,
+"text": "The neuromuscular junction consists of a motor neuron and a muscle cell separated by a synaptic cleft."
+},
+{
+"start": 19.0,
+"end": 27.0,
+"text": "Action potentials are transmitted across the junction from the nerve to the muscle by the release of acetylcholine."
+},
+{
+"start": 27.0,
+"end": 34.0,
+"text": "Describe the neuromuscular junction in more detail."
+},
+{
+"start": 34.0,
+"end": 41.0,
+"text": "A diagram of the neuromuscular junction may help to illustrate your answer."
+},
+{
+"start": 41.0,
+"end": 48.0,
+"text": "The motor neurons originate in the ventral horn of the spinal cord and end in a presynaptic nerve terminal."
+},
+{
+"start": 48.0,
+"end": 56.0,
+"text": "The axons are myelinated and the myelin sheath is separated by nodes of ronvier to speed conduction."
+},
+{
+"start": 56.0,
+"end": 64.0,
+"text": "Before the nerve reaches the neuromuscular junction, it branches into several terminals to innovate several muscle cells."
+},
+{
+"start": 64.0,
+"end": 71.0,
+"text": "In the nerve terminal, acetylcholine is synthesized and stored in vesicles."
+},
+{
+"start": 71.0,
+"end": 81.0,
+"text": "These vesicles release acetylcholine into the synaptic cleft either spontaneously or in response to a nerve impulse."
+},
+{
+"start": 81.0,
+"end": 90.0,
+"text": "The synaptic cleft is a gap approximately 20 nanometers wide and it separates the nerve terminal and the motor end plate,"
+},
+{
+"start": 90.0,
+"end": 95.0,
+"text": "which is a specialized area of muscle rich in acetylcholine receptors."
+},
+{
+"start": 95.0,
+"end": 105.0,
+"text": "It is an oval area with deeply folded clefts, all with a high concentration of acetylcholine receptors on their surfaces."
+},
+{
+"start": 105.0,
+"end": 112.0,
+"text": "There are between 1 and 10 million acetylcholine receptors at each end plate."
+},
+{
+"start": 112.0,
+"end": 122.0,
+"text": "Astylcholine travels across the synaptic cleft and binds with postsynaptic receptors on the motor end plate of the muscle cell."
+},
+{
+"start": 122.0,
+"end": 128.0,
+"text": "This causes an action potential to travel through the muscle cell."
+},
+{
+"start": 128.0,
+"end": 133.0,
+"text": "What is a motor unit?"
+},
+{
+"start": 133.0,
+"end": 140.0,
+"text": "A motor unit is a motor neuron and a muscle cell which it innovates."
+},
+{
+"start": 140.0,
+"end": 145.0,
+"text": "Tell me about the acetylcholine receptors."
+},
+{
+"start": 145.0,
+"end": 157.0,
+"text": "Again, a diagram may help you to illustrate your answer, but you should practice drawing this many times so it looks correct and can be drawn quickly without wasting time."
+},
+{
+"start": 157.0,
+"end": 161.0,
+"text": "Astylcholine receptors can be nicotinic or muscarinic."
+},
+{
+"start": 161.0,
+"end": 167.0,
+"text": "The pre-ganglionic acetylcholine receptors throughout the autonomic nervous system are nicotinic,"
+},
+{
+"start": 167.0,
+"end": 173.0,
+"text": "and the post-ganglionic receptors in the parasympathetic nervous system are muscarinic."
+},
+{
+"start": 173.0,
+"end": 180.0,
+"text": "Astylcholine receptors at the motor end plate of the neuromuscular junction are nicotinic."
+},
+{
+"start": 180.0,
+"end": 185.0,
+"text": "The astylcholine receptor has been studied in electric eels."
+},
+{
+"start": 185.0,
+"end": 194.0,
+"text": "It is a transmembrane protein with a molecular weight of 250,000 composed of five subunits."
+},
+{
+"start": 194.0,
+"end": 201.0,
+"text": "Each subunit is a glycosylated protein that projects into the synaptic cleft."
+},
+{
+"start": 201.0,
+"end": 209.0,
+"text": "The subunits are named alpha, beta, gamma and delta."
+},
+{
+"start": 209.0,
+"end": 218.0,
+"text": "There are two alpha subunits and the gamma subunit is thought to be replaced by an epsilon subunit in mammals."
+},
+{
+"start": 218.0,
+"end": 223.0,
+"text": "The subunits are arranged in a cylinder with a central ion channel."
+},
+{
+"start": 223.0,
+"end": 230.0,
+"text": "The two alpha subunits on each receptor carry the astylcholine binding site."
+},
+{
+"start": 230.0,
+"end": 240.0,
+"text": "When astylcholine binds to the two alpha subunits, a conformational change is induced in the receptor, opening the ion channel."
+},
+{
+"start": 240.0,
+"end": 249.0,
+"text": "Sodium, potassium and calcium then flow through the channel in a direction dictated by their concentration gradients."
+},
+{
+"start": 249.0,
+"end": 259.0,
+"text": "This movement of ions causes depolarization of the cell membrane and initiation of an action potential in the muscle."
+},
+{
+"start": 259.0,
+"end": 268.0,
+"text": "Other than this post-junctional astylcholine receptor, what other nicotinic receptors are present around the neuromuscular junction?"
+},
+{
+"start": 268.0,
+"end": 275.0,
+"text": "There are three types of astylcholine receptor that have been identified at the neuromuscular junction."
+},
+{
+"start": 275.0,
+"end": 287.0,
+"text": "As well as the post-junctional receptors involved in traditional neuromuscular transmission, there are also pre-junctional receptors and extra-junctional receptors."
+},
+{
+"start": 287.0,
+"end": 293.0,
+"text": "Pre-junctional astylcholine receptors are situated in the cell membrane of the nerve terminal."
+},
+{
+"start": 293.0,
+"end": 304.0,
+"text": "When activated by two astylcholine molecules binding to their sites on the alpha subunits, they open their ion channel and permit the flow of sodium ions through it."
+},
+{
+"start": 305.0,
+"end": 325.0,
+"text": "This results in the mobilization of further astylcholine storage vesicles in the nerve terminal into the active zone, the area closest to the synaptic cleft, where the vesicles are imminently ready to release their contents into the synaptic cleft."
+},
+{
+"start": 325.0,
+"end": 335.0,
+"text": "Extra-junctional receptors are generally only present in small numbers at sites in the muscle membrane distant to the motor end plate."
+},
+{
+"start": 335.0,
+"end": 341.0,
+"text": "They are significant in denervation when they proliferate over the muscle membrane."
+},
+{
+"start": 341.0,
+"end": 347.0,
+"text": "This occurs in conditions such as severe burns and some muscle diseases."
+},
+{
+"start": 362.0,
+"end": 367.0,
+"text": "What is denervation hypersensitivity?"
+},
+{
+"start": 368.0,
+"end": 376.0,
+"text": "Denervation hypersensitivity is a condition that may occur four to five days following denervation of skeletal muscle."
+},
+{
+"start": 376.0,
+"end": 386.0,
+"text": "It is when skeletal muscle has increased sensitivity to astylcholine and is due to the proliferation of extra-junctional astylcholine receptors."
+},
+{
+"start": 387.0,
+"end": 396.0,
+"text": "It is this mechanism that is thought to cause the amplified response to succymethonium following peripheral nerve injuries and hypercholemia."
+},
+{
+"start": 398.0,
+"end": 403.0,
+"text": "Tell me about astylcholine, including its synthesis, storage and breakdown."
+},
+{
+"start": 405.0,
+"end": 408.0,
+"text": "You should be able to draw the structure of acetylcholine."
+},
+{
+"start": 408.0,
+"end": 416.0,
+"text": "It is worth learning this because then you can also draw the structure of succymethonium which is two acetylcholine molecules linked together."
+},
+{
+"start": 418.0,
+"end": 423.0,
+"text": "Astylcholine is an acetyl ester of the base choline."
+},
+{
+"start": 423.0,
+"end": 436.0,
+"text": "It is a neurotransmitter at autonomic ganglia, parasynthetic post-ganglionic nerve endings, sympathetic post-ganglionic nerve endings at sweat glands and some blood vessels."
+},
+{
+"start": 437.0,
+"end": 442.0,
+"text": "The neuromuscular junction and extensively within the central nervous system."
+},
+{
+"start": 443.0,
+"end": 448.0,
+"text": "Astylcholine is synthesized from astylcholinezyme A and choline."
+},
+{
+"start": 449.0,
+"end": 456.0,
+"text": "Astylcholinezyme A is made in the mitochondria and choline is actively transported into the nerve terminals."
+},
+{
+"start": 457.0,
+"end": 465.0,
+"text": "The reaction occurs in cytoplasm of the nerve terminal and is catalyzed by the enzyme choline astyltransferase."
+},
+{
+"start": 467.0,
+"end": 479.0,
+"text": "Astylcholine is then stored in the nerve terminals in vesicles which are moved into position near the synaptic cleft when pre-junctional astylcholine receptors are stimulated."
+},
+{
+"start": 480.0,
+"end": 485.0,
+"text": "The vesicles fuse with the pre-junctional membrane to release astylcholine."
+},
+{
+"start": 486.0,
+"end": 490.0,
+"text": "The fusion of vesicles is a calcium-dependent process."
+},
+{
+"start": 491.0,
+"end": 501.0,
+"text": "Astylcholine is broken down by hydrolysis to acetate and choline. The enzyme responsible for this breakdown is astylcholine esterase."
+},
+{
+"start": 502.0,
+"end": 511.0,
+"text": "And it is situated mostly on the post-synaptic membrane, but it also exists in red blood cells and the placenta."
+},
+{
+"start": 512.0,
+"end": 529.0,
+"text": "There are other esterases that are also able to break down astylcholine, such as plasma choline esterase, which is also known as pseudocholine esterase, and is largely responsible for the hydrolysis and breakdown of succymethonium."
+},
+{
+"start": 532.0,
+"end": 535.0,
+"text": "Discuss in more detail the breakdown of astylcholine."
+},
+{
+"start": 536.0,
+"end": 549.0,
+"text": "A diagram with acetylcholine drawn out would definitely help explain how it is broken down. Make sure you are able to draw it quickly and you understand which parts of the molecule are the choline and the acetate."
+},
+{
+"start": 550.0,
+"end": 563.0,
+"text": "Astylcholine is broken down by the enzyme acetylcholine esterase. The enzyme has six enzyme sites, each with an anionic site and an esteratic site."
+},
+{
+"start": 564.0,
+"end": 573.0,
+"text": "Astylcholine binds to the anionic site of the enzyme, and the acetate end of the acetylcholine forms an intermediate bond with the esteratic site."
+},
+{
+"start": 574.0,
+"end": 584.0,
+"text": "Choline is then released and the complex of the acetate end and the enzyme is subsequently hydrolyzed to release acetate."
+},
+{
+"start": 585.0,
+"end": 589.0,
+"text": "What is an endplate potential?"
+},
+{
+"start": 590.0,
+"end": 603.0,
+"text": "An endplate potential is the depolarizing potential produced at the postsynaptic motor endplate by astylcholine binding to nicotinic astylcholine receptors."
+},
+{
+"start": 604.0,
+"end": 607.0,
+"text": "What is a miniature endplate potential?"
+},
+{
+"start": 609.0,
+"end": 616.0,
+"text": "Endplate potentials can vary in magnitude depending on the amount of astylcholine released into the synaptic cleft."
+},
+{
+"start": 616.0,
+"end": 624.0,
+"text": "The amount of astylcholine esterase available to break down the astylcholine and the number of receptors available to bind astylcholine."
+},
+{
+"start": 625.0,
+"end": 637.0,
+"text": "Miniature endplate potentials occur when the potential is less than 1 millivolt and these are produced due to spontaneous release of astylcholine from single vesicles."
+},
+{
+"start": 638.0,
+"end": 642.0,
+"text": "These potentials occur with a frequency of around 2 hertz."
+},
+{
+"start": 643.0,
+"end": 649.0,
+"text": "One vesicle contains between 4 and 10,000 molecules of astylcholine."
+},
+{
+"start": 650.0,
+"end": 656.0,
+"text": "The reason for their random release in the absence of motor nerve stimulus is not known."
+},
+{
+"start": 656.0,
+"end": 668.0,
+"text": "When neuronal depolarization occurs, roughly 200 of the vesicles are released and endplate depolarization ensues initiating muscle contraction."
+}
+]

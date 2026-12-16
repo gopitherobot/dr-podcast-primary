@@ -1,0 +1,772 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": "Drug action and receptors."
+},
+{
+"start": 4.0,
+"end": 11.0,
+"text": "Tell me about the different ways that drugs can produce their effects."
+},
+{
+"start": 15.0,
+"end": 17.0,
+"text": "Try and keep your answer simple."
+},
+{
+"start": 17.0,
+"end": 22.0,
+"text": "Leave the examiners to ask you more details on specific areas if they choose to."
+},
+{
+"start": 25.0,
+"end": 29.0,
+"text": "There are three main ways in which drugs produce their effects."
+},
+{
+"start": 29.0,
+"end": 34.0,
+"text": "Their actions may be dependent on the physical chemical properties of the drug,"
+},
+{
+"start": 34.0,
+"end": 37.0,
+"text": "enzyme inhibition or by receptor activation."
+},
+{
+"start": 42.0,
+"end": 47.0,
+"text": "Can you give examples where the actions of the drug are due to the physio-chemical properties?"
+},
+{
+"start": 50.0,
+"end": 55.0,
+"text": "Give examples of drugs that we frequently use in anesthetics or intensive care."
+},
+{
+"start": 56.0,
+"end": 64.0,
+"text": "An example of a drug which produces its effects by altering the plasma osmolarity is manatol."
+},
+{
+"start": 64.0,
+"end": 69.0,
+"text": "When given intravenously, manatol will alter the plasma osmolarity,"
+},
+{
+"start": 69.0,
+"end": 74.0,
+"text": "which produces an osmotic diuresis by drawing water from the tissues."
+},
+{
+"start": 75.0,
+"end": 81.0,
+"text": "Antacids exert their effects by altering the pH and neutralizing gastric acid."
+},
+{
+"start": 82.0,
+"end": 87.0,
+"text": "Activated charcoal has a large surface area to mass ratio,"
+},
+{
+"start": 87.0,
+"end": 91.0,
+"text": "so is used to absorb ingested poisons and drugs."
+},
+{
+"start": 91.0,
+"end": 94.0,
+"text": "Colating agents, such as penicillamine,"
+},
+{
+"start": 94.0,
+"end": 98.0,
+"text": "are used to reduce the concentration of metallic ions within the body."
+},
+{
+"start": 98.0,
+"end": 104.0,
+"text": "Diocobalt edentate is used to chelate cyanide ions and is used in cyanide poisoning."
+},
+{
+"start": 105.0,
+"end": 107.0,
+"text": "What is an enzyme?"
+},
+{
+"start": 108.0,
+"end": 115.0,
+"text": "An enzyme is a biological protein which catalyzes chemical reactions but remains unchanged itself."
+},
+{
+"start": 115.0,
+"end": 121.0,
+"text": "They are often highly specific for a given substrate and are sensitive to pH and temperature."
+},
+{
+"start": 124.0,
+"end": 128.0,
+"text": "Can you give examples of drugs which work by interacting with enzymes?"
+},
+{
+"start": 130.0,
+"end": 134.0,
+"text": "The majority of drugs which act on enzymes inhibit their action."
+},
+{
+"start": 135.0,
+"end": 138.0,
+"text": "Enzyme inhibition produces two effects."
+},
+{
+"start": 138.0,
+"end": 145.0,
+"text": "Firstly, the concentration of the substrate which is normally metabolized by the enzyme is increased."
+},
+{
+"start": 145.0,
+"end": 149.0,
+"text": "And secondly, the product of the reaction is decreased."
+},
+{
+"start": 149.0,
+"end": 156.0,
+"text": "Angiotensin-converting enzyme inhibitors prevent the conversion of angiotensin-1 to angiotensin-2,"
+},
+{
+"start": 156.0,
+"end": 160.0,
+"text": "and in addition prevent the breakdown of bradykinin."
+},
+{
+"start": 160.0,
+"end": 165.0,
+"text": "The therapeutic effects of ACE inhibitors, when used in heart failure and hypertension,"
+},
+{
+"start": 165.0,
+"end": 168.0,
+"text": "are due to the reduction in angiotensin-2 levels."
+},
+{
+"start": 169.0,
+"end": 175.0,
+"text": "However, the common side effect of an intractable cough is due to the raised levels of bradykinin."
+},
+{
+"start": 176.0,
+"end": 180.0,
+"text": "Other examples of drugs which work by interacting with enzymes include"
+},
+{
+"start": 180.0,
+"end": 185.0,
+"text": "nearestigmine which causes reversible inhibition astylcholineasterase"
+},
+{
+"start": 185.0,
+"end": 188.0,
+"text": "and therefore increases the levels of astylcholine"
+},
+{
+"start": 189.0,
+"end": 196.0,
+"text": "and nonsteroidal anti-inflammatory drugs which inhibit cyclooxygenase enzymes to produce an anti-inflammatory effect."
+},
+{
+"start": 198.0,
+"end": 200.0,
+"text": "What is a ligand?"
+},
+{
+"start": 201.0,
+"end": 206.0,
+"text": "A ligand is any substance that is able to bind to a specific site on a receptor."
+},
+{
+"start": 208.0,
+"end": 210.0,
+"text": "What is a receptor?"
+},
+{
+"start": 211.0,
+"end": 217.0,
+"text": "A receptor is a specific protein molecule which is usually located in the cell membrane"
+},
+{
+"start": 217.0,
+"end": 220.0,
+"text": "and contains a specific ligand binding site."
+},
+{
+"start": 221.0,
+"end": 226.0,
+"text": "Binding of an extracellular molecule initiates biochemical events within the cell."
+},
+{
+"start": 228.0,
+"end": 231.0,
+"text": "Do all ligands initiate a response when they bind the receptor?"
+},
+{
+"start": 233.0,
+"end": 237.0,
+"text": "No, not all pharmaceutical ligands are designed to elicit a response."
+},
+{
+"start": 238.0,
+"end": 242.0,
+"text": "In addition, some ligands may bind to more than one receptor"
+},
+{
+"start": 242.0,
+"end": 245.0,
+"text": "and have a different mechanism of action at each receptor."
+},
+{
+"start": 246.0,
+"end": 254.0,
+"text": "An example of this is the ionotropic and metabotrophic effects of GABA at GABA A and GABA B receptors."
+},
+{
+"start": 255.0,
+"end": 258.0,
+"text": "What are the different classes of receptors?"
+},
+{
+"start": 260.0,
+"end": 264.0,
+"text": "There are at least three classes of receptors depending on their mechanism of action."
+},
+{
+"start": 265.0,
+"end": 268.0,
+"text": "There are receptors which cause altered ion permeability."
+},
+{
+"start": 269.0,
+"end": 272.0,
+"text": "Receptors whose actions result from intermediate messenger production"
+},
+{
+"start": 273.0,
+"end": 276.0,
+"text": "and receptors which regulate gene transcription."
+},
+{
+"start": 278.0,
+"end": 281.0,
+"text": "Tell me more about receptors which alter ion permeability"
+},
+{
+"start": 281.0,
+"end": 284.0,
+"text": "and give examples of drugs which work in this way."
+},
+{
+"start": 286.0,
+"end": 291.0,
+"text": "Given that both acetylcholine and GABA receptors work by altering ion permeability,"
+},
+{
+"start": 291.0,
+"end": 294.0,
+"text": "it is crucial that you know about it in detail."
+},
+{
+"start": 296.0,
+"end": 301.0,
+"text": "Receptors which alter ion permeability tend to be cell membrane spanning complexes"
+},
+{
+"start": 302.0,
+"end": 305.0,
+"text": "which have the potential to form a channel through the membrane."
+},
+{
+"start": 307.0,
+"end": 310.0,
+"text": "When a ligand binds the receptor, the channel is opened"
+},
+{
+"start": 310.0,
+"end": 314.0,
+"text": "which allows the passage of ions down their concentration gradient."
+},
+{
+"start": 315.0,
+"end": 317.0,
+"text": "This occurs at the neuromuscular junction."
+},
+{
+"start": 319.0,
+"end": 325.0,
+"text": "Binding of two acetylcholine molecules to the two alpha subunits of the acetylcholine receptor"
+},
+{
+"start": 325.0,
+"end": 327.0,
+"text": "causes a formation of an ion channel."
+},
+{
+"start": 328.0,
+"end": 331.0,
+"text": "There is a rapid increase in the passage of sodium through this channel"
+},
+{
+"start": 331.0,
+"end": 334.0,
+"text": "which causes membrane depolarization."
+},
+{
+"start": 335.0,
+"end": 339.0,
+"text": "In a similar manner, when benzodiazepines bind to GABA A receptors,"
+},
+{
+"start": 339.0,
+"end": 344.0,
+"text": "a channel is formed that causes an increase in the passage of chloride ions into the cell."
+},
+{
+"start": 345.0,
+"end": 347.0,
+"text": "This leads to hyperpolarization of the neuron."
+},
+{
+"start": 348.0,
+"end": 353.0,
+"text": "Note that benzodiazepines do not bind to the same site as the natural ligand GABA"
+},
+{
+"start": 353.0,
+"end": 356.0,
+"text": "but to the alpha subunit of the receptor."
+},
+{
+"start": 358.0,
+"end": 361.0,
+"text": "Which intermediate messengers are you aware of?"
+},
+{
+"start": 363.0,
+"end": 365.0,
+"text": "There are several different intermediate messengers"
+},
+{
+"start": 365.0,
+"end": 370.0,
+"text": "which are used to bring about an intracellular change from an extracellular stimulus."
+},
+{
+"start": 371.0,
+"end": 376.0,
+"text": "These include the G protein coupled receptor system, tyrosine kinase systems"
+},
+{
+"start": 376.0,
+"end": 379.0,
+"text": "and the guanal cyclase system."
+},
+{
+"start": 380.0,
+"end": 384.0,
+"text": "Beta agonists act via G protein coupled adrena receptors in the heart."
+},
+{
+"start": 385.0,
+"end": 389.0,
+"text": "These increase the levels of cyclic AMP and cause positive ionotropy."
+},
+{
+"start": 390.0,
+"end": 393.0,
+"text": "Opiates also act at G protein coupled receptors."
+},
+{
+"start": 394.0,
+"end": 398.0,
+"text": "Inchilin and growth factor act via tyrosine kinase receptors"
+},
+{
+"start": 398.0,
+"end": 400.0,
+"text": "to cause their intracellular effects."
+},
+{
+"start": 401.0,
+"end": 405.0,
+"text": "Atrial naturoetric peptide and nitric oxide exert their effects"
+},
+{
+"start": 405.0,
+"end": 410.0,
+"text": "by increasing the levels of the intermediate messenger, cyclic guanal cyclase."
+},
+{
+"start": 411.0,
+"end": 414.0,
+"text": "What do you know about the G protein coupled receptor?"
+},
+{
+"start": 416.0,
+"end": 418.0,
+"text": "Listen carefully to this question."
+},
+{
+"start": 418.0,
+"end": 424.0,
+"text": "They are asking about the G protein coupled receptor, not about G proteins themselves."
+},
+{
+"start": 424.0,
+"end": 426.0,
+"text": "Always answer the question."
+},
+{
+"start": 426.0,
+"end": 429.0,
+"text": "You will probably find it helpful to draw a diagram."
+},
+{
+"start": 430.0,
+"end": 434.0,
+"text": "G protein coupled receptors are membrane bound proteins"
+},
+{
+"start": 434.0,
+"end": 438.0,
+"text": "with a serpentine structure that traverse the cell membrane seven times."
+},
+{
+"start": 439.0,
+"end": 443.0,
+"text": "The ligand binds to the extracellular side of the receptor"
+},
+{
+"start": 443.0,
+"end": 448.0,
+"text": "and as a result, activates a G protein on the cytosolic side of the receptor,"
+},
+{
+"start": 448.0,
+"end": 453.0,
+"text": "which activate intermediate messengers to bring about the intracellular change."
+},
+{
+"start": 453.0,
+"end": 457.0,
+"text": "This type of receptor interaction is called metabatrophic."
+},
+{
+"start": 457.0,
+"end": 461.0,
+"text": "As well as transmitting the stimulus across the cell membrane,"
+},
+{
+"start": 461.0,
+"end": 464.0,
+"text": "the G protein system provides amplification."
+},
+{
+"start": 465.0,
+"end": 470.0,
+"text": "This is because intracellular messengers may be reused after an initial stimulus,"
+},
+{
+"start": 470.0,
+"end": 475.0,
+"text": "so that the ligand effect in the reaction may have a continued action."
+},
+{
+"start": 475.0,
+"end": 481.0,
+"text": "Consequently, drugs acting at a G protein coupled receptor can be incredibly potent."
+},
+{
+"start": 483.0,
+"end": 485.0,
+"text": "What are G proteins?"
+},
+{
+"start": 487.0,
+"end": 490.0,
+"text": "You will be expected to have a good basic knowledge of how G proteins work."
+},
+{
+"start": 491.0,
+"end": 498.0,
+"text": "G proteins are heterotrimeric proteins, which mediate the intracellular changes"
+},
+{
+"start": 498.0,
+"end": 500.0,
+"text": "from an external stimulus."
+},
+{
+"start": 500.0,
+"end": 506.0,
+"text": "G proteins consist of three subunits, alpha, beta, and gamma."
+},
+{
+"start": 506.0,
+"end": 511.0,
+"text": "They are called G proteins because the alpha subunit combined both guanolate"
+},
+{
+"start": 511.0,
+"end": 516.0,
+"text": "diphosphate, GDP, and guanolate triphosphate, GTP."
+},
+{
+"start": 517.0,
+"end": 522.0,
+"text": "In the inactive form, the alpha subunit binds GDP."
+},
+{
+"start": 522.0,
+"end": 526.0,
+"text": "When a ligand binds and activates the G protein coupled receptor,"
+},
+{
+"start": 526.0,
+"end": 530.0,
+"text": "the GDP is exchanged for GTP."
+},
+{
+"start": 530.0,
+"end": 535.0,
+"text": "The alpha-GTP subunit then dissociates from the beta-gamma-dimer,"
+},
+{
+"start": 535.0,
+"end": 541.0,
+"text": "and either activates or inhibits the effector intracellular protein."
+},
+{
+"start": 542.0,
+"end": 548.0,
+"text": "This protein is normally cyclic AMP, but is occasionally phospholipase C."
+},
+{
+"start": 548.0,
+"end": 553.0,
+"text": "After activating the effector protein, the alpha subunit splits the GTP"
+},
+{
+"start": 553.0,
+"end": 557.0,
+"text": "to regenerate the inactive alpha-GDP subunit,"
+},
+{
+"start": 557.0,
+"end": 561.0,
+"text": "which in turn will rejoin the beta-gamma subunits"
+},
+{
+"start": 561.0,
+"end": 565.0,
+"text": "to recreate the heterotrimeric protein complex."
+},
+{
+"start": 570.0,
+"end": 574.0,
+"text": "and if you copy it to sell it or distribute it on amongst your friends,"
+},
+{
+"start": 574.0,
+"end": 579.0,
+"text": "you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 579.0,
+"end": 584.0,
+"text": "What are the different types of G proteins called?"
+},
+{
+"start": 584.0,
+"end": 591.0,
+"text": "There are three main types of G proteins, G-S, G-I, and G-Q proteins."
+},
+{
+"start": 591.0,
+"end": 598.0,
+"text": "It is a difference in the alpha subunit, which makes these G proteins different."
+},
+{
+"start": 598.0,
+"end": 603.0,
+"text": "G-S proteins have alpha subunits, which stimulate adenyl cyclase,"
+},
+{
+"start": 603.0,
+"end": 607.0,
+"text": "therefore increasing the amount of cyclic AMP."
+},
+{
+"start": 607.0,
+"end": 611.0,
+"text": "The cyclic AMP is then responsible for the biochemical effect,"
+},
+{
+"start": 611.0,
+"end": 618.0,
+"text": "and may cause protein synthesis, gene activation, or changes in permeability."
+},
+{
+"start": 618.0,
+"end": 624.0,
+"text": "In contrast, G-I proteins have alpha subunits, which inhibit adenyl cyclase,"
+},
+{
+"start": 624.0,
+"end": 628.0,
+"text": "so reduce levels of intracellular cyclic AMP."
+},
+{
+"start": 628.0,
+"end": 633.0,
+"text": "G-Q proteins have alpha subunits, which activate phospholipase C."
+},
+{
+"start": 633.0,
+"end": 637.0,
+"text": "Phospholipase C controls the breakdown of phosphionocytides"
+},
+{
+"start": 637.0,
+"end": 644.0,
+"text": "to form ionocytotryphosphate, IP3, and diaysylglycerol, DAG."
+},
+{
+"start": 644.0,
+"end": 648.0,
+"text": "IP3 causes calcium release from the endoplasmic reticulum,"
+},
+{
+"start": 648.0,
+"end": 653.0,
+"text": "which then causes membrane hyperpolarization, or enzyme release."
+},
+{
+"start": 653.0,
+"end": 657.0,
+"text": "DAG causes activation of protein kinase C,"
+},
+{
+"start": 657.0,
+"end": 663.0,
+"text": "which results in biochemical effects specific to the nature of the cell."
+},
+{
+"start": 663.0,
+"end": 668.0,
+"text": "Can you give me some examples of G-protein interactions?"
+},
+{
+"start": 668.0,
+"end": 673.0,
+"text": "Alpha-1 adrenergic agonists bind to G-Q protein linked receptors,"
+},
+{
+"start": 673.0,
+"end": 676.0,
+"text": "and therefore activate phospholipase C,"
+},
+{
+"start": 676.0,
+"end": 681.0,
+"text": "which leads to an increased production of ionocytotryphosphate"
+},
+{
+"start": 681.0,
+"end": 684.0,
+"text": "and diaysylglycerol."
+},
+{
+"start": 684.0,
+"end": 689.0,
+"text": "Alpha-2 adrenergic agonists and opiates bind to G-I proteins"
+},
+{
+"start": 689.0,
+"end": 692.0,
+"text": "to reduce the activity of adenyl cyclase,"
+},
+{
+"start": 692.0,
+"end": 699.0,
+"text": "reducing levels of cyclic AMP and hence neurotransmission."
+},
+{
+"start": 699.0,
+"end": 703.0,
+"text": "Beta-1 adrenergic receptors interact with GS proteins"
+},
+{
+"start": 703.0,
+"end": 706.0,
+"text": "to increase the cellular level of cyclic AMP"
+},
+{
+"start": 706.0,
+"end": 710.0,
+"text": "and increase cardiac contraction."
+},
+{
+"start": 710.0,
+"end": 714.0,
+"text": "How do phosphodiesterases work?"
+},
+{
+"start": 714.0,
+"end": 720.0,
+"text": "Cyclic AMP, formed by G-proteins, is broken down by phosphodiesterases."
+},
+{
+"start": 720.0,
+"end": 726.0,
+"text": "Therefore, phosphodiesterase inhibitors prevent the breakdown of cyclic AMP,"
+},
+{
+"start": 726.0,
+"end": 729.0,
+"text": "and its action is subsequently prolonged."
+},
+{
+"start": 729.0,
+"end": 735.0,
+"text": "This is why drugs such as aminophilin and milrenone have ionotropic properties."
+},
+{
+"start": 735.0,
+"end": 739.0,
+"text": "Tell me about receptors which regulate gene transcription."
+},
+{
+"start": 740.0,
+"end": 747.0,
+"text": "Steroid and thyroid hormones act on receptors which regulate gene transcription."
+},
+{
+"start": 747.0,
+"end": 749.0,
+"text": "The receptors are in the cytoplasm."
+},
+{
+"start": 749.0,
+"end": 752.0,
+"text": "When a steroid binds to the receptor,"
+},
+{
+"start": 752.0,
+"end": 758.0,
+"text": "the receptor steroid complex moves into the nucleus and acts on DNA transcriptase."
+},
+{
+"start": 758.0,
+"end": 765.0,
+"text": "The action on the DNA transcriptase is to alter the production of cellular proteins."
+}
+]

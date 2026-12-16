@@ -1,0 +1,612 @@
+[
+{
+"start": 0.0,
+"end": 9.0,
+"text": "This topic is very popular with examiners and could come up in the Oscar or the"
+},
+{
+"start": 9.0,
+"end": 14.0,
+"text": "Viver. Either way, you will be expected to have a good and thorough knowledge in"
+},
+{
+"start": 14.0,
+"end": 18.0,
+"text": "this area and will not pass if you don't, so listen in."
+},
+{
+"start": 18.0,
+"end": 21.0,
+"text": "What is capnography?"
+},
+{
+"start": 21.0,
+"end": 26.0,
+"text": "Capnography is the continuous measurement and pictorial display of"
+},
+{
+"start": 26.0,
+"end": 30.0,
+"text": "carbon dioxide concentration at the airway to allow the monitoring of"
+},
+{
+"start": 30.0,
+"end": 35.0,
+"text": "end tidal carbon dioxide tension. Capnometry refers only to the"
+},
+{
+"start": 35.0,
+"end": 40.0,
+"text": "measurement of carbon dioxide concentration. The capnogram is the pictorial"
+},
+{
+"start": 40.0,
+"end": 45.0,
+"text": "trace showing the end tidal carbon dioxide measurement."
+},
+{
+"start": 45.0,
+"end": 50.0,
+"text": "What methods do you know for carbon dioxide measurement?"
+},
+{
+"start": 50.0,
+"end": 54.0,
+"text": "There are several ways of measuring carbon dioxide concentration in the blood"
+},
+{
+"start": 54.0,
+"end": 58.0,
+"text": "and they can be divided into direct and indirect."
+},
+{
+"start": 58.0,
+"end": 62.0,
+"text": "Direct methods include the severing house carbon dioxide electrode."
+},
+{
+"start": 62.0,
+"end": 67.0,
+"text": "Indirect methods include measurement of end tidal carbon dioxide concentration,"
+},
+{
+"start": 67.0,
+"end": 72.0,
+"text": "most commonly using infrared spectroscopy, although other methods including"
+},
+{
+"start": 72.0,
+"end": 78.0,
+"text": "mass spectrometry, rayman scattering and gas chromatography are available."
+},
+{
+"start": 78.0,
+"end": 83.0,
+"text": "Calimetric techniques are available and can be used as portable devices to"
+},
+{
+"start": 83.0,
+"end": 88.0,
+"text": "detect carbon dioxide, thereby confirming endotracheal tube placement"
+},
+{
+"start": 88.0,
+"end": 92.0,
+"text": "when formal capnography is not available."
+},
+{
+"start": 92.0,
+"end": 98.0,
+"text": "The Sigard Anderson nomogram and Van Slyke apparatus can also be used"
+},
+{
+"start": 98.0,
+"end": 103.0,
+"text": "to estimate carbon dioxide concentrations in blood."
+},
+{
+"start": 103.0,
+"end": 107.0,
+"text": "On what principle does capnography work?"
+},
+{
+"start": 107.0,
+"end": 112.0,
+"text": "Capnography most commonly works using infrared spectroscopy."
+},
+{
+"start": 112.0,
+"end": 117.0,
+"text": "Gases that have two or more atoms of different types in the molecule absorb"
+},
+{
+"start": 117.0,
+"end": 123.0,
+"text": "infrared radiation at specific wavelengths. Therefore, by selecting a specific"
+},
+{
+"start": 123.0,
+"end": 127.0,
+"text": "wavelength and having some knowledge of the likely components of a gas mixture,"
+},
+{
+"start": 127.0,
+"end": 131.0,
+"text": "it is possible to measure a particular gas."
+},
+{
+"start": 131.0,
+"end": 136.0,
+"text": "In anesthesia, expired gas is likely to contain nitrogen, oxygen,"
+},
+{
+"start": 136.0,
+"end": 142.0,
+"text": "nitrous oxide, calm dioxide and an inhalational agent."
+},
+{
+"start": 142.0,
+"end": 147.0,
+"text": "As calm dioxide and nitrous oxide have two dissimilar atoms,"
+},
+{
+"start": 147.0,
+"end": 152.0,
+"text": "the bonds between these molecules will absorb light in the infrared spectrum."
+},
+{
+"start": 152.0,
+"end": 159.0,
+"text": "Calm dioxide absorbs infrared radiation with a peak wavelength of 4.28 micrometers,"
+},
+{
+"start": 159.0,
+"end": 163.0,
+"text": "whereas nitrous oxide's peak absorption is slightly higher,"
+},
+{
+"start": 163.0,
+"end": 169.0,
+"text": "so can be avoided by adjusting the wavelength to 4.28 micrometers."
+},
+{
+"start": 169.0,
+"end": 174.0,
+"text": "Describe how end tidal carbon dioxide is measured."
+},
+{
+"start": 174.0,
+"end": 178.0,
+"text": "Entitled calm dioxide can be measured using a capnograph,"
+},
+{
+"start": 178.0,
+"end": 182.0,
+"text": "which may be a side stream or mainstream analyzer."
+},
+{
+"start": 182.0,
+"end": 187.0,
+"text": "A gas sample is extracted from the breathing system close to the patient."
+},
+{
+"start": 187.0,
+"end": 192.0,
+"text": "This is introduced into a sampling chamber made of sapphire."
+},
+{
+"start": 193.0,
+"end": 199.0,
+"text": "Glass cannot be used for the sampling chamber as it reflects infrared radiation."
+},
+{
+"start": 199.0,
+"end": 204.0,
+"text": "On one side of the chamber is a hot wire that emits infrared radiation."
+},
+{
+"start": 204.0,
+"end": 209.0,
+"text": "This is then passed through a filter before it passes through the sapphire sampling chamber."
+},
+{
+"start": 209.0,
+"end": 215.0,
+"text": "The filter only allows radiation of around 4.28 micrometers wavelength through."
+},
+{
+"start": 215.0,
+"end": 221.0,
+"text": "The infrared radiation passes through the chamber and therefore through the gas sample."
+},
+{
+"start": 221.0,
+"end": 227.0,
+"text": "On the opposite side of the chamber is a lens to focus the radiation onto a photo detector."
+},
+{
+"start": 227.0,
+"end": 235.0,
+"text": "The amount of radiation that reaches the photo detector is dependent on the concentration of calm dioxide in the chamber."
+},
+{
+"start": 235.0,
+"end": 243.0,
+"text": "The higher the concentration of calm dioxide in the chamber, the more radiation is absorbed and less falls on the photo detector."
+},
+{
+"start": 243.0,
+"end": 250.0,
+"text": "The detector output is then processed and gives a measurement of the concentration of calm dioxide in the sample chamber."
+},
+{
+"start": 250.0,
+"end": 264.0,
+"text": "There can be fluctuations in the detector output, the infrared input, the detector sensitivity and the transmission of optical components that may lead to inaccuracies in the measured concentrations."
+},
+{
+"start": 264.0,
+"end": 268.0,
+"text": "Therefore, a reference chamber is used."
+},
+{
+"start": 268.0,
+"end": 274.0,
+"text": "This is a chamber alongside the sample chamber that contains calm dioxide free air."
+},
+{
+"start": 274.0,
+"end": 280.0,
+"text": "Radiation from the same source is passed through the sample chamber and a reference detector picks up the signal."
+},
+{
+"start": 280.0,
+"end": 287.0,
+"text": "This signal is subtracted from the signal from the sample detector to remove these potential inaccuracies."
+},
+{
+"start": 287.0,
+"end": 292.0,
+"text": "This is known as a double bean capnometer."
+},
+{
+"start": 292.0,
+"end": 296.0,
+"text": "What is the collision broadening effect?"
+},
+{
+"start": 297.0,
+"end": 308.0,
+"text": "The collision broadening effect is the process that occurs in a gas mixture resulting in slight variations in the absorption wavelengths of infrared radiation between molecules of the same kind."
+},
+{
+"start": 308.0,
+"end": 322.0,
+"text": "Collision broadening is the broadening of the bandwidth of infrared absorption of calm dioxide due to the proximity of nitrous oxide molecules which interact with the calm dioxide molecules, exchanging kinetic energy with them."
+},
+{
+"start": 322.0,
+"end": 326.0,
+"text": "It is also known as pressure broadening."
+},
+{
+"start": 339.0,
+"end": 345.0,
+"text": "Discuss the differences between side-stream and mainstream capnographs."
+},
+{
+"start": 346.0,
+"end": 354.0,
+"text": "Side-stream capnography involves a sample being drawn from the expiratory limb of the breathing circuit as close to the patient as possible."
+},
+{
+"start": 354.0,
+"end": 361.0,
+"text": "The sample is then carried via a tube with an internal diameter of 1.2mm to an analyzer."
+},
+{
+"start": 361.0,
+"end": 372.0,
+"text": "This tube is made of polytetrafluoroethane, more commonly called teflon, so it is impermeable to calm dark side and does not react with volatile agents."
+},
+{
+"start": 372.0,
+"end": 380.0,
+"text": "This system contains a moisture trap so water does not interfere with the infrared absorption and shouldn't block the tube."
+},
+{
+"start": 380.0,
+"end": 387.0,
+"text": "The analyzer has an exhaust post that allows either the return of gas to the breathing system or the scavenging system."
+},
+{
+"start": 387.0,
+"end": 392.0,
+"text": "The mainstream analyzer consists of a special connector in the breathing system."
+},
+{
+"start": 392.0,
+"end": 399.0,
+"text": "This connector incorporates a sapphire windowed chamber through which the expiratory gas is passed."
+},
+{
+"start": 399.0,
+"end": 405.0,
+"text": "The analyzer sits over this chamber and passes the infrared beam through the chamber."
+},
+{
+"start": 405.0,
+"end": 410.0,
+"text": "The mainstream analyzer has no transit time, so results are immediate."
+},
+{
+"start": 410.0,
+"end": 421.0,
+"text": "It avoids a sampling line when compared to the side-stream analyzer which requires a flow of 150ml per minute through its tubing to achieve rapid response times."
+},
+{
+"start": 421.0,
+"end": 431.0,
+"text": "Provided the tubing is the correct size and this flow is achieved, the side-stream analyzer has a delay of less than one second, which is not significant."
+},
+{
+"start": 431.0,
+"end": 446.0,
+"text": "The side-stream analyzers have the added benefit of being situated away from the patient, so not weighing down the breathing system near to the patient's airway and not contributing to the dead space, as mainstream analyzers will."
+},
+{
+"start": 447.0,
+"end": 455.0,
+"text": "It is possible, despite the water trap, for side-stream analyzers to become blocked with moisture causing inaccuracies."
+},
+{
+"start": 455.0,
+"end": 466.0,
+"text": "However, the mainstream analyzer has the additional problem of requiring heating to 41 degrees in order to prevent water condensing on the sapphire windows of the chamber."
+},
+{
+"start": 466.0,
+"end": 470.0,
+"text": "This adds expense and risk of burns to the patient."
+},
+{
+"start": 471.0,
+"end": 483.0,
+"text": "The side-stream analyzers are used more commonly for these reasons, and the fact that they are able to measure other gases simultaneously, whereas the mainstream analyzers only measure carbon dioxide."
+},
+{
+"start": 484.0,
+"end": 488.0,
+"text": "Describe the end-tidal carbon dioxide waveform."
+},
+{
+"start": 489.0,
+"end": 497.0,
+"text": "You must be able to draw the capnogram quickly whilst explaining it. Make sure you practice this and are able to do it easily."
+},
+{
+"start": 498.0,
+"end": 510.0,
+"text": "The end-tidal carbon dioxide waveform demonstrates the end-tidal carbon dioxide tensions throughout the respiratory cycle and is commonplace on most monitors in theatres and intensive care."
+},
+{
+"start": 510.0,
+"end": 520.0,
+"text": "The capnogram is divided into four phases. The baseline is during inspiration when carbon dioxide should be negligible, this is phase one."
+},
+{
+"start": 520.0,
+"end": 529.0,
+"text": "Initially on expiration, the dead space gas is exhaled, which should not contain any CO2, then alveolar gas is expired."
+},
+{
+"start": 529.0,
+"end": 535.0,
+"text": "At this point, there is a rapid rise in carbon dioxide, which is phase two."
+},
+{
+"start": 535.0,
+"end": 541.0,
+"text": "It then reaches a clear plateau in healthy lungs. This is called the alveolar plateau."
+},
+{
+"start": 541.0,
+"end": 548.0,
+"text": "The curve may rise very slowly, and the highest point is termed the end-tidal carbon dioxide tension."
+},
+{
+"start": 548.0,
+"end": 557.0,
+"text": "It represents the final portion of gas involved in gas exchange in the alveoli. This plateau phase is phase three."
+},
+{
+"start": 557.0,
+"end": 568.0,
+"text": "Then, inspiration starts again and the trace drops back down to the baseline. The sudden drop back down to the baseline is phase four."
+},
+{
+"start": 568.0,
+"end": 573.0,
+"text": "What additional features may be seen on the capnogram?"
+},
+{
+"start": 573.0,
+"end": 580.0,
+"text": "You may be asked to draw the capnogram with any of the additional features and describe what is the problem and why."
+},
+{
+"start": 580.0,
+"end": 586.0,
+"text": "Be able to easily identify the different waveforms and reproduce them with ease."
+},
+{
+"start": 586.0,
+"end": 596.0,
+"text": "A number of additional features may be seen on the capnogram. These can be normal or indicate problems with the patient or equipment."
+},
+{
+"start": 596.0,
+"end": 602.0,
+"text": "Regular, superimposed oscillations may be seen that correspond to the heartbeat."
+},
+{
+"start": 602.0,
+"end": 613.0,
+"text": "Small additional or superimposed waves may be observed which could represent the patient starting to breathe and inadequacy of neuromuscular blockade."
+},
+{
+"start": 613.0,
+"end": 624.0,
+"text": "A raised baseline indicates rebreathing and may indicate failure of a breathing system component such as a valve or exhausted soda line."
+},
+{
+"start": 624.0,
+"end": 628.0,
+"text": "Information may also be derived from the shape of the trace."
+},
+{
+"start": 628.0,
+"end": 641.0,
+"text": "A progressive rise instead of clear alveolar plateau can indicate obstruction to expiration such as in acute prongous spasm or in patients with chronic obstructive pulmonary disease."
+},
+{
+"start": 641.0,
+"end": 648.0,
+"text": "And this is due to uneven emptying of alveoli that have different time constants."
+},
+{
+"start": 648.0,
+"end": 653.0,
+"text": "What could cause an increased end tidal CO2?"
+},
+{
+"start": 653.0,
+"end": 666.0,
+"text": "An increased end tidal CO2 could be due to either decreased ventilation, increased production of CO2 or an increase in the inspired concentration of CO2."
+},
+{
+"start": 666.0,
+"end": 675.0,
+"text": "Decreased ventilation may be due to a low respiratory rate, a reduced tidal volume or an increased dead space in the breathing circuit."
+},
+{
+"start": 675.0,
+"end": 685.0,
+"text": "An increased calm dioxide production would occur in hypermetabolic states and may indicate malignant hyperparexia or severe fever."
+},
+{
+"start": 685.0,
+"end": 697.0,
+"text": "An increased inspired calm dioxide due to rebreathing may be due to exhausted soda line or an external source of added calm dioxide."
+},
+{
+"start": 697.0,
+"end": 702.0,
+"text": "What could cause a decreased end tidal CO2?"
+},
+{
+"start": 702.0,
+"end": 710.0,
+"text": "A decreased end tidal calm dioxide may occur gradually or suddenly and the likely causes for each event differ."
+},
+{
+"start": 710.0,
+"end": 726.0,
+"text": "A gradual decrease in end tidal calm dioxide could be attributed to increased alveolar ventilation, reduced calm dioxide production such as in hypothermia or a hypometabolic state, increased alveolar dead space or a sampling error."
+},
+{
+"start": 726.0,
+"end": 732.0,
+"text": "Increased alveolar dead space indicates there are ventilated alveoli not being perfused."
+},
+{
+"start": 732.0,
+"end": 743.0,
+"text": "The causes for this could be hypotension due to low cardiac output, pulmonary embolism or high peep during intermittent positive pressure ventilation."
+},
+{
+"start": 743.0,
+"end": 752.0,
+"text": "A sampling error could consist of water blocking the sampling line and inadequate tidal volume or air entrainment into the sample."
+},
+{
+"start": 752.0,
+"end": 761.0,
+"text": "A sudden or complete decrease in end tidal calm dioxide warns of a failure of ventilation or circulation."
+},
+{
+"start": 761.0,
+"end": 768.0,
+"text": "Ventilation failure could occur due to a blockage or disconnection of the equipment or endotracheal tube displacement."
+},
+{
+"start": 768.0,
+"end": 777.0,
+"text": "Circulation failure may occur due to cardiac arrest or pump failure for another reason such as a massive myocardial infarction."
+},
+{
+"start": 777.0,
+"end": 787.0,
+"text": "A massive pulmonary embolus or embolus of another origin would cause loss of lung perfusion and therefore a loss of end tidal calm dioxide."
+},
+{
+"start": 787.0,
+"end": 795.0,
+"text": "This could be complete if the embolism was catastrophic or to a lesser degree if some of the lung remained perfused."
+},
+{
+"start": 795.0,
+"end": 801.0,
+"text": "End tidal calm dioxide will be absent in cases of esophageal intubation."
+},
+{
+"start": 801.0,
+"end": 812.0,
+"text": "It is said that if carbonated drinks have been ingested up to six waveforms of end tidal calm dark side may be seen in the presence of esophageal intubation."
+},
+{
+"start": 812.0,
+"end": 825.0,
+"text": "Therefore following intubation, capnography recorded for more than six breaths is the gold standard confirmation of endotracheal placement of an endotracheal tube."
+},
+{
+"start": 825.0,
+"end": 836.0,
+"text": "Explain the causes between the difference in measured end tidal CO2, alveolar CO2 and arterial partial pressures of CO2."
+},
+{
+"start": 836.0,
+"end": 847.0,
+"text": "The end tidal calm dioxide in normal lungs is 0.5 to 0.8 kilopascals less than the arterial plateau pressure of calm dioxide."
+},
+{
+"start": 847.0,
+"end": 851.0,
+"text": "This difference is increased in patients with mismatched ventilation perfusion."
+},
+{
+"start": 851.0,
+"end": 858.0,
+"text": "In such cases the end tidal calm dark side may grossly underestimate the arterial calm dark side."
+},
+{
+"start": 858.0,
+"end": 874.0,
+"text": "The partial pressure of alveolar calm dark side is less than arterial calm dark side because the blood from unventilated alveoli and lung parenchima with high calm dark side tension mixes with the blood from ventilated alveoli,"
+},
+{
+"start": 874.0,
+"end": 879.0,
+"text": "bringing the overall CO2 tension in arterial blood up."
+},
+{
+"start": 879.0,
+"end": 894.0,
+"text": "The end tidal calm dark side is lower than the alveolar calm dark side due to the dilution of alveolar gases with dead space gas and gas from under-perfused alveoli, which don't necessarily contain calm dark side."
+},
+{
+"start": 894.0,
+"end": 900.0,
+"text": "These differences account for the end tidal to arterial calm dark side difference."
+}
+]

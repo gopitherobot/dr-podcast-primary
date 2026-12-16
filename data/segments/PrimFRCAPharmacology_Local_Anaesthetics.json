@@ -1,0 +1,1347 @@
+[
+{
+"start": 0.0,
+"end": 6.8,
+"text": "Local Anesthetics"
+},
+{
+"start": 6.8,
+"end": 10.44,
+"text": "This topic is common in the exam and you will be expected to have a thorough knowledge"
+},
+{
+"start": 10.44,
+"end": 15.52,
+"text": "of the main local anesthetic agents, their mode of action, pharmacological properties"
+},
+{
+"start": 15.52,
+"end": 19.0,
+"text": "and side effects."
+},
+{
+"start": 19.0,
+"end": 23.72,
+"text": "What are the main classes of local anesthetics?"
+},
+{
+"start": 23.72,
+"end": 27.52,
+"text": "Define and Classify"
+},
+{
+"start": 27.52,
+"end": 32.48,
+"text": "Anesthetic drugs are compounds which produce temporary blockade of neuronal transmission"
+},
+{
+"start": 32.48,
+"end": 35.68,
+"text": "when applied to a nerve fibre."
+},
+{
+"start": 35.68,
+"end": 41.72,
+"text": "They are classified in two main groups, the amides and the esters."
+},
+{
+"start": 41.72,
+"end": 49.24,
+"text": "Both groups consist of a lipophilic aromatic ring, a link and a hydrophilic amine."
+},
+{
+"start": 49.24,
+"end": 55.32,
+"text": "You should be able to draw the basic structure of esters and amides and explain the difference."
+},
+{
+"start": 55.32,
+"end": 59.4,
+"text": "It would be advisable to be able to draw the basic structures of the commonly used local"
+},
+{
+"start": 59.4,
+"end": 64.4,
+"text": "anesthetic agents as this could also be asked."
+},
+{
+"start": 64.4,
+"end": 69.24,
+"text": "Give examples of each class of local anesthetic."
+},
+{
+"start": 69.24,
+"end": 77.92,
+"text": "Amides include lidocaine, prylocaine, bupivocaine, levobupivocaine and rupivocaine."
+},
+{
+"start": 77.92,
+"end": 81.0,
+"text": "This is the most commonly used group."
+},
+{
+"start": 81.0,
+"end": 86.32,
+"text": "These include cocaine, prokaine and amethicane."
+},
+{
+"start": 86.32,
+"end": 91.64,
+"text": "What are the differences between esters and amides?"
+},
+{
+"start": 91.64,
+"end": 96.56,
+"text": "The differences between esters and amides can be divided into structural and functional"
+},
+{
+"start": 96.56,
+"end": 97.92,
+"text": "differences."
+},
+{
+"start": 97.92,
+"end": 102.88,
+"text": "The structural differences are the chemistry of the link between the aromatic ring and"
+},
+{
+"start": 102.88,
+"end": 105.0,
+"text": "the amine."
+},
+{
+"start": 105.0,
+"end": 115.96,
+"text": "Amides have an O, single bond CO link or amides have an NH, single bond CO link."
+},
+{
+"start": 115.96,
+"end": 121.04,
+"text": "The functional differences include their stability and solution, esters are relatively unstable"
+},
+{
+"start": 121.04,
+"end": 126.24,
+"text": "in solution whereas amides remain stable for up to two years."
+},
+{
+"start": 126.24,
+"end": 129.72,
+"text": "They have different pharmacokinetic properties."
+},
+{
+"start": 129.72,
+"end": 134.52,
+"text": "Distribution varies as esters are minimally protein bound whereas amides are more extensively"
+},
+{
+"start": 134.52,
+"end": 137.4,
+"text": "bound in the plasma."
+},
+{
+"start": 137.4,
+"end": 142.88,
+"text": "Metabolism differs as esters are rapidly hydrolyzed by plasma colon esterases to inactive compounds"
+},
+{
+"start": 142.88,
+"end": 148.12,
+"text": "resulting in a short elimination half-life."
+},
+{
+"start": 148.12,
+"end": 152.68,
+"text": "Amides are metabolized more slowly in the liver by amideases."
+},
+{
+"start": 152.68,
+"end": 157.16,
+"text": "Therefore, they may accumulate in hepatic dysfunction."
+},
+{
+"start": 157.16,
+"end": 162.0,
+"text": "Esters have a higher incidence of allergy which is associated with one of the metabolites"
+},
+{
+"start": 162.0,
+"end": 166.0,
+"text": "para amino benzoate."
+},
+{
+"start": 166.0,
+"end": 170.32,
+"text": "How do local anesthetics work?"
+},
+{
+"start": 170.32,
+"end": 175.64,
+"text": "Local anesthetics work by entering the neuron and blocking inward sodium current at the voltage"
+},
+{
+"start": 175.64,
+"end": 179.58,
+"text": "gated sodium channels in the cell membrane."
+},
+{
+"start": 179.58,
+"end": 185.2,
+"text": "This prevents depolarization and therefore stops action potential propagation."
+},
+{
+"start": 185.2,
+"end": 190.72,
+"text": "They have higher affinity for sodium channels in the open or inactivated state as opposed"
+},
+{
+"start": 190.72,
+"end": 192.6,
+"text": "to the resting state."
+},
+{
+"start": 192.6,
+"end": 197.32,
+"text": "They block the sodium channels from inside of the neuron."
+},
+{
+"start": 197.32,
+"end": 202.28,
+"text": "Local anesthetics are weak bases and are mostly ionized at neutral pH because their pKa is"
+},
+{
+"start": 202.28,
+"end": 204.32,
+"text": "above 7.4."
+},
+{
+"start": 204.32,
+"end": 209.96,
+"text": "The unionized proportion depends upon the pKa of the particular agent."
+},
+{
+"start": 209.96,
+"end": 213.96,
+"text": "The unionized portion of the local anesthetic is lipid soluble."
+},
+{
+"start": 213.96,
+"end": 218.36,
+"text": "This means the unionized portion is free to diffuse through the phospholipid membrane"
+},
+{
+"start": 218.36,
+"end": 219.88,
+"text": "of the neuron."
+},
+{
+"start": 219.88,
+"end": 224.6,
+"text": "As in the axoplasm of the neuron, they are protonated and are preferentially attracted"
+},
+{
+"start": 224.6,
+"end": 226.96,
+"text": "to open sodium channels."
+},
+{
+"start": 226.96,
+"end": 231.52,
+"text": "It is in the ionized form they bind to the internal aspect of the sodium channel and"
+},
+{
+"start": 231.52,
+"end": 233.08,
+"text": "block it."
+},
+{
+"start": 233.08,
+"end": 239.0,
+"text": "It is also postulated that the unionized drug injected into the body dissolves in the phospholipid"
+},
+{
+"start": 239.0,
+"end": 241.88,
+"text": "membrane causing the membrane to swell."
+},
+{
+"start": 241.88,
+"end": 247.52,
+"text": "This then results in inactivation of the sodium channel."
+},
+{
+"start": 247.52,
+"end": 251.36,
+"text": "Notice his pKa."
+},
+{
+"start": 251.36,
+"end": 256.08,
+"text": "It is almost inevitable you will be asked about pKa if the topic of local anesthetics"
+},
+{
+"start": 256.08,
+"end": 257.48,
+"text": "is asked."
+},
+{
+"start": 257.48,
+"end": 263.44,
+"text": "Make sure you understand it well and you are able to explain it clearly."
+},
+{
+"start": 263.44,
+"end": 266.76,
+"text": "pKa is the disassociation constant."
+},
+{
+"start": 266.76,
+"end": 273.88,
+"text": "It is the pH at which 50% of molecules are ionized and 50% are unionized."
+},
+{
+"start": 273.88,
+"end": 280.84,
+"text": "In other words, there is equilibrium between the ionized and unionized drug molecules."
+},
+{
+"start": 280.84,
+"end": 286.12,
+"text": "The pKa is not related to whether the drug itself is an acid or a base but is simply"
+},
+{
+"start": 286.12,
+"end": 290.0,
+"text": "determined by the molecular structure of that drug."
+},
+{
+"start": 290.0,
+"end": 296.68,
+"text": "The Henderson-Hasselbalch equation allows us to calculate the ratio of the two states."
+},
+{
+"start": 296.68,
+"end": 302.08,
+"text": "Although the pKa isn't related to whether a drug is an acid or a base, it is important"
+},
+{
+"start": 302.08,
+"end": 306.24,
+"text": "to know which drugs are acids and which are bases."
+},
+{
+"start": 306.24,
+"end": 313.32,
+"text": "This is because an acid is more unionized at pH below its pKa and more ionized at pH"
+},
+{
+"start": 313.32,
+"end": 316.4,
+"text": "above its pKa."
+},
+{
+"start": 316.4,
+"end": 323.32,
+"text": "Bases on the other hand are more ionized at pH below their pKa and more unionized at pH"
+},
+{
+"start": 323.32,
+"end": 327.2,
+"text": "above their pKa."
+},
+{
+"start": 327.2,
+"end": 332.08,
+"text": "What is the Henderson-Hasselbalch equation?"
+},
+{
+"start": 332.08,
+"end": 339.76,
+"text": "The Henderson-Hasselbalch equation describes the relationship between pH, pKa and the concentration"
+},
+{
+"start": 339.76,
+"end": 344.52,
+"text": "of ionized or unionized acid or base."
+},
+{
+"start": 344.52,
+"end": 352.32,
+"text": "The Henderson-Hasselbalch equation can be written by saying pH is equal to pKa plus the log of"
+},
+{
+"start": 352.32,
+"end": 357.72,
+"text": "acid concentration over base concentration."
+},
+{
+"start": 357.72,
+"end": 363.2,
+"text": "Why is it important to know the pKa of drugs?"
+},
+{
+"start": 363.2,
+"end": 368.36,
+"text": "Depending on the individual drug, they need to be in either their ionized or their unionized"
+},
+{
+"start": 368.36,
+"end": 371.24,
+"text": "form to execute their action."
+},
+{
+"start": 371.24,
+"end": 376.88,
+"text": "By knowing the pKa of the drug, it is possible to know how ionized it will be at physiological"
+},
+{
+"start": 376.88,
+"end": 381.8,
+"text": "pH and hence how quickly it will be able to work."
+},
+{
+"start": 381.8,
+"end": 388.36,
+"text": "For example, aspirin is an acid and has a pKa of 3.0."
+},
+{
+"start": 388.36,
+"end": 394.3,
+"text": "It is almost entirely unionized in the stomach where the pH is very acidic and therefore"
+},
+{
+"start": 394.3,
+"end": 396.36,
+"text": "it is absorbed quickly."
+},
+{
+"start": 396.36,
+"end": 401.72,
+"text": "However, once it enters the bloodstream where the pH is much higher, it quickly becomes"
+},
+{
+"start": 401.72,
+"end": 405.0,
+"text": "almost entirely ionized."
+},
+{
+"start": 405.0,
+"end": 408.4,
+"text": "We need to know the pKa of local anesthetic agents."
+},
+{
+"start": 408.4,
+"end": 414.44,
+"text": "Lidocaine has a pKa of 7.9 and bupivocaine 8.1."
+},
+{
+"start": 414.44,
+"end": 417.2,
+"text": "Both are bases."
+},
+{
+"start": 417.2,
+"end": 425.2,
+"text": "Lidocaine is 75% ionized at physiological pH, while bupivocaine is 86% ionized."
+},
+{
+"start": 425.2,
+"end": 430.46,
+"text": "Since it is the unionized portion of the drug which enters the cells, lidocaine is more"
+},
+{
+"start": 430.46,
+"end": 435.14,
+"text": "able to get into the nerve cells, which explains why lidocaine has a faster onset"
+},
+{
+"start": 435.14,
+"end": 437.18,
+"text": "of action than bupivocaine."
+},
+{
+"start": 437.18,
+"end": 444.06,
+"text": "It is also why local anesthetics are not effective when locally infiltrated around abscesses."
+},
+{
+"start": 444.06,
+"end": 449.58,
+"text": "Abscesses contain acidic matter and the local anesthetic is therefore almost completely ionized"
+},
+{
+"start": 449.58,
+"end": 451.54,
+"text": "in this fluid."
+},
+{
+"start": 451.54,
+"end": 456.94,
+"text": "Another example which is relevant to anesthetic practice is thiopentone."
+},
+{
+"start": 456.94,
+"end": 462.1,
+"text": "Thiopentone is an acidic drug and has a pKa of 7.6."
+},
+{
+"start": 462.1,
+"end": 469.58,
+"text": "When a patient is acidotic, the proportion of anionized drug in the bloodstream increases."
+},
+{
+"start": 469.58,
+"end": 474.34,
+"text": "Since it is the unionized portion which enters the brain, the amount of thiopentone needed"
+},
+{
+"start": 474.34,
+"end": 478.66,
+"text": "to induce anesthesia is reduced."
+},
+{
+"start": 478.66,
+"end": 482.9,
+"text": "What is ion trapping?"
+},
+{
+"start": 482.9,
+"end": 489.78,
+"text": "Ion trapping can occur during forced diuresis, which is sometimes used to treat overdoses."
+},
+{
+"start": 489.78,
+"end": 495.62,
+"text": "Urinary pH is manipulated to make the drug that you are trying to excrete become more ionized."
+},
+{
+"start": 495.62,
+"end": 499.22,
+"text": "This stops it from diffusing back into the bloodstream."
+},
+{
+"start": 499.22,
+"end": 505.22,
+"text": "An example of this is the forced alkaline diuresis used in salicylate poisoning."
+},
+{
+"start": 505.22,
+"end": 511.58,
+"text": "Urin is alkalinized by giving an intravenous sodium bicarbonate solution."
+},
+{
+"start": 511.58,
+"end": 516.22,
+"text": "What is the significance of lipid solubility?"
+},
+{
+"start": 516.22,
+"end": 519.82,
+"text": "Lipid solubility is closely related to potency."
+},
+{
+"start": 519.82,
+"end": 523.62,
+"text": "The more lipid soluble, the more potent the agent."
+},
+{
+"start": 523.62,
+"end": 530.18,
+"text": "However, in vivo, there are many other factors influencing potency, such as tissue distribution"
+},
+{
+"start": 530.18,
+"end": 535.54,
+"text": "and vasodilatation, which influence the amount of local anesthetic available for action at"
+},
+{
+"start": 535.54,
+"end": 538.98,
+"text": "the nerve cell membrane."
+},
+{
+"start": 538.98,
+"end": 544.1,
+"text": "What is the significance of protein binding?"
+},
+{
+"start": 544.1,
+"end": 548.7,
+"text": "Protein binding is associated with the duration of action of local anesthetics."
+},
+{
+"start": 548.7,
+"end": 553.3,
+"text": "Highly protein-bound agents have a longer duration of action than those with limited"
+},
+{
+"start": 553.3,
+"end": 555.62,
+"text": "protein binding."
+},
+{
+"start": 555.62,
+"end": 561.26,
+"text": "Duration of action is also influenced by vasodilatation, as is the drug's potency."
+},
+{
+"start": 561.26,
+"end": 567.7,
+"text": "Generally, local anesthetics cause vasodilatation in low concentrations and vasoconstriction"
+},
+{
+"start": 567.7,
+"end": 570.46,
+"text": "in high concentrations."
+},
+{
+"start": 570.46,
+"end": 578.42,
+"text": "Cocaine is the exception to this rule, as it produces vasoconstriction in all concentrations."
+},
+{
+"start": 578.42,
+"end": 581.98,
+"text": "Compare and contrast bupivacane and lidocaine."
+},
+{
+"start": 581.98,
+"end": 586.02,
+"text": "How does repivacane compare?"
+},
+{
+"start": 586.02,
+"end": 590.74,
+"text": "If you can draw the chemical structures of the agents in question, then do so to help describe"
+},
+{
+"start": 590.74,
+"end": 596.26,
+"text": "the structural differences between the agents."
+},
+{
+"start": 596.26,
+"end": 600.38,
+"text": "Bupivacane and lidocaine are both amide local anesthetics."
+},
+{
+"start": 600.38,
+"end": 602.58,
+"text": "bupivacane is more potent than lidocaine."
+},
+{
+"start": 602.58,
+"end": 609.38,
+"text": "The relative lipid solubility of bupivacane is 1000, compared to 150 for lidocaine."
+},
+{
+"start": 609.38,
+"end": 612.1,
+"text": "This represents its greater potency."
+},
+{
+"start": 612.1,
+"end": 618.18,
+"text": "The toxic dose of bupivacane is 2mg per kilogram, with or without adrenaline."
+},
+{
+"start": 618.18,
+"end": 625.02,
+"text": "And the toxic plasma concentration is anything greater than 1.5mg per mil."
+},
+{
+"start": 625.02,
+"end": 631.26,
+"text": "The toxic dose of lidocaine is 3mg per kilogram without adrenaline, and 7mg per kilogram"
+},
+{
+"start": 631.26,
+"end": 632.86,
+"text": "with adrenaline."
+},
+{
+"start": 632.86,
+"end": 637.34,
+"text": "And the toxic plasma levels are greater than 5mg per mil."
+},
+{
+"start": 637.34,
+"end": 641.46,
+"text": "The duration of action of bupivacane is longer than that of lidocaine."
+},
+{
+"start": 641.46,
+"end": 646.58,
+"text": "This is explained by the difference in plasma protein binding between the drugs."
+},
+{
+"start": 646.58,
+"end": 651.14,
+"text": "The higher the protein binding, the longer the duration of action."
+},
+{
+"start": 651.14,
+"end": 657.66,
+"text": "Bupivacane is 95% protein bound, compared to lidocaine which is 70% protein bound."
+},
+{
+"start": 657.66,
+"end": 663.82,
+"text": "The elimination half life is also shorter in lidocaine, at 100 minutes, compared to 160"
+},
+{
+"start": 663.82,
+"end": 666.58,
+"text": "minutes for bupivacane."
+},
+{
+"start": 666.58,
+"end": 670.02,
+"text": "The onset of action is quicker for lidocaine than bupivacane."
+},
+{
+"start": 670.02,
+"end": 672.94,
+"text": "This property is reflected by the pKa."
+},
+{
+"start": 672.94,
+"end": 680.34,
+"text": "The pKa of lidocaine is 7.9, leaving 25% unionized at physiological pH."
+},
+{
+"start": 680.34,
+"end": 687.1,
+"text": "Compared to bupivacane, which has a pKa of 8.1, leaving only 15% unionized at physiological"
+},
+{
+"start": 687.1,
+"end": 688.86,
+"text": "pH."
+},
+{
+"start": 688.86,
+"end": 693.86,
+"text": "This means more lidocaine is unionized to diffuse into the neuron and block the sodium"
+},
+{
+"start": 693.86,
+"end": 696.42,
+"text": "channels."
+},
+{
+"start": 696.42,
+"end": 699.66,
+"text": "Ropivacane is another amide local anesthetic."
+},
+{
+"start": 699.66,
+"end": 704.46,
+"text": "It is structurally different with a propyl group on its piperidine nitrogen, instead"
+},
+{
+"start": 704.46,
+"end": 707.06,
+"text": "of the butyl group in bupivacane."
+},
+{
+"start": 707.06,
+"end": 712.22,
+"text": "It is present as the pure S enantiomer, compared to bupivacane, which is a racemic mixture"
+},
+{
+"start": 712.22,
+"end": 715.78,
+"text": "of the S and R enantiomer."
+},
+{
+"start": 715.78,
+"end": 720.1,
+"text": "Ropivacane has a slightly reduced potency when compared to that of bupivacane, as its"
+},
+{
+"start": 720.1,
+"end": 725.7,
+"text": "lipid solubility is lower than that of bupivacane, but higher than that of lidocaine."
+},
+{
+"start": 725.7,
+"end": 730.5,
+"text": "It has a slower onset of action than lidocaine, similar to that of bupivacane."
+},
+{
+"start": 730.5,
+"end": 735.86,
+"text": "The lower lipid solubility of ropivacane, compared to bupivacane, results in slower penetration"
+},
+{
+"start": 735.86,
+"end": 742.7,
+"text": "of larger myelinated motor nerve fibres, producing a more discriminative block."
+},
+{
+"start": 742.7,
+"end": 748.98,
+"text": "This means ropivacane should produce a slower onset, shorter duration and less dense motor"
+},
+{
+"start": 748.98,
+"end": 751.5,
+"text": "block, compared to bupivacane."
+},
+{
+"start": 751.5,
+"end": 756.5,
+"text": "All other pharmacological properties of ropivacane, as similar to those of bupivacane, except"
+},
+{
+"start": 756.5,
+"end": 759.9,
+"text": "its toxic plasma concentration."
+},
+{
+"start": 759.9,
+"end": 764.94,
+"text": "Ropivacane is much less cardiotoxic and has a toxic plasma concentration of greater than"
+},
+{
+"start": 764.94,
+"end": 771.02,
+"text": "4 micrograms per mil, compared with 1.5 micrograms per mil for bupivacane."
+},
+{
+"start": 771.02,
+"end": 775.9,
+"text": "The dose of ropivacane is 3 milligrams per kilogram, compared to 2 milligrams per kilogram"
+},
+{
+"start": 775.9,
+"end": 779.22,
+"text": "for bupivacane."
+},
+{
+"start": 779.22,
+"end": 786.46,
+"text": "Tell me more about the cardiac effects of lidocaine, bupivacane and ropivacane."
+},
+{
+"start": 786.46,
+"end": 791.74,
+"text": "Both bupivacane and lidocaine block sodium channels and cause phase naught of the cardiac"
+},
+{
+"start": 791.74,
+"end": 797.02,
+"text": "action potential to increase more slowly, delaying the arrival at the threshold potential"
+},
+{
+"start": 797.02,
+"end": 799.54,
+"text": "for spontaneous depolarization."
+},
+{
+"start": 799.54,
+"end": 802.9,
+"text": "They also prolong the refractory period."
+},
+{
+"start": 802.9,
+"end": 807.78,
+"text": "Both drugs also depress the myocardium, bupivacane more so."
+},
+{
+"start": 807.78,
+"end": 812.38,
+"text": "They increase PR and QRS intervals."
+},
+{
+"start": 812.38,
+"end": 817.42,
+"text": "Bupivacane causes persistent depression of the myocardium and pacemaker cells, as it takes"
+},
+{
+"start": 817.42,
+"end": 823.3,
+"text": "roughly 10 times longer to diffuse away from the sodium channels, compared with lidocaine."
+},
+{
+"start": 823.3,
+"end": 827.5,
+"text": "This can lead to arrhythmias and ventricular fibrillation."
+},
+{
+"start": 827.5,
+"end": 833.02,
+"text": "Calcium and potassium channel disruption may also occur, leading to arrhythmias."
+},
+{
+"start": 833.02,
+"end": 837.78,
+"text": "Ropivacane differs structurally to bupivacane, and it dissociates more rapidly from the cardiac"
+},
+{
+"start": 837.78,
+"end": 845.7,
+"text": "sodium channels, producing less myocardial depression, therefore less toxicity than bupivacane."
+},
+{
+"start": 845.7,
+"end": 851.5,
+"text": "Why do local anesthetics not work in infected tissues?"
+},
+{
+"start": 851.5,
+"end": 857.5,
+"text": "Local anesthetics are relatively ineffective in infected tissues because of the acid environment."
+},
+{
+"start": 857.5,
+"end": 863.02,
+"text": "The low pH of infected tissues further reduces the unionized fragment of local anesthetics"
+},
+{
+"start": 863.02,
+"end": 866.34,
+"text": "available to diffuse across the lipid membrane."
+},
+{
+"start": 866.34,
+"end": 872.22,
+"text": "In addition, the inflammation in infected tissue causes vasodilatation, and the increased"
+},
+{
+"start": 872.22,
+"end": 878.38,
+"text": "blood supply results in faster removal of local anesthetic from the site."
+},
+{
+"start": 883.78,
+"end": 890.66,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 890.66,
+"end": 898.02,
+"text": "What are the concentrations of local anesthetics used in spinal and epidural anesthetics?"
+},
+{
+"start": 898.02,
+"end": 903.22,
+"text": "Epidural anesthetic concentrations used in spinal and epidural anesthesia vary."
+},
+{
+"start": 903.22,
+"end": 910.5,
+"text": "Generally, in spinal anesthetics, 0.5% bupivacane is used as a dense block is required."
+},
+{
+"start": 910.5,
+"end": 915.42,
+"text": "Epidural anesthetics, particularly in labour, require analgesia, but motor block is not"
+},
+{
+"start": 915.42,
+"end": 920.7,
+"text": "required or wanted, therefore the concentrations used are lower."
+},
+{
+"start": 920.7,
+"end": 926.22,
+"text": "Common practice is to use a 0.1% bupivacane infusion to achieve this."
+},
+{
+"start": 926.22,
+"end": 932.78,
+"text": "Prior concentrations can be used if analgesia is inadequate, for example 0.25% bupivacane,"
+},
+{
+"start": 932.78,
+"end": 938.62,
+"text": "or if epidural top-up is required for cesarean section, a dense block is needed, and 0.5%"
+},
+{
+"start": 938.62,
+"end": 945.5,
+"text": "bupivacane, or 1% lignicane, are commonly used in doses up to 20 mils."
+},
+{
+"start": 945.5,
+"end": 949.42,
+"text": "What is heavy marcane?"
+},
+{
+"start": 949.42,
+"end": 954.7,
+"text": "Heavy marcane is bupivacane in solution with glucose 80mg per mil."
+},
+{
+"start": 954.7,
+"end": 960.42,
+"text": "The glucose is added for subarachnoid blocks to increase the predictability of the blocks."
+},
+{
+"start": 960.42,
+"end": 965.98,
+"text": "The glucose increases the density of the solution, above that of CSF, so gravity can be used"
+},
+{
+"start": 965.98,
+"end": 970.74,
+"text": "to reliably manipulate the level of the block."
+},
+{
+"start": 970.74,
+"end": 978.78,
+"text": "What are the maximum doses of the commonly used local anesthetics with and without adrenaline?"
+},
+{
+"start": 978.78,
+"end": 983.7,
+"text": "Maximum or toxic doses should be used as a guide to the maximum amount of local anesthetic"
+},
+{
+"start": 983.7,
+"end": 986.02,
+"text": "you can administer to a patient."
+},
+{
+"start": 986.02,
+"end": 991.54,
+"text": "However, because the absorption of local anesthetic varies depending on the site of injection,"
+},
+{
+"start": 991.54,
+"end": 998.62,
+"text": "the agent used and the presence of vasoconstrictors, the toxic dose is unhelpful without regard"
+},
+{
+"start": 998.62,
+"end": 1000.82,
+"text": "to the site of administration."
+},
+{
+"start": 1000.82,
+"end": 1007.18,
+"text": "For example, the maximum dose for lignicane is 3mg per kilogram without adrenaline."
+},
+{
+"start": 1007.18,
+"end": 1013.94,
+"text": "So for a 70kg person using a 1% solution which contains 10mg per mil, you could use"
+},
+{
+"start": 1013.94,
+"end": 1016.42,
+"text": "a maximum of 28 mils."
+},
+{
+"start": 1016.42,
+"end": 1022.42,
+"text": "However, if less than 10mg or 1 mil of the solution was to be inadvertently injected"
+},
+{
+"start": 1022.42,
+"end": 1028.62,
+"text": "into the carotid or vertebral artery, it could cause high levels in the brain and coma, apnea"
+},
+{
+"start": 1028.62,
+"end": 1031.18,
+"text": "and cardiac arrest."
+},
+{
+"start": 1031.18,
+"end": 1036.1,
+"text": "Nevertheless, in practice we use the maximum doses as a guide."
+},
+{
+"start": 1036.1,
+"end": 1041.82,
+"text": "For lignicane, they are 3mg per kilogram without adrenaline and 7mg per kilogram with"
+},
+{
+"start": 1041.82,
+"end": 1042.82,
+"text": "adrenaline."
+},
+{
+"start": 1042.82,
+"end": 1050.78,
+"text": "Be a pivacane, 2mg per kilogram with or without adrenaline, repivacane, 3mg per kilogram with"
+},
+{
+"start": 1050.78,
+"end": 1057.9,
+"text": "or without adrenaline, prylocane, 6mg per kilogram without adrenaline and 9mg per kilogram with"
+},
+{
+"start": 1057.9,
+"end": 1060.5,
+"text": "adrenaline."
+},
+{
+"start": 1060.5,
+"end": 1065.26,
+"text": "What are the features of local anesthetic toxicity?"
+},
+{
+"start": 1065.26,
+"end": 1069.22,
+"text": "The features are dependent on the plasma levels of the local anesthetic."
+},
+{
+"start": 1069.22,
+"end": 1074.06,
+"text": "They are divided into neurological and cardiac features."
+},
+{
+"start": 1074.06,
+"end": 1076.7,
+"text": "Neurological features generally occur first."
+},
+{
+"start": 1076.7,
+"end": 1082.82,
+"text": "Initially, the patient may complain of tingling around the lips and parasthesia, light-headedness"
+},
+{
+"start": 1082.82,
+"end": 1084.3,
+"text": "and dizziness."
+},
+{
+"start": 1084.3,
+"end": 1089.46,
+"text": "They may have visual or auditory disturbances such as blurred vision or tinnitus."
+},
+{
+"start": 1089.46,
+"end": 1094.94,
+"text": "They may become disorientated and confused, shivering, twitching and tremors may occur"
+},
+{
+"start": 1094.94,
+"end": 1101.82,
+"text": "and as CNS levels increase, grand mal convulsions and coma may develop."
+},
+{
+"start": 1101.82,
+"end": 1107.74,
+"text": "Cardiac dysrhythmias occur and may culminate in ventricular fibrillation."
+},
+{
+"start": 1107.74,
+"end": 1113.9,
+"text": "What factors can predispose the patient to local anesthetic toxicity?"
+},
+{
+"start": 1113.9,
+"end": 1118.94,
+"text": "Many factors can predispose to toxicity and these should always be considered."
+},
+{
+"start": 1118.94,
+"end": 1122.78,
+"text": "The vascularity of the area of injection should be considered."
+},
+{
+"start": 1122.78,
+"end": 1127.42,
+"text": "All vascular areas will result in a higher absorption of drug into the circulation, so"
+},
+{
+"start": 1127.42,
+"end": 1130.14,
+"text": "higher risk of toxicity."
+},
+{
+"start": 1130.14,
+"end": 1136.3,
+"text": "Blocks such as intercostals, pariservical, cordals and epidurals are higher risk."
+},
+{
+"start": 1136.3,
+"end": 1141.82,
+"text": "The presence of other tissues such as adipose tissue, which may bind to the local anesthetic,"
+},
+{
+"start": 1141.82,
+"end": 1145.46,
+"text": "will reduce the risk of systemic absorption."
+},
+{
+"start": 1145.46,
+"end": 1151.72,
+"text": "The drug used and its dose have obvious implications on the likelihood of toxicity."
+},
+{
+"start": 1151.72,
+"end": 1157.32,
+"text": "It is shown that the peak level and rate of rise are important factors in causing toxicity,"
+},
+{
+"start": 1157.32,
+"end": 1162.06,
+"text": "so not only the total dose administered, but the more concentrated solutions have a higher"
+},
+{
+"start": 1162.06,
+"end": 1167.4,
+"text": "rate of risk and higher peak levels than a more dilute solution containing the same total"
+},
+{
+"start": 1167.4,
+"end": 1169.12,
+"text": "dose."
+},
+{
+"start": 1169.12,
+"end": 1173.74,
+"text": "The concurrent use of vasoconstrictors can reduce the systemic absorption and maximum"
+},
+{
+"start": 1173.74,
+"end": 1178.92,
+"text": "blood concentrations and therefore the risk of toxicity."
+},
+{
+"start": 1178.92,
+"end": 1183.88,
+"text": "Exidosis and hypoxia causing a low pH can increase the chance of toxicity as the protein"
+},
+{
+"start": 1183.88,
+"end": 1188.32,
+"text": "binding decreases in such situations."
+},
+{
+"start": 1188.32,
+"end": 1192.76,
+"text": "How would you manage local anesthetic toxicity?"
+},
+{
+"start": 1192.76,
+"end": 1198.0,
+"text": "The initial management of local anesthetic toxicity would be the standard approach of airway,"
+},
+{
+"start": 1198.0,
+"end": 1204.0,
+"text": "breathing and circulatory management appropriate to the state of the patient."
+},
+{
+"start": 1204.0,
+"end": 1210.12,
+"text": "Anti-arithmic management of cardiac dysrhythmias includes anti-arithmic drugs as appropriate."
+},
+{
+"start": 1210.12,
+"end": 1215.48,
+"text": "Amiodarone is the drug of choice unless the patient is in VF when a DC shock is used in"
+},
+{
+"start": 1215.48,
+"end": 1218.84,
+"text": "accordance with ALS protocol."
+},
+{
+"start": 1218.84,
+"end": 1223.96,
+"text": "If bupivacane was the agent used, then resuscitation may be prolonged."
+},
+{
+"start": 1223.96,
+"end": 1229.0,
+"text": "Grand mal convulsions should be treated with an anti-convulsant such as diazepam, phenitone"
+},
+{
+"start": 1229.0,
+"end": 1230.88,
+"text": "or thiopentone."
+},
+{
+"start": 1230.88,
+"end": 1236.44,
+"text": "Intralipid, a lipid emulsion has been used successfully in case reports of local anesthetic toxicity"
+},
+{
+"start": 1236.44,
+"end": 1241.8,
+"text": "and should be administered early in all severe cases."
+},
+{
+"start": 1241.8,
+"end": 1245.0,
+"text": "What is EMLA?"
+},
+{
+"start": 1245.0,
+"end": 1248.36,
+"text": "EMLA stands for eutectic mixture of local anesthetic."
+},
+{
+"start": 1248.36,
+"end": 1253.4,
+"text": "A eutectic mixture is when two compounds mix to produce a substance that behaves with"
+},
+{
+"start": 1253.4,
+"end": 1256.28,
+"text": "a single set of characteristics."
+},
+{
+"start": 1256.28,
+"end": 1265.8,
+"text": "EMLA contains crystalline bases of 2.5% lidocaine and 2.5% prilocaine in a white oil water emulsion."
+},
+{
+"start": 1265.8,
+"end": 1271.0,
+"text": "It is presented as an emulsion containing 5 or 30 grams and applied to skin under a clear"
+},
+{
+"start": 1271.0,
+"end": 1275.32,
+"text": "plastic dressing for at least 60 minutes."
+},
+{
+"start": 1275.32,
+"end": 1281.2,
+"text": "It is used to anesthetize skin prior to cannulating, usually in pediatric practice and prior to harvesting"
+},
+{
+"start": 1281.2,
+"end": 1283.72,
+"text": "skin grafts."
+},
+{
+"start": 1283.72,
+"end": 1289.72,
+"text": "Intralipid should be avoided in methemoglobinemia or patients taking drugs that can induce methemoglobinemia"
+},
+{
+"start": 1289.72,
+"end": 1292.84,
+"text": "such as sulfonomides or phenitone."
+},
+{
+"start": 1292.84,
+"end": 1299.4,
+"text": "One of the metabolites of prilocaine is otoliodine which can cause methemoglobinemia."
+},
+{
+"start": 1299.4,
+"end": 1303.88,
+"text": "It should not be applied to mucous membranes because of rapid systemic absorption."
+},
+{
+"start": 1303.88,
+"end": 1309.04,
+"text": "Care is required when it is used in patients taking class 1 anti-arithmic drugs as toxic"
+},
+{
+"start": 1309.04,
+"end": 1311.76,
+"text": "effects can be additive and synergistic."
+}
+]

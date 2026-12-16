@@ -1,0 +1,742 @@
+[
+{
+"start": 0.0,
+"end": 10.92,
+"text": "Anticoagulants What are anticoagulants?"
+},
+{
+"start": 10.92,
+"end": 15.04,
+"text": "Anticoagulants are drugs that reduce or prevent coagulation by interfering with the process"
+},
+{
+"start": 15.04,
+"end": 18.56,
+"text": "of fibrin plug formation."
+},
+{
+"start": 18.56,
+"end": 23.12,
+"text": "How do you classify anticoagulants?"
+},
+{
+"start": 23.12,
+"end": 30.88,
+"text": "There are four main classes of anticoagulant, antiplatelet drugs, heparins, oral anticoagulants,"
+},
+{
+"start": 30.88,
+"end": 34.4,
+"text": "and fibrinilitic agents."
+},
+{
+"start": 34.4,
+"end": 38.84,
+"text": "What do you know about the structure of heparin?"
+},
+{
+"start": 38.84,
+"end": 44.8,
+"text": "This question comes up in the MCQs as well as in the viva."
+},
+{
+"start": 44.8,
+"end": 53.08,
+"text": "Heparin is an anionic mucopolysaccharide glycosaminoglycan organic acid containing sulfate residues."
+},
+{
+"start": 53.08,
+"end": 60.24,
+"text": "In the body heparin naturally occurs in the lungs, liver, mast cells and arterial walls."
+},
+{
+"start": 60.24,
+"end": 67.16,
+"text": "Unfractionated heparin has a molecular weight of 5,000 to 25,000 Dalton."
+},
+{
+"start": 67.16,
+"end": 70.52,
+"text": "How does heparin act?"
+},
+{
+"start": 70.52,
+"end": 75.6,
+"text": "Try to go through the physiology of coagulation before doing the anticoagulant drugs module"
+},
+{
+"start": 75.6,
+"end": 80.4,
+"text": "as this will help you understand the mechanism of action better."
+},
+{
+"start": 80.48,
+"end": 83.24,
+"text": "Heparin has four main effects."
+},
+{
+"start": 83.24,
+"end": 90.92,
+"text": "The first is inhibition of coagulation by enhancing the formation of antithrombin 3 thrombin complex."
+},
+{
+"start": 90.92,
+"end": 99.84,
+"text": "This leads to inhibition of factors 2A, 10A, 12A, 11A and 9A."
+},
+{
+"start": 99.84,
+"end": 103.52,
+"text": "The second is to inhibit platelet aggregation."
+},
+{
+"start": 103.52,
+"end": 108.92,
+"text": "The third is to encourage the release of lipoprotein lipase from tissues which reduces"
+},
+{
+"start": 108.92,
+"end": 115.28,
+"text": "plasma turbidity and the fourth to increase vascular permeability."
+},
+{
+"start": 115.28,
+"end": 118.88,
+"text": "What are the uses of heparin?"
+},
+{
+"start": 118.88,
+"end": 124.2,
+"text": "Heparin is used in the prophylaxis and treatment of DVT and pulmonary embolism, treatment of"
+},
+{
+"start": 124.2,
+"end": 130.44,
+"text": "unstable angina, treatment of critical peripheral arterial occlusion and to prime extracorporeal"
+},
+{
+"start": 130.44,
+"end": 134.08,
+"text": "circuits."
+},
+{
+"start": 134.08,
+"end": 137.68,
+"text": "How is heparin administered?"
+},
+{
+"start": 137.68,
+"end": 142.04,
+"text": "Heparin can be administered intravenously or subcutaneously."
+},
+{
+"start": 142.04,
+"end": 148.04,
+"text": "The typical adult dose for thromboprophylaxis is 5,000 international units, subcutaneously"
+},
+{
+"start": 148.04,
+"end": 149.96,
+"text": "8-12 hourly."
+},
+{
+"start": 149.96,
+"end": 156.06,
+"text": "For full anticoagulation as during cardiopulmonary bypass, the dose is 300 international units"
+},
+{
+"start": 156.06,
+"end": 159.76,
+"text": "per kilogram or 3 milligrams per kilogram."
+},
+{
+"start": 159.76,
+"end": 165.8,
+"text": "Heparin has an immediate effect and has a half-life of 40-90 minutes."
+},
+{
+"start": 165.8,
+"end": 168.4,
+"text": "What are low molecular weight heparins?"
+},
+{
+"start": 168.4,
+"end": 171.88,
+"text": "What are its advantages?"
+},
+{
+"start": 171.88,
+"end": 176.68,
+"text": "Low molecular weight heparins are fragments derived from depolymerization of heparin and"
+},
+{
+"start": 176.68,
+"end": 180.56,
+"text": "have a molecular weight of 2,000 to 8,000 Dalton."
+},
+{
+"start": 180.56,
+"end": 185.0,
+"text": "Compared with unfractionated heparin, low molecular weight heparins are more effective"
+},
+{
+"start": 185.0,
+"end": 190.84,
+"text": "in inhibiting factor 10A and less effective in potentiating antithrombin 3."
+},
+{
+"start": 190.84,
+"end": 194.68,
+"text": "Low molecular weight heparins are administered subcutaneously."
+},
+{
+"start": 194.68,
+"end": 199.92,
+"text": "The advantages of low molecular weight heparins include a single daily dose due to the longer"
+},
+{
+"start": 199.92,
+"end": 200.92,
+"text": "half-life."
+},
+{
+"start": 200.92,
+"end": 205.9,
+"text": "They require less monitoring and have less effect on platelets and reduce the risk of"
+},
+{
+"start": 205.9,
+"end": 208.24,
+"text": "heparin-induced thrombocytopenia."
+},
+{
+"start": 208.24,
+"end": 213.4,
+"text": "They also have a reduced affinity for one villa brand factor."
+},
+{
+"start": 219.56,
+"end": 225.92,
+"text": "it on amongst your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 225.92,
+"end": 229.84,
+"text": "How is heparin therapy monitored?"
+},
+{
+"start": 229.84,
+"end": 234.92,
+"text": "Heparin prolongs activated partial thromboplastin time and thrombin time."
+},
+{
+"start": 234.92,
+"end": 243.24,
+"text": "APTT measures the intrinsic system factors, factors 8, 9, 11 and 12, in addition to factors"
+},
+{
+"start": 243.24,
+"end": 248.2,
+"text": "in the common pathway 2, 10 and fibrinogen."
+},
+{
+"start": 248.2,
+"end": 252.88,
+"text": "In cardiopulmonary bypass, anticoagulation with heparin is monitored using the activated"
+},
+{
+"start": 252.88,
+"end": 254.96,
+"text": "clotting time."
+},
+{
+"start": 254.96,
+"end": 260.8,
+"text": "Low molecular weight heparins have a more predictable plasma level and do not need monitoring routinely."
+},
+{
+"start": 260.8,
+"end": 267.08,
+"text": "If necessary, factor 10A assay has to be done as APTT is not prolonged by low molecular weight"
+},
+{
+"start": 267.08,
+"end": 269.76,
+"text": "heparins."
+},
+{
+"start": 269.76,
+"end": 273.68,
+"text": "What are the side effects of heparin?"
+},
+{
+"start": 273.68,
+"end": 278.16,
+"text": "The most common and obvious side effect of heparin is hemorrhage."
+},
+{
+"start": 278.16,
+"end": 283.28,
+"text": "The side effects include heparin-induced thrombocytopenia, hypotension following a rapid"
+},
+{
+"start": 283.28,
+"end": 288.6,
+"text": "infusion, osteoporosis and alopecia."
+},
+{
+"start": 288.6,
+"end": 294.24,
+"text": "What do you understand by heparin-induced thrombocytopenia?"
+},
+{
+"start": 294.24,
+"end": 297.76,
+"text": "Heparin-induced thrombocytopenia may be of 2 types."
+},
+{
+"start": 297.76,
+"end": 303.68,
+"text": "Type 1 is a non-immune based thrombocytopenia which occurs within 4 days of starting therapy"
+},
+{
+"start": 303.68,
+"end": 307.04,
+"text": "and the platelet count returns to normal without stopping therapy."
+},
+{
+"start": 307.04,
+"end": 310.36,
+"text": "This is rarely of clinical significance."
+},
+{
+"start": 310.36,
+"end": 316.48,
+"text": "Type 2 is an immune mediated thrombocytopenia which is more severe, occurs 5-14 days after"
+},
+{
+"start": 316.48,
+"end": 321.8,
+"text": "starting therapy and half of these patients develop serious thrombosis and mortality is"
+},
+{
+"start": 321.8,
+"end": 324.76,
+"text": "high most commonly from PE."
+},
+{
+"start": 324.76,
+"end": 330.72,
+"text": "This is due to formation of a complex between heparin, platelet factor 4 and IgG causing"
+},
+{
+"start": 330.72,
+"end": 335.48,
+"text": "platelet aggregation and thrombosis."
+},
+{
+"start": 335.48,
+"end": 340.36,
+"text": "How is the effect of heparin reversed?"
+},
+{
+"start": 340.36,
+"end": 344.32,
+"text": "Protermine is used to reverse the anticoagulant effect of heparin."
+},
+{
+"start": 344.32,
+"end": 349.68,
+"text": "Protermine is a basic cationic protein obtained from the sperm of fish."
+},
+{
+"start": 349.68,
+"end": 354.84,
+"text": "One milligram reverses the effect of 100 international units of heparin."
+},
+{
+"start": 354.84,
+"end": 360.48,
+"text": "Protermine is not fully effective in reversing low molecular weight heparins."
+},
+{
+"start": 360.48,
+"end": 364.24,
+"text": "How does warfarin act?"
+},
+{
+"start": 364.24,
+"end": 368.76,
+"text": "Warfarin is an oral anticoagulant which is a derivative of kumarin."
+},
+{
+"start": 368.76,
+"end": 374.04,
+"text": "It acts by inhibiting the gamma carboxylation of vitamin K dependent clotting factors."
+},
+{
+"start": 374.04,
+"end": 382.4,
+"text": "Factors 2, 7, 9 and 10 and it prevents the return of vitamin K to its reduced form."
+},
+{
+"start": 382.4,
+"end": 386.72,
+"text": "Warfarin has no effect on the circulating clotting factors therefore takes up to 3 days"
+},
+{
+"start": 386.72,
+"end": 390.44,
+"text": "to exert its full effect."
+},
+{
+"start": 390.44,
+"end": 394.52,
+"text": "What are the side effects of warfarin?"
+},
+{
+"start": 394.52,
+"end": 402.28,
+"text": "Side effects of warfarin include hemorrhage, teratogenicity and drug interactions."
+},
+{
+"start": 402.28,
+"end": 406.64,
+"text": "What are some of the drug interactions of warfarin?"
+},
+{
+"start": 406.64,
+"end": 411.24,
+"text": "Other drugs that have anticoagulant effect such as non-steroidal anti-inflammatory drugs"
+},
+{
+"start": 411.24,
+"end": 414.88,
+"text": "and heparin potentiate the effect of warfarin."
+},
+{
+"start": 414.88,
+"end": 420.8,
+"text": "Early protein-bound drugs such as non-steroidal anti-inflammatories, oral hypoglycemic agents,"
+},
+{
+"start": 420.8,
+"end": 426.64,
+"text": "diuretics and amiodarone displace warfarin from the protein binding sites resulting in"
+},
+{
+"start": 426.64,
+"end": 430.56,
+"text": "a higher free drug level and potentiating its effect."
+},
+{
+"start": 430.56,
+"end": 435.84,
+"text": "Broad spectrum antibiotics, reduced vitamin K intake and semetidine also potentiate the"
+},
+{
+"start": 435.84,
+"end": 437.2,
+"text": "effect of warfarin."
+},
+{
+"start": 437.2,
+"end": 441.88,
+"text": "The effect of warfarin may be reduced by induction of hepatic enzymes by barbiturates"
+},
+{
+"start": 441.88,
+"end": 443.88,
+"text": "and phenytoin."
+},
+{
+"start": 443.88,
+"end": 448.2,
+"text": "Prothrogens increase the production of vitamin K dependent clotting factors and therefore"
+},
+{
+"start": 448.2,
+"end": 452.56,
+"text": "decrease the effectiveness of warfarin."
+},
+{
+"start": 452.56,
+"end": 456.8,
+"text": "How is warfarin therapy monitored?"
+},
+{
+"start": 456.8,
+"end": 461.24,
+"text": "Warfarin causes prolongation of the prothrombin time which is a measure of factor 7 from the"
+},
+{
+"start": 461.24,
+"end": 465.0,
+"text": "extrinsic pathway and the factors in the common pathway."
+},
+{
+"start": 465.0,
+"end": 469.72,
+"text": "The international normalised ratio is the ratio of a patient's prothrombin time to"
+},
+{
+"start": 469.72,
+"end": 475.28,
+"text": "a normal control sample, raised to the power of the international sensitivity index value"
+},
+{
+"start": 475.28,
+"end": 479.36,
+"text": "which is provided by the manufacturer."
+},
+{
+"start": 479.36,
+"end": 484.52,
+"text": "How is the anticoagulant effect of warfarin reversed?"
+},
+{
+"start": 484.52,
+"end": 488.92,
+"text": "The anticoagulant effect of warfarin can be rapidly reversed with fresh frozen plasma"
+},
+{
+"start": 488.92,
+"end": 492.2,
+"text": "in the presence of bleeding or before surgery."
+},
+{
+"start": 492.2,
+"end": 497.0,
+"text": "Vitamin K reverses the anticoagulation more slowly."
+},
+{
+"start": 497.0,
+"end": 502.0,
+"text": "What are the mechanisms of action of anti-platelet drugs?"
+},
+{
+"start": 502.0,
+"end": 507.52,
+"text": "Aspirin irreversibly inhibits cyclooxygenase enzyme within the platelets resulting in reduced"
+},
+{
+"start": 507.52,
+"end": 510.08,
+"text": "production of thromboxane A2."
+},
+{
+"start": 510.08,
+"end": 512.88,
+"text": "This leads to reduced platelet aggregation."
+},
+{
+"start": 512.88,
+"end": 518.6,
+"text": "Diapyridomol inhibits platelet adhesion by inhibiting adenosine uptake and inhibits platelet"
+},
+{
+"start": 518.6,
+"end": 524.64,
+"text": "phosphodiesterase activity resulting in increased intracellular cyclic AMP levels."
+},
+{
+"start": 524.64,
+"end": 530.08,
+"text": "Myclopidine and clopidogrel irreversibly prevent ADP from binding to its receptor on"
+},
+{
+"start": 530.08,
+"end": 531.88,
+"text": "the platelet surface."
+},
+{
+"start": 531.88,
+"end": 537.92,
+"text": "This prevents transformation of glycoprotein 2B3A into its active form."
+},
+{
+"start": 537.92,
+"end": 544.64,
+"text": "The glycoprotein 2B3A inhibitor, AB6IMAB, is a monoclonal antibody which blocks the final"
+},
+{
+"start": 544.64,
+"end": 548.76,
+"text": "common pathway of platelet aggregation."
+},
+{
+"start": 548.76,
+"end": 553.36,
+"text": "How do fibrinolytic agents work?"
+},
+{
+"start": 553.36,
+"end": 560.64,
+"text": "The fibrinolytic agents, streptokinase, urokinase and altoplase activate the fibrinolytic system"
+},
+{
+"start": 560.64,
+"end": 563.4,
+"text": "by forming a complex with plasminogen."
+},
+{
+"start": 563.4,
+"end": 567.12,
+"text": "This facilitates conversion of plasminogen to plasmin."
+},
+{
+"start": 567.12,
+"end": 571.96,
+"text": "Plasmin causes enzymatic degradation of the fibrin clot."
+},
+{
+"start": 571.96,
+"end": 579.36,
+"text": "What are the guidelines for the central neuraxial block if a patient is on anticoagulant medications?"
+},
+{
+"start": 579.36,
+"end": 583.92,
+"text": "There is no contra-indication to regional blockade if the patient is on aspirin or"
+},
+{
+"start": 583.92,
+"end": 590.08,
+"text": "non-steroidal ant inflametries, clopidogrel has to be stopped seven days preoperatively."
+},
+{
+"start": 590.08,
+"end": 595.8,
+"text": "If unfractionated heparin has been administered by subcutaneous injection, then at a minimum"
+},
+{
+"start": 595.8,
+"end": 600.56,
+"text": "of four hours should pass prior to performing regional blockade."
+},
+{
+"start": 600.56,
+"end": 607.56,
+"text": "Alternatively, the heparin can be administered one hour following the block."
+},
+{
+"start": 607.56,
+"end": 612.32,
+"text": "This heparin infusion should be stopped four hours prior to performing the regional block"
+},
+{
+"start": 612.32,
+"end": 616.16,
+"text": "or instituted one hour after the block."
+},
+{
+"start": 616.16,
+"end": 623.64,
+"text": "The catheter should be removed four hours after the last dose or the infusion has ended."
+},
+{
+"start": 623.64,
+"end": 628.4,
+"text": "Low molecular weight heparin should be withheld for 12 hours prior to regional anesthesia"
+},
+{
+"start": 628.4,
+"end": 632.52,
+"text": "and the next dose can be given two hours following the block."
+},
+{
+"start": 632.52,
+"end": 636.84,
+"text": "The treatment dose of low molecular weight heparin, regional block should not be done"
+},
+{
+"start": 636.84,
+"end": 639.56,
+"text": "for 24 hours."
+},
+{
+"start": 639.56,
+"end": 644.4,
+"text": "A regional technique is contraindicated on patients on warfarin unless it has been"
+},
+{
+"start": 644.4,
+"end": 653.16,
+"text": "stopped three to five days prior to the procedure and the iron r is less than or equal to 1.5."
+},
+{
+"start": 653.16,
+"end": 657.16,
+"text": "What information can be gained from thromboelastometry monitoring?"
+},
+{
+"start": 657.16,
+"end": 661.24,
+"text": "What are the advantages of this test?"
+},
+{
+"start": 661.24,
+"end": 666.96,
+"text": "The thromboelastometry is performed by filling a cuvette with native whole blood and lowering"
+},
+{
+"start": 666.96,
+"end": 670.68,
+"text": "a pin suspended by a torsion wire into the sample."
+},
+{
+"start": 670.68,
+"end": 675.32,
+"text": "The cup is rotated and the torque of the cup is transmitted to the pin through the sample"
+},
+{
+"start": 675.32,
+"end": 677.24,
+"text": "in the cup."
+},
+{
+"start": 677.24,
+"end": 681.08,
+"text": "Bleeding disorders can be characterized based on the trace produced."
+},
+{
+"start": 681.08,
+"end": 686.96,
+"text": "The measurement is displayed as a graph from the beginning of clock formation to fubrinelysis."
+},
+{
+"start": 686.96,
+"end": 692.64,
+"text": "The thromboelastograph looks at the whole process of blood coagulation using whole blood."
+},
+{
+"start": 692.64,
+"end": 697.52,
+"text": "It measures the time taken for the clock to form, the kinetics of clock formation and"
+},
+{
+"start": 697.52,
+"end": 700.28,
+"text": "the tensile strength of the clock."
+},
+{
+"start": 700.28,
+"end": 705.6,
+"text": "Thromboelastometry analysis is able to identify the majority of disorders of hemostasis within"
+},
+{
+"start": 705.6,
+"end": 707.88,
+"text": "a few minutes."
+},
+{
+"start": 707.88,
+"end": 711.52,
+"text": "Thromboelastometry analysis can be made faster and often with fewer blood products or other"
+},
+{
+"start": 711.52,
+"end": 712.76,
+"text": "expensive therapies."
+}
+]

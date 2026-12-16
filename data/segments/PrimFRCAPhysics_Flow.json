@@ -1,0 +1,772 @@
+[
+{
+"start": 0.0,
+"end": 11.44,
+"text": "Flow. Define Flow. Flow is a very important topic and will"
+},
+{
+"start": 11.44,
+"end": 16.64,
+"text": "come up either in an Oscar or a Viva or maybe even both. Have a definition that you know"
+},
+{
+"start": 16.64,
+"end": 22.76,
+"text": "so well that it just rolls off your tongue without you even having to think about it."
+},
+{
+"start": 22.76,
+"end": 29.6,
+"text": "Flow is the quantity of fluid passing a point in unit time. Fluid can be either gas or liquid"
+},
+{
+"start": 29.6,
+"end": 38.36,
+"text": "the units normally used in medicine is liters per minute. Discuss laminar and turbulent"
+},
+{
+"start": 38.36,
+"end": 46.32,
+"text": "flow profiles. Draw a diagram for each. If you get stuck just remember a calm"
+},
+{
+"start": 46.32,
+"end": 51.52,
+"text": "river for laminar flow. The fastest flow is in the middle with the slowest flow"
+},
+{
+"start": 51.52,
+"end": 57.32,
+"text": "next to the banks and a set of rapids for turbulent flow. The diagrams are easy."
+},
+{
+"start": 57.72,
+"end": 63.56,
+"text": "First draw two tubes. These need only be parallel lines. Your laminar flow diagram will"
+},
+{
+"start": 63.56,
+"end": 68.08,
+"text": "consist of a number of parallel lines with the longest in the middle of representing the"
+},
+{
+"start": 68.08,
+"end": 73.8,
+"text": "fastest flow and the shortest at the edge representing the slowest flow. The arrows"
+},
+{
+"start": 73.8,
+"end": 79.48,
+"text": "form a bullet shape at their tips. The turbulent flow profile consists of lots"
+},
+{
+"start": 79.48,
+"end": 87.28,
+"text": "of little curly arrows going in all directions. In laminar flow fluid moves smoothly with"
+},
+{
+"start": 87.36,
+"end": 94.52,
+"text": "molecules moving in parallel. It is usually present in smooth tubes at low flow rates."
+},
+{
+"start": 94.52,
+"end": 100.36,
+"text": "The fluid can be thought of as moving in concentric rings whereby the fluid in the centre of the"
+},
+{
+"start": 100.36,
+"end": 107.12,
+"text": "tube moves twice as fast as the fluid at the sides. This is due to the frictional forces"
+},
+{
+"start": 107.12,
+"end": 112.96,
+"text": "between the sides of the tube and the fluid molecules slowing down the fluid closest"
+},
+{
+"start": 113.04,
+"end": 120.04,
+"text": "to the edge. Turbulent flow is disordered and molecules swirl in eddies and vortices. Turbulent"
+},
+{
+"start": 121.8,
+"end": 128.88,
+"text": "flow is most likely in irregular or wide tubes with corners at a constriction or narrowing"
+},
+{
+"start": 128.88,
+"end": 135.44,
+"text": "or with fast flow rates. Turbulent flow is less efficient and conversion from laminar"
+},
+{
+"start": 135.44,
+"end": 141.44,
+"text": "to turbulent flow in a tube will reduce the flow for a given pressure drop."
+},
+{
+"start": 142.32,
+"end": 148.72,
+"text": "Discuss the Hagen-Possil equation. Why is it clinically relevant?"
+},
+{
+"start": 148.72,
+"end": 155.72,
+"text": "You must know this equation so write it down repeatedly until it is stuck in your head."
+},
+{
+"start": 155.72,
+"end": 162.16,
+"text": "Laminar flow in Newtonian fluids which have a constant viscosity in a tube is governed"
+},
+{
+"start": 162.16,
+"end": 170.68,
+"text": "by the Hagen-Possil equation. This state that flow equals the change in pressure times pi"
+},
+{
+"start": 171.0,
+"end": 177.76,
+"text": "the radius to the power of 4 divided by 8 times the viscosity times the length of the"
+},
+{
+"start": 177.76,
+"end": 184.8,
+"text": "tube. Therefore flow is directly proportional to the change in pressure along the tube"
+},
+{
+"start": 184.8,
+"end": 190.36,
+"text": "and inversely proportional to the length of the tube and the viscosity. Which is why"
+},
+{
+"start": 190.36,
+"end": 197.0,
+"text": "if we wish to infuse intravenous fluids rapidly we put a compression bag onto the bag of fluid"
+},
+{
+"start": 197.04,
+"end": 201.32,
+"text": "and increase the height of the fluid above the patient which increases the pressure"
+},
+{
+"start": 201.32,
+"end": 208.16,
+"text": "difference and we shorten the length of the tubing. Likewise it is easier to infuse normal"
+},
+{
+"start": 208.16,
+"end": 214.84,
+"text": "saline than blood as the former is less viscous. However the factor making the greatest difference"
+},
+{
+"start": 214.84,
+"end": 221.12,
+"text": "in flow rates is the radius of the tube as flow is directly proportional to the fourth"
+},
+{
+"start": 221.12,
+"end": 229.2,
+"text": "power of the radius. Doubling the radius will increase the flow rate by 16 times. Therefore"
+},
+{
+"start": 229.2,
+"end": 235.2,
+"text": "the most important factor if you want to infuse fluid quickly is a wide bore intravenous"
+},
+{
+"start": 235.2,
+"end": 241.68,
+"text": "cannula. This is also important in the airways. Secretions partially blocking an endotracheal"
+},
+{
+"start": 241.68,
+"end": 246.52,
+"text": "tube in a neonate will have a far greater effect on airflow to the lungs than it would"
+},
+{
+"start": 246.52,
+"end": 253.16,
+"text": "in the adult patient as the reduction of radius is much more marked."
+},
+{
+"start": 266.12,
+"end": 272.16,
+"text": "are the different flow rates possible through different cannuli? It is important to talk"
+},
+{
+"start": 272.16,
+"end": 277.16,
+"text": "about different gauge cannula here rather than just their colours as these can vary depending"
+},
+{
+"start": 277.16,
+"end": 283.76,
+"text": "on the manufacturer. You have to just learn the numbers parrot fashion I am afraid."
+},
+{
+"start": 283.76,
+"end": 289.16,
+"text": "Gauge is an abbreviation for standard wire gauge and refers to the cross sectional area"
+},
+{
+"start": 289.16,
+"end": 295.68,
+"text": "of the cannula. The higher the number the smaller the cannula diameter. The flow through"
+},
+{
+"start": 295.68,
+"end": 302.72,
+"text": "a 22 gauge cannula is 20 to 40 mils per minute. The flow through a 20 gauge cannula"
+},
+{
+"start": 302.72,
+"end": 310.68,
+"text": "is 40 to 80 mils per minute. The flow through an 18 gauge cannula is 75 to 120 mils per"
+},
+{
+"start": 310.68,
+"end": 318.88,
+"text": "minute. The flow through a 16 gauge cannula is 130 to 220 mils a minute and the flow through"
+},
+{
+"start": 318.88,
+"end": 330.32,
+"text": "a 14 gauge cannula is 250 to 330 mils per minute. What is Reynolds number? Reynolds number is"
+},
+{
+"start": 330.32,
+"end": 336.12,
+"text": "a dimensionless number which predicts whether flow will be laminar or turbulent within a particular"
+},
+{
+"start": 336.12,
+"end": 342.7,
+"text": "tube. The formula to calculate Reynolds number is the linear velocity of the fluid times"
+},
+{
+"start": 342.7,
+"end": 349.38,
+"text": "the density times the diameter divided by the viscosity. A Reynolds number of less than"
+},
+{
+"start": 349.38,
+"end": 356.66,
+"text": "2000 predicts laminar flow whereas a number greater than 4000 confidently predicts turbulent"
+},
+{
+"start": 356.66,
+"end": 363.78,
+"text": "flow. Between 2000 and 4000 flow is usually turbulent but there is still a chance it could"
+},
+{
+"start": 363.78,
+"end": 372.38,
+"text": "be laminar. How can you decrease the work of breathing using flow?"
+},
+{
+"start": 372.42,
+"end": 377.9,
+"text": "The current flow is much more inefficient than laminar flow. Air flow in the upper airways"
+},
+{
+"start": 377.9,
+"end": 384.34,
+"text": "is classically turbulent therefore to decrease the work of breathing the aim would be to reduce"
+},
+{
+"start": 384.34,
+"end": 389.46,
+"text": "Reynolds number within the airway. An example of how this is done clinically is in the use"
+},
+{
+"start": 389.46,
+"end": 398.1,
+"text": "of heliox in cases of upper airway obstruction. Heliox is a mixture of 30% oxygen in 70% helium"
+},
+{
+"start": 398.1,
+"end": 407.1,
+"text": "and is 5 times less dense than 30% oxygen in 70% nitrogen. It therefore improves flow."
+},
+{
+"start": 407.1,
+"end": 411.5,
+"text": "As the viscosities of the two gas mixtures are similar it would not make any difference"
+},
+{
+"start": 411.5,
+"end": 417.94,
+"text": "if the flow were laminar. The most important factor in laminar flow is radius. Therefore"
+},
+{
+"start": 417.94,
+"end": 424.38,
+"text": "clinically always use the biggest endotracheal tube that will fit without causing mucosal damage"
+},
+{
+"start": 424.38,
+"end": 429.66,
+"text": "as this will decrease the work of breathing spontaneously through a tube. This is most"
+},
+{
+"start": 429.66,
+"end": 434.82,
+"text": "important in neonates and infants although it would be rare to let this age group breathe"
+},
+{
+"start": 434.82,
+"end": 440.02,
+"text": "spontaneously through a tube for any length of time."
+},
+{
+"start": 440.02,
+"end": 445.98,
+"text": "What is the Bernoulli principle? It is important not to get too mixed up between"
+},
+{
+"start": 445.98,
+"end": 451.18,
+"text": "the different terms. Bernoulli's principle states that an increase in the speed of the fluid"
+},
+{
+"start": 451.18,
+"end": 456.58,
+"text": "occurs simultaneously with a decrease in pressure or a decrease in the fluid's hydraulic"
+},
+{
+"start": 456.58,
+"end": 462.9,
+"text": "potential energy. The Venturi effect is the drop in fluid pressure that results when an"
+},
+{
+"start": 462.9,
+"end": 470.3,
+"text": "incompressible fluid flows through a constricted section of pipe. A Venturi pipe or just a"
+},
+{
+"start": 470.3,
+"end": 476.9,
+"text": "Venturi is a tube which decreases in cross sectional area and then increases again that"
+},
+{
+"start": 476.9,
+"end": 482.7,
+"text": "it is, it gets narrower and then wider. So Venturi demonstrated Bernoulli's principle"
+},
+{
+"start": 482.7,
+"end": 486.26,
+"text": "with a narrow tube."
+},
+{
+"start": 486.26,
+"end": 492.42,
+"text": "Bernoulli's principle states that an increase in the velocity of a fluid must occur simultaneously"
+},
+{
+"start": 492.42,
+"end": 498.22,
+"text": "with a decrease in pressure difference. The Bernoulli effect is demonstrated when fluid"
+},
+{
+"start": 498.22,
+"end": 505.62,
+"text": "flows through a constriction in a tube or over an aerofoil surface. The first law of thermodynamics"
+},
+{
+"start": 505.62,
+"end": 511.74,
+"text": "states that in any process the total energy of the universe remains the same."
+},
+{
+"start": 511.74,
+"end": 517.38,
+"text": "Fluid flowing down a tube displays two different types of energy. The kinetic energy of the"
+},
+{
+"start": 517.38,
+"end": 522.82,
+"text": "fluid as demonstrated by how quickly it is flowing and the potential energy of the pressure"
+},
+{
+"start": 522.82,
+"end": 529.54,
+"text": "drop across the tube. At any narrowing in a tube fluid velocity will increase therefore"
+},
+{
+"start": 529.54,
+"end": 535.02,
+"text": "the fluid's kinetic energy increases. To compensate and keep the total energy the"
+},
+{
+"start": 535.02,
+"end": 542.46,
+"text": "same the potential energy must therefore decrease, manifesting as a pressure drop."
+},
+{
+"start": 542.46,
+"end": 548.02,
+"text": "What is the Venturi principle and when is it used clinically?"
+},
+{
+"start": 548.02,
+"end": 553.94,
+"text": "A Venturi utilises the Bernoulli effect by having a constriction in which the tube gradually"
+},
+{
+"start": 554.02,
+"end": 560.22,
+"text": "decreases in cross sectional area then increases again. The pressure drop created can be used"
+},
+{
+"start": 560.22,
+"end": 566.54,
+"text": "to entrain another fluid into the tube. This is used in fixed performance oxygen masks which"
+},
+{
+"start": 566.54,
+"end": 573.54,
+"text": "are called Venturi masks. Oxygen is passed through a narrow orifice creating a jet. The"
+},
+{
+"start": 573.54,
+"end": 578.74,
+"text": "pressure drop entrains a constant proportion of air through holes in the side of the mask"
+},
+{
+"start": 578.74,
+"end": 584.98,
+"text": "delivering a fixed oxygen concentration. Different masks have different sized holes"
+},
+{
+"start": 584.98,
+"end": 591.98,
+"text": "and require a different oxygen flow. For example the 24% oxygen mask requires a flow"
+},
+{
+"start": 591.98,
+"end": 597.5,
+"text": "rate of 2 litres per minute. The different masks then deliver a fixed fractional inspired"
+},
+{
+"start": 597.5,
+"end": 605.58,
+"text": "oxygen concentration of 24 to 60% oxygen which is independent of the patient's minute volume."
+},
+{
+"start": 605.58,
+"end": 611.7,
+"text": "This is very useful for example in COPD patient. The Venturi principle can also be used in"
+},
+{
+"start": 611.7,
+"end": 621.18,
+"text": "the sanders injector, in scavenging equipment to humidify gases and to entrain liquid in nebulisers."
+},
+{
+"start": 621.18,
+"end": 627.26,
+"text": "What is jet entrainment and what is meant by the entrainment ratio?"
+},
+{
+"start": 627.26,
+"end": 633.54,
+"text": "Jet entrainment occurs when a high speed jet of gas for example oxygen pulls air along"
+},
+{
+"start": 633.54,
+"end": 640.14,
+"text": "with it due to the frictional forces created by the fast moving oxygen molecules. In essence"
+},
+{
+"start": 640.14,
+"end": 645.82,
+"text": "the injected gas drags the surrounding air with it. This is the main principle behind"
+},
+{
+"start": 645.82,
+"end": 652.5,
+"text": "the sanders injector. The total entrained flow is due to both the Bernoulli effect and jet"
+},
+{
+"start": 652.5,
+"end": 658.74,
+"text": "entrainment and the entrainment ratio is defined as the ratio of entrained flow to driving"
+},
+{
+"start": 658.74,
+"end": 666.18,
+"text": "air. What is the coander effect and what is its clinical relevance?"
+},
+{
+"start": 666.18,
+"end": 670.82,
+"text": "If this sounds a little far fetched just run a tap and bring the curved surface of a spoon"
+},
+{
+"start": 670.82,
+"end": 676.1,
+"text": "slowly towards it. The water will bend towards and around the spoon deflecting from its original"
+},
+{
+"start": 676.1,
+"end": 684.34,
+"text": "path. The coander effect describes the fact that any fluid coming into contact with a curved"
+},
+{
+"start": 684.34,
+"end": 689.7,
+"text": "surface will cling to this surface rather than follow a straight line in its original"
+},
+{
+"start": 689.7,
+"end": 696.22,
+"text": "direction of flow. This is due to the solid stationary curved surface creating friction"
+},
+{
+"start": 696.22,
+"end": 702.1,
+"text": "between itself and the fluid and therefore has a drag effect on the layer of fluid closest"
+},
+{
+"start": 702.1,
+"end": 708.54,
+"text": "to the solid surface which in turn has a drag effect on the next layer of fluid and so on"
+},
+{
+"start": 708.54,
+"end": 712.5,
+"text": "pulling the layers into the line of the curved surface."
+},
+{
+"start": 712.5,
+"end": 718.14,
+"text": "The coander effect is also seen with gases. When the flow of gas reaches a narrow part"
+},
+{
+"start": 718.14,
+"end": 724.54,
+"text": "of a tube the low pressure created causes the gas to stick to one side of the tube. If"
+},
+{
+"start": 724.54,
+"end": 730.98,
+"text": "the tube divides into two via a y connector the gas will flow down one limb of the y only."
+},
+{
+"start": 730.98,
+"end": 737.34,
+"text": "It is therefore due to a combination of the venturi effect and surface tension."
+},
+{
+"start": 737.34,
+"end": 741.82,
+"text": "The coander effect is said to explain the mild distribution of air in the pulmonary tree"
+},
+{
+"start": 741.82,
+"end": 746.78,
+"text": "after a constricted portion of bronchiol as the flow will stream along one fork of the"
+},
+{
+"start": 746.78,
+"end": 753.3,
+"text": "division leading to unequal distribution of gas flow. It has also been implicated in myocardial"
+},
+{
+"start": 753.3,
+"end": 758.98,
+"text": "infarction where narrowed coronary arteries proximal to a bifurcation cause blood to flow"
+},
+{
+"start": 758.98,
+"end": 763.86,
+"text": "down one limb of the bifurcation causing the cardiac muscle supplied by the other limb to"
+},
+{
+"start": 763.86,
+"end": 770.22,
+"text": "infect even though there was never a complete occlusion of the limb."
+},
+{
+"start": 770.22,
+"end": 775.14,
+"text": "Where is the coander effect used in ventilators?"
+},
+{
+"start": 775.14,
+"end": 780.1,
+"text": "A simple diagram will make this a lot clearer."
+},
+{
+"start": 780.1,
+"end": 786.14,
+"text": "The coander effect can be used to make a valve mechanism with no moving parts if two tubes connected"
+},
+{
+"start": 786.14,
+"end": 792.74,
+"text": "to a separate fluid supply are inserted at right angles before a y junction in a tube. Fluid"
+},
+{
+"start": 792.78,
+"end": 797.86,
+"text": "will naturally flow down one limb of the y due to the coander effect but can then be"
+},
+{
+"start": 797.86,
+"end": 802.82,
+"text": "forced to flow down the other arm of the y diversion by being pushed to this side by"
+},
+{
+"start": 802.82,
+"end": 806.66,
+"text": "a flow of gas down one of the extra right angle tubes."
+},
+{
+"start": 806.66,
+"end": 810.66,
+"text": "Once the direction of flow is altered the fluid will remain travelling down this limb"
+},
+{
+"start": 810.66,
+"end": 814.62,
+"text": "of the tube again due to the coander effect."
+},
+{
+"start": 814.62,
+"end": 820.1,
+"text": "Devices of this kind are known as fluid logic and can be introduced into ventilators to"
+},
+{
+"start": 820.18,
+"end": 824.22,
+"text": "reduce the number of moving parts and valves needed."
+},
+{
+"start": 824.22,
+"end": 831.22,
+"text": "An example of a ventilator using fluid logic is the Penlon Nuffield Ventilator."
+},
+{
+"start": 831.22,
+"end": 835.7,
+"text": "Tell me about rotometers."
+},
+{
+"start": 835.7,
+"end": 841.66,
+"text": "Rotometers are a fixed pressure variable orifice flow meter. A bobbin or ball is supported in"
+},
+{
+"start": 841.66,
+"end": 847.38,
+"text": "a tapered glass or plastic tube by the gas flow being measured. An equilibrium is reached"
+},
+{
+"start": 847.46,
+"end": 852.42,
+"text": "at each different flow rate where the force of gas pushing up on the bobbin is matched"
+},
+{
+"start": 852.42,
+"end": 858.42,
+"text": "by the weight of the bobbin. A gap exists between the bobbin and the tube wall. At low"
+},
+{
+"start": 858.42,
+"end": 865.18,
+"text": "flows the gap is small, the tube walls are essentially parallel and the gas flow is laminar."
+},
+{
+"start": 865.18,
+"end": 871.98,
+"text": "As flow is laminar it depends upon viscosity. At higher gas flows the tube is much larger"
+},
+{
+"start": 871.98,
+"end": 878.34,
+"text": "however flow is turbulent and depends upon density. When calibrating the tube it is therefore"
+},
+{
+"start": 878.34,
+"end": 884.22,
+"text": "important to know about the viscosity and the density of the gases whose flow is being measured."
+},
+{
+"start": 884.22,
+"end": 891.14,
+"text": "Are there any safety features you know of used in rotometers?"
+},
+{
+"start": 891.14,
+"end": 896.06,
+"text": "Although positioned furthest from the common gas outlet, the oxygen is the last gas to be"
+},
+{
+"start": 896.06,
+"end": 900.82,
+"text": "added to the fresh gas mixture. This is to avoid a hypoxic mixture being delivered to the"
+},
+{
+"start": 900.86,
+"end": 907.38,
+"text": "patient in the event of a cracked rotameter. Similarly the oxygen and nitrous oxide rotameter"
+},
+{
+"start": 907.38,
+"end": 912.98,
+"text": "knobs are linked so that nitrous oxide cannot be delivered to the patient without a safe"
+},
+{
+"start": 912.98,
+"end": 918.06,
+"text": "concentration of oxygen also being delivered."
+},
+{
+"start": 918.06,
+"end": 923.3,
+"text": "What can make rotor meeting readings inaccurate?"
+},
+{
+"start": 923.3,
+"end": 928.26,
+"text": "Electrostatic charges can build up on the bobbin, especially at low flows which could result"
+},
+{
+"start": 928.26,
+"end": 933.54,
+"text": "in the bobbin sticking and giving an inaccurate reading. The bobbin therefore has small slits"
+},
+{
+"start": 933.54,
+"end": 940.54,
+"text": "cut diagonally so it rotates in the gas flow to indicate free movement. Likewise the inside"
+},
+{
+"start": 940.54,
+"end": 946.02,
+"text": "of the tubes are coated with a clear conductive coating or have a conductive strip to conduct"
+},
+{
+"start": 946.02,
+"end": 950.42,
+"text": "away any electrostatic forces that build up."
+},
+{
+"start": 950.42,
+"end": 957.22,
+"text": "Rotameters are gas specific, they cannot be used for different gases unless they are recalibrated."
+},
+{
+"start": 957.22,
+"end": 962.1,
+"text": "The tubing must be vertical and flow rate should be read from the top of bobbins under"
+},
+{
+"start": 962.1,
+"end": 963.34,
+"text": "the centre of balls."
+}
+]

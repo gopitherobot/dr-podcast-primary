@@ -1,0 +1,427 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Drug Interactions"
+},
+{
+"start": 5.0,
+"end": 9.0,
+"text": "Tell me about drug interactions."
+},
+{
+"start": 9.0,
+"end": 12.0,
+"text": "Define and classify."
+},
+{
+"start": 12.0,
+"end": 19.0,
+"text": "Drug interactions occur when the patient's response to a drug is modified by the action of another drug."
+},
+{
+"start": 19.0,
+"end": 27.0,
+"text": "For example, the action of one drug may be increased or decreased by the action of a second drug."
+},
+{
+"start": 28.0,
+"end": 34.0,
+"text": "Tell me more about the different types of drug interactions, giving examples of each type."
+},
+{
+"start": 34.0,
+"end": 37.0,
+"text": "Classify, classify, classify."
+},
+{
+"start": 37.0,
+"end": 46.0,
+"text": "Categorize the answer into physical or pharmaceutical, pharmacokinetic and pharmacodynamic properties."
+},
+{
+"start": 46.0,
+"end": 54.0,
+"text": "Drug interactions can be classified into pharmaceutical incompatibility between drugs,"
+},
+{
+"start": 54.0,
+"end": 61.0,
+"text": "pharmacokinetic interactions and pharmacodynamic interactions."
+},
+{
+"start": 61.0,
+"end": 67.0,
+"text": "Pharmaceutical incompatibility is when two drugs are chemically or physically incompatible."
+},
+{
+"start": 67.0,
+"end": 74.0,
+"text": "For example, if two drugs are mixed and one complexes with the other in activating it."
+},
+{
+"start": 74.0,
+"end": 78.0,
+"text": "These types of interactions can occur outside the body."
+},
+{
+"start": 78.0,
+"end": 85.0,
+"text": "For example, if thiopentone and succimethonium are mixed in the same syringe, they form a complex."
+},
+{
+"start": 85.0,
+"end": 92.0,
+"text": "Pharmaceutical incompatibilities can also occur inside the body and can be used to benefit the patient."
+},
+{
+"start": 92.0,
+"end": 102.0,
+"text": "For example, in heavy metal poisoning, the metals can be chelated by chemicals and removed from the GI tract or the circulation."
+},
+{
+"start": 103.0,
+"end": 112.0,
+"text": "An example of this would be penicillamine used in heavy metal poisoning or Wilson's disease, where copper is deposited in the body."
+},
+{
+"start": 112.0,
+"end": 119.0,
+"text": "Drugs can also react with plastic syringes and may therefore require special administration sets."
+},
+{
+"start": 119.0,
+"end": 126.0,
+"text": "An example is paraaldehyde, which requires a glass syringe for administration."
+},
+{
+"start": 127.0,
+"end": 139.0,
+"text": "Pharmacokinetic interactions occur when the absorption, distribution, metabolism or excretion of a drug is modified by the presence of another drug."
+},
+{
+"start": 139.0,
+"end": 153.0,
+"text": "Examples of interactions involving drug absorption are activated charcoal being given to absorb certain toxic compounds in the stomach in poisoning cases, hence preventing absorption."
+},
+{
+"start": 153.0,
+"end": 157.0,
+"text": "Also, the whole gastrointestinal tract function may be altered."
+},
+{
+"start": 157.0,
+"end": 168.0,
+"text": "For example, giving the prokinetic metaclopramide leads to the absorption of co-administered oral analgesics being accelerated."
+},
+{
+"start": 168.0,
+"end": 180.0,
+"text": "Giving agents such as muscarinic antagonists to inhibit gastric emptying can have the opposite effect, slowing the absorption of orally administered drugs."
+},
+{
+"start": 181.0,
+"end": 190.0,
+"text": "Drug distribution can be altered in many ways. Any agent reducing cardiac output can reduce the speed of an absorbed drug reaching its size of action."
+},
+{
+"start": 190.0,
+"end": 202.0,
+"text": "For example, beta blockers reduce cardiac output and therefore succymethonium will take longer to reach the neuromuscular junctions and hence take its effect."
+},
+{
+"start": 202.0,
+"end": 213.0,
+"text": "Many drugs compete for plasma protein binding sites. This causes problems only when highly protein-bound drugs and their enzyme systems are close to saturation."
+},
+{
+"start": 213.0,
+"end": 228.0,
+"text": "An example is fenetone, which is 90% protein-bound. When a co-administered drug, such as a sulfonamide, displaces fenetone from the plasma proteins, its free level rises."
+},
+{
+"start": 228.0,
+"end": 239.0,
+"text": "Due to its readily saturated enzyme system, its metabolism cannot increase accordingly, so levels of the active drug increase."
+},
+{
+"start": 239.0,
+"end": 256.0,
+"text": "Metabolism terminates the actions of many drugs and commonly occurs in the liver. Phase 1 reactions, oxidation, reduction or hydrolysis often involve the cytochrome P450 enzyme system."
+},
+{
+"start": 256.0,
+"end": 264.0,
+"text": "Many drugs induce or inhibit the enzymes in this system and therefore influence the metabolism of other drugs."
+},
+{
+"start": 264.0,
+"end": 278.0,
+"text": "For example, induction of these enzymes by rifampicin can result in failure of oral contraceptives or increased metabolism and failure of anticoagulants."
+},
+{
+"start": 278.0,
+"end": 289.0,
+"text": "Inhibition of these enzymes by simetidine can result in reduced metabolism and increased activity of many drugs, for example, warfarin."
+},
+{
+"start": 289.0,
+"end": 299.0,
+"text": "Exgression can be modified by changing urinary pH. Elimination of weak acids and bases can thus be influenced."
+},
+{
+"start": 299.0,
+"end": 307.0,
+"text": "Sodium bicarmate will increase urinary pH, enhancing excretion of aspirin, a weak acid."
+},
+{
+"start": 307.0,
+"end": 314.0,
+"text": "Pharmacodynamic interactions occur when two drugs interact at or near the site of action."
+},
+{
+"start": 314.0,
+"end": 322.0,
+"text": "They can be direct if the two drugs have the same receptor mechanism or indirect if they have different receptor mechanisms."
+},
+{
+"start": 322.0,
+"end": 330.0,
+"text": "An example of a direct interaction would be flumazenil, reversing the effect of benzodiazepines."
+},
+{
+"start": 330.0,
+"end": 341.0,
+"text": "It is a competitive antagonist and therefore competes for and occupies the same receptor, displacing the agonist but not causing the same effect."
+},
+{
+"start": 341.0,
+"end": 347.0,
+"text": "Another example is naloxone, reversing the effects of opioids."
+},
+{
+"start": 347.0,
+"end": 355.0,
+"text": "An example of an indirect interaction is the use of nyostigmine in the reversal of non-depolarizing muscle relaxants."
+},
+{
+"start": 355.0,
+"end": 363.0,
+"text": "Nyostigmine inhibits acetylcholineesterase, so there is more acetylcholine present in the synaptic cleft."
+},
+{
+"start": 363.0,
+"end": 370.0,
+"text": "This competes with the non-depolarizing muscle relaxant for the binding site on the nicotinic receptor."
+},
+{
+"start": 370.0,
+"end": 377.0,
+"text": "Another example are the two inotropic agents adrenaline and enoximone."
+},
+{
+"start": 377.0,
+"end": 384.0,
+"text": "Adrenaline acts via a G protein coupled receptor to increase levels of cyclic AMP"
+},
+{
+"start": 384.0,
+"end": 393.0,
+"text": "and enoximone acts by inhibiting phosphodiesterase intracellularly which also increases levels of cyclic AMP."
+},
+{
+"start": 393.0,
+"end": 403.0,
+"text": "Therefore these two agents interact indirectly to increase cyclic AMP and improve contractility."
+},
+{
+"start": 403.0,
+"end": 408.0,
+"text": "What is the cytochrome P450 system?"
+},
+{
+"start": 409.0,
+"end": 414.0,
+"text": "Questions about cytochrome P450 often come up in MCQs and Vivers."
+},
+{
+"start": 414.0,
+"end": 422.0,
+"text": "It is a topic you will need to know well and you should be able to list the enducers and inhibitors of the enzyme."
+},
+{
+"start": 422.0,
+"end": 431.0,
+"text": "Cytochrome P450 is a family of proteins in the smooth endoplasmic reticulum of hepatocytes."
+},
+{
+"start": 431.0,
+"end": 437.0,
+"text": "There are enzymes that mediate oxidation and reduction of many drugs."
+},
+{
+"start": 437.0,
+"end": 445.0,
+"text": "There are many isoforms of the enzyme, seven of which are the most important in human drug metabolism."
+},
+{
+"start": 445.0,
+"end": 454.0,
+"text": "The isoform often involved in drug interactions is CYP3 α4."
+},
+{
+"start": 454.0,
+"end": 459.0,
+"text": "What factors induce the cytochrome P450 enzyme system?"
+},
+{
+"start": 459.0,
+"end": 468.0,
+"text": "Several factors can induce cytochrome P450, resulting in the increased metabolism of drugs and decreasing their actions."
+},
+{
+"start": 468.0,
+"end": 478.0,
+"text": "Drugs inducing the system are barbiturates, phenytoin, carbamazepine, grisiofulvin and rifampicin."
+},
+{
+"start": 478.0,
+"end": 482.0,
+"text": "Chronic alcohol consumption induces the enzymes."
+},
+{
+"start": 483.0,
+"end": 491.0,
+"text": "Polycyclic hydrocarbons from tobacco and grilled meats induce some isoforms of the enzymes."
+},
+{
+"start": 491.0,
+"end": 496.0,
+"text": "Broccoli induces one isoform of the enzyme."
+},
+{
+"start": 496.0,
+"end": 502.0,
+"text": "What factors inhibit the cytochrome P450 enzyme system?"
+},
+{
+"start": 502.0,
+"end": 511.0,
+"text": "Many drugs inhibit cytochrome P450, resulting in decreased metabolism and increased plasma concentrations of concurrently used drugs."
+},
+{
+"start": 512.0,
+"end": 527.0,
+"text": "Imidase-old derivatives, including keto conazole, itra conazole, ametrazole, simetidine and ditomidate, all inhibit by combining with heme."
+},
+{
+"start": 527.0,
+"end": 540.0,
+"text": "Other drugs inhibiting the system are macrolide antibiotics, most antidepressants, HIV protease inhibitors, psychosporin and amiodarone."
+},
+{
+"start": 541.0,
+"end": 548.0,
+"text": "Great fruit juice also inhibits an isoform of the enzyme."
+},
+{
+"start": 552.0,
+"end": 560.0,
+"text": "and if you copy it to sell it or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 560.0,
+"end": 565.0,
+"text": "Define summation and give an example."
+},
+{
+"start": 565.0,
+"end": 569.0,
+"text": "Summation is when the action of two drugs is additive."
+},
+{
+"start": 569.0,
+"end": 575.0,
+"text": "An example is the effect of midazolam and propofol at induction of anesthesia."
+},
+{
+"start": 575.0,
+"end": 583.0,
+"text": "When used together, the dose of propofol required to achieve the same level of anesthesia is lower."
+},
+{
+"start": 583.0,
+"end": 588.0,
+"text": "Define synergism and give an example."
+},
+{
+"start": 588.0,
+"end": 596.0,
+"text": "Synergism is when the combined action of two drugs is greater than would be expected from a purely additive effect."
+},
+{
+"start": 596.0,
+"end": 602.0,
+"text": "An example is propofol and remifentanyl used together to maintain anesthesia."
+},
+{
+"start": 602.0,
+"end": 608.0,
+"text": "Another example is the combination of sulfonamide antibiotics and trimethoprine."
+},
+{
+"start": 608.0,
+"end": 617.0,
+"text": "When given alone, both drugs are bacteria static, but are given together, they are bacteria-cidal."
+},
+{
+"start": 617.0,
+"end": 623.0,
+"text": "Clonidine and opiates is a further example of synergism."
+},
+{
+"start": 623.0,
+"end": 627.0,
+"text": "Define potentiation and give an example."
+},
+{
+"start": 627.0,
+"end": 641.0,
+"text": "Potentiation is when an interaction between an inactive drug and an active drug results in the active drug's action being greater than it would be if the active drug were administered alone."
+},
+{
+"start": 642.0,
+"end": 652.0,
+"text": "An example is probenicid reducing the renal excretion of penicillin, therefore enhancing its antibiotic activity."
+},
+{
+"start": 652.0,
+"end": 656.0,
+"text": "What is an isobologram?"
+},
+{
+"start": 656.0,
+"end": 664.0,
+"text": "You could be shown an isobologram in an Oscar-viva situation and asked to interpret it."
+},
+{
+"start": 664.0,
+"end": 670.0,
+"text": "An isobologram is a graph describing the combined effect of two drugs."
+},
+{
+"start": 670.0,
+"end": 675.0,
+"text": "It can be used to study the interaction between two drugs."
+},
+{
+"start": 675.0,
+"end": 690.0,
+"text": "The fractional concentrations of each drug would be represented on the X and Y axis and a straight line showing an inversely proportional relationship represents a purely additive effect between the drugs."
+},
+{
+"start": 690.0,
+"end": 703.0,
+"text": "A nonlinear relationship represents some form of interaction with a concave curve representing synergism and a convex curve representing antagonism."
+}
+]

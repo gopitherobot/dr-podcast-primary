@@ -1,0 +1,782 @@
+[
+{
+"start": 0.0,
+"end": 12.16,
+"text": "Anti-hypertensive Can you classify anti-hypertensive drugs?"
+},
+{
+"start": 12.16,
+"end": 17.4,
+"text": "These can easily be divided into centrally acting, those acting on the heart and vasculature"
+},
+{
+"start": 17.4,
+"end": 22.64,
+"text": "and those acting on the kidneys. There is some overlap, for example the calcium antagonists"
+},
+{
+"start": 22.64,
+"end": 30.12,
+"text": "act mainly on the vasculature, but some also have negative anotropic effects."
+},
+{
+"start": 30.12,
+"end": 35.72,
+"text": "Centrally acting anti-hypertensives include clonidine, methyldoper and recerping. The"
+},
+{
+"start": 35.72,
+"end": 40.32,
+"text": "main anti-hypertensives acting on the heart are the beta blockers."
+},
+{
+"start": 40.32,
+"end": 46.12,
+"text": "Most of the anti-hypertensives in use act on the vasculature and include alpha blockers,"
+},
+{
+"start": 46.12,
+"end": 52.44,
+"text": "calcium channel antagonists, angiotensin converting enzyme or ACE inhibitors, angiotensin 2,"
+},
+{
+"start": 52.44,
+"end": 59.8,
+"text": "receptor antagonists, nitrates such as glycerol trinitrate and sodium nitroproside, potassium"
+},
+{
+"start": 59.8,
+"end": 65.6,
+"text": "channel activators such as diazzoxide and minoxidil and hydralazine which is a direct"
+},
+{
+"start": 65.6,
+"end": 71.88,
+"text": "acting arterial vasodilator. Finally there are anti-hypertensives that act on the kidneys"
+},
+{
+"start": 71.88,
+"end": 77.16,
+"text": "such as the diuretics and the direct renin inhibitors."
+},
+{
+"start": 77.16,
+"end": 84.6,
+"text": "What is hypotensive anesthesia and what agents are commonly used?"
+},
+{
+"start": 84.6,
+"end": 89.84,
+"text": "Hypotensive anesthesia is defined as deliberately induced hypotension during anesthesia to minimise"
+},
+{
+"start": 89.84,
+"end": 94.68,
+"text": "blood loss. Hail end to be as the anesthetist credited with introducing and publicising"
+},
+{
+"start": 94.68,
+"end": 100.76,
+"text": "the technique of hypotensive anesthesia. This technique is often employed during surgery"
+},
+{
+"start": 100.76,
+"end": 105.28,
+"text": "where any bleeding within the surgical field will restrict vision, such as in middle-air"
+},
+{
+"start": 105.28,
+"end": 112.64,
+"text": "surgery and ENT or neurosurgery. There are many methods employed to induce hypotension."
+},
+{
+"start": 112.64,
+"end": 117.56,
+"text": "Patients are usually positioned in a head-up tilt and hypotension may be induced merely"
+},
+{
+"start": 117.56,
+"end": 122.8,
+"text": "by increasing the concentration of volatile anesthetic agent or by using opiates, especially"
+},
+{
+"start": 122.8,
+"end": 128.8,
+"text": "the short-acting alfentanyl or remifentanyl. If these simple measures fail, intravenous"
+},
+{
+"start": 128.8,
+"end": 134.84,
+"text": "agents can be used to induce hypotension. These should be agents with a quick onset and"
+},
+{
+"start": 134.84,
+"end": 141.48,
+"text": "offset of action. Agents commonly used include esmalol which is a beta blocker, labitalol"
+},
+{
+"start": 141.48,
+"end": 146.68,
+"text": "which is a combined alpha and beta blocker or the nitrate such as glycerotryonitrate and"
+},
+{
+"start": 146.68,
+"end": 152.84,
+"text": "sodium nitroproside. What defines hypotension depends upon this patient's starting blood"
+},
+{
+"start": 152.84,
+"end": 157.96,
+"text": "pressure, but systolic blood pressures around 80 could be used in previously normal intensive"
+},
+{
+"start": 157.96,
+"end": 164.2,
+"text": "patients. This technique must be used with caution in those with vascular insufficiency."
+},
+{
+"start": 164.2,
+"end": 168.44,
+"text": "For example, in the elderly, as a drop in systemic pressure could cause cerebral vascular"
+},
+{
+"start": 168.44,
+"end": 175.88,
+"text": "insufficiency. What do you know about beta blockers?"
+},
+{
+"start": 175.88,
+"end": 183.8,
+"text": "Minimonic for describing any single drug is cup adorsa to dame, which stands for chemical,"
+},
+{
+"start": 183.8,
+"end": 193.88,
+"text": "resources and presentation, cup, actions, a, dose, onset, root of administration, side"
+},
+{
+"start": 193.88,
+"end": 202.08,
+"text": "effects, everything else and toxic effects, dorset, with the dame standing for the pharmacoparameters"
+},
+{
+"start": 202.08,
+"end": 211.04,
+"text": "of distribution, absorption, metabolism and elimination, cup, a dorset, dame. There are"
+},
+{
+"start": 211.04,
+"end": 215.24,
+"text": "many such mnemonics around, and it doesn't matter which one you use as long as you have"
+},
+{
+"start": 215.24,
+"end": 221.68,
+"text": "a system for describing drugs. This mnemonic can be adjusted slightly for groups of drugs."
+},
+{
+"start": 221.68,
+"end": 225.96,
+"text": "You will not need to describe the presentation or dose or pharmacokinetics of all drugs in"
+},
+{
+"start": 225.96,
+"end": 231.52,
+"text": "the class, so miss these out, but add in any important subdivisions or classifications within"
+},
+{
+"start": 231.52,
+"end": 235.12,
+"text": "the drug group."
+},
+{
+"start": 235.12,
+"end": 241.68,
+"text": "Beta blockers have many different uses, including the treatment of angina, hypertension, congestive"
+},
+{
+"start": 241.68,
+"end": 248.96,
+"text": "cardiac failure, arrhythmias, hyperthyroidism, glaucoma and certain anxiety disorders. They"
+},
+{
+"start": 248.96,
+"end": 253.8,
+"text": "are also used in migraine prophylaxis and in secondary prevention following myocardial"
+},
+{
+"start": 253.8,
+"end": 258.6,
+"text": "infarction. Nice guidelines published in 2006 state that"
+},
+{
+"start": 258.6,
+"end": 263.12,
+"text": "beta blockers should not be used as the first line agents in the treatment of hypertension"
+},
+{
+"start": 263.12,
+"end": 267.24,
+"text": "and should only be used when several agents are required."
+},
+{
+"start": 267.24,
+"end": 271.6,
+"text": "In anesthetic practice, beta blockers can be used to attenuate the hypertensive response"
+},
+{
+"start": 271.6,
+"end": 278.08,
+"text": "to laryngoscopy and intubation, or in hypotensive anesthesia. They may also be used to treat"
+},
+{
+"start": 278.08,
+"end": 285.0,
+"text": "perioperative hyperattention or arrhythmias. Beta blockers are antagonists at beta adrenergic"
+},
+{
+"start": 285.0,
+"end": 291.2,
+"text": "receptors. They can be subdivided into non-selective beta blockers, which affect both beta 1 and"
+},
+{
+"start": 291.2,
+"end": 296.88,
+"text": "beta 2 receptors, for example, tymalol and sotylol, and selective beta blockers which"
+},
+{
+"start": 296.88,
+"end": 303.32,
+"text": "affect mainly beta 1 receptors, such as a tenylol and metoprolol. Some beta blockers,"
+},
+{
+"start": 303.32,
+"end": 309.36,
+"text": "such as pindylol and acibutylol, have intrinsic sympathomimetic activity, and some actors"
+},
+{
+"start": 309.36,
+"end": 312.78,
+"text": "membrane stabilisers, such as sotylol."
+},
+{
+"start": 312.78,
+"end": 319.36,
+"text": "Lebitylol and claveredylol have alpha and beta blocking properties."
+},
+{
+"start": 319.36,
+"end": 324.44,
+"text": "Beta blockers cause negative inotropy and negative cronotropy, which reduce myocardial"
+},
+{
+"start": 324.44,
+"end": 329.64,
+"text": "work and blood pressure. Beta blockers are commonly administered orally, but some can"
+},
+{
+"start": 329.64,
+"end": 335.56,
+"text": "be administered intravenously, such as a tenylol, lebitylol and esmalol."
+},
+{
+"start": 335.56,
+"end": 339.92,
+"text": "There are many side effects reported with beta blockers. In the cardiovascular system,"
+},
+{
+"start": 339.92,
+"end": 345.16,
+"text": "they produce bradicardia, and the negative inotropic effect may worsen cardiac failure."
+},
+{
+"start": 345.16,
+"end": 351.68,
+"text": "They can worsen peripheral vascular disease, and many patients complain of cold extremities."
+},
+{
+"start": 351.68,
+"end": 356.28,
+"text": "They cause bronchospasm and should be avoided in asthmatic patients."
+},
+{
+"start": 356.28,
+"end": 361.52,
+"text": "Beta blockers, especially those with higher lipid solubility, can cause tiredness, nightmares"
+},
+{
+"start": 361.52,
+"end": 367.48,
+"text": "and sleep disturbance. In patients with diabetes, beta blockers should be used with caution,"
+},
+{
+"start": 367.48,
+"end": 372.92,
+"text": "as they can reduce glycogenolysis and insulin release, and they can blunt the hypoglycemic"
+},
+{
+"start": 372.92,
+"end": 378.12,
+"text": "response. Beta blockers should never be used with calcium antagonists that have negative"
+},
+{
+"start": 378.12,
+"end": 385.0,
+"text": "inotropic effects, such as verapamil and diltiazem, as this can cause profound hypotension, bradicardia"
+},
+{
+"start": 385.0,
+"end": 389.12,
+"text": "and conduction defects."
+},
+{
+"start": 394.56,
+"end": 402.12,
+"text": "or distribute it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 402.12,
+"end": 409.16,
+"text": "Such anti-hypertensive are commonly used to treat hypertensive emergencies."
+},
+{
+"start": 409.16,
+"end": 414.16,
+"text": "Hypotensive emergencies are usually managed in a high dependency area with continual invasive"
+},
+{
+"start": 414.16,
+"end": 422.16,
+"text": "monitoring. Short-acting intravenous anti-hypertensives are used, commonly nitroglycerin, sodium nitroproside,"
+},
+{
+"start": 422.16,
+"end": 429.6,
+"text": "libetolol or hydrolysine. Agents used in the past include ventolamine, beta blockers, diazoxide"
+},
+{
+"start": 429.6,
+"end": 435.44,
+"text": "and clonidine. Nifedipine and ACE inhibitors are not recommended."
+},
+{
+"start": 435.44,
+"end": 439.48,
+"text": "Tell me about sodium nitroproside."
+},
+{
+"start": 439.48,
+"end": 446.4,
+"text": "Sodium nitroproside is an inorganic complex. It is used to treat hypertensive emergencies,"
+},
+{
+"start": 446.4,
+"end": 451.92,
+"text": "for example hypertension associated with a dissecting thoracic aneurysm, and in hypotensive"
+},
+{
+"start": 451.92,
+"end": 458.24,
+"text": "anesthesia. It is presented as a red-brown powder in a brown-glass ampoule and should"
+},
+{
+"start": 458.24,
+"end": 462.28,
+"text": "be diluted in 5% dextrose."
+},
+{
+"start": 462.28,
+"end": 468.16,
+"text": "Its actions on the cardiovascular system include widespread vaso and venodilatation, resulting"
+},
+{
+"start": 468.16,
+"end": 473.78,
+"text": "in reduced blood pressure, reduced left ventricular and diastolic pressure, and reduced myocardial"
+},
+{
+"start": 473.78,
+"end": 481.32,
+"text": "oxygen demand. There is usually a compensatory dachycardia, but cardiac contractility is unaffected."
+},
+{
+"start": 481.32,
+"end": 487.44,
+"text": "In the central nervous system, sodium nitroproside causes cerebral vasodilatation, which increases"
+},
+{
+"start": 487.44,
+"end": 493.4,
+"text": "intracranial pressure. In the respiratory system, hypoxic pulmonary vasoconstriction"
+},
+{
+"start": 493.4,
+"end": 499.88,
+"text": "is impaired, which can cause a fall in arterial oxygen tension. Finally, sodium nitroproside"
+},
+{
+"start": 499.88,
+"end": 506.36,
+"text": "causes a reduction in gastrointestinal motility. Sodium nitroproside must be administered"
+},
+{
+"start": 506.36,
+"end": 513.76,
+"text": "intravenously, and the onset of effects is very rapid, occurring within seconds."
+},
+{
+"start": 513.76,
+"end": 519.92,
+"text": "There are several problems with sodium nitroproside. It is unstable in solution, and must be protected"
+},
+{
+"start": 519.92,
+"end": 525.8,
+"text": "from light, special opaque syringes and giving sets are necessary. The patients will often"
+},
+{
+"start": 525.8,
+"end": 531.68,
+"text": "demonstrate a compensatory dachycardia, which could lead to a schema-interceptible individuals."
+},
+{
+"start": 531.68,
+"end": 536.68,
+"text": "There is often a rebound hypertension on stopping sodium nitroproside, and it can cause"
+},
+{
+"start": 536.68,
+"end": 541.68,
+"text": "a raise in intracranial pressure and worsen VQ mismatching due to its effect on the central"
+},
+{
+"start": 541.68,
+"end": 547.84,
+"text": "nervous and respiratory systems. Finally, there is the possibility of cyanide poisoning,"
+},
+{
+"start": 547.84,
+"end": 553.8,
+"text": "which is greatly increased at high-dose infusions. Sodium nitroproside is metabolized to produce"
+},
+{
+"start": 553.8,
+"end": 559.2,
+"text": "cyanide ions, which are normally metabolized in the liver. If the metabolic pathway is"
+},
+{
+"start": 559.2,
+"end": 567.52,
+"text": "overwhelmed, cyanide ions can accumulate, potentially causing cyanide toxicity. Sodium nitroproside"
+},
+{
+"start": 567.56,
+"end": 574.04,
+"text": "has a small volume of distribution, 0.2 litres per kilo. It has a very short half-life,"
+},
+{
+"start": 574.04,
+"end": 580.12,
+"text": "and is eliminated at a rate of 1 microgram per kilo per minute."
+},
+{
+"start": 580.12,
+"end": 587.76,
+"text": "You mentioned cyanide toxicity. How might this manifest, and how is it treated?"
+},
+{
+"start": 587.76,
+"end": 594.16,
+"text": "Cyanide toxicity presents with nonspecific features of dizziness, headache, or confusion."
+},
+{
+"start": 594.16,
+"end": 601.08,
+"text": "This may be tachypneic or apneic. Investigations would show a decreased arteriovenous oxygen"
+},
+{
+"start": 601.08,
+"end": 606.52,
+"text": "difference, and the metabolic acidosis with a raised lactate."
+},
+{
+"start": 606.52,
+"end": 613.08,
+"text": "The initial management of cyanide toxicity requires an A, B, C approach. More specific"
+},
+{
+"start": 613.08,
+"end": 618.88,
+"text": "treatments include collating agents such as dichobalt editate, which combine with cyanide"
+},
+{
+"start": 618.88,
+"end": 625.6,
+"text": "to form non-harmful inert compounds. Sodium nitrite could be given, which converts hemoglobin"
+},
+{
+"start": 625.6,
+"end": 630.92,
+"text": "to methemoglobin, which then binds with cyanide to form cyan-methemoglobin."
+},
+{
+"start": 630.92,
+"end": 637.32,
+"text": "Finally, sodium thio-sulfate can be given, which converts cyanide to thio-sionate, which"
+},
+{
+"start": 637.32,
+"end": 641.36,
+"text": "is water-soluble, and therefore excreted in the urine."
+},
+{
+"start": 642.36,
+"end": 645.48,
+"text": "What is a diuretic?"
+},
+{
+"start": 645.48,
+"end": 651.04,
+"text": "A diuretic is any agent that promotes diuresis, which is the increased rate of urine production"
+},
+{
+"start": 651.04,
+"end": 653.64,
+"text": "by the kidney."
+},
+{
+"start": 653.64,
+"end": 660.44,
+"text": "Can you classify diuretics and briefly describe how each class works?"
+},
+{
+"start": 660.44,
+"end": 665.36,
+"text": "Diuretics are usually classified by their site of action. I find it easiest to go through"
+},
+{
+"start": 665.36,
+"end": 671.52,
+"text": "the nephron from Bowman's capsule to collecting duct. That way you shouldn't forget any."
+},
+{
+"start": 671.52,
+"end": 678.92,
+"text": "Firstly, there are osmotic diuretics, such as manatol, urea, and glucose. They mainly"
+},
+{
+"start": 678.92,
+"end": 684.52,
+"text": "act on the proximal convoluted tubule, and are freely filterable, non-reabsorbable osmotic"
+},
+{
+"start": 684.52,
+"end": 689.24,
+"text": "agents, which reduce the reabsorption of sodium and water."
+},
+{
+"start": 689.24,
+"end": 694.28,
+"text": "Carbonic anhydrase inhibitors, such as acetazolomide, inhibit the enzyme carbonic"
+},
+{
+"start": 694.28,
+"end": 699.24,
+"text": "and hydrates in the lubinal membrane of the proximal tubule, which reduces proximal"
+},
+{
+"start": 699.24,
+"end": 704.12,
+"text": "bicarbonate reabsorption and causes a weak diuretic effect."
+},
+{
+"start": 704.12,
+"end": 709.44,
+"text": "Loop diuretics, such as frouzomide and bumetanide, inhibit the sodium-potassium two chloride"
+},
+{
+"start": 709.44,
+"end": 714.92,
+"text": "co-transport system in the thick ascending limb of the lupofhenly."
+},
+{
+"start": 714.92,
+"end": 720.64,
+"text": "Thiazide diuretics, such as bendrofluemethaside and chlorothiazide, inhibit the sodium chloride"
+},
+{
+"start": 720.72,
+"end": 725.28,
+"text": "co-transporter in the early distal convoluted tubule."
+},
+{
+"start": 725.28,
+"end": 730.36,
+"text": "The potassium-sparing diuretics act on the distal part of the distal convoluted tubule"
+},
+{
+"start": 730.36,
+"end": 735.4,
+"text": "and the collecting tubules. They are subdivided into spironolactone, which"
+},
+{
+"start": 735.4,
+"end": 741.16,
+"text": "is an aldosterone antagonist, and drugs such as amyloride and triamterine, which inhibit"
+},
+{
+"start": 741.16,
+"end": 747.12,
+"text": "the sodium-potassium pump by reducing sodium entry across the lumenal membrane."
+},
+{
+"start": 747.12,
+"end": 754.56,
+"text": "Other substances can also cause diuresis. These include aminophylene and the xanthines,"
+},
+{
+"start": 754.56,
+"end": 761.28,
+"text": "such as caffeine, which reduce sodium excretion, dopamine, which increases renal blood flow"
+},
+{
+"start": 761.28,
+"end": 768.04,
+"text": "and reduces sodium reabsorption, water and ethanol, which inhibit vasopressin secretion,"
+},
+{
+"start": 768.04,
+"end": 772.8,
+"text": "and demeclocycline, which blocks the action of vasopressin on the distal convoluted tubule"
+},
+{
+"start": 772.8,
+"end": 776.12,
+"text": "and collecting ducts."
+},
+{
+"start": 776.12,
+"end": 781.64,
+"text": "Use the main indications for using a diuretic."
+},
+{
+"start": 781.64,
+"end": 786.6,
+"text": "Diuretics are used in the management of hypertension. Thiazide diuretics are recommended as first"
+},
+{
+"start": 786.6,
+"end": 792.4,
+"text": "line in elderly patients with newly diagnosed hypertension. They are also used in the acute"
+},
+{
+"start": 792.4,
+"end": 798.24,
+"text": "and chronic management of congestive cardiac failure. Fruzomide, especially, is used in"
+},
+{
+"start": 798.24,
+"end": 805.76,
+"text": "acute pulmonary edema. Its fast onset is mainly due to its venodilatation effects."
+},
+{
+"start": 805.76,
+"end": 810.08,
+"text": "Diuretics are used in the management of acute and chronic renal failure associated"
+},
+{
+"start": 810.08,
+"end": 817.52,
+"text": "with fluid overload. Often, this is as a bridging measure prior to dialysis. Diuretics, such"
+},
+{
+"start": 817.52,
+"end": 823.12,
+"text": "as manatol, can be used to reduce intracranial pressure and have been used to try to prevent"
+},
+{
+"start": 823.12,
+"end": 829.84,
+"text": "acute renal failure. Spironolactone, in particular, is also used to treat const syndrome and"
+},
+{
+"start": 829.84,
+"end": 836.08,
+"text": "other societies associated with liver disease. Acetazolamide is used in the treatment of glaucoma,"
+},
+{
+"start": 836.08,
+"end": 841.92,
+"text": "altitude sickness, and occasionally in the management of metabolic alkalosis. Thiazide"
+},
+{
+"start": 841.92,
+"end": 847.2,
+"text": "diuretics can be used to prevent the formation of calcium containing renal calculi as they"
+},
+{
+"start": 847.2,
+"end": 853.84,
+"text": "lower urinary calcium excretion. What are the problems associated with thiazide"
+},
+{
+"start": 853.84,
+"end": 862.0,
+"text": "diuretics? Thiazide diuretics are a commonly used class of drug, but can cause many electrolyte"
+},
+{
+"start": 862.0,
+"end": 873.68,
+"text": "disturbances. These include hypokalemia, hyponatremia, hyperurisemia, hypomagnesemia, hypochloremicalkylosis,"
+},
+{
+"start": 874.24,
+"end": 882.4,
+"text": "hypoglycemia, and hypercholesterolemia. They should therefore be used with caution in patients with"
+},
+{
+"start": 882.48,
+"end": 889.52,
+"text": "diabetes or gout. Other side effects include exacerbation of renal and hepatic impairment"
+},
+{
+"start": 889.52,
+"end": 897.2,
+"text": "and impotence. Rarely they can cause rashes or thrombocytopenia. Long-term use of thiazide diuretics"
+},
+{
+"start": 897.2,
+"end": 902.24,
+"text": "has been linked to increased levels of homocysteine in the blood, which is a risk factor for developing"
+},
+{
+"start": 902.24,
+"end": 909.28,
+"text": "atherosclerosis. What would you check pre-operatively if a patient is taking diuretics?"
+},
+{
+"start": 910.16,
+"end": 915.92,
+"text": "You should check that they are uvelemic and are not dehydrated, especially if they have been"
+},
+{
+"start": 915.92,
+"end": 922.4,
+"text": "nil by mouth for an extended period of time. Urea and electrolytes are important."
+},
+{
+"start": 922.4,
+"end": 928.56,
+"text": "Diuretics in particular can cause hypo or hypercholesterolemia. You would need to assess why they"
+},
+{
+"start": 928.56,
+"end": 936.0,
+"text": "are taking diuretics and whether this condition, for example, congestive cardiac failure, is optimized"
+},
+{
+"start": 936.0,
+"end": 938.4,
+"text": "prior to surgery."
+}
+]

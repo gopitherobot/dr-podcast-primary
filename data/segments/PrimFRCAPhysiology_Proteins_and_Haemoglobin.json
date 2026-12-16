@@ -1,0 +1,442 @@
+[
+{
+"start": 0.0,
+"end": 13.28,
+"text": "What is the basic structure of a protein?"
+},
+{
+"start": 13.28,
+"end": 17.52,
+"text": "The basic building block of a protein is the amino acid."
+},
+{
+"start": 17.52,
+"end": 23.76,
+"text": "Amino acids are characterised by having a carboxyl group and an amine group."
+},
+{
+"start": 23.76,
+"end": 29.04,
+"text": "Amino acids join together into polypeptide chains by forming peptide bonds between the"
+},
+{
+"start": 29.04,
+"end": 34.88,
+"text": "amine group and one amino acid and the carboxyl group of another amino acid."
+},
+{
+"start": 34.88,
+"end": 39.6,
+"text": "Proteins are formed by long complex polypeptide chains."
+},
+{
+"start": 39.6,
+"end": 43.84,
+"text": "The proteins can twist and wind together to form a secondary structure"
+},
+{
+"start": 43.84,
+"end": 48.88,
+"text": "when the twisted chains assume complex structures such as sheets or fibers"
+},
+{
+"start": 48.88,
+"end": 54.96,
+"text": "a tertiary structure is produced. In a quaternary protein several tertiary"
+},
+{
+"start": 54.96,
+"end": 60.72,
+"text": "proteins join together to form a complex protein molecule."
+},
+{
+"start": 60.72,
+"end": 65.92,
+"text": "Can you give an example of a quaternary protein?"
+},
+{
+"start": 65.92,
+"end": 71.28,
+"text": "An example of a quaternary protein is hemoglobin. Hemoglobin consists of four"
+},
+{
+"start": 71.28,
+"end": 77.12,
+"text": "globin subunits which are complex polypeptide chains."
+},
+{
+"start": 77.12,
+"end": 83.84,
+"text": "In adult hemoglobin two of the globin chains are alpha and two are beta subunits."
+},
+{
+"start": 83.92,
+"end": 88.08,
+"text": "Beta globin chains are only produced after six months of birth"
+},
+{
+"start": 88.08,
+"end": 94.48,
+"text": "so fetal hemoglobin contains two alpha and two gamma globin chains."
+},
+{
+"start": 94.88,
+"end": 98.8,
+"text": "Each globin chain is covalently bound to its own heme group"
+},
+{
+"start": 98.8,
+"end": 104.88,
+"text": "which is a porphyrin ring with a central iron atom in the ferrous state."
+},
+{
+"start": 104.88,
+"end": 108.64,
+"text": "Each heme group is able to bind a single atom of oxygen"
+},
+{
+"start": 108.64,
+"end": 113.84,
+"text": "therefore a heme globin molecule can carry four oxygen molecules."
+},
+{
+"start": 113.84,
+"end": 118.72,
+"text": "The four polypeptide chains are joined together by electrostatic interactions"
+},
+{
+"start": 118.72,
+"end": 123.68,
+"text": "rather than covalent bonds which not only hold the heme globin molecule"
+},
+{
+"start": 123.68,
+"end": 128.32,
+"text": "together in a stable form but are also responsible for the conformational"
+},
+{
+"start": 128.32,
+"end": 135.04,
+"text": "change that takes place in the heme globin molecule with oxygenation."
+},
+{
+"start": 136.0,
+"end": 140.16,
+"text": "Tell me more about the conformational changes that occur in the heme globin molecule"
+},
+{
+"start": 140.16,
+"end": 141.36,
+"text": "when oxygen binds."
+},
+{
+"start": 144.56,
+"end": 149.12,
+"text": "The heme globin molecule can be thought as opening and closing as oxygen is taken up"
+},
+{
+"start": 149.12,
+"end": 153.36,
+"text": "and released. When deoxygenated the heme globin is in a"
+},
+{
+"start": 153.36,
+"end": 159.12,
+"text": "taught or closed configuration. However when oxygen binds the configuration"
+},
+{
+"start": 159.12,
+"end": 162.96,
+"text": "becomes more relaxed and some of the electrostatic bonds between the"
+},
+{
+"start": 162.96,
+"end": 167.84,
+"text": "globin chains are broken. The first oxygen to be taken up by the heme"
+},
+{
+"start": 167.84,
+"end": 172.64,
+"text": "globin molecule is relatively weakly bound because energy is required to"
+},
+{
+"start": 172.64,
+"end": 176.72,
+"text": "break the electrostatic bonds holding the tight conformation of the heme"
+},
+{
+"start": 176.72,
+"end": 181.36,
+"text": "globin molecule. Less energy is required for the binding"
+},
+{
+"start": 181.36,
+"end": 187.84,
+"text": "of the subsequent oxygen molecules because less electrostatic links must be broken."
+},
+{
+"start": 187.84,
+"end": 191.36,
+"text": "This sequential increase in the affinity of oxygen"
+},
+{
+"start": 191.36,
+"end": 195.04,
+"text": "explains the shape of the oxygen heme globin dissociation curve."
+},
+{
+"start": 203.28,
+"end": 207.12,
+"text": "Proteins are required to replace the proteins which are lost continuously"
+},
+{
+"start": 207.12,
+"end": 211.2,
+"text": "by catabolism. Body proteins are continuously broken"
+},
+{
+"start": 211.2,
+"end": 215.04,
+"text": "down into amino acids. These amino acids are then"
+},
+{
+"start": 215.04,
+"end": 219.2,
+"text": "reutilized. However additional dietary protein"
+},
+{
+"start": 219.2,
+"end": 223.04,
+"text": "is required to maintain the protein balance."
+},
+{
+"start": 223.04,
+"end": 226.56,
+"text": "The amino acids which are formed from protein breakdown"
+},
+{
+"start": 226.56,
+"end": 231.2,
+"text": "not only go on to produce proteins but also contribute to the production of"
+},
+{
+"start": 231.2,
+"end": 237.12,
+"text": "purines and pyrimidines. Hormones and neurotransmitters."
+},
+{
+"start": 237.12,
+"end": 241.6,
+"text": "Other amino acids will enter the citric acid cycle to produce energy."
+},
+{
+"start": 241.6,
+"end": 245.92,
+"text": "Take part in gluconeogenesis to help maintain plasma glucose levels"
+},
+{
+"start": 245.92,
+"end": 250.32,
+"text": "or may contribute to fatty acid synthesis."
+},
+{
+"start": 251.12,
+"end": 256.16,
+"text": "What do you understand by the term essential amino acids?"
+},
+{
+"start": 257.12,
+"end": 262.16,
+"text": "Essential amino acids are amino acids which the body cannot synthesize"
+},
+{
+"start": 262.16,
+"end": 266.0,
+"text": "and are therefore dependent on dietary intake alone."
+},
+{
+"start": 266.0,
+"end": 270.24,
+"text": "They are also essential for human life. Examples are"
+},
+{
+"start": 270.24,
+"end": 279.12,
+"text": "methionine, arginine, threonine, tryptophan, valine, leucine, phenylalanine, and lysine."
+},
+{
+"start": 280.48,
+"end": 285.36,
+"text": "Other amino acids can be synthesized from the breakdown products of carbohydrates or fats."
+},
+{
+"start": 288.72,
+"end": 292.56,
+"text": "Remember folks this material belongs to Dr podcast limited"
+},
+{
+"start": 292.56,
+"end": 296.4,
+"text": "and if you copy it to sell it or distribute it on amongst your friends"
+},
+{
+"start": 296.4,
+"end": 299.12,
+"text": "you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 300.88,
+"end": 304.48,
+"text": "How are proteins metabolized?"
+},
+{
+"start": 307.84,
+"end": 314.0,
+"text": "Proteins are digested to amino acids. Excess amino acids are metabolized by a process called"
+},
+{
+"start": 314.0,
+"end": 320.48,
+"text": "deamination or transamination. Deamination is the removal of the amino group"
+},
+{
+"start": 320.48,
+"end": 326.32,
+"text": "leaving a carbon skeleton. These carbon skeletons can then enter other pathways"
+},
+{
+"start": 326.4,
+"end": 333.28,
+"text": "such as the citric acid cycle. Transamination is where the amino group is transferred from"
+},
+{
+"start": 333.28,
+"end": 339.76,
+"text": "one amino acid to another amino acid to allow excess amino acids to be converted in compounds"
+},
+{
+"start": 339.76,
+"end": 344.56,
+"text": "which can then be used to make energy for gluconeogenesis or fat synthesis."
+},
+{
+"start": 345.84,
+"end": 352.4,
+"text": "For example the transfer of amino group from alanine to alpha ketoglutarate will produce"
+},
+{
+"start": 352.4,
+"end": 360.08,
+"text": "pyruvate and glutamate. Pyruvate can then be oxidized to acetyl CoA and enter the citric"
+},
+{
+"start": 360.08,
+"end": 363.68,
+"text": "acid cycle and produce energy in the form of ATP."
+},
+{
+"start": 366.72,
+"end": 370.72,
+"text": "What happens to the amino groups which are cleaved from amino acids?"
+},
+{
+"start": 373.92,
+"end": 380.8,
+"text": "The removal of amino groups from excess amino acids occurs mainly in two tissues the liver"
+},
+{
+"start": 380.8,
+"end": 387.76,
+"text": "and the kidneys. In the kidneys the amino group dissociates into ammonia and is excreted in the urine."
+},
+{
+"start": 388.8,
+"end": 394.32,
+"text": "In the liver the amino group is combined with carbon dioxide to produce carbonyl phosphate."
+},
+{
+"start": 395.36,
+"end": 401.28,
+"text": "Carbonyl phosphate enters the urea cycle which is also called the ornithine cycle"
+},
+{
+"start": 401.28,
+"end": 407.84,
+"text": "which contributes to the formation of urea. The formation of one molecule of urea requires the"
+},
+{
+"start": 407.84,
+"end": 415.12,
+"text": "energy from three molecules of ATP. Approximately 30 grams of urea is produced every day."
+},
+{
+"start": 418.16,
+"end": 420.88,
+"text": "How creatine and creatinine synthesized"
+},
+{
+"start": 423.84,
+"end": 430.88,
+"text": "Creatine is found in muscle, the brain and in the blood. It is synthesized in the liver from"
+},
+{
+"start": 430.96,
+"end": 439.68,
+"text": "methionine, glycine and arginine. In the muscle, creatinine is phosphorylated and contains high"
+},
+{
+"start": 439.68,
+"end": 447.76,
+"text": "energy phosphoryl bonds which can be used for the generation of ATP from ADP. When muscles contract"
+},
+{
+"start": 447.76,
+"end": 454.08,
+"text": "the energy for the first few seconds of the contraction is supplied by ATP which is generated"
+},
+{
+"start": 454.08,
+"end": 461.36,
+"text": "from phosphorylated creatine. Creatine kinase is the enzyme required to phosphorylate creatine"
+},
+{
+"start": 462.0,
+"end": 466.0,
+"text": "and is used as a marker of skeletal muscle damage after trauma,"
+},
+{
+"start": 466.56,
+"end": 474.96,
+"text": "markageal infarction or extreme exercise. Creatine is formed in skeletal muscle from"
+},
+{
+"start": 474.96,
+"end": 482.0,
+"text": "phosphoryl creatine and is formed for excretion in the urine. Creatinine production remains fairly"
+},
+{
+"start": 482.0,
+"end": 487.84,
+"text": "constant for a given individual and is not reabsorbed in the kidneys. This is why creatine"
+},
+{
+"start": 487.84,
+"end": 494.8,
+"text": "clearance can be used as an approximate approximation to the glomerular filtration rate. Remember,"
+},
+{
+"start": 494.8,
+"end": 501.68,
+"text": "a small amount is secreted into the tubules, however this only introduces a small error and the error is"
+},
+{
+"start": 501.68,
+"end": 509.12,
+"text": "constant. For a more detailed description of creatinine clearance as an approximation of GFR,"
+},
+{
+"start": 509.12,
+"end": 513.44,
+"text": "please listen to our podcast called renal physiology."
+}
+]

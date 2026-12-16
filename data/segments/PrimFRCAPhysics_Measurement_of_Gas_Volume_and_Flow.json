@@ -1,0 +1,347 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Measurement of gas volume and flow."
+},
+{
+"start": 5.0,
+"end": 11.0,
+"text": "This podcast does not cover rotameters and this is covered in detail in the vaporizer podcast."
+},
+{
+"start": 11.0,
+"end": 16.0,
+"text": "Why do we measure gas flow?"
+},
+{
+"start": 16.0,
+"end": 23.0,
+"text": "When answering this question, try to think about the occasions when we as anesthetists measure gas flow."
+},
+{
+"start": 24.0,
+"end": 31.0,
+"text": "As anesthetists we measure gas flow to monitor respiratory flows and tidal volumes in patients, breathing circuits,"
+},
+{
+"start": 31.0,
+"end": 38.0,
+"text": "to monitor the gas flow through the anesthetic machine and as part of pulmonary function tests."
+},
+{
+"start": 38.0,
+"end": 45.0,
+"text": "What is a Benedict Roth's barometer and does it measure gas flow?"
+},
+{
+"start": 45.0,
+"end": 53.0,
+"text": "Draw a simple and clear diagram whilst explaining the principles of the Benedict Roth's barometer."
+},
+{
+"start": 53.0,
+"end": 63.0,
+"text": "A Benedict Roth's barometer is a light bell that is turned upside down in a water bath and contains a known quantity of air."
+},
+{
+"start": 63.0,
+"end": 69.0,
+"text": "As the subject breathes in and out of the air in the bell, the bell falls and rises."
+},
+{
+"start": 69.0,
+"end": 76.0,
+"text": "The movement of the bell is recorded by a pen which produces a spirometry trace."
+},
+{
+"start": 76.0,
+"end": 82.0,
+"text": "The spirometry trace allows the gas flow rates and the lung volumes to be derived."
+},
+{
+"start": 82.0,
+"end": 94.0,
+"text": "So no, the Benedict Roth's barometer does not measure gas flow, but gas flow may be derived from the spirometry trace."
+},
+{
+"start": 94.0,
+"end": 98.0,
+"text": "What is a vitalograph measure?"
+},
+{
+"start": 98.0,
+"end": 102.0,
+"text": "A vitalograph is a set of bellows which are used to measure gas volume."
+},
+{
+"start": 102.0,
+"end": 108.0,
+"text": "The top plate of the bellows pivots and the motion is recorded by a pen onto a chart."
+},
+{
+"start": 108.0,
+"end": 115.0,
+"text": "The chart is motor driven and automatically starts moving as soon as the bellows fill up."
+},
+{
+"start": 115.0,
+"end": 120.0,
+"text": "This means that volume time graphs may be plotted."
+},
+{
+"start": 120.0,
+"end": 126.0,
+"text": "The gas flow rate can then be calculated from the volume time graphs."
+},
+{
+"start": 128.0,
+"end": 133.0,
+"text": "What are the advantages and disadvantages of the vitalograph?"
+},
+{
+"start": 133.0,
+"end": 142.0,
+"text": "An advantage of the vitalograph is that it is much smaller and therefore more portable than the Benedict Roth's barometer."
+},
+{
+"start": 142.0,
+"end": 150.0,
+"text": "However, it only measures forced expiratory volumes and from that gas flow may be derived."
+},
+{
+"start": 150.0,
+"end": 158.0,
+"text": "Another disadvantage of the vitalograph is that the results are very dependent on the subject's technique."
+},
+{
+"start": 158.0,
+"end": 163.0,
+"text": "What do you know about Wright's respirometer?"
+},
+{
+"start": 163.0,
+"end": 168.0,
+"text": "Questions on the Wright's respirometer also often comes up in an Oscar station."
+},
+{
+"start": 168.0,
+"end": 172.0,
+"text": "They may show you one and expect you to know what it is."
+},
+{
+"start": 172.0,
+"end": 175.0,
+"text": "Try and find one so you are familiar with what it looks like."
+},
+{
+"start": 175.0,
+"end": 186.0,
+"text": "However, if you are presented with an unusual piece of equipment, do have a good long look at it before you start to panic because they often have their name written on."
+},
+{
+"start": 186.0,
+"end": 191.0,
+"text": "Wright's respirometer allows you to measure tidal volumes in anesthesia."
+},
+{
+"start": 191.0,
+"end": 203.0,
+"text": "It consists of an inlet and an outlet port and a rotating vein which is surrounded by slits which direct the air in a circular motion to rotate the vein."
+},
+{
+"start": 203.0,
+"end": 208.0,
+"text": "The vein is attached to a pointer which displays the gas volume."
+},
+{
+"start": 208.0,
+"end": 216.0,
+"text": "Gas flow rates may be derived by averaging the tidal volumes over a period of time."
+},
+{
+"start": 216.0,
+"end": 221.0,
+"text": "What are the limitations of the Wright's respirometer?"
+},
+{
+"start": 221.0,
+"end": 230.0,
+"text": "The Wright's respirometer is a one-way system which only allows the measurement of the tidal volume if the gas flow is unidirectional."
+},
+{
+"start": 230.0,
+"end": 235.0,
+"text": "Therefore, it can only measure either inspiration or expiration."
+},
+{
+"start": 235.0,
+"end": 245.0,
+"text": "For measurement of tidal volume in anesthesia, it should be placed in the expiratory limb of the breathing circuit as close to the patient's trachea as possible."
+},
+{
+"start": 245.0,
+"end": 253.0,
+"text": "The Wright's respirometer is only accurate to about 5-10% and its accuracy varies with the flow."
+},
+{
+"start": 254.0,
+"end": 263.0,
+"text": "It tends to over-read at high gas flows due to high flow inertia and under-read at low gas flows due to low flow friction."
+},
+{
+"start": 263.0,
+"end": 277.0,
+"text": "Another problem with Wright's respirometer is that water condensation from exhaled gases may cause the pointer to stick and prevent it from rotating freely leading to inaccuracies in the measurement."
+},
+{
+"start": 277.0,
+"end": 288.0,
+"text": "Wright's respirometer does not give electrical output for analysis and recording, which may be considered a disadvantage of its use in clinical practice."
+},
+{
+"start": 288.0,
+"end": 297.0,
+"text": "However, it predates electronic systems and was a very high-quality mechanical system in its time."
+},
+{
+"start": 310.0,
+"end": 314.0,
+"text": "What does a pneumotacograph measure?"
+},
+{
+"start": 315.0,
+"end": 327.0,
+"text": "A pneumotacograph measures gas flow and from this the gas volume may be calculated by integrating the flow single over the duration of inspiration or expiration."
+},
+{
+"start": 327.0,
+"end": 332.0,
+"text": "What is the principle of behind the screen pneumotacograph?"
+},
+{
+"start": 332.0,
+"end": 341.0,
+"text": "Give a simple and succinct description of how a pneumotacograph works. You may also find it helpful to draw a diagram."
+},
+{
+"start": 342.0,
+"end": 356.0,
+"text": "A pneumotacograph is a constant resistance variable pressure flow meter. The screen pneumotacograph contains a gore screen which has a sufficient diameter for the gas to move through with laminar flow."
+},
+{
+"start": 356.0,
+"end": 365.0,
+"text": "When the gas flows through the screen gores, there will be a pressure drop which is measured by two pressure ports, one on either side of the gore screen."
+},
+{
+"start": 366.0,
+"end": 380.0,
+"text": "Because the resistance is constant, any change in pressure is proportional to gas flow. The pressure change is measured by a transducer which converts the pressure change into an electrical signal."
+},
+{
+"start": 380.0,
+"end": 388.0,
+"text": "A pneumotacograph may be incorporated into the breathing circuit and can measure rapid changes in the patient's respiration."
+},
+{
+"start": 396.0,
+"end": 413.0,
+"text": "Laminar flow depends on fluid viscosity, therefore anything that alters the viscosity of the gas will affect its accuracy. Consequently, any change in the composition of the gas mixture such as the addition of an anesthetic agent may lead to inaccuracies."
+},
+{
+"start": 413.0,
+"end": 420.0,
+"text": "In addition, changes in the temperature of the gas mixture will also make the pneumotacograph inaccurate."
+},
+{
+"start": 421.0,
+"end": 432.0,
+"text": "In order to overcome the problems of inaccuracies due to variations in gas temperature, some pneumotacographs contain a heating element which maintains a constant temperature."
+},
+{
+"start": 432.0,
+"end": 444.0,
+"text": "Controlling the temperature also prevents water vapor from condensing onto the pneumotacograph, disrupting the laminar flow and causing turbulent flow."
+},
+{
+"start": 444.0,
+"end": 449.0,
+"text": "What other types of pneumotacograph do you know about?"
+},
+{
+"start": 449.0,
+"end": 464.0,
+"text": "There are four different types of pneumotacograph. Screen pneumotacographs, fleash pneumotacographs, hot wire pneumotacographs and pitotubes, spelled P-I-T-O-T."
+},
+{
+"start": 464.0,
+"end": 478.0,
+"text": "A fleash F-L-E-I-S-C-H pneumotacograph consists of a bundle of fine-bore parallel tubes which ensure laminar gas flow resistance."
+},
+{
+"start": 478.0,
+"end": 488.0,
+"text": "Again, the pressure drop through these tubes is measured and is directly proportional to the gas flow as followed by the Hagen-Persselle equation."
+},
+{
+"start": 488.0,
+"end": 493.0,
+"text": "Condensation of water vapor is prevented by heating the parallel tubes."
+},
+{
+"start": 493.0,
+"end": 501.0,
+"text": "The fleash pneumotacograph is more bulky and much larger than a screen pneumotacograph."
+},
+{
+"start": 501.0,
+"end": 510.0,
+"text": "A hot wire pneumotacograph contains two hot wires which are mounted at right angles to each other in the lumen of the pneumotacograph."
+},
+{
+"start": 510.0,
+"end": 517.0,
+"text": "The gas flow results in cooling of the wires which is dependent on the flow itself."
+},
+{
+"start": 517.0,
+"end": 523.0,
+"text": "Cooling of the wires varies their resistance so a small electrical signal is produced."
+},
+{
+"start": 524.0,
+"end": 531.0,
+"text": "A disadvantage of the hot wire pneumotacograph is that it requires energy to heat the wires."
+},
+{
+"start": 531.0,
+"end": 540.0,
+"text": "The pitot tube pneumotacograph consists of two pressure sampling tubes which are mounted in the center of the gas flow."
+},
+{
+"start": 540.0,
+"end": 545.0,
+"text": "One sampling port faces downstream whilst the other faces upstream."
+},
+{
+"start": 545.0,
+"end": 552.0,
+"text": "The upstream port measures a higher pressure reading because it receives the full impact of the gas flow."
+},
+{
+"start": 552.0,
+"end": 556.0,
+"text": "Whilst the downstream port measures the static pressure."
+},
+{
+"start": 556.0,
+"end": 566.0,
+"text": "A differential pressure transducer measures the difference between these two ports and it finds that it is dependent on the gas flow."
+},
+{
+"start": 566.0,
+"end": 578.0,
+"text": "The pitot tube pneumotacograph is commonly used because it is small, cheap, simple and does not lead to the addition of a large volume of dead space into the breathing circuit."
+}
+]

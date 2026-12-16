@@ -1,0 +1,512 @@
+[
+{
+"start": 0.0,
+"end": 13.94,
+"text": "Agonists and antagonists. What do you understand by the terms affinity and intrinsic activity?"
+},
+{
+"start": 13.94,
+"end": 19.94,
+"text": "Affinity is how avidly the drug binds to its receptor, or how well the key fits in"
+},
+{
+"start": 19.94,
+"end": 27.34,
+"text": "the lock. Intrinsic activity, also known as efficacy, is the magnitude of effect that"
+},
+{
+"start": 27.34,
+"end": 33.0,
+"text": "the drug produces after it has bound to the receptor."
+},
+{
+"start": 33.0,
+"end": 39.2,
+"text": "What is an agonist? Give a simple clear definition using the terms they have just asked you to"
+},
+{
+"start": 39.2,
+"end": 41.08,
+"text": "describe."
+},
+{
+"start": 41.08,
+"end": 49.0,
+"text": "Anist is a drug which has significant affinity for its receptor and has full intrinsic activity."
+},
+{
+"start": 49.0,
+"end": 54.72,
+"text": "So when it binds to the receptor, it produces a maximum response that the receptor is capable"
+},
+{
+"start": 54.72,
+"end": 62.96,
+"text": "of mediating. This is described as having an intrinsic activity of one."
+},
+{
+"start": 62.96,
+"end": 65.68,
+"text": "What is a partial agonist?"
+},
+{
+"start": 65.68,
+"end": 71.4,
+"text": "Again, give a clear definition, and if possible, give an example of a partial agonist to show"
+},
+{
+"start": 71.4,
+"end": 76.2,
+"text": "the depth of your understanding and the clinical relevance."
+},
+{
+"start": 76.2,
+"end": 82.4,
+"text": "A partial agonist is a drug which has significant receptor affinity, but only partial intrinsic"
+},
+{
+"start": 82.48,
+"end": 90.44,
+"text": "activity. So unlike a true agonist, when the drug binds to the receptor, a maximum response"
+},
+{
+"start": 90.44,
+"end": 96.04,
+"text": "is never mediated despite an increase in the dose."
+},
+{
+"start": 96.04,
+"end": 102.68,
+"text": "It is therefore said to have an intrinsic activity of between 0 and 1."
+},
+{
+"start": 102.68,
+"end": 110.44,
+"text": "An example of a partial agonist is buprenorphine, acting at the mu receptor."
+},
+{
+"start": 110.44,
+"end": 117.32,
+"text": "Multiple agonists can act as either agonists or antagonists, depending on the circumstances."
+},
+{
+"start": 117.32,
+"end": 124.08,
+"text": "If used alone, they are agonists because they produce a response, even if it is not the"
+},
+{
+"start": 124.08,
+"end": 130.32,
+"text": "maximum response that a true agonist would produce. They also act as agonists if they"
+},
+{
+"start": 130.32,
+"end": 137.48,
+"text": "are used alongside a low dose of a true agonist. However, if they are used in conjunction with"
+},
+{
+"start": 137.48,
+"end": 143.08,
+"text": "high doses of a true agonist for the same receptor, the partial agonist will act as"
+},
+{
+"start": 143.08,
+"end": 149.08,
+"text": "a competitive antagonist. This is because they will compete with the"
+},
+{
+"start": 149.08,
+"end": 154.84,
+"text": "true agonist for the receptor, preventing the true agonist from having full occupancy"
+},
+{
+"start": 154.84,
+"end": 159.44,
+"text": "and therefore preventing a maximal response."
+},
+{
+"start": 159.44,
+"end": 167.12,
+"text": "So just to recap, the distinguishing feature of a partial agonist is that they fail to produce"
+},
+{
+"start": 167.12,
+"end": 174.6,
+"text": "a maximal effect even at very high doses when all the receptors are occupied."
+},
+{
+"start": 174.6,
+"end": 178.72,
+"text": "What is an inverse agonist?"
+},
+{
+"start": 178.72,
+"end": 186.36,
+"text": "An inverse agonist is a drug which has significant receptor affinity and intrinsic activity, but"
+},
+{
+"start": 186.36,
+"end": 194.32,
+"text": "it exerts an opposite effect to the endogenous agonist. An example is atropine and acetylcholine"
+},
+{
+"start": 207.96,
+"end": 214.76,
+"text": "What is an antagonist? An antagonist has significant receptor affinity"
+},
+{
+"start": 214.76,
+"end": 222.84,
+"text": "but has no intrinsic activity. So when a drug binds to the receptor, no response is mediated."
+},
+{
+"start": 222.84,
+"end": 230.04,
+"text": "The antagonists are therefore described as having an intrinsic activity of zero."
+},
+{
+"start": 230.04,
+"end": 234.76,
+"text": "What different types of antagonists do you know about?"
+},
+{
+"start": 234.76,
+"end": 239.56,
+"text": "Remember to classify your answer. Different types of antagonists can be confusing so have"
+},
+{
+"start": 239.56,
+"end": 244.8,
+"text": "a clear structure in your head. It may help to write down the classification as you are describing"
+},
+{
+"start": 244.8,
+"end": 252.8,
+"text": "it so as not to get yourself confused. Then move on to describe each type in turn."
+},
+{
+"start": 252.8,
+"end": 258.32,
+"text": "Antagonists can be classified as reversible or irreversible."
+},
+{
+"start": 258.32,
+"end": 267.04,
+"text": "Reversible antagonists can be further subclassified as competitive or non-competitive."
+},
+{
+"start": 267.04,
+"end": 273.72,
+"text": "Reversible competitive antagonists are competing for the same receptor as the agonist. This"
+},
+{
+"start": 273.72,
+"end": 279.8,
+"text": "means that the effect of the antagonist can be overcome by increasing the dose of the"
+},
+{
+"start": 279.88,
+"end": 287.96,
+"text": "agonist. Examples of competitive antagonists include the non-depolarizing muscle relaxants"
+},
+{
+"start": 287.96,
+"end": 295.28,
+"text": "which compete for the nicotinic receptor of the neuromuscular junction and beta blockers"
+},
+{
+"start": 295.28,
+"end": 302.96,
+"text": "which compete with adrenaline at the beta adrenergic receptor sites in the heart."
+},
+{
+"start": 302.96,
+"end": 309.48,
+"text": "Reversible non-competitive antagonists do not bind to the same site as the agonist nor do"
+},
+{
+"start": 309.48,
+"end": 316.84,
+"text": "they alter binding of the agonist. Instead they prevent receptor activation through conformational"
+},
+{
+"start": 316.84,
+"end": 325.0,
+"text": "distortion of the receptor. Because they are non-competitive their action cannot be overcome"
+},
+{
+"start": 325.0,
+"end": 333.12,
+"text": "by increasing the concentration of the agonist. An example of a reversible non-competitive antagonist"
+},
+{
+"start": 333.12,
+"end": 340.12,
+"text": "is ketamine which antagonizes glutamate at the NMDA receptors in the central nervous"
+},
+{
+"start": 340.12,
+"end": 349.84,
+"text": "system. Irreversible antagonists bind irreversibly to the receptor or at a distant site and prevent"
+},
+{
+"start": 349.84,
+"end": 356.52,
+"text": "the agonists from binding to their receptor. With irreversible antagonism increasing the agonist"
+},
+{
+"start": 356.52,
+"end": 364.72,
+"text": "dose will not overcome the blockade because the antagonist is bound irreversibly. An example"
+},
+{
+"start": 364.72,
+"end": 372.4,
+"text": "is phenoxybenzamine which binds irreversibly to alpha adrenoceptors antagonizing the effect"
+},
+{
+"start": 372.4,
+"end": 382.44,
+"text": "of catecholamines. What is the difference between a competitive antagonist and an inverse agonist?"
+},
+{
+"start": 382.44,
+"end": 389.96,
+"text": "The difference between an inverse agonist and a competitive antagonist is important. An"
+},
+{
+"start": 389.96,
+"end": 396.44,
+"text": "inverse agonist will exert its own physiological effect, the opposite to the agonist when it"
+},
+{
+"start": 396.44,
+"end": 403.64,
+"text": "binds with the receptor. Whereas a competitive antagonist has no direct effect of its own and"
+},
+{
+"start": 403.64,
+"end": 409.64,
+"text": "simply stops the endogenous agonist exerting its effect."
+},
+{
+"start": 409.64,
+"end": 417.0,
+"text": "What is the dose response curve? Do not wait to be told to draw the graph, draw it whilst"
+},
+{
+"start": 417.0,
+"end": 422.4,
+"text": "you are describing it. Try to avoid drawing the diagram in silence before describing it"
+},
+{
+"start": 422.4,
+"end": 428.32,
+"text": "as the examiners are not going to appreciate long pauses of silence."
+},
+{
+"start": 428.32,
+"end": 433.64,
+"text": "The dose response curve is a graph with the concentration of the drug on the x-axis and"
+},
+{
+"start": 433.64,
+"end": 441.12,
+"text": "with the response on the y-axis. It is hyperbolic in shape. This curve shows that as the drug"
+},
+{
+"start": 441.12,
+"end": 448.68,
+"text": "concentration increases initially the receptor occupancy increases dramatically. So accordingly"
+},
+{
+"start": 448.68,
+"end": 455.52,
+"text": "the response increases dramatically. However, when the number of empty receptors decreases"
+},
+{
+"start": 455.52,
+"end": 461.04,
+"text": "the effect of increasing the drug dose has a smaller effect on the response elicited. So"
+},
+{
+"start": 461.04,
+"end": 467.36,
+"text": "the slope of the curve flattens out completely at 100%. On a dose response curve when the"
+},
+{
+"start": 467.36,
+"end": 475.24,
+"text": "dose of the agonist is zero the response will also be zero. In addition the maximum response"
+},
+{
+"start": 475.24,
+"end": 481.44,
+"text": "or in other words the intrinsic activity will always be one. The drug concentration where"
+},
+{
+"start": 481.44,
+"end": 488.32,
+"text": "50% of the receptors are occupied is the Ka value."
+},
+{
+"start": 488.32,
+"end": 494.88,
+"text": "What is a log dose response curve? What is its advantages?"
+},
+{
+"start": 494.88,
+"end": 500.88,
+"text": "The log dose response curve is a semi-logarithmic plot. The curve is plotted using a logarithmic"
+},
+{
+"start": 500.88,
+"end": 508.96,
+"text": "scale for the dose on the x-axis and response on the y-axis. Unlike the hyperbolic shape of"
+},
+{
+"start": 508.96,
+"end": 516.12,
+"text": "the dose response curve this produces the classical sigmoid shaped curve. The hyperbolic shape"
+},
+{
+"start": 516.12,
+"end": 523.0,
+"text": "of the dose response curve makes it difficult to identify the maximum response and also makes"
+},
+{
+"start": 523.0,
+"end": 529.64,
+"text": "it hard to make comparisons with other agonists and antagonists. In contrast when using the"
+},
+{
+"start": 529.64,
+"end": 535.6,
+"text": "log dose response curve the steep part of the curve is approximately linear. This makes the"
+},
+{
+"start": 535.6,
+"end": 542.44,
+"text": "assessment of the relationship between dose and response easier to understand. The Ka value"
+},
+{
+"start": 542.52,
+"end": 549.44,
+"text": "where 50% of the receptors are occupied is on the steep linear part of the curve."
+},
+{
+"start": 549.44,
+"end": 556.68,
+"text": "How would the curve for a drug with a lower potency compare to a drug with a higher potency?"
+},
+{
+"start": 556.68,
+"end": 563.48,
+"text": "The potency of the drug will cause a parallel shift of the curve to the left or to the right."
+},
+{
+"start": 563.48,
+"end": 568.56,
+"text": "A more potent drug will shift the curve to the left because lower concentrations are required"
+},
+{
+"start": 568.56,
+"end": 574.8,
+"text": "to produce the same response. If a drug is less potent the curve will move to the right"
+},
+{
+"start": 574.8,
+"end": 581.12,
+"text": "as higher concentrations are required to produce a similar response. The maximum response of"
+},
+{
+"start": 581.12,
+"end": 587.84,
+"text": "both of the drugs will be the same so the height of the curves will be identical."
+},
+{
+"start": 587.84,
+"end": 594.24,
+"text": "What else would make the curve move to the right? If a competitive antagonist is given"
+},
+{
+"start": 594.24,
+"end": 600.96,
+"text": "alongside a full agonist this will also cause a parallel shift of the curve to the right."
+},
+{
+"start": 600.96,
+"end": 605.16,
+"text": "This is because a higher concentration of the agonist is then required to produce the same"
+},
+{
+"start": 605.16,
+"end": 610.16,
+"text": "full response because it is competing with the antagonist."
+},
+{
+"start": 610.16,
+"end": 617.6,
+"text": "What would happen to the shape of the curve if a non-competitive antagonist is given?"
+},
+{
+"start": 617.6,
+"end": 623.4,
+"text": "If a non-competitive antagonist is given such as ketamine the log dose curve will again"
+},
+{
+"start": 623.4,
+"end": 629.32,
+"text": "move to the right and in addition the maximum achievable response is reduced."
+},
+{
+"start": 629.32,
+"end": 635.4,
+"text": "This is because with non-competitive antagonists even increasing the dose of the agonist will"
+},
+{
+"start": 635.4,
+"end": 643.56,
+"text": "not overcome the effects of the antagonist and therefore the maximum response can never be achieved."
+},
+{
+"start": 643.56,
+"end": 649.8,
+"text": "What would happen to the shape of the curve if the drug is a partial agonist?"
+},
+{
+"start": 649.88,
+"end": 657.16,
+"text": "If a partial agonist is given there is no parallel shift in the curve however it will be impossible"
+},
+{
+"start": 657.16,
+"end": 663.88,
+"text": "to elicit the maximum response despite high drug doses so the height of the curve would be smaller."
+},
+{
+"start": 666.12,
+"end": 667.56,
+"text": "What is the dose ratio?"
+},
+{
+"start": 669.72,
+"end": 675.24,
+"text": "The dose ratio is the term used to describe the extent of the rightward shift of the log dose"
+},
+{
+"start": 675.24,
+"end": 678.68,
+"text": "response curve in the presence of a competitive antagonist."
+},
+{
+"start": 679.64,
+"end": 684.12,
+"text": "It is used to determine the factor by which the dose of the agonist must be increased"
+},
+{
+"start": 684.12,
+"end": 689.72,
+"text": "to produce a maximal response in the presence of the competitive antagonist."
+}
+]

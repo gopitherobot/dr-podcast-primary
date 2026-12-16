@@ -1,0 +1,742 @@
+[
+{
+"start": 0.0,
+"end": 12.08,
+"text": "Acid-based physiology. Why is it important to control pH and body tissues?"
+},
+{
+"start": 12.08,
+"end": 18.84,
+"text": "pH is the negative logarithm to the base 10 of the hydrogen ion concentration. Write down"
+},
+{
+"start": 18.84,
+"end": 25.84,
+"text": "the formula for pH. It is a measure of the acidity of a solution and a normal arterial"
+},
+{
+"start": 25.84,
+"end": 34.72,
+"text": "pH is 7.35 to 7.45 which corresponds to a hydrogen ion concentration of 34 to 46 nanomoles"
+},
+{
+"start": 34.72,
+"end": 40.7,
+"text": "per liter. The maintenance of a stable body pH is important for a number of essential"
+},
+{
+"start": 40.7,
+"end": 47.26,
+"text": "functions. Enzymes require a specific pH to perform their reactions and may become"
+},
+{
+"start": 47.26,
+"end": 55.16,
+"text": "deranged outside a narrow range of pH. Likewise membrane excitability and energy production"
+},
+{
+"start": 55.16,
+"end": 62.28,
+"text": "are affected. pH influences the state of ionization of molecules in the body and therefore whether"
+},
+{
+"start": 62.28,
+"end": 68.8,
+"text": "they are intra or extracellular. Nervous and endocrine systems can suffer indirect effects"
+},
+{
+"start": 68.8,
+"end": 76.56,
+"text": "of abnormal pH. Explain the pH scale a little more and give some examples of the relationship"
+},
+{
+"start": 76.56,
+"end": 83.72,
+"text": "between pH and hydrogen ion concentration. The relationship between hydrogen ion concentration"
+},
+{
+"start": 83.72,
+"end": 92.46,
+"text": "and pH is inverse so as pH decreases hydrogen ion concentration increases. The negative logarithmic"
+},
+{
+"start": 92.46,
+"end": 99.0,
+"text": "scale of pH is non-linear which means that for every reduction by one in the pH there"
+},
+{
+"start": 99.0,
+"end": 109.28,
+"text": "is a 10 fold increase in hydrogen ion concentration. For example if the pH falls from 7.4 to 7.3"
+},
+{
+"start": 109.28,
+"end": 117.4,
+"text": "the hydrogen ion concentration increases from 40 to 50 nanomoles per liter. At a pH"
+},
+{
+"start": 117.4,
+"end": 126.24,
+"text": "of 6.8 the hydrogen ion concentration is 158 nanomoles per liter compared to the concentration"
+},
+{
+"start": 126.24,
+"end": 135.04,
+"text": "of the pH of 8 when the hydrogen ion level will be 10 nanomoles per liter. What is a hydrogen"
+},
+{
+"start": 135.04,
+"end": 144.48,
+"text": "ion? A hydrogen ion is a hydrogen molecule without its electron which makes it a proton."
+},
+{
+"start": 144.48,
+"end": 156.16,
+"text": "Define acid and base. An acid is a substance which donates protons for example HA. A base"
+},
+{
+"start": 156.16,
+"end": 164.44,
+"text": "is a substance that accepts a proton for example A minus. What is the Henderson-Hasselbalch"
+},
+{
+"start": 164.44,
+"end": 169.32,
+"text": "equation? You should write down the equation and explain"
+},
+{
+"start": 169.32,
+"end": 174.52,
+"text": "it using the necessary equations described. You will need to practice writing the equations"
+},
+{
+"start": 174.52,
+"end": 181.16,
+"text": "and explaining it several times. It is worthwhile trying to explain this to many different people."
+},
+{
+"start": 181.16,
+"end": 185.2,
+"text": "Whether they are medical or non-medical if they are generous enough to listen take advantage"
+},
+{
+"start": 185.2,
+"end": 190.28,
+"text": "of the opportunity and teach them such useful pieces of information. It will ensure you"
+},
+{
+"start": 190.28,
+"end": 195.24,
+"text": "understand and will be able to impress the examiner."
+},
+{
+"start": 195.24,
+"end": 200.16,
+"text": "The Henderson-Hasselbalch equation is the equation that describes the relationship between concentrations"
+},
+{
+"start": 200.16,
+"end": 211.0,
+"text": "of dissociated and undissociated acids and base. The dissociation constant and the pH."
+},
+{
+"start": 211.0,
+"end": 219.48,
+"text": "The equation is pH equals pKa plus log to the base 10 of the concentration of base divided"
+},
+{
+"start": 219.48,
+"end": 225.32,
+"text": "by the concentration of acid. In solution an acid dissociates into hydrogen"
+},
+{
+"start": 225.32,
+"end": 234.32,
+"text": "ion and a base A minus as is shown in the equation HA dissociates to H plus plus A minus. The"
+},
+{
+"start": 234.32,
+"end": 240.36,
+"text": "proportions of the acid and base are dependent on the dissociation constants K1 for the forward"
+},
+{
+"start": 240.36,
+"end": 248.72,
+"text": "reaction and K2 for the backward reaction. These constants are also known as rate constants."
+},
+{
+"start": 248.72,
+"end": 257.76,
+"text": "If K1 is greater than K2 there is more hydrogen ion and base in solution and vice versa."
+},
+{
+"start": 257.76,
+"end": 263.52,
+"text": "The law of mass action it takes that when K equals K1 over K2 i.e. the rate constants"
+},
+{
+"start": 263.52,
+"end": 270.6,
+"text": "and K becomes the dissociation constant. The hydrogen ion concentration will equal K times"
+},
+{
+"start": 270.6,
+"end": 277.6,
+"text": "the concentration of the undissociated acid divided by the concentration of base. Or you"
+},
+{
+"start": 277.6,
+"end": 283.2,
+"text": "could say that the hydrogen ion concentration depends on the dissociation constant. It also"
+},
+{
+"start": 283.2,
+"end": 292.64,
+"text": "depends upon the ratio of the concentrations of the base and undissociated acid. Using logs"
+},
+{
+"start": 292.64,
+"end": 299.68,
+"text": "one can derive the Henderson-Hasselbalch equation. pH is the logarithm of the hydrogen ion concentration."
+},
+{
+"start": 299.68,
+"end": 306.36,
+"text": "pKa is the negative log of the dissociation constant and it also happens to be the pH"
+},
+{
+"start": 306.36,
+"end": 314.64,
+"text": "at which a substance will be 50% dissociated. A lower pKa tends to indicate a strong acid"
+},
+{
+"start": 314.64,
+"end": 321.4,
+"text": "than a higher pKa. Therefore whether a substance is an acid or a base that is the ability to"
+},
+{
+"start": 321.4,
+"end": 330.88,
+"text": "donate or accept protons depends on its pH and its degree of dissociation for pKa."
+},
+{
+"start": 330.88,
+"end": 336.56,
+"text": "What does the body maintain the pH within its normal range?"
+},
+{
+"start": 336.56,
+"end": 343.28,
+"text": "The body maintains the pH between 7.35 and 7.45. Therefore the concentration of hydrogen"
+},
+{
+"start": 343.28,
+"end": 349.88,
+"text": "ions is generally between 34 and 46 nanomiles per liter. It maintains this level by three"
+},
+{
+"start": 349.88,
+"end": 358.16,
+"text": "mechanisms. Buffering, compensation and correction. Buffering by various systems works instantly"
+},
+{
+"start": 358.16,
+"end": 363.88,
+"text": "to maintain pH. Compensation occurs more slowly and correction the disorder causing"
+},
+{
+"start": 363.88,
+"end": 369.68,
+"text": "the disturbance is the ultimate goal but may take longer to achieve."
+},
+{
+"start": 369.68,
+"end": 377.08,
+"text": "What is a buffer? A buffer is a substance which resists a change in pH by absorbing or"
+},
+{
+"start": 377.08,
+"end": 381.76,
+"text": "releasing hydrogen ions. It normally consists of a weak acid in its conjugate"
+},
+{
+"start": 381.76,
+"end": 388.92,
+"text": "base resisting pH change when a stronger acid or base is added."
+},
+{
+"start": 388.92,
+"end": 394.16,
+"text": "If asked this question follow up your definition with examples."
+},
+{
+"start": 394.16,
+"end": 399.32,
+"text": "What buffer systems in the body are you aware of?"
+},
+{
+"start": 399.32,
+"end": 404.12,
+"text": "Buffer systems in the body can be extracellular or intracellular. There are several buffer systems"
+},
+{
+"start": 404.12,
+"end": 412.16,
+"text": "in the blood, carbonic acid and bicarbonate buffer system, hemoglobin, plasma proteins"
+},
+{
+"start": 412.16,
+"end": 417.6,
+"text": "and the phosphate buffer system. The carbonic acid bicarbonate buffer system is the most"
+},
+{
+"start": 417.6,
+"end": 424.88,
+"text": "important in extracellular fluid. It works as carbonic acid H2CO3 which is formed from"
+},
+{
+"start": 424.88,
+"end": 432.68,
+"text": "the reaction of carbon dioxide and water. This reaction is catalyzed by carbonic anhydrase."
+},
+{
+"start": 432.68,
+"end": 437.84,
+"text": "Carbonic acid dissociates into a hydrogen ion and a bicarbonate ion."
+},
+{
+"start": 437.84,
+"end": 443.0,
+"text": "When a strong acid is added the hydrogen ions are buffered by the bicarbonate ions and more"
+},
+{
+"start": 443.0,
+"end": 447.36,
+"text": "carbonic acid is formed. This subsequently dissociates into water and"
+},
+{
+"start": 447.36,
+"end": 453.4,
+"text": "carbon dioxide. Increased arterial carbon dioxide stimulates ventilation and respiratory"
+},
+{
+"start": 453.4,
+"end": 460.8,
+"text": "compensation occurs. This buffer system has a PK of 6.1 which means"
+},
+{
+"start": 460.88,
+"end": 467.24,
+"text": "at a pH of 6.1 there is an equal amount of carbonic acid and hydrogen ion and bicarbonate"
+},
+{
+"start": 467.24,
+"end": 475.84,
+"text": "ions or the system is in equilibrium. It is also in the most vertical part of the dissociation"
+},
+{
+"start": 475.84,
+"end": 484.08,
+"text": "curve which dictates where this buffer will be most efficient. So the PK equates to a"
+},
+{
+"start": 484.08,
+"end": 493.32,
+"text": "pH at which a buffer system is most efficient. At a physiological pH of 7.4 the low PK means"
+},
+{
+"start": 493.32,
+"end": 500.16,
+"text": "the carbonic acid buffer system is good at buffering acids but not so useful for buffering alkalis."
+},
+{
+"start": 500.16,
+"end": 506.44,
+"text": "However due to the abundance of carbonic acid the ability of the lungs to excrete CO2"
+},
+{
+"start": 506.44,
+"end": 513.84,
+"text": "and the kidneys to regulate bicarbonate this remains the main buffer system."
+},
+{
+"start": 513.84,
+"end": 518.88,
+"text": "How can you use the Henderson-Hasselbalch equation to determine the hydrogen ion or bicarbonate"
+},
+{
+"start": 518.88,
+"end": 526.48,
+"text": "ion concentration? Again it is essential you can write and explain the equations described"
+},
+{
+"start": 526.48,
+"end": 533.92,
+"text": "in answer to this or similar questions. The Henderson-Hasselbalch equation is pH equals"
+},
+{
+"start": 533.92,
+"end": 540.6,
+"text": "pKa plus log of the concentration of base divided by the concentration of under-associated"
+},
+{
+"start": 540.6,
+"end": 547.52,
+"text": "acid. My carbonate ion is substituted for the base and carbonic acid as the under-associated"
+},
+{
+"start": 547.52,
+"end": 555.56,
+"text": "acid. As carbonic acid dissociates quickly and is in small concentrations it is very much"
+},
+{
+"start": 555.56,
+"end": 562.12,
+"text": "related to carbon dioxide. Hence we substitute carbon dioxide in this equation for carbonic"
+},
+{
+"start": 562.12,
+"end": 570.44,
+"text": "acid. In order to make the substitution one has to multiply by a solubility factor of either"
+},
+{
+"start": 570.44,
+"end": 577.92,
+"text": "0.03 millimoles per litre per millimetre of mercury pressure or 0.23 millimoles per litre"
+},
+{
+"start": 577.92,
+"end": 586.84,
+"text": "per kilopascal of pressure. The pKa of the carbonic acid bicarbonate system is 6.1. So"
+},
+{
+"start": 586.84,
+"end": 594.16,
+"text": "this is also substituted so the final equation would be pH equals 6.1 plus log of the concentration"
+},
+{
+"start": 594.16,
+"end": 601.44,
+"text": "of bicarbonate divided by the partial pressure of CO2 times 0.03 if the PCO2 is measured"
+},
+{
+"start": 601.44,
+"end": 606.52,
+"text": "in millimetres of mercury. The bicarbon ion concentration and PCO2 can be measured and"
+},
+{
+"start": 606.52,
+"end": 614.6,
+"text": "substituted in to calculate the pH and therefore hydrogen ion concentration. Under normal conditions"
+},
+{
+"start": 614.6,
+"end": 624.12,
+"text": "this would be 6.1 plus the log of 24 divided by 40 times 0.03 and this comes out to 7.4"
+},
+{
+"start": 639.88,
+"end": 646.28,
+"text": "you tell me a little more about it? Carbonic anhydrase is the enzyme that catalyzes the"
+},
+{
+"start": 646.28,
+"end": 651.28,
+"text": "reaction of carbon dioxide and water to form carbonic acid which dissociates to hydrogen"
+},
+{
+"start": 651.32,
+"end": 657.72,
+"text": "and bicarbonate ions. It is present in large amounts in red blood cells, renal tubules"
+},
+{
+"start": 657.72,
+"end": 664.44,
+"text": "and lung alveolar cells and plays an important role in buffering as well as in CO2 and O2"
+},
+{
+"start": 664.44,
+"end": 671.36,
+"text": "transport. It is also present in gastric mucosa where it is involved in hydrochloric acid production"
+},
+{
+"start": 671.36,
+"end": 677.0,
+"text": "and in the ciliary body for aqueous humour production."
+},
+{
+"start": 677.0,
+"end": 681.48,
+"text": "Tell me a little more about the other buffer systems."
+},
+{
+"start": 681.48,
+"end": 687.72,
+"text": "The other buffer systems are hemoglobin, plasma proteins and the phosphate buffer system. Hemoglobin"
+},
+{
+"start": 687.72,
+"end": 692.68,
+"text": "is the other main buffer system for acids in the body. It is present in red blood cells"
+},
+{
+"start": 692.68,
+"end": 700.96,
+"text": "as a weak acidic reduced hemoglobin and it is potassium salt, potassium hemoglobin. Its"
+},
+{
+"start": 701.0,
+"end": 708.48,
+"text": "pKa is 6.8, it buffers hydrogen ions and bicarbonate increases in proportion. Red cell"
+},
+{
+"start": 708.48,
+"end": 714.64,
+"text": "bicarbonate increases and diffuses out of the cell and may be detected in the plasma."
+},
+{
+"start": 714.64,
+"end": 718.92,
+"text": "The buffering action is due to the dissociation of the histidine residues located in the globin"
+},
+{
+"start": 718.92,
+"end": 726.92,
+"text": "chain. Each hemoglobin has 38 histidine residues so there is a lot of buffering capacity. The"
+},
+{
+"start": 726.92,
+"end": 731.4,
+"text": "oxygenated hemoglobin is a better buffer than oxygenated hemoglobin as it dissociates"
+},
+{
+"start": 731.4,
+"end": 736.44,
+"text": "to a greater extent. This is the Haldane effect."
+},
+{
+"start": 736.44,
+"end": 743.04,
+"text": "Plasma proteins contain amino and carboxyl groups which can buffer hydrogen ions. The pKa's"
+},
+{
+"start": 743.04,
+"end": 749.52,
+"text": "of these groups are 9 and 2 respectively which means that as a physiological pH 7.4"
+},
+{
+"start": 749.52,
+"end": 756.12,
+"text": "they do little buffering. However intracellular pH is lower and the concentrations of proteins"
+},
+{
+"start": 756.2,
+"end": 762.24,
+"text": "is higher so they contribute to intracellular buffering. Phosphate is an effective buffer"
+},
+{
+"start": 762.24,
+"end": 769.36,
+"text": "in the extracellular fluid with a pKa of 6.8. Extracellular phosphate levels are low so"
+},
+{
+"start": 769.36,
+"end": 775.36,
+"text": "it is of negligible importance. However intracellular levels are higher and the intracellular"
+},
+{
+"start": 775.36,
+"end": 782.44,
+"text": "pH is closer to its pKa allowing more effective buffering to occur. Phosphate is also an"
+},
+{
+"start": 782.44,
+"end": 789.16,
+"text": "important buffer in the urine. Can you tell me about the compensatory mechanisms"
+},
+{
+"start": 789.16,
+"end": 795.04,
+"text": "the body uses to maintain pH in the normal range?"
+},
+{
+"start": 795.04,
+"end": 799.76,
+"text": "The body compensates for disturbances in the acid based balance using respiratory or renal"
+},
+{
+"start": 799.76,
+"end": 806.76,
+"text": "compensation. Respiratory compensation occurs within minutes. It operates by control of plasma,"
+},
+{
+"start": 806.76,
+"end": 813.2,
+"text": "partial pressure of calm dioxide which causes increased ventilation. Subsequent excretion"
+},
+{
+"start": 813.2,
+"end": 819.68,
+"text": "of excess calm dioxide and the plasma pH is slowly returned towards normal. Acid based"
+},
+{
+"start": 819.68,
+"end": 824.76,
+"text": "status cannot be completely corrected via this mechanism as it has a control effectiveness"
+},
+{
+"start": 824.76,
+"end": 828.96,
+"text": "of only 50 to 75%."
+},
+{
+"start": 828.96,
+"end": 834.56,
+"text": "Renal compensation occurs more slowly over hours to days. It operates to control plasma"
+},
+{
+"start": 834.56,
+"end": 840.84,
+"text": "by carbonate by altering the renal secretion of hydrogen ions. The production and the reabsorption"
+},
+{
+"start": 840.84,
+"end": 848.64,
+"text": "of by carbonate. These mechanisms may correct acid based balance completely because the kidneys"
+},
+{
+"start": 848.64,
+"end": 853.12,
+"text": "have an efficiency of 100%."
+},
+{
+"start": 853.12,
+"end": 858.36,
+"text": "What is an anion gap and how do you calculate it?"
+},
+{
+"start": 858.36,
+"end": 862.36,
+"text": "An anion gap is the difference between the measured cation and anion concentrations in"
+},
+{
+"start": 862.36,
+"end": 868.16,
+"text": "the plasma, which is the concentration of sodium plus potassium minus the concentration"
+},
+{
+"start": 868.16,
+"end": 874.32,
+"text": "of chloride plus bicarbonate. It is useful in the differential diagnosis particularly of"
+},
+{
+"start": 874.32,
+"end": 881.52,
+"text": "metabolic acidosis. The normal anion gap is 8 to 16 millimoles per litre and it represents"
+},
+{
+"start": 881.52,
+"end": 890.72,
+"text": "the unmeasured anions present in plasma such as phosphate, sulfate, acetate and ketones."
+},
+{
+"start": 890.72,
+"end": 895.84,
+"text": "And what conditions may the anion gap be deranged?"
+},
+{
+"start": 895.84,
+"end": 901.24,
+"text": "A high anion gap acidosis indicates the presence of unmeasured anions which could be lactate,"
+},
+{
+"start": 901.24,
+"end": 907.64,
+"text": "ketoacids, exogenous acids or ethanol. Therefore inadequate tissue perfusion causing lactic"
+},
+{
+"start": 907.64,
+"end": 914.4,
+"text": "acidosis, diabetic ketoacidosis and poisoning will increase the anion gap. Renal failure"
+},
+{
+"start": 914.4,
+"end": 919.0,
+"text": "will increase the anion gap as organic acids accumulate."
+},
+{
+"start": 919.0,
+"end": 926.32,
+"text": "A normal anion gap acidosis may be due to hyperchloremia and bicarbonate loss or retention"
+},
+{
+"start": 926.32,
+"end": 933.52,
+"text": "of hydrogen ions. The causes of this include gastrointestinal losses, inappropriate normal"
+},
+{
+"start": 933.52,
+"end": 940.76,
+"text": "saline infusion in large volumes and renal tubular acidosis."
+},
+{
+"start": 940.76,
+"end": 945.0,
+"text": "What is the base excess?"
+},
+{
+"start": 945.0,
+"end": 949.32,
+"text": "The base excess or deficit is the amount of acid or base required to restore a litre of"
+},
+{
+"start": 949.32,
+"end": 958.72,
+"text": "blood back to a normal pH at PCO2 of 5.3 kilopascals and temperature of 37 degrees celsius. It has"
+},
+{
+"start": 958.72,
+"end": 965.24,
+"text": "a negative value in acidosis and a positive value in alkalosis. It is useful clinically"
+},
+{
+"start": 965.24,
+"end": 973.48,
+"text": "to give an idea of the severity of the metabolic component of an acid-based arrangement."
+},
+{
+"start": 973.48,
+"end": 978.24,
+"text": "What is the Sigurd Anderson Nomogram?"
+},
+{
+"start": 978.24,
+"end": 982.96,
+"text": "Familiarise yourself with the Sigurd Anderson Nomogram as it could be shown to you in an"
+},
+{
+"start": 982.96,
+"end": 991.88,
+"text": "Oscar or Viver to start off a question on acid-base balance pH or PCO2 measurement. The Sigurd"
+},
+{
+"start": 991.88,
+"end": 998.44,
+"text": "Anderson Nomogram is a graph showing the log of the arterial PCO2 on the y-axis and the"
+},
+{
+"start": 998.44,
+"end": 1007.4,
+"text": "plasma pH on the x-axis. Base excess, bicarbonate and buffer base are added as separate lines."
+},
+{
+"start": 1007.4,
+"end": 1013.04,
+"text": "It is derived from the analysis of many blood samples. It is used to measure the arterial"
+},
+{
+"start": 1013.04,
+"end": 1020.04,
+"text": "PCO2. Modern blood gas machines calculate the PCO2 automatically."
+}
+]

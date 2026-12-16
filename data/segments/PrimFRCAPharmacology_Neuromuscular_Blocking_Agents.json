@@ -1,0 +1,1202 @@
+[
+{
+"start": 0.0,
+"end": 7.48,
+"text": "Neuro-muscular blocking drugs."
+},
+{
+"start": 7.48,
+"end": 13.04,
+"text": "This podcast should be listened to in conjunction with the Neuro-Muscular Junction and Succymophonian"
+},
+{
+"start": 13.04,
+"end": 16.32,
+"text": "podcasts."
+},
+{
+"start": 16.32,
+"end": 20.92,
+"text": "What is the Neuro-Muscular Junction?"
+},
+{
+"start": 20.92,
+"end": 25.24,
+"text": "It is imperative you know this topic inside out, which is why we have included an overview"
+},
+{
+"start": 25.24,
+"end": 27.04,
+"text": "in this podcast."
+},
+{
+"start": 27.04,
+"end": 31.66,
+"text": "And ideally draw a diagram as you are describing the Neuro-Muscular Junction, remembering to"
+},
+{
+"start": 31.66,
+"end": 36.08,
+"text": "label all the important features."
+},
+{
+"start": 36.08,
+"end": 41.48,
+"text": "The Neuro-Muscular Junction forms a connection between the motor neuron and the skeletal muscle"
+},
+{
+"start": 41.48,
+"end": 43.4,
+"text": "fibre."
+},
+{
+"start": 43.4,
+"end": 48.2,
+"text": "The Neuro-transmitter at this junction is acetylcholine."
+},
+{
+"start": 48.2,
+"end": 54.16,
+"text": "The terminal axon of the fast A-alpha motor neuron lies in a groove situated in the middle"
+},
+{
+"start": 54.16,
+"end": 59.04,
+"text": "of the surface of a single muscle fibre, which it is innovating."
+},
+{
+"start": 59.04,
+"end": 64.4,
+"text": "In most muscles, a single terminal axon innovates a single muscle fibre."
+},
+{
+"start": 64.4,
+"end": 71.88,
+"text": "However, in some muscles, for example the intraocular, intrinsic laryngeal and some facial"
+},
+{
+"start": 71.88,
+"end": 79.0,
+"text": "muscle fibres, innovation is by multiple slower A-gamma motor fibres."
+},
+{
+"start": 79.0,
+"end": 84.68,
+"text": "The post-synaptic membrane is folded to form peaks and troughs on its surface."
+},
+{
+"start": 84.68,
+"end": 91.48,
+"text": "The membrane over the peaks contains acetylcholine receptors, whilst within the troughs the enzyme"
+},
+{
+"start": 91.48,
+"end": 95.92,
+"text": "acetylcholine esterase is present."
+},
+{
+"start": 95.92,
+"end": 102.04,
+"text": "When an action potential arrives at the terminal axon, the depolarization causes an influx of"
+},
+{
+"start": 102.04,
+"end": 104.12,
+"text": "calcium ions."
+},
+{
+"start": 104.12,
+"end": 110.68,
+"text": "The calcium ions combine with proteins present to facilitate the fusion of synaptic vesicles"
+},
+{
+"start": 110.68,
+"end": 115.68,
+"text": "containing acetylcholine with the presynaptic membrane."
+},
+{
+"start": 115.68,
+"end": 121.88,
+"text": "Following release of acetylcholine into the synaptic cleft, it binds to the acetylcholine"
+},
+{
+"start": 121.88,
+"end": 127.24,
+"text": "receptors present on the peaks of the post-synaptic membrane."
+},
+{
+"start": 127.24,
+"end": 134.08,
+"text": "The central ion channel of the receptor opens, allowing the movement of ions across the membrane."
+},
+{
+"start": 134.08,
+"end": 141.4,
+"text": "The movement of these ions allows the generation of a miniature end plate potential."
+},
+{
+"start": 141.4,
+"end": 147.6,
+"text": "The summation of several end plate potentials continues until the threshold potential is"
+},
+{
+"start": 147.6,
+"end": 150.56,
+"text": "reached."
+},
+{
+"start": 150.56,
+"end": 156.88,
+"text": "At this point, voltage gated sodium channels open, causing rapid depolarization of the cell"
+},
+{
+"start": 156.88,
+"end": 158.64,
+"text": "membrane."
+},
+{
+"start": 158.64,
+"end": 164.88,
+"text": "This depolarization spreads throughout the muscle fibre and eventually reaches the sarcoplasmic"
+},
+{
+"start": 164.88,
+"end": 171.48,
+"text": "reticulum causing calcium release and muscle contraction."
+},
+{
+"start": 171.48,
+"end": 176.56,
+"text": "How is acetylcholine broken down?"
+},
+{
+"start": 176.56,
+"end": 182.12,
+"text": "Acetylcholine is broken down by the acetylcholine esterase present within the troughs of the"
+},
+{
+"start": 182.12,
+"end": 184.8,
+"text": "post-synaptic membrane."
+},
+{
+"start": 184.8,
+"end": 190.52,
+"text": "Acetylcholine esterase binds to either the ester group of the acetylcholine molecule"
+},
+{
+"start": 190.52,
+"end": 194.12,
+"text": "or the quaternary ammonium group."
+},
+{
+"start": 194.12,
+"end": 200.9,
+"text": "The choline is removed and recycled, whilst the acetylated enzyme is hydrolyzed to acetic"
+},
+{
+"start": 200.9,
+"end": 203.8,
+"text": "acid."
+},
+{
+"start": 203.8,
+"end": 209.76,
+"text": "How would you classify drugs which produce neuromuscular blockade?"
+},
+{
+"start": 209.76,
+"end": 214.72,
+"text": "When asked this question, it is tempting to jump in and describe depolarizing and non-depolar"
+},
+{
+"start": 214.72,
+"end": 219.56,
+"text": "erising muscle relaxants, but remember there are other ways to block the neuromuscular"
+},
+{
+"start": 219.56,
+"end": 226.12,
+"text": "junction which become obvious if you know the physiology of the neuromuscular junction."
+},
+{
+"start": 226.12,
+"end": 232.12,
+"text": "The passage of neuronal transmission to skeletal muscle can be blocked in a number of ways which"
+},
+{
+"start": 232.12,
+"end": 236.04,
+"text": "can be classified according to their mechanism of action."
+},
+{
+"start": 236.04,
+"end": 243.96,
+"text": "For example, drugs which prevent acetylcholine synthesis prevent acetylcholine release, deplete"
+},
+{
+"start": 243.96,
+"end": 251.8,
+"text": "acetylcholine stores or block the acetylcholine receptor will all produce blockade at the neuromuscular"
+},
+{
+"start": 251.8,
+"end": 254.76,
+"text": "junction."
+},
+{
+"start": 254.76,
+"end": 261.28,
+"text": "Acetylcholine is formed by the combination of choline and acetylchoenzyme A in a reaction"
+},
+{
+"start": 261.28,
+"end": 267.76,
+"text": "which is catalyzed by the enzyme choline acetyltransferase."
+},
+{
+"start": 267.76,
+"end": 272.6,
+"text": "Acetylcholine is synthesized within the axoplasm of the motor neuron and is transported to"
+},
+{
+"start": 272.6,
+"end": 278.72,
+"text": "the terminal axon where it is stored in synaptic vesicles."
+},
+{
+"start": 278.72,
+"end": 285.48,
+"text": "Choline is derived from the diet and is recycled from the breakdown of other acetylcholine molecules."
+},
+{
+"start": 285.48,
+"end": 292.24,
+"text": "Hemecolinium is an example of a drug which prevents acetylcholine synthesis."
+},
+{
+"start": 292.24,
+"end": 297.44,
+"text": "It is a synthetic compound which prevents the uptake of choline into the cholinergic nerve"
+},
+{
+"start": 297.44,
+"end": 302.96,
+"text": "endings, hence reducing acetylcholine synthesis."
+},
+{
+"start": 302.96,
+"end": 309.64,
+"text": "Magnesium ions and amineoglycosides inhibit calcium influx into the synaptic terminal"
+},
+{
+"start": 309.64,
+"end": 313.96,
+"text": "and by doing so prevent the release of acetylcholine."
+},
+{
+"start": 313.96,
+"end": 320.48,
+"text": "In contrast, botulinium toxin binds irreversibly to the nicotinic nerve terminals to prevent"
+},
+{
+"start": 320.48,
+"end": 324.56,
+"text": "acetylcholine release."
+},
+{
+"start": 324.56,
+"end": 330.88,
+"text": "The tetanus toxin is an example of a toxin which depletes acetylcholine stores, rendering"
+},
+{
+"start": 330.88,
+"end": 333.92,
+"text": "the muscle paralyzed."
+},
+{
+"start": 333.92,
+"end": 341.32,
+"text": "Neuromuscular blocking drugs fall into two categories depending upon their mode of action, non-depolarizing"
+},
+{
+"start": 341.32,
+"end": 345.16,
+"text": "and depolarizing."
+},
+{
+"start": 345.16,
+"end": 350.8,
+"text": "Tell me about depolarizing neuromuscular blockade."
+},
+{
+"start": 350.8,
+"end": 356.72,
+"text": "This topic is covered in a lot more detail in the Suxamethonium podcast."
+},
+{
+"start": 356.72,
+"end": 365.68,
+"text": "The only depolarizing drug in routine clinical use in the UK is Suxamethonium, succinylcholine."
+},
+{
+"start": 365.68,
+"end": 372.32,
+"text": "Suxamethonium in molecular structure is essentially two acetylcholine molecules joined by an"
+},
+{
+"start": 372.32,
+"end": 373.88,
+"text": "ester linkage."
+},
+{
+"start": 373.88,
+"end": 380.08,
+"text": "It is used to produce rapid and profound muscle relaxation, facilitating intubation of the"
+},
+{
+"start": 380.08,
+"end": 386.92,
+"text": "citricia, or to produce paralysis for very short surgical procedures and to modify the"
+},
+{
+"start": 386.92,
+"end": 391.12,
+"text": "effect of seizures following electroconvulsive therapy."
+},
+{
+"start": 391.12,
+"end": 397.6,
+"text": "It is presented as a colourless solution of the chloride salt at a concentration of 50 milligrams"
+},
+{
+"start": 397.6,
+"end": 404.32,
+"text": "per mil and should be stored at 4 degrees C to prevent deterioration."
+},
+{
+"start": 404.32,
+"end": 410.16,
+"text": "Suxamethonium solutions are destroyed by an alkaline pH and therefore should not be"
+},
+{
+"start": 410.16,
+"end": 413.0,
+"text": "mixed with thiopentone."
+},
+{
+"start": 413.0,
+"end": 418.28,
+"text": "The mechanism of action of succymethonium is by reversibly binding to the acetylcholine"
+},
+{
+"start": 418.28,
+"end": 425.8,
+"text": "receptors present on the post-synaptic membrane causing depolarization of the membrane."
+},
+{
+"start": 425.8,
+"end": 432.08,
+"text": "Due to the mechanism of breakdown of succymethonium, the depolarization is prolonged and creates"
+},
+{
+"start": 432.12,
+"end": 437.64,
+"text": "a membrane potential which will not allow generation of further action potentials and"
+},
+{
+"start": 437.64,
+"end": 441.24,
+"text": "hence muscle relaxation."
+},
+{
+"start": 441.24,
+"end": 449.04,
+"text": "Suxamethonium is broken down by butylcholineasterase, also known as plasma or pseudocolinasterase,"
+},
+{
+"start": 449.04,
+"end": 454.04,
+"text": "which is present within the plasma but not the neuromuscular junction."
+},
+{
+"start": 454.04,
+"end": 459.88,
+"text": "The lack of butylcholineasterase within the neuromuscular junction explains the prolonged"
+},
+{
+"start": 459.88,
+"end": 465.32,
+"text": "duration of action of succymethonium at the acetylcholine receptor."
+},
+{
+"start": 465.32,
+"end": 472.24,
+"text": "The hydrolysis of succymethonium by butylcholineasterase produces a weakly active metabolite"
+},
+{
+"start": 472.24,
+"end": 479.48,
+"text": "succinylmonocoline which is further hydrolyzed by butylcholineasterase to succinic acid and"
+},
+{
+"start": 479.48,
+"end": 482.04,
+"text": "choline."
+},
+{
+"start": 482.04,
+"end": 488.76,
+"text": "Following administration of a dose of succymethonium, only approximately 20% of it reaches the neuromuscular"
+},
+{
+"start": 488.8,
+"end": 490.46,
+"text": "junction."
+},
+{
+"start": 490.46,
+"end": 499.96,
+"text": "Because of the rapid metabolism of succymethonium, only between 2 and 10% is excreted in the urine."
+},
+{
+"start": 499.96,
+"end": 505.08,
+"text": "What are the side effects of succymethonium?"
+},
+{
+"start": 505.08,
+"end": 508.04,
+"text": "Remember the magic number here is 8."
+},
+{
+"start": 508.04,
+"end": 513.12,
+"text": "Make sure you go with the commonest first, don't just jump in with MH or you'll be stopped"
+},
+{
+"start": 513.12,
+"end": 518.12,
+"text": "and taken down a path you would rather avoid."
+},
+{
+"start": 518.12,
+"end": 521.52,
+"text": "Cyymethonium has many adverse side effects."
+},
+{
+"start": 521.52,
+"end": 524.36,
+"text": "Firstly, myalgia."
+},
+{
+"start": 524.36,
+"end": 529.76,
+"text": "This is due to the initial muscular contraction that occurs prior to relaxation."
+},
+{
+"start": 529.76,
+"end": 536.28,
+"text": "It is most often seen in young women who are ambulance shortly following the surgical procedure."
+},
+{
+"start": 536.28,
+"end": 541.0,
+"text": "Secondly, cardiac arrhythmias."
+},
+{
+"start": 541.0,
+"end": 546.4,
+"text": "Arhythmias can be precipitated by the administration of succymethonium through direct action at"
+},
+{
+"start": 546.4,
+"end": 551.8,
+"text": "the muscarinic acetylcholine receptors present at the sinoatrial node."
+},
+{
+"start": 551.8,
+"end": 557.24,
+"text": "The stimulation of these receptors can cause a bradycardia, which is often more pronounced"
+},
+{
+"start": 557.24,
+"end": 563.0,
+"text": "following the administration of a second dose and in children."
+},
+{
+"start": 563.0,
+"end": 568.08,
+"text": "This can be offset or treated by the administration of atropine."
+},
+{
+"start": 568.08,
+"end": 574.72,
+"text": "Fatal arrhythmias may also be precipitated by a rise in the concentration of plasma potassium."
+},
+{
+"start": 575.2,
+"end": 578.52,
+"text": "Thirdly, hyperkalemia."
+},
+{
+"start": 578.52,
+"end": 583.88,
+"text": "In normal patients, there is often a transient rise in serum potassium due to the efflux"
+},
+{
+"start": 583.88,
+"end": 590.12,
+"text": "of potassium into the extracellular fluid following muscle depolarization."
+},
+{
+"start": 590.12,
+"end": 594.24,
+"text": "This release is potentiated in some disease states."
+},
+{
+"start": 594.24,
+"end": 600.52,
+"text": "In patients with burns of greater than 10% surface area sustained more than 24 hours"
+},
+{
+"start": 600.52,
+"end": 606.6,
+"text": "prior to administration and also in patients with neuromuscular disorders due to either"
+},
+{
+"start": 606.6,
+"end": 611.0,
+"text": "trauma or progressive neuromuscular disease processes."
+},
+{
+"start": 611.0,
+"end": 616.76,
+"text": "The pathophysiological process underlying this is similar in both conditions."
+},
+{
+"start": 616.76,
+"end": 622.6,
+"text": "There is upregulation of extra-junctional acetylcholine receptors which have substituted"
+},
+{
+"start": 622.6,
+"end": 626.56,
+"text": "the alpha for the gamma subunit."
+},
+{
+"start": 626.56,
+"end": 632.12,
+"text": "Due to this increase in numbers of receptors, stimulation of them produces a much larger"
+},
+{
+"start": 632.12,
+"end": 637.08,
+"text": "efflux of potassium into the extracellular fluid."
+},
+{
+"start": 637.08,
+"end": 643.16,
+"text": "Patients with underlying renal failure may already have disturbed plasma potassium concentrations"
+},
+{
+"start": 643.16,
+"end": 651.16,
+"text": "and the transient rise seen with administration of succimathenium may precipitate fatal arrhythmias."
+},
+{
+"start": 651.16,
+"end": 655.24,
+"text": "Fourthly, an increase in intraocular pressure."
+},
+{
+"start": 655.24,
+"end": 661.56,
+"text": "This can increase by about 10-15mm of mercury but only transiently."
+},
+{
+"start": 661.56,
+"end": 667.6,
+"text": "Succimathenium should therefore be used cautiously in open-eye injuries and concurrent administration"
+},
+{
+"start": 667.6,
+"end": 671.52,
+"text": "of thiopentone offsets this rise."
+},
+{
+"start": 671.52,
+"end": 674.6,
+"text": "Fifthly, intra gastric pressure."
+},
+{
+"start": 674.6,
+"end": 680.88,
+"text": "This rises by about 10 cm of water but is offset by an increase in the lower esophageal"
+},
+{
+"start": 680.88,
+"end": 684.12,
+"text": "sphincter tone."
+},
+{
+"start": 684.12,
+"end": 686.84,
+"text": "Sixthly, anaphylaxis."
+},
+{
+"start": 686.84,
+"end": 690.24,
+"text": "Seventh, succimathenium apnea."
+},
+{
+"start": 690.24,
+"end": 695.24,
+"text": "Eighth, malignant hypopirexia."
+},
+{
+"start": 695.24,
+"end": 699.48,
+"text": "How can myalgia be prevented?"
+},
+{
+"start": 699.48,
+"end": 702.96,
+"text": "There has been limited success in preventing myalgia."
+},
+{
+"start": 702.96,
+"end": 709.56,
+"text": "Attempts have been made using a small dose of a non-depolarizing muscle relaxant, diazepam"
+},
+{
+"start": 709.56,
+"end": 713.28,
+"text": "and dantraline prior to administration of succimathenium."
+},
+{
+"start": 713.28,
+"end": 717.16,
+"text": "But results vary."
+},
+{
+"start": 717.16,
+"end": 722.2,
+"text": "How do non-depolarizing muscle relaxants work?"
+},
+{
+"start": 722.2,
+"end": 728.96,
+"text": "Non-depolarizing muscle relaxants are competitive antagonists at the neuromuscular junction."
+},
+{
+"start": 728.96,
+"end": 737.24,
+"text": "They bind to the alpha subunit of the nicotinic receptor on the post-junctional membrane."
+},
+{
+"start": 737.24,
+"end": 743.24,
+"text": "How would you classify non-depolarizing muscle relaxants?"
+},
+{
+"start": 743.24,
+"end": 750.32,
+"text": "Non-depolarizing muscle relaxants are either amino storoidal compounds or benzoquinoliniums."
+},
+{
+"start": 750.32,
+"end": 757.16,
+"text": "Vecuronium, rockuronium and pankuronium are all examples of amino steroids."
+},
+{
+"start": 757.16,
+"end": 766.48,
+"text": "Whilst atrocurium, mivocurium and chubochurarin are benzoquinoliniums."
+},
+{
+"start": 766.48,
+"end": 771.44,
+"text": "They can be further classified according to their duration of action."
+},
+{
+"start": 771.44,
+"end": 776.04,
+"text": "Non-depolarizing muscle relaxants are very short-acting, non-depolarizing muscle relaxant."
+},
+{
+"start": 776.04,
+"end": 782.52,
+"text": "Whilst atrocurium and rockuronium are intermediate-acting, and pankuronium is a long-acting muscle"
+},
+{
+"start": 782.52,
+"end": 786.08,
+"text": "relaxant."
+},
+{
+"start": 786.08,
+"end": 792.72,
+"text": "How are the non-depolarizing neuromuscular blockers metabolized?"
+},
+{
+"start": 792.72,
+"end": 797.76,
+"text": "Non-depolarizing muscle relaxants are metabolized in two different ways."
+},
+{
+"start": 797.76,
+"end": 803.72,
+"text": "Vecuronium, such as mivocurium and atrocurium, are hydrolyzed in the plasma, whilst others"
+},
+{
+"start": 803.72,
+"end": 810.32,
+"text": "like rockuronium and vecuronium are metabolized to varying degrees in the liver."
+},
+{
+"start": 810.32,
+"end": 816.96,
+"text": "The unmatabolized fraction of the drug is excreted in the urine or the bile."
+},
+{
+"start": 826.72,
+"end": 832.0,
+"text": "Tell me more about how atrocurium is metabolized."
+},
+{
+"start": 832.0,
+"end": 841.76,
+"text": "Atrocurium is metabolized by two metabolic pathways, esterhydrolysis and Hofmann elimination."
+},
+{
+"start": 841.76,
+"end": 848.96,
+"text": "At body pH and temperature, atrocurium undergoes spontaneous degradation into lordannazine"
+},
+{
+"start": 848.96,
+"end": 854.8,
+"text": "and a quaternary monochrylate in a process called Hofmann elimination."
+},
+{
+"start": 854.8,
+"end": 862.16,
+"text": "With acidosis and hypothermia will slow down Hofmann elimination."
+},
+{
+"start": 862.16,
+"end": 868.36,
+"text": "Estehydrolysis accounts for up to 60% of the metabolism of atrocurium and occurs as a result"
+},
+{
+"start": 868.36,
+"end": 876.4,
+"text": "of non-specific esterases, which are unrelated to plasmacholine esterases."
+},
+{
+"start": 876.4,
+"end": 881.92,
+"text": "Estehydrolysis results in the production of lordannazine, a quaternary alcohol, and a"
+},
+{
+"start": 881.92,
+"end": 884.72,
+"text": "quaternary acid."
+},
+{
+"start": 884.72,
+"end": 890.66,
+"text": "Unlike Hofmann elimination, esterhydrolysis is accelerated in acidosis, however in the"
+},
+{
+"start": 890.66,
+"end": 897.4,
+"text": "clinical range of pH this is unlikely to make a dramatic difference."
+},
+{
+"start": 897.4,
+"end": 900.48,
+"text": "Is lordannazine an active metabolite?"
+},
+{
+"start": 900.48,
+"end": 906.8,
+"text": "No, lordannazine has no neuromuscular blocking properties."
+},
+{
+"start": 906.8,
+"end": 913.2,
+"text": "It is a tertiary amine and has a half-life of between two and three hours."
+},
+{
+"start": 913.2,
+"end": 918.08,
+"text": "Concerns were made about the effects of lordannazine after it was found that at very high plasma"
+},
+{
+"start": 918.08,
+"end": 925.36,
+"text": "concentrations, the EEG of anesthetized dogs demonstrated epileptiform changes."
+},
+{
+"start": 925.36,
+"end": 931.76,
+"text": "However, even after several days infusion of atrocurium in humans, the plasma concentration"
+},
+{
+"start": 931.76,
+"end": 935.84,
+"text": "never reaches these levels."
+},
+{
+"start": 935.84,
+"end": 940.8,
+"text": "What's the side effects of atrocurium?"
+},
+{
+"start": 940.8,
+"end": 944.68,
+"text": "Atrocurium has the propensity to cause histamine release."
+},
+{
+"start": 944.68,
+"end": 948.84,
+"text": "This can either be localised or systemic."
+},
+{
+"start": 948.84,
+"end": 954.2,
+"text": "Systemic histamine release can affect both the cardiovascular and respiratory system, leading"
+},
+{
+"start": 954.2,
+"end": 958.68,
+"text": "to hypotension and bronchospasm."
+},
+{
+"start": 958.68,
+"end": 964.24,
+"text": "Atrocurium is also associated with critical illness myopathy."
+},
+{
+"start": 964.24,
+"end": 968.96,
+"text": "What is cis-atrocurium?"
+},
+{
+"start": 968.96,
+"end": 975.12,
+"text": "Atrocurium is a mixture of ten stereoisomers because the atrocurium molecule has four chiral"
+},
+{
+"start": 975.12,
+"end": 977.0,
+"text": "molecules."
+},
+{
+"start": 977.0,
+"end": 983.08,
+"text": "Cis-atrocurium is one of the stereoisomers and has a more favourable side effect profile"
+},
+{
+"start": 983.08,
+"end": 988.72,
+"text": "and its potential for histamine release is extremely low."
+},
+{
+"start": 988.72,
+"end": 995.24,
+"text": "How does the dose of cis-atrocurium compare to the dose of atrocurium?"
+},
+{
+"start": 995.24,
+"end": 1001.32,
+"text": "Cis-atrocurium is three to four times more potent than atrocurium."
+},
+{
+"start": 1001.32,
+"end": 1007.6,
+"text": "The intubating dose of cis-atrocurium is only 0.2 milligrams per kilogram whereas the"
+},
+{
+"start": 1007.6,
+"end": 1014.44,
+"text": "intubating dose of atrocurium is approximately 0.5 milligrams per kilogram."
+},
+{
+"start": 1014.44,
+"end": 1020.16,
+"text": "As a result, the speed of onset of cis-atrocurium is slower than atrocurium."
+},
+{
+"start": 1020.16,
+"end": 1026.16,
+"text": "However, the onset time can be improved by giving a larger dose as the potential to cause"
+},
+{
+"start": 1026.16,
+"end": 1031.28,
+"text": "histamine release is very low."
+},
+{
+"start": 1031.28,
+"end": 1036.04,
+"text": "What is the intubating dose of atrocurium?"
+},
+{
+"start": 1036.04,
+"end": 1042.32,
+"text": "The intubating dose of atrocurium is 0.6 milligrams per kilogram and intubating conditions"
+},
+{
+"start": 1042.32,
+"end": 1048.28,
+"text": "are reached within approximately 100 to 120 seconds."
+},
+{
+"start": 1048.28,
+"end": 1052.96,
+"text": "If a dose of 1 milligram per kilogram is given, then intubating conditions can be reached"
+},
+{
+"start": 1052.96,
+"end": 1056.96,
+"text": "within 60 seconds."
+},
+{
+"start": 1056.96,
+"end": 1063.24,
+"text": "What are the side effects of the amino-steroidal neuromuscular blockers?"
+},
+{
+"start": 1063.24,
+"end": 1066.64,
+"text": "Remember to discuss drug side effects system by system."
+},
+{
+"start": 1066.64,
+"end": 1071.96,
+"text": "In this case, the most important systems would be central nervous system, cardiovascular system"
+},
+{
+"start": 1071.96,
+"end": 1076.08,
+"text": "and the respiratory system."
+},
+{
+"start": 1076.08,
+"end": 1081.04,
+"text": "The amino-steroidal neuromuscular blocking agents have no effect on the central nervous"
+},
+{
+"start": 1081.04,
+"end": 1087.88,
+"text": "system and do not increase intracranial or intraocular pressure."
+},
+{
+"start": 1087.88,
+"end": 1092.92,
+"text": "Vecuronium and drocuronium have very limited cardiovascular effects."
+},
+{
+"start": 1092.92,
+"end": 1100.6,
+"text": "In contrast, pankuronium causes a tachycardia due to vagalitic effects."
+},
+{
+"start": 1100.6,
+"end": 1107.2,
+"text": "All the amino-steroidal agents cause respiratory paralysis, but unlike the benzylquinoliniums,"
+},
+{
+"start": 1107.2,
+"end": 1112.72,
+"text": "do not cause histamine-induced bronchospasm."
+},
+{
+"start": 1112.72,
+"end": 1120.0,
+"text": "How do antibiotics modify the action of non-depolarizing neuromuscular blockers?"
+},
+{
+"start": 1120.0,
+"end": 1126.64,
+"text": "Aminoglycosides and tetracyclins prolong the muscle relaxation produced by non-depolarizing"
+},
+{
+"start": 1126.64,
+"end": 1128.08,
+"text": "agents."
+},
+{
+"start": 1128.08,
+"end": 1133.36,
+"text": "This is thought to be as a result of the antibiotics competing with calcium and thus preventing"
+},
+{
+"start": 1133.36,
+"end": 1137.36,
+"text": "the release of astylcholine."
+},
+{
+"start": 1137.36,
+"end": 1144.44,
+"text": "Which other drugs modify the action of non-depolarizing neuromuscular blockers?"
+},
+{
+"start": 1144.44,
+"end": 1152.52,
+"text": "Drugs which prolong the neuromuscular blockade include volatile agents, lithium, local anesthetics"
+},
+{
+"start": 1152.52,
+"end": 1156.24,
+"text": "and calcium channel antagonists."
+},
+{
+"start": 1156.24,
+"end": 1162.12,
+"text": "Medical agents reduce the neurotransmitter release at the neuromuscular junction by depressing"
+},
+{
+"start": 1162.12,
+"end": 1169.84,
+"text": "the somatic reflexes in the central nervous system and as a result prolong the block."
+},
+{
+"start": 1169.84,
+"end": 1176.28,
+"text": "Calcium channel antagonists reduce the calcium influx into the nerve terminal and hence reduce"
+},
+{
+"start": 1176.28,
+"end": 1184.2,
+"text": "astylcholine release, whilst lithium blocks sodium channels."
+},
+{
+"start": 1184.2,
+"end": 1190.84,
+"text": "At low doses, local anesthetics also block sodium channels and can prolong the neuromuscular"
+},
+{
+"start": 1190.84,
+"end": 1194.2,
+"text": "blockade."
+},
+{
+"start": 1194.2,
+"end": 1200.52,
+"text": "Which physiological factors influence neuromuscular blockade?"
+},
+{
+"start": 1200.52,
+"end": 1211.0,
+"text": "Hypothermia, hypermagnesiumia, hypokalemia and acidosis all prolong the neuromuscular block."
+},
+{
+"start": 1212.0,
+"end": 1221.0,
+"text": "Magnesium reduces astylcholine release by competing with calcium and reduce levels of"
+},
+{
+"start": 1221.0,
+"end": 1226.76,
+"text": "potassium make the resting potential more negative."
+},
+{
+"start": 1226.76,
+"end": 1232.0,
+"text": "What are the properties of an ideal neuromuscular blocker?"
+},
+{
+"start": 1232.0,
+"end": 1236.72,
+"text": "It is important you have a good classification for answering questions about the ideal properties"
+},
+{
+"start": 1236.72,
+"end": 1239.24,
+"text": "of a specific type of drug."
+},
+{
+"start": 1239.24,
+"end": 1243.68,
+"text": "This will then lend itself to all the different drugs and make answering the questions significantly"
+},
+{
+"start": 1243.68,
+"end": 1244.68,
+"text": "easier."
+},
+{
+"start": 1244.68,
+"end": 1249.8,
+"text": "I think the easiest classification is to vision into physical properties, the pharmacokinetic"
+},
+{
+"start": 1249.8,
+"end": 1258.12,
+"text": "properties and the pharmacodynamic properties."
+},
+{
+"start": 1258.12,
+"end": 1263.8,
+"text": "The ideal properties of a muscle relaxant can be divided into the physical properties,"
+},
+{
+"start": 1263.8,
+"end": 1270.0,
+"text": "the pharmacokinetic properties and the pharmacodynamic properties."
+},
+{
+"start": 1270.0,
+"end": 1276.44,
+"text": "The physical properties of an ideal neuromuscular blocking agent are that it is cheap, it is"
+},
+{
+"start": 1276.44,
+"end": 1283.6,
+"text": "water soluble and has a long shelf life with no special storage requirements."
+},
+{
+"start": 1283.6,
+"end": 1289.44,
+"text": "The pharmacokinetic properties of an ideal muscle relaxant are that it has a short duration"
+},
+{
+"start": 1289.44,
+"end": 1296.08,
+"text": "of action with a predictable reversal, that it is non-cumulative so can be given as an"
+},
+{
+"start": 1296.08,
+"end": 1302.48,
+"text": "infusion when necessary and that it is completely metabolised into non-active metabolites which"
+},
+{
+"start": 1302.48,
+"end": 1307.56,
+"text": "is not affected by hepatic or renal failure."
+},
+{
+"start": 1307.56,
+"end": 1313.2,
+"text": "The pharmacodynamic properties of an ideal neuromuscular blocking agent include a rapid"
+},
+{
+"start": 1313.2,
+"end": 1321.0,
+"text": "onset of action, hypotency and no cardiovascular or respiratory side effects."
+},
+{
+"start": 1321.0,
+"end": 1328.2,
+"text": "It must also be safe to use in children and during pregnancy and ideally have a non-depolarising"
+},
+{
+"start": 1328.2,
+"end": 1329.36,
+"text": "mechanism of action."
+}
+]

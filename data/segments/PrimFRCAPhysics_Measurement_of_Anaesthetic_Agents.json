@@ -1,0 +1,582 @@
+[
+{
+"start": 0.0,
+"end": 9.04,
+"text": "Measurement of anesthetic agents What different methods can be used to measure"
+},
+{
+"start": 9.04,
+"end": 13.82,
+"text": "the concentration of anesthetic gases and vapours? And which of these are most common"
+},
+{
+"start": 13.82,
+"end": 17.32,
+"text": "in your practice?"
+},
+{
+"start": 17.32,
+"end": 22.24,
+"text": "This is asking for a list without lengthy explanations. You should be aware of the different"
+},
+{
+"start": 22.24,
+"end": 28.56,
+"text": "gas analyzers used on common anesthetic machines and be able to list the rarer mainly research-based"
+},
+{
+"start": 28.56,
+"end": 31.32,
+"text": "analyzers."
+},
+{
+"start": 31.32,
+"end": 37.72,
+"text": "In practice, oxygen is usually measured using a clark or polar graphic electrode, a fuel"
+},
+{
+"start": 37.72,
+"end": 46.12,
+"text": "cell or a paramagnetic analyzer. Carbon dioxide, nitrous oxide and volatile anesthetic agents"
+},
+{
+"start": 46.12,
+"end": 53.68,
+"text": "are most commonly measured using infrared absorption spectroscopy. Less common methods include"
+},
+{
+"start": 53.68,
+"end": 60.52,
+"text": "using an ultraviolet light analyzer to measure halothane, analyzers containing quartz crystals"
+},
+{
+"start": 60.52,
+"end": 70.4,
+"text": "which use the piezoelectric effect, analyzers utilizing ramen spectrometry and the mass spectrometer."
+},
+{
+"start": 70.4,
+"end": 76.8,
+"text": "Analyzers used mainly in research include gas chromatography and analyzers using photoacoustic"
+},
+{
+"start": 76.8,
+"end": 83.64,
+"text": "spectroscopy, refractometers, the velocity of ultrasound through gas mixtures and catharsis"
+},
+{
+"start": 83.64,
+"end": 89.12,
+"text": "spectrometers which measure thermal conductivity."
+},
+{
+"start": 89.12,
+"end": 94.24,
+"text": "How do infrared analyzers measure different gases?"
+},
+{
+"start": 94.24,
+"end": 99.64,
+"text": "This will be covered in more detail in the capnography podcast. Draw a simple diagram of"
+},
+{
+"start": 99.64,
+"end": 104.52,
+"text": "an infrared analyzer to illustrate your point."
+},
+{
+"start": 104.52,
+"end": 110.72,
+"text": "Infrared light is absorbed by molecules with two or more different atoms, so can be used"
+},
+{
+"start": 110.72,
+"end": 117.52,
+"text": "to measure carbon dioxide, nitrous oxide and volatile anesthetic agents but not oxygen"
+},
+{
+"start": 117.52,
+"end": 124.52,
+"text": "or nitrogen. It works on the principle that different molecules absorb infrared light at"
+},
+{
+"start": 124.52,
+"end": 129.72,
+"text": "characteristic absorption spectra across a given bandwidth."
+},
+{
+"start": 129.72,
+"end": 137.72,
+"text": "For example, these gases show absorption peaks at 3.3 micrometres for the volatile agents,"
+},
+{
+"start": 137.72,
+"end": 146.84,
+"text": "3.9 micrometres for nitrous oxide and 4.3 micrometres for carbon dioxide."
+},
+{
+"start": 146.84,
+"end": 152.0,
+"text": "Absorption is proportional to the concentration of gas present, so the partial pressure of"
+},
+{
+"start": 152.0,
+"end": 159.0,
+"text": "a gas can be determined by measuring the fraction of radiation absorbed by a gas mixture."
+},
+{
+"start": 159.0,
+"end": 165.88,
+"text": "An analyzer measuring a single gas consists of an infrared light source, a filter which"
+},
+{
+"start": 165.88,
+"end": 172.32,
+"text": "only allows infrared radiation through at the peak absorption wavelength of that gas,"
+},
+{
+"start": 172.32,
+"end": 179.16,
+"text": "a sample chamber, a detector and a means of displaying the results."
+},
+{
+"start": 179.16,
+"end": 184.12,
+"text": "Multiple different gases can be measured in the same sample chamber using a filter that"
+},
+{
+"start": 184.12,
+"end": 193.0,
+"text": "is made up of several different rotating windows, allowing light through of different wavelengths."
+},
+{
+"start": 193.0,
+"end": 197.96,
+"text": "Do you know of any problems with infrared analyzers?"
+},
+{
+"start": 197.96,
+"end": 203.32,
+"text": "Always try to classify your answer. Give the examiner a list of problems and then explain"
+},
+{
+"start": 203.32,
+"end": 208.16,
+"text": "them in more detail. That way hopefully you won't forget anything and the examiner can"
+},
+{
+"start": 208.16,
+"end": 212.84,
+"text": "stop you if you go into too much detail."
+},
+{
+"start": 212.84,
+"end": 219.88,
+"text": "Problems with infrared analyzers include collision broadening, changes in output from the infrared"
+},
+{
+"start": 219.88,
+"end": 227.84,
+"text": "source or changes in accuracy of the detectors and interference from other gases."
+},
+{
+"start": 227.84,
+"end": 233.4,
+"text": "When different gas molecules collide, their energy levels can alter slightly which affects"
+},
+{
+"start": 233.4,
+"end": 238.84,
+"text": "the amount of infrared light absorbed at the characteristic wavelength. This is called"
+},
+{
+"start": 238.84,
+"end": 246.0,
+"text": "the collision broadening effect. Therefore, adding nitrous oxide to carbon dioxide can"
+},
+{
+"start": 246.08,
+"end": 253.52,
+"text": "alter its absorption pattern. This is compensated for in newer machines."
+},
+{
+"start": 253.52,
+"end": 259.48,
+"text": "Most analyzers have a reference chamber which does not contain the gas being measured. This"
+},
+{
+"start": 259.48,
+"end": 266.16,
+"text": "improves accuracy as any change in output from the detector reflects a change in concentration"
+},
+{
+"start": 266.16,
+"end": 271.92,
+"text": "of the gas being measured rather than a change in output from the infrared source or a change"
+},
+{
+"start": 272.0,
+"end": 279.04,
+"text": "in accuracy of the detector. These are known as double beam analyzers."
+},
+{
+"start": 279.04,
+"end": 285.36,
+"text": "Water vapor interferes with the infrared analyzer so gas samples must either be dried prior"
+},
+{
+"start": 285.36,
+"end": 292.56,
+"text": "to being analyzed or a wave band chosen which is well away from the water absorption maxima."
+},
+{
+"start": 292.56,
+"end": 298.2,
+"text": "Likewise alcohol can interfere with the analyzers as it has a similar absorption spectrum to"
+},
+{
+"start": 298.2,
+"end": 305.96,
+"text": "the volatile agents. How does a mass spectrometer work?"
+},
+{
+"start": 305.96,
+"end": 310.36,
+"text": "It may be easier to illustrate your answer by drawing simple diagrams to illustrate the"
+},
+{
+"start": 310.36,
+"end": 317.88,
+"text": "two different types of mass spectrometer. The mass spectrometer is capable of separating"
+},
+{
+"start": 317.88,
+"end": 325.0,
+"text": "and measuring many different gases including water vapor. It is versatile and has a fast"
+},
+{
+"start": 325.0,
+"end": 333.08,
+"text": "response time of less than 100 milliseconds but it is bulky and very expensive."
+},
+{
+"start": 333.08,
+"end": 339.28,
+"text": "A sample of gas is drawn through a tube into a sample chamber where a few molecules of"
+},
+{
+"start": 339.28,
+"end": 345.0,
+"text": "this gas mixture are allowed to leak out into an ionization chamber."
+},
+{
+"start": 345.0,
+"end": 350.72,
+"text": "In the ionization chamber the gas molecules are bombarded by a beam of electrons passing"
+},
+{
+"start": 350.72,
+"end": 358.48,
+"text": "from a cathode to an anode. This causes some of the gas molecules to become charged."
+},
+{
+"start": 358.48,
+"end": 364.52,
+"text": "These charged particles are then accelerated by a negatively charged plate before being"
+},
+{
+"start": 364.52,
+"end": 371.28,
+"text": "separated out and detected by one of two methods."
+},
+{
+"start": 371.28,
+"end": 377.2,
+"text": "In the magnetic sector method the ions are deflected into an arc by a strong magnetic"
+},
+{
+"start": 377.28,
+"end": 383.84,
+"text": "field which separates them into different particle streams according to mass. The lighter"
+},
+{
+"start": 383.84,
+"end": 391.52,
+"text": "ions are deflected most and the heaviest ions are deflected least. These particle streams"
+},
+{
+"start": 391.52,
+"end": 397.52,
+"text": "are then measured by a series of up to six different detector plates. The second method"
+},
+{
+"start": 397.52,
+"end": 404.48,
+"text": "is called the quadrupole method and uses four electrically charged rods. The electrical"
+},
+{
+"start": 404.48,
+"end": 410.96,
+"text": "potential on the rods is altered so only ions of a specific mass are able to travel through"
+},
+{
+"start": 410.96,
+"end": 416.6,
+"text": "the rods to a detector placed at the end whereas ions of different masses are removed"
+},
+{
+"start": 416.6,
+"end": 424.28,
+"text": "from the stream. This method only uses one detector but by altering the electrical potential"
+},
+{
+"start": 424.28,
+"end": 430.92,
+"text": "of the rods ion streams of different masses can be analysed sequentially."
+},
+{
+"start": 430.92,
+"end": 437.44,
+"text": "The mass spectrometer identifies compounds by their mass numbers but many molecules fragment"
+},
+{
+"start": 437.44,
+"end": 442.08,
+"text": "in a predictable way during the ionisation process."
+},
+{
+"start": 442.08,
+"end": 448.8,
+"text": "This is how a mass spectrometer can differentiate between nitrous oxide and carbon dioxide which"
+},
+{
+"start": 448.8,
+"end": 456.44,
+"text": "both have a mass number of 44. For example nitrous oxide is known to fragment into nitric"
+},
+{
+"start": 456.52,
+"end": 462.12,
+"text": "oxide so the mass spectrometer can be set to measure the concentration of nitric oxide"
+},
+{
+"start": 462.12,
+"end": 468.96,
+"text": "instead which has a mass number of 30. Another problem with mass spectrometry is that the"
+},
+{
+"start": 468.96,
+"end": 474.32,
+"text": "bombardment processed by electrons can result in molecule species becoming ionised with"
+},
+{
+"start": 474.32,
+"end": 482.32,
+"text": "a double positive charge rather than a single positive so that they can be misidentified."
+},
+{
+"start": 482.32,
+"end": 487.36,
+"text": "Remember folks this material belongs to Dr podcast limited and if you copy it to sell"
+},
+{
+"start": 487.36,
+"end": 494.36,
+"text": "it or distribute it on amongst your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 494.36,
+"end": 499.36,
+"text": "What is the principle of gas chromatography?"
+},
+{
+"start": 499.36,
+"end": 506.08,
+"text": "Chromatography is the term used for a procedure that separates a mixture into its components"
+},
+{
+"start": 506.08,
+"end": 514.88,
+"text": "by passing it through a column. In gas chromatography there is a stationary phase and a mobile phase."
+},
+{
+"start": 514.88,
+"end": 522.96,
+"text": "The mobile phase consists of an inert carrier gas such as nitrogen or helium. The stationary"
+},
+{
+"start": 522.96,
+"end": 529.52,
+"text": "phase is packed into the chromatographic column and consists of very small particles coated"
+},
+{
+"start": 529.52,
+"end": 536.8,
+"text": "with liquid such as polyethylene glycol. The gas mixture to be analysed is injected into"
+},
+{
+"start": 536.8,
+"end": 543.16,
+"text": "the carrier gas. As the mixture passes through the column its component gases are slowed"
+},
+{
+"start": 543.16,
+"end": 549.12,
+"text": "down by different degrees depending on their solubility in the stationary phase liquid"
+},
+{
+"start": 549.12,
+"end": 554.8,
+"text": "and therefore appear separated out at the end of the column. At the outlet of the column"
+},
+{
+"start": 554.8,
+"end": 560.8,
+"text": "a detector which is connected to a recorder monitors the appearance of the sample components"
+},
+{
+"start": 560.8,
+"end": 567.52,
+"text": "as a series of peaks on a graph. The concentration of gas components is given by the height of"
+},
+{
+"start": 567.52,
+"end": 573.88,
+"text": "the peaks and to the component gases themselves are identified by comparison of the time-lags"
+},
+{
+"start": 573.88,
+"end": 579.0,
+"text": "of the different peaks with those for known gas samples."
+},
+{
+"start": 579.0,
+"end": 585.08,
+"text": "There are several different types of detector including flame ionisation detectors which"
+},
+{
+"start": 585.08,
+"end": 591.44,
+"text": "are better for measuring organic gases, thermal conductivity detectors which are better for"
+},
+{
+"start": 591.44,
+"end": 598.64,
+"text": "inorganic gases and electron capture detectors which are more sensitive for halogenated compounds"
+},
+{
+"start": 598.64,
+"end": 607.12,
+"text": "such as the volatile anesthetic agents. Gas chromatography is very accurate and very sensitive"
+},
+{
+"start": 607.12,
+"end": 613.88,
+"text": "but is expensive and requires some prior knowledge of the types of gases in the mixture. Continuous"
+},
+{
+"start": 613.88,
+"end": 621.32,
+"text": "analysis is impossible, it is usually only used for research purposes."
+},
+{
+"start": 621.32,
+"end": 628.24,
+"text": "What is the piezoelectric effect and how is it used to measure volatile anesthetic agents?"
+},
+{
+"start": 628.24,
+"end": 635.44,
+"text": "Gas analysers use the piezoelectric effect of quartz crystals. When an electric potential"
+},
+{
+"start": 635.44,
+"end": 642.24,
+"text": "is applied across a quartz crystal it contracts slightly, this is known as the piezoelectric"
+},
+{
+"start": 642.24,
+"end": 649.6,
+"text": "effect. Quartz crystals can therefore be made to oscillate at their resonant frequency when"
+},
+{
+"start": 649.6,
+"end": 655.76,
+"text": "placed in an alternating electric field. If a thin coating of oil is used to coat the"
+},
+{
+"start": 655.76,
+"end": 662.72,
+"text": "crystals, volatile agents can dissolve in this oil. This will alter the resonant frequency"
+},
+{
+"start": 662.76,
+"end": 669.44,
+"text": "of the crystal. The amount of volatile agent dissolved will be proportional to its partial"
+},
+{
+"start": 669.44,
+"end": 676.08,
+"text": "pressure in the gas mixture. Therefore the change in resonant frequency can be measured electronically"
+},
+{
+"start": 676.08,
+"end": 682.8,
+"text": "and displayed as a volatile concentration. These analysers cannot measure carbon dioxide"
+},
+{
+"start": 682.8,
+"end": 690.52,
+"text": "or nitrous oxide and cannot distinguish between the different volatile agents."
+},
+{
+"start": 690.52,
+"end": 695.04,
+"text": "What is the principle of Rayman spectrometry?"
+},
+{
+"start": 695.04,
+"end": 700.84,
+"text": "When a photon of light hits a gas molecule, a very small fraction of some of its energy"
+},
+{
+"start": 700.84,
+"end": 708.12,
+"text": "is absorbed by the molecule and it is re-emitted at a different wavelength. This partial transfer"
+},
+{
+"start": 708.12,
+"end": 717.28,
+"text": "of energy is known as the Raman effect, discovered by Raman an Indian physicist in 1928. The"
+},
+{
+"start": 717.32,
+"end": 723.0,
+"text": "absorption of radiation of a particular wavelength is determined by the bonds between"
+},
+{
+"start": 723.0,
+"end": 729.0,
+"text": "atoms in the gas molecule, enabling different gases to be detected."
+},
+{
+"start": 729.0,
+"end": 735.64,
+"text": "In practice, an intense source of light, usually an argon laser, is used to irradiate"
+},
+{
+"start": 735.64,
+"end": 744.32,
+"text": "oxygen, nitrogen, water, nitrous oxide, carbon dioxide, volatile agents and anything else"
+},
+{
+"start": 744.36,
+"end": 749.72,
+"text": "that might be around. The new wavelengths given off are then passed through a set of"
+},
+{
+"start": 749.72,
+"end": 756.72,
+"text": "filters specific to each gas being tested to identify the concentrations of each agent."
+}
+]

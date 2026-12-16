@@ -1,0 +1,892 @@
+[
+{
+"start": 0.0,
+"end": 8.32,
+"text": "Alveolar gas equation and shunt."
+},
+{
+"start": 8.32,
+"end": 13.36,
+"text": "What does the body use oxygen for?"
+},
+{
+"start": 13.36,
+"end": 16.4,
+"text": "Cells need energy to enable them to work."
+},
+{
+"start": 16.4,
+"end": 23.64,
+"text": "The source of cellular energy is adenosine triphosphate, or ATP, which can lose one phosphate group"
+},
+{
+"start": 23.64,
+"end": 30.68,
+"text": "to produce usable energy and adenosine diphosphate, ADP."
+},
+{
+"start": 30.68,
+"end": 37.24,
+"text": "Thus cells rely on processes that produce ATP in order to keep working."
+},
+{
+"start": 37.24,
+"end": 43.88,
+"text": "ATP is produced from metabolic fuels such as carbohydrates, fatty acids and proteins,"
+},
+{
+"start": 43.88,
+"end": 47.24,
+"text": "which are oxidized to produce energy."
+},
+{
+"start": 47.24,
+"end": 53.96,
+"text": "Oxidation involves removing electrons at a high potential from the fuel molecule"
+},
+{
+"start": 53.96,
+"end": 58.76,
+"text": "and transferring them to a lower potential, thus releasing energy."
+},
+{
+"start": 58.76,
+"end": 69.32,
+"text": "In mammalian cells, oxygen is the electron acceptor used via intermediate molecules to produce energy."
+},
+{
+"start": 69.32,
+"end": 72.88,
+"text": "Let's look at this process in further detail."
+},
+{
+"start": 72.88,
+"end": 79.6,
+"text": "glucose is first converted in a series of 10 steps to pyruvate in the cytoplasm of the cell"
+},
+{
+"start": 79.6,
+"end": 83.52,
+"text": "by a process called glycolysis."
+},
+{
+"start": 83.52,
+"end": 91.6,
+"text": "During this process, two ATP molecules are used, but four ATP molecules are produced,"
+},
+{
+"start": 91.6,
+"end": 96.08,
+"text": "so there is a net production of two ATP molecules."
+},
+{
+"start": 96.08,
+"end": 103.12,
+"text": "Oxygen is not required for this process, and calm dioxide is not produced."
+},
+{
+"start": 103.12,
+"end": 111.92,
+"text": "Pyruvate then passes into the inner matrix of a mitochondria, where it enters the citric acid cycle."
+},
+{
+"start": 111.92,
+"end": 119.92,
+"text": "Through a number of stages, this cycle produces calm dioxide, ATP and reduced nicotinic adenine"
+},
+{
+"start": 119.92,
+"end": 129.76,
+"text": "dinucleotide, NADH and flavin adenine dinucleotide, FADH2."
+},
+{
+"start": 129.76,
+"end": 138.96,
+"text": "NADH and FADH2 carry electrons to the electron transfer chain in the inner membrane of the mitochondria."
+},
+{
+"start": 138.96,
+"end": 144.48,
+"text": "In the electron transfer chain, the electrons are transferred through a series of carriers"
+},
+{
+"start": 144.48,
+"end": 151.28,
+"text": "from high to lower potentials until they combine with oxygen to produce water."
+},
+{
+"start": 151.28,
+"end": 157.84,
+"text": "In this process, energy is released and ATP is produced from ADP and phosphate ions"
+},
+{
+"start": 157.84,
+"end": 163.92,
+"text": "by a process called oxidative phosphorylation."
+},
+{
+"start": 163.92,
+"end": 168.72,
+"text": "Can you tell me about the alveolar gas equation?"
+},
+{
+"start": 168.72,
+"end": 173.6,
+"text": "The alveolar oxygen tension is less than the inspired oxygen concentration"
+},
+{
+"start": 173.6,
+"end": 178.72,
+"text": "because as soon as air enters the alveoli, some oxygen is absorbed in exchange for"
+},
+{
+"start": 178.72,
+"end": 182.72,
+"text": "calmed dioxide, which is excreted."
+},
+{
+"start": 182.72,
+"end": 187.52,
+"text": "Therefore, the alveolar oxygen tension is determined by the rate at which the oxygen"
+},
+{
+"start": 187.52,
+"end": 193.28,
+"text": "is introduced to the alveoli, which in turn is dependent on alveolar ventilation"
+},
+{
+"start": 193.28,
+"end": 196.96,
+"text": "and inspired oxygen concentration."
+},
+{
+"start": 196.96,
+"end": 203.44,
+"text": "The alveolar oxygen tension is also dependent on the rate of oxygen removal by pulmonary capillaries,"
+},
+{
+"start": 203.6,
+"end": 207.92,
+"text": "and the rate of calmed dioxide delivery to the alveoli."
+},
+{
+"start": 207.92,
+"end": 212.48,
+"text": "The decrease in oxygen tension caused by oxygen being absorbed"
+},
+{
+"start": 212.48,
+"end": 217.76,
+"text": "is estimated by the tension of calmed dioxide excreted."
+},
+{
+"start": 217.76,
+"end": 221.52,
+"text": "So, the alveolar gas equation states that"
+},
+{
+"start": 221.52,
+"end": 228.08,
+"text": "alveolar partial pressure of oxygen is equal to the inspired partial pressure of oxygen"
+},
+{
+"start": 228.08,
+"end": 233.36,
+"text": "minus the alveolar partial pressure of calmed dioxide divided by the respiratory quotient."
+},
+{
+"start": 236.08,
+"end": 239.68,
+"text": "The importance of the alveolar oxygen tension is that"
+},
+{
+"start": 240.56,
+"end": 246.56,
+"text": "it determines the partial pressure gradient driving oxygen across the alveolar capillary membrane."
+},
+{
+"start": 247.52,
+"end": 254.72,
+"text": "The alveolar oxygen tension can also be used to determine the alveolar arterial oxygen difference,"
+},
+{
+"start": 255.44,
+"end": 259.12,
+"text": "which is a useful index of gas exchange efficiency in the lungs."
+},
+{
+"start": 261.44,
+"end": 263.2,
+"text": "What is the respiratory quotient?"
+},
+{
+"start": 265.52,
+"end": 269.44,
+"text": "The respiratory quotient is the amount of calmed dioxide produced"
+},
+{
+"start": 269.44,
+"end": 271.92,
+"text": "divided by the amount of oxygen consumed."
+},
+{
+"start": 272.72,
+"end": 277.04,
+"text": "It is dependent of the metabolic substrate that is used for metabolism."
+},
+{
+"start": 277.76,
+"end": 282.8,
+"text": "It is normally assumed to be about 0.8 with a normal diet."
+},
+{
+"start": 284.96,
+"end": 287.44,
+"text": "What will affect the alveolar oxygen tension?"
+},
+{
+"start": 289.6,
+"end": 293.6,
+"text": "The easiest way to think about this answer is to think about each of the components of the"
+},
+{
+"start": 293.6,
+"end": 297.6,
+"text": "alveolar gas equation and then think about what factors could affect them."
+},
+{
+"start": 299.76,
+"end": 304.8,
+"text": "The alveolar partial pressure of oxygen is affected by the inspired oxygen fraction."
+},
+{
+"start": 305.84,
+"end": 310.56,
+"text": "Increasing the inspired oxygen fraction will increase the alveolar partial pressure of oxygen."
+},
+{
+"start": 310.56,
+"end": 317.28,
+"text": "Hypermetabolic states such as sepsis, malignancy and hypothermia"
+},
+{
+"start": 317.92,
+"end": 322.72,
+"text": "will significantly increase the oxygen consumption and calm the oxide production."
+},
+{
+"start": 324.0,
+"end": 328.0,
+"text": "In these cases, the respiratory quotient will be lower than normal."
+},
+{
+"start": 329.12,
+"end": 334.64,
+"text": "A lower respiratory quotient will cause a reduction in the alveolar partial pressure of oxygen."
+},
+{
+"start": 335.76,
+"end": 340.48,
+"text": "As a result, these patients may require a higher inspired oxygen fraction"
+},
+{
+"start": 340.48,
+"end": 344.08,
+"text": "and alveolar ventilation to maintain normal oxygenation."
+},
+{
+"start": 346.72,
+"end": 353.28,
+"text": "Yatrogenic sodium bicarbonate infusions will increase arterial calm dioxide levels"
+},
+{
+"start": 353.28,
+"end": 359.2,
+"text": "and hence calm the oxide delivery to the lungs which will again decrease your alveolar oxygen"
+},
+{
+"start": 359.2,
+"end": 360.0,
+"text": "partial pressure."
+},
+{
+"start": 362.0,
+"end": 364.64,
+"text": "What do you understand by the oxygen cascade?"
+},
+{
+"start": 365.36,
+"end": 370.88,
+"text": "Try and draw a diagram of the oxygen cascade as you are explaining it."
+},
+{
+"start": 370.88,
+"end": 375.28,
+"text": "Remember to label each of the axes and remember to try and make the scale realistic."
+},
+{
+"start": 377.52,
+"end": 383.44,
+"text": "The oxygen cascade describes the stepwise reduction in oxygen partial pressure starting"
+},
+{
+"start": 383.44,
+"end": 386.56,
+"text": "at inspired air until the oxygen reaches the tissues."
+},
+{
+"start": 387.84,
+"end": 392.8,
+"text": "This allows a gradient to be produced and oxygen can move down this gradient."
+},
+{
+"start": 393.36,
+"end": 399.6,
+"text": "At sea level, the atmospheric pressure is 760 millimetres of mercury"
+},
+{
+"start": 400.4,
+"end": 404.08,
+"text": "and oxygen makes up roughly 21% of inspired air."
+},
+{
+"start": 404.8,
+"end": 413.92,
+"text": "So oxygen exerts a partial pressure of 760 times 0.21 which is 159 millimetres of mercury."
+},
+{
+"start": 414.96,
+"end": 417.92,
+"text": "This is the starting point of the oxygen cascade."
+},
+{
+"start": 419.84,
+"end": 422.64,
+"text": "The first obstacle that oxygen encounters is water vapor."
+},
+{
+"start": 423.12,
+"end": 426.4,
+"text": "Which under normal circumstances humidifies inspired air."
+},
+{
+"start": 427.36,
+"end": 432.4,
+"text": "The water vapor dilutes the amount of oxygen by reducing the partial pressure of oxygen"
+},
+{
+"start": 432.4,
+"end": 436.56,
+"text": "by the saturated vapor pressure which is 47 millimetres of mercury."
+},
+{
+"start": 438.24,
+"end": 443.2,
+"text": "This will obviously affect the partial pressure of inspired oxygen which we can recalculate as"
+},
+{
+"start": 443.44,
+"end": 453.6,
+"text": "760 minus 47 times 21% which will equal 149 millimetres of mercury."
+},
+{
+"start": 455.52,
+"end": 460.64,
+"text": "By the time the oxygen has reached the alveoli, the partial pressure is reduced by nearly one-third"
+},
+{
+"start": 460.64,
+"end": 463.44,
+"text": "down to about 100 millimetres of mercury."
+},
+{
+"start": 464.64,
+"end": 470.96,
+"text": "This is because the alveolar gas is determined by the balance of oxygen removal by the capillary"
+},
+{
+"start": 470.96,
+"end": 475.2,
+"text": "capillaries, calm the oxide excretion and by alveolar ventilation."
+},
+{
+"start": 476.48,
+"end": 481.68,
+"text": "Hence, by using the alveolar gas equation, the alveolar partial pressure of oxygen"
+},
+{
+"start": 481.68,
+"end": 484.72,
+"text": "is found to be about 100 millimetres of mercury."
+},
+{
+"start": 486.4,
+"end": 492.08,
+"text": "The next step is the movement of oxygen from the alveolus to the arterial blood and as you would"
+},
+{
+"start": 492.08,
+"end": 497.04,
+"text": "expect there is a small downward gradient usually 5 to 10 millimetres of mercury."
+},
+{
+"start": 498.0,
+"end": 503.68,
+"text": "This is explained by small ventilation, perfusion abnormalities and venous admixture."
+},
+{
+"start": 505.68,
+"end": 510.72,
+"text": "As arterial blood moves through the body to the tissues, the partial pressure of oxygen"
+},
+{
+"start": 510.72,
+"end": 515.36,
+"text": "reduces dramatically as oxygen moves down its gradient into the mitochondria."
+},
+{
+"start": 516.56,
+"end": 523.36,
+"text": "The oxygen concentration in the mitochondria is at its lowest, normally between 2 and 4 millimetres"
+},
+{
+"start": 523.36,
+"end": 524.0,
+"text": "of mercury."
+},
+{
+"start": 524.0,
+"end": 527.52,
+"text": "What is the pastur point?"
+},
+{
+"start": 529.68,
+"end": 535.68,
+"text": "The pastur point is the threshold below which oxidative phosphorylation cannot occur."
+},
+{
+"start": 537.92,
+"end": 544.16,
+"text": "If a healthy person breathes 100% oxygen for 10 minutes and an arterial blood gas is taken,"
+},
+{
+"start": 544.8,
+"end": 546.48,
+"text": "what would the PAO2 be?"
+},
+{
+"start": 548.96,
+"end": 552.16,
+"text": "Use the principles that we have just discussed to help you answer this question."
+},
+{
+"start": 554.0,
+"end": 559.92,
+"text": "By assuming the person is fit and healthy, you can make certain assumptions which would allow"
+},
+{
+"start": 559.92,
+"end": 565.2,
+"text": "you to use the alveolar gas equation in order to estimate the arterial partial pressure of oxygen."
+},
+{
+"start": 566.4,
+"end": 569.76,
+"text": "It is known that when blood passes through the pulmonary capillaries,"
+},
+{
+"start": 569.76,
+"end": 575.44,
+"text": "it equilibrates with the alveolar oxygen and carbon dioxide partial pressures provided"
+},
+{
+"start": 575.44,
+"end": 578.8,
+"text": "that there is no significant shunt or vq mismatch."
+},
+{
+"start": 579.52,
+"end": 585.68,
+"text": "The alveolar gas equation states that the alveolar partial pressure of oxygen equals the"
+},
+{
+"start": 585.68,
+"end": 591.6,
+"text": "inspired partial pressure of oxygen minus the arterial partial pressure of calm dioxide divided"
+},
+{
+"start": 591.6,
+"end": 599.12,
+"text": "by the respiratory quotient. The arterial partial pressure of calm dioxide is assumed to be the same"
+},
+{
+"start": 599.12,
+"end": 603.68,
+"text": "as alveolar partial pressure of calm dioxide which is 40 millimetres of mercury."
+},
+{
+"start": 604.48,
+"end": 611.36,
+"text": "Whilst breathing 100% oxygen, the partial pressure of oxygen is 760 millimetres of mercury."
+},
+{
+"start": 612.48,
+"end": 617.52,
+"text": "As soon as we take a breath of air, this humidification needs to be taken into account."
+},
+{
+"start": 618.48,
+"end": 622.16,
+"text": "The saturated water vapor pressure is 47 millimetres of mercury."
+},
+{
+"start": 623.12,
+"end": 628.96,
+"text": "This means that in the alveolar, the water exerts a pressure of 47 millimetres of mercury"
+},
+{
+"start": 629.04,
+"end": 635.28,
+"text": "and the oxygen partial pressure is 760 minus 47 which is 713."
+},
+{
+"start": 636.08,
+"end": 640.0,
+"text": "So to determine the alveolar and hence arterial partial pressure of oxygen,"
+},
+{
+"start": 641.2,
+"end": 648.88,
+"text": "you minus 40 divided by 0.8 from 713 which is 663 millimetres of mercury."
+},
+{
+"start": 657.12,
+"end": 661.04,
+"text": "it on amongst your friends, you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 662.88,
+"end": 664.32,
+"text": "What do you mean by shunt?"
+},
+{
+"start": 666.96,
+"end": 673.36,
+"text": "Shunt refers to the blood which enters the arterial system without taking part in gas exchange."
+},
+{
+"start": 675.52,
+"end": 678.24,
+"text": "What contributes to normal physiological shunting?"
+},
+{
+"start": 680.32,
+"end": 684.72,
+"text": "In the normal lung, the blood supplied to the bronchial tree is via the bronchial artery which"
+},
+{
+"start": 684.72,
+"end": 691.28,
+"text": "comes from the aorta. The partly deoxygenated blood is then returned to the left side of the heart"
+},
+{
+"start": 691.28,
+"end": 696.16,
+"text": "in the pulmonary veins, reducing the partial pressure of oxygen in the arterial system."
+},
+{
+"start": 697.44,
+"end": 703.2,
+"text": "The coronary venous blood also adds to physiological shunt as it drains directly"
+},
+{
+"start": 703.2,
+"end": 708.96,
+"text": "into the left ventricle via the phabesian veins. The effect of the addition of this"
+},
+{
+"start": 708.96,
+"end": 713.2,
+"text": "poorly oxygenated blood is to depress the arterial oxygen partial pressure."
+},
+{
+"start": 713.92,
+"end": 717.44,
+"text": "The normal shunt fraction is between 2 and 5%."
+},
+{
+"start": 719.92,
+"end": 722.0,
+"text": "What are the pathological causes of shunt?"
+},
+{
+"start": 723.92,
+"end": 729.04,
+"text": "Remember to first classify your answer, then move on to describe each in more detail."
+},
+{
+"start": 730.8,
+"end": 736.8,
+"text": "The pathological causes of shunt can be divided into cardiovascular causes and respiratory causes."
+},
+{
+"start": 737.76,
+"end": 739.52,
+"text": "Let's start with the cardiac causes."
+},
+{
+"start": 740.32,
+"end": 745.12,
+"text": "Some patients have an abnormal connection between their pulmonary artery and vein"
+},
+{
+"start": 745.12,
+"end": 749.44,
+"text": "called a pulmonary arteriovenous fistula which causes shunting of blood."
+},
+{
+"start": 750.96,
+"end": 755.84,
+"text": "In other patients there may be a direct communication between the right and left side of the heart,"
+},
+{
+"start": 755.84,
+"end": 762.32,
+"text": "for example through a foramen ovale, which shunts deoxygenated blood from the right to the left side of the heart."
+},
+{
+"start": 764.08,
+"end": 768.56,
+"text": "Respiratory causes of shunt include anything that prevents oxygen"
+},
+{
+"start": 768.64,
+"end": 774.08,
+"text": "passing through the airways to the alveoli. Examples include pneumonia,"
+},
+{
+"start": 774.08,
+"end": 779.44,
+"text": "acute respiratory distress syndrome, bronchial obstruction and one lung ventilation."
+},
+{
+"start": 781.52,
+"end": 786.96,
+"text": "If a patient has a pathological shunt, what would happen if you increase the inspired oxygen"
+},
+{
+"start": 786.96,
+"end": 794.24,
+"text": "concentration? The significance of shunt is that the hypoxia cannot be overcome by giving"
+},
+{
+"start": 794.24,
+"end": 800.24,
+"text": "the patient 100% oxygen to breathe. This is because the blood which is shunted and therefore"
+},
+{
+"start": 800.24,
+"end": 805.36,
+"text": "bypasses the alveolar is never exposed to the higher alveolar partial pressure of oxygen."
+},
+{
+"start": 806.4,
+"end": 811.84,
+"text": "However, there is a small rise in arterial oxygen tension because more oxygen becomes"
+},
+{
+"start": 811.84,
+"end": 814.32,
+"text": "dissolved in the blood at higher partial pressures."
+},
+{
+"start": 816.24,
+"end": 821.2,
+"text": "Why is there not normally an increase in carbon dioxide when a patient has a respiratory shunt?"
+},
+{
+"start": 821.2,
+"end": 828.0,
+"text": "A shunt does not normally cause an increase in carbon dioxide partial pressure because the"
+},
+{
+"start": 828.0,
+"end": 834.16,
+"text": "higher concentration of carbon dioxide is sensed by the central chemoreceptors which respond by"
+},
+{
+"start": 834.16,
+"end": 839.84,
+"text": "increasing the ventilation. The ventilation is increased until the arterial carbon dioxide level"
+},
+{
+"start": 839.84,
+"end": 846.72,
+"text": "returns to normal. At this point, to show good understanding of the principles involved,"
+},
+{
+"start": 846.72,
+"end": 849.52,
+"text": "you should mention the carbon dioxide dissociation curve."
+},
+{
+"start": 851.92,
+"end": 857.12,
+"text": "The relationship between the partial pressure of carbon dioxide and the total carbon dioxide"
+},
+{
+"start": 857.12,
+"end": 863.52,
+"text": "concentration can be shown in the carbon dioxide dissociation curve. This partial pressure of"
+},
+{
+"start": 863.52,
+"end": 870.48,
+"text": "carbon dioxide is displayed on the x-axis whilst the total carbon dioxide content is plotted on the y-axis."
+},
+{
+"start": 871.12,
+"end": 878.48,
+"text": "The curve produced, unlike the sigmoid curve of the oxygen dissociation curve, is a more linear curve."
+},
+{
+"start": 879.6,
+"end": 884.0,
+"text": "Therefore, a reduction in the partial pressure of carbon dioxide due to increased ventilation"
+},
+{
+"start": 884.72,
+"end": 888.16,
+"text": "causes a decrease in the total carbon dioxide content."
+},
+{
+"start": 890.0,
+"end": 891.44,
+"text": "Derive the shunt equation"
+},
+{
+"start": 893.84,
+"end": 899.52,
+"text": "It is important you really understand the principles of the shunt equation rather than just reproducing"
+},
+{
+"start": 899.6,
+"end": 906.0,
+"text": "the equation. First, draw a simplified diagram showing mixed venous blood entering in the pulmonary"
+},
+{
+"start": 906.0,
+"end": 912.64,
+"text": "artery, then dividing into two capillaries before reforming in the pulmonary vein carrying arterial"
+},
+{
+"start": 912.64,
+"end": 918.64,
+"text": "blood. One of the capillaries is in close proximity to an alveolus and the other capillaries carrying"
+},
+{
+"start": 918.64,
+"end": 924.96,
+"text": "shunted blood. After drawing the diagram, describe each part before explaining the shunt equation."
+},
+{
+"start": 925.92,
+"end": 930.96,
+"text": "If you show this broad understanding of the concepts of the shunt equation, it is unlikely"
+},
+{
+"start": 930.96,
+"end": 935.04,
+"text": "the examiners will then expect you to go through the steps of rearranging the formula."
+},
+{
+"start": 936.8,
+"end": 942.0,
+"text": "The oxygen content of the shunted blood is the same as the oxygen content of the venous blood,"
+},
+{
+"start": 942.56,
+"end": 946.56,
+"text": "because it has no way of becoming oxygenated as it passes through the lungs."
+},
+{
+"start": 947.92,
+"end": 953.6,
+"text": "In contrast, the blood which is not shunted but adjacent to an alveolus becomes oxygenated"
+},
+{
+"start": 953.68,
+"end": 960.32,
+"text": "to a concentration known as the capillary oxygen content. These two capillaries then rejoin and"
+},
+{
+"start": 960.32,
+"end": 965.6,
+"text": "form an artery. The combination of mixing the two different oxygen concentrations together"
+},
+{
+"start": 965.6,
+"end": 972.64,
+"text": "produces the arterial oxygen content. The bigger the respiratory shunt, the lower the arterial oxygen"
+},
+{
+"start": 972.64,
+"end": 980.08,
+"text": "content. The total oxygen content of the blood leaving the system is equal to the partial pressure"
+},
+{
+"start": 980.16,
+"end": 985.28,
+"text": "of arterial oxygen multiplied by the cardiac output, denoted as qt."
+},
+{
+"start": 986.72,
+"end": 990.32,
+"text": "As we have already mentioned, this is equal to the sum of the amount of shunted blood,"
+},
+{
+"start": 991.28,
+"end": 999.92,
+"text": "qs multiplied by the venous oxygen content, plus the capillary oxygen content multiplied by the"
+},
+{
+"start": 999.92,
+"end": 1008.16,
+"text": "remainder of the blood. The remainder of the blood is qt minus qs. This formula can then be simplified"
+},
+{
+"start": 1008.16,
+"end": 1014.88,
+"text": "through a number of steps to produce the final equation. The shunted blood divided by the cardiac"
+},
+{
+"start": 1014.88,
+"end": 1022.48,
+"text": "output is equal to the capillary oxygen content minus the arterial oxygen content divided by the"
+},
+{
+"start": 1022.48,
+"end": 1030.0,
+"text": "capillary oxygen content minus the venous oxygen content. The shunted equation is used to calculate"
+},
+{
+"start": 1030.0,
+"end": 1036.24,
+"text": "the proportion of the cardiac output which is being shunted. The capillary oxygen concentration"
+},
+{
+"start": 1036.24,
+"end": 1040.32,
+"text": "is generally assumed to be the same as the alveolar oxygen concentration."
+},
+{
+"start": 1041.2,
+"end": 1046.4,
+"text": "Whilst arterial oxygen concentration can be measured from a sample taken from an arterial"
+},
+{
+"start": 1046.4,
+"end": 1059.92,
+"text": "cannula and the mixed venous oxygen concentration determined from a sample taken from a central line."
+}
+]

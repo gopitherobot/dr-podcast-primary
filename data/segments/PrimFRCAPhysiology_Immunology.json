@@ -1,0 +1,877 @@
+[
+{
+"start": 0.0,
+"end": 13.28,
+"text": "What do you understand by the term immunity?"
+},
+{
+"start": 13.28,
+"end": 17.6,
+"text": "Immunity refers to the host's ability to defend against infection."
+},
+{
+"start": 17.6,
+"end": 21.76,
+"text": "It is a defence mechanism."
+},
+{
+"start": 21.76,
+"end": 27.2,
+"text": "What are the basic components of the immune system?"
+},
+{
+"start": 27.2,
+"end": 31.48,
+"text": "The main facts that the examiners are trying to ascertain in this question is that you are"
+},
+{
+"start": 31.48,
+"end": 36.72,
+"text": "aware of the different types of immunity, adaptive and innate."
+},
+{
+"start": 36.72,
+"end": 40.16,
+"text": "Show them that you are and then give a brief description of each."
+},
+{
+"start": 40.16,
+"end": 45.48,
+"text": "They can ask more in-depth questions if they want to."
+},
+{
+"start": 45.48,
+"end": 50.44,
+"text": "There are two types of immunity, innate immunity and acquired immunity."
+},
+{
+"start": 50.44,
+"end": 56.32,
+"text": "Inate immunity is a non-specific, rapid response which does not require previous exposure to"
+},
+{
+"start": 56.32,
+"end": 58.76,
+"text": "the offending organism."
+},
+{
+"start": 58.76,
+"end": 65.04,
+"text": "Acquired immunity requires previous exposure to the offending agent for an efficient response."
+},
+{
+"start": 65.04,
+"end": 73.16,
+"text": "Acquired immunity can be further sub-classified into humoral and cellular immunity."
+},
+{
+"start": 73.16,
+"end": 78.24,
+"text": "Tell me more about the innate immune response."
+},
+{
+"start": 78.24,
+"end": 83.44,
+"text": "The innate immune response is also known as the non-specific immune response and provides"
+},
+{
+"start": 83.44,
+"end": 87.72,
+"text": "the first line of defence against invading bacteria."
+},
+{
+"start": 87.72,
+"end": 93.2,
+"text": "The most important components of innate immunity are anatomical barriers such as the skin and"
+},
+{
+"start": 93.2,
+"end": 99.84,
+"text": "mucous membranes, intact normal flora which prevents invading bacteria from colonising"
+},
+{
+"start": 99.84,
+"end": 106.04,
+"text": "tissue bacteria sides including complement and the ability to undergo inflammatory and phagocytic"
+},
+{
+"start": 106.04,
+"end": 108.4,
+"text": "responses."
+},
+{
+"start": 108.4,
+"end": 114.28,
+"text": "So if an invading microorganism manages to penetrate the normal anatomical barriers such"
+},
+{
+"start": 114.28,
+"end": 119.44,
+"text": "as the skin or mucous membranes it will meet a hostile environment."
+},
+{
+"start": 119.44,
+"end": 126.28,
+"text": "This is because all internal tissues contain bactericidal substances such as lysosomes which"
+},
+{
+"start": 126.28,
+"end": 130.76,
+"text": "destroy invading organisms."
+},
+{
+"start": 130.76,
+"end": 136.68,
+"text": "Lysosomes are also present in mucous, saliva, tears and sweat."
+},
+{
+"start": 136.68,
+"end": 142.44,
+"text": "If the invading organism still manages to survive despite these mechanisms then special"
+},
+{
+"start": 142.44,
+"end": 145.68,
+"text": "cells are rapidly activated."
+},
+{
+"start": 145.68,
+"end": 153.44,
+"text": "These cells include leukocytes and macrophages which engulf and kill foreign organisms."
+},
+{
+"start": 153.44,
+"end": 158.88,
+"text": "Bacterial invasion is also challenged by the activation of complement in blood and tissues"
+},
+{
+"start": 158.88,
+"end": 164.24,
+"text": "and the initiation of an inflammatory response."
+},
+{
+"start": 164.24,
+"end": 170.24,
+"text": "You mentioned leukocytes, can you tell me more about these cells?"
+},
+{
+"start": 170.24,
+"end": 174.28,
+"text": "You will look very impressive you are able to draw the different leukocytes as you describe"
+},
+{
+"start": 174.28,
+"end": 178.76,
+"text": "their function."
+},
+{
+"start": 178.76,
+"end": 184.68,
+"text": "There are many different types of leukocytes which include neutrophils, monocytes, basophils,"
+},
+{
+"start": 184.68,
+"end": 188.72,
+"text": "eosinophils and lymphocytes."
+},
+{
+"start": 188.72,
+"end": 194.96,
+"text": "Lymphocytes make up 60-70% of leukocytes and are responsible for phagocytosis and inflammatory"
+},
+{
+"start": 194.96,
+"end": 197.84,
+"text": "mediator release."
+},
+{
+"start": 197.84,
+"end": 203.76,
+"text": "Monocytes act in the blood like macrophages, act in the tissues, therefore they phagocytose"
+},
+{
+"start": 203.76,
+"end": 207.4,
+"text": "invading agents in the blood."
+},
+{
+"start": 207.4,
+"end": 214.16,
+"text": "Bazophils are the circulatory equivalent to mast cells and eosinophils destroy helmets"
+},
+{
+"start": 214.16,
+"end": 217.0,
+"text": "and parasites."
+},
+{
+"start": 217.0,
+"end": 221.68,
+"text": "Lymphocytes are generally involved with acquired immunity with the exception of natural killer"
+},
+{
+"start": 221.68,
+"end": 229.92,
+"text": "cells which bind and kill both tumor cells and cells infected by viruses."
+},
+{
+"start": 235.32,
+"end": 242.44,
+"text": "or distribute it on amongst your friends you will be breaking the law and could be prosecuted."
+},
+{
+"start": 242.44,
+"end": 244.56,
+"text": "What initiates the inflammatory response?"
+},
+{
+"start": 247.48,
+"end": 252.84,
+"text": "The inflammatory response is triggered by pathogen invasion or tissue injury."
+},
+{
+"start": 252.84,
+"end": 259.68,
+"text": "An invaded or damaged tissue releases several proteins which leads to a cascade of events"
+},
+{
+"start": 259.68,
+"end": 262.48,
+"text": "producing inflammation."
+},
+{
+"start": 262.48,
+"end": 268.32,
+"text": "One of these proteins is calicrine which is an enzyme which converts high molecular weight"
+},
+{
+"start": 268.32,
+"end": 271.76,
+"text": "kyninogen into bradykinin."
+},
+{
+"start": 271.76,
+"end": 278.6,
+"text": "Another protein released by damaged tissue is cyclo oxygenase 2 which catalyzes the conversion"
+},
+{
+"start": 278.6,
+"end": 287.16,
+"text": "of arachidonic acid into local signaling molecules called ecosanoids of which the most important"
+},
+{
+"start": 287.16,
+"end": 292.04,
+"text": "inflammatory mediator is prostaglandin."
+},
+{
+"start": 292.04,
+"end": 297.48,
+"text": "Mast cells and macrophages which are present in the damaged tissues also release the inflammatory"
+},
+{
+"start": 297.48,
+"end": 304.92,
+"text": "factors histamine and cytokines of which interleukin 1 beta and human necrosis factor"
+},
+{
+"start": 304.92,
+"end": 308.0,
+"text": "are the most important."
+},
+{
+"start": 308.0,
+"end": 315.32,
+"text": "Bradykinin, prostaglandin, histamine and the cytokines are the prime mediators of an acute"
+},
+{
+"start": 315.32,
+"end": 317.92,
+"text": "inflammatory response."
+},
+{
+"start": 317.92,
+"end": 323.88,
+"text": "Collectively these mediators cause dilation of blood vessels in the surrounding area which"
+},
+{
+"start": 323.88,
+"end": 327.8,
+"text": "causes redness and local increase in temperature."
+},
+{
+"start": 327.8,
+"end": 333.12,
+"text": "They cause the capillary walls to become more leaky so plasma proteins can escape and cause"
+},
+{
+"start": 333.12,
+"end": 338.92,
+"text": "edema and they sensitize the nociceptus to cause pain."
+},
+{
+"start": 338.92,
+"end": 344.72,
+"text": "In an inflammatory reaction the leukocytes we mentioned earlier are also attracted to the"
+},
+{
+"start": 344.72,
+"end": 352.8,
+"text": "site of tissue damage and invading microorganisms are phagocytosed."
+},
+{
+"start": 352.8,
+"end": 357.88,
+"text": "What do you know about adaptive immunity?"
+},
+{
+"start": 357.88,
+"end": 362.88,
+"text": "Adaptive immunity is a tailored response to destroy invading organisms by recognising"
+},
+{
+"start": 362.88,
+"end": 368.4,
+"text": "specific antigens and targeting them with corresponding antigens."
+},
+{
+"start": 368.4,
+"end": 377.24,
+"text": "There are two different types of adaptive immunity, cellular immunity and humeral immunity."
+},
+{
+"start": 377.24,
+"end": 381.8,
+"text": "Tell me about cellular immunity."
+},
+{
+"start": 381.8,
+"end": 386.72,
+"text": "Liver immunity is provided by T lymphocytes."
+},
+{
+"start": 386.72,
+"end": 391.28,
+"text": "Lymphocytes are white blood cells which are produced in the bone marrow."
+},
+{
+"start": 391.28,
+"end": 396.16,
+"text": "Lymphocytes continuously recirculate between the blood and the lymphoid tissue so that they"
+},
+{
+"start": 396.16,
+"end": 401.44,
+"text": "can find invading organisms wherever they may enter the body."
+},
+{
+"start": 401.44,
+"end": 407.52,
+"text": "T lymphocytes all carry cell surface receptors which recognise antigens."
+},
+{
+"start": 407.6,
+"end": 412.92,
+"text": "However each cell can only recognise one antigen."
+},
+{
+"start": 412.92,
+"end": 419.48,
+"text": "As a result there are well over 100 million different types of lymphocyte circulating which"
+},
+{
+"start": 419.48,
+"end": 425.48,
+"text": "recognise the commonly encountered antigens."
+},
+{
+"start": 425.48,
+"end": 430.12,
+"text": "When a new antigen enters the body it will eventually come into contact with an antigen"
+},
+{
+"start": 430.12,
+"end": 437.16,
+"text": "presenting cell such as a macrophage, dendritic cells or B lymphocytes."
+},
+{
+"start": 437.16,
+"end": 444.6,
+"text": "These cells internalise the antigen by endocytosis and after processing it present it on the outer"
+},
+{
+"start": 444.6,
+"end": 449.24,
+"text": "surface to the steady flow of lymphocyte cells."
+},
+{
+"start": 449.24,
+"end": 455.92,
+"text": "For example processing by a macrophage results in attaching antigenic materials to the surface"
+},
+{
+"start": 455.92,
+"end": 463.68,
+"text": "of the membrane in association with major histocompatibility complex 2 molecules on the surface"
+},
+{
+"start": 463.68,
+"end": 466.44,
+"text": "of the cell."
+},
+{
+"start": 466.44,
+"end": 474.96,
+"text": "The upper T lymphocytes which contain the surface glycoprotein CD4 recognise major histocompatibility"
+},
+{
+"start": 474.96,
+"end": 479.8,
+"text": "complex 2 on antigen presenting cells."
+},
+{
+"start": 479.8,
+"end": 487.24,
+"text": "The T helper cells then release cytokines which activate macrophages, cytotoxic cells and B"
+},
+{
+"start": 487.24,
+"end": 490.44,
+"text": "lymphocytes."
+},
+{
+"start": 490.44,
+"end": 496.4,
+"text": "Activation of B lymphocytes will lead to the formation of plasma cells which produce antibodies"
+},
+{
+"start": 496.56,
+"end": 501.12,
+"text": "leading to humeral immunity."
+},
+{
+"start": 501.12,
+"end": 509.6,
+"text": "Cytotoxic T lymphocytes express the surface glycoprotein CD8 and interact with major histocompatibility"
+},
+{
+"start": 509.6,
+"end": 514.24,
+"text": "complex 1 on antigen presenting cells."
+},
+{
+"start": 514.24,
+"end": 524.4,
+"text": "The activated cytotoxic T cells will kill any infected cells that they encounter."
+},
+{
+"start": 524.4,
+"end": 530.4,
+"text": "The B lymphocytes also form memory cells which will enable a much faster response to be made"
+},
+{
+"start": 530.4,
+"end": 533.56,
+"text": "if the antigen is ever encountered again."
+},
+{
+"start": 533.56,
+"end": 543.0,
+"text": "Similarly a subpopulation of stimulated T helper cells will become T memory cells."
+},
+{
+"start": 543.0,
+"end": 548.4,
+"text": "What do you mean by humeral immunity?"
+},
+{
+"start": 548.4,
+"end": 553.48,
+"text": "Humeral immunity is mediated by antibodies which are produced by plasma cells in response"
+},
+{
+"start": 553.48,
+"end": 556.6,
+"text": "to an encounter with an antigen."
+},
+{
+"start": 556.6,
+"end": 561.84,
+"text": "When antibodies bind to the specific antigen and are several, there are several possible"
+},
+{
+"start": 561.84,
+"end": 563.84,
+"text": "outcomes."
+},
+{
+"start": 563.84,
+"end": 570.04,
+"text": "An inactive complex may be formed which is then phagocytosed or the antibodies may act"
+},
+{
+"start": 570.04,
+"end": 576.96,
+"text": "as an opsonin and facilitate phagocytosis by macrophages and neutrophils."
+},
+{
+"start": 576.96,
+"end": 585.88,
+"text": "Alternatively, the antibody antigen complex may activate the complement system."
+},
+{
+"start": 585.88,
+"end": 590.76,
+"text": "What are the different types of antibodies?"
+},
+{
+"start": 590.76,
+"end": 595.2,
+"text": "Don't simply name the different types of antibodies but show off your knowledge by describing"
+},
+{
+"start": 595.2,
+"end": 600.88,
+"text": "and drawing the typical immunoglobulin molecule."
+},
+{
+"start": 600.88,
+"end": 603.88,
+"text": "Antibodies exist in several forms."
+},
+{
+"start": 603.88,
+"end": 612.72,
+"text": "In G, which is the most common, immunoglobulin A, immunoglobulin M, immunoglobulin D and immunoglobulin"
+},
+{
+"start": 612.72,
+"end": 614.72,
+"text": "E."
+},
+{
+"start": 614.72,
+"end": 621.4,
+"text": "The typical immunoglobulin molecule is composed of four peptide chains, two heavy chains and"
+},
+{
+"start": 621.4,
+"end": 623.54,
+"text": "two light chains."
+},
+{
+"start": 623.54,
+"end": 627.76,
+"text": "The chains are linked together by disulfide bonds."
+},
+{
+"start": 627.76,
+"end": 632.48,
+"text": "The different types of immunoglobulins and therefore the difference in physical characteristics"
+},
+{
+"start": 632.48,
+"end": 639.0,
+"text": "and properties are due to differences in the heavy peptide chains."
+},
+{
+"start": 639.0,
+"end": 645.6,
+"text": "Each light and heavy chain has a constant region at the carboxyl end of the peptide chain and"
+},
+{
+"start": 645.6,
+"end": 649.48,
+"text": "a variable region at the amino end."
+},
+{
+"start": 649.48,
+"end": 654.88,
+"text": "There is considerable variation in the amino acid sequence of the variable region and this"
+},
+{
+"start": 654.88,
+"end": 660.76,
+"text": "forms the antigen binding site."
+},
+{
+"start": 660.76,
+"end": 665.36,
+"text": "What is a secondary immune response?"
+},
+{
+"start": 665.36,
+"end": 671.68,
+"text": "On second exposure to antigen there is an accelerated immunological response which is called the"
+},
+{
+"start": 671.68,
+"end": 675.24,
+"text": "secondary immune response."
+},
+{
+"start": 675.24,
+"end": 679.92,
+"text": "Larger amounts of antibodies are formed in only one to two days compared to the five"
+},
+{
+"start": 679.92,
+"end": 683.88,
+"text": "days it takes in a primary response."
+},
+{
+"start": 683.88,
+"end": 690.72,
+"text": "This is due to the activities of specific memory B cells and memory T cells which were formed"
+},
+{
+"start": 690.84,
+"end": 694.4,
+"text": "during the primary immune response."
+},
+{
+"start": 694.4,
+"end": 701.84,
+"text": "These memory cells when stimulated by a homologous antigen remember having previously seen the"
+},
+{
+"start": 701.84,
+"end": 709.32,
+"text": "antigen and are able to rapidly divide and differentiate into effector cells."
+},
+{
+"start": 709.32,
+"end": 714.28,
+"text": "Stimulating memory cells to rapidly produce very high and therefore effective levels"
+},
+{
+"start": 714.28,
+"end": 721.96,
+"text": "of persistent circulating antibodies is the basis for giving regular booster type vaccinations"
+},
+{
+"start": 721.96,
+"end": 726.44,
+"text": "to humans and pets."
+},
+{
+"start": 726.44,
+"end": 732.32,
+"text": "What are the differences between innate and adaptive immunity?"
+},
+{
+"start": 732.32,
+"end": 738.12,
+"text": "The innate and adaptive immune responses both function to protect against invading organisms"
+},
+{
+"start": 738.12,
+"end": 740.6,
+"text": "but they differ in a number of ways."
+},
+{
+"start": 740.6,
+"end": 748.64,
+"text": "Firstly the innate immune system is constitutively present and reacts immediately to infection."
+},
+{
+"start": 748.64,
+"end": 755.64,
+"text": "In contrast the adaptive immune response to an invading organism takes some time to develop."
+},
+{
+"start": 755.64,
+"end": 761.04,
+"text": "Also the innate immune system is not specific in its response and reacts equally well to"
+},
+{
+"start": 761.04,
+"end": 767.36,
+"text": "a variety of organisms whereas the adaptive immune system is antigen specific and reacts"
+},
+{
+"start": 767.44,
+"end": 772.36,
+"text": "only when the organism that induced the response appears."
+},
+{
+"start": 772.36,
+"end": 777.92,
+"text": "Another difference between innate and adaptive immunity is that the adaptive immune system"
+},
+{
+"start": 777.92,
+"end": 781.16,
+"text": "exhibits immunological memory."
+},
+{
+"start": 781.16,
+"end": 786.16,
+"text": "Therefore it remembers that it is encountered in antigen and reacts more rapidly on subsequent"
+},
+{
+"start": 786.16,
+"end": 789.16,
+"text": "exposure to the same organism."
+},
+{
+"start": 789.16,
+"end": 794.76,
+"text": "The innate immune system does not possess a memory."
+},
+{
+"start": 794.76,
+"end": 798.76,
+"text": "What is the complement system?"
+},
+{
+"start": 798.76,
+"end": 803.84,
+"text": "Don't be scared by this question but be reassured that the examiners are probably equally unlikely"
+},
+{
+"start": 803.84,
+"end": 808.76,
+"text": "to be able to describe in great detail every stage of the complement system."
+},
+{
+"start": 808.76,
+"end": 813.28,
+"text": "However it is important that you have a basic understanding of complements and are aware"
+},
+{
+"start": 813.28,
+"end": 822.52,
+"text": "of the two different pathways involved in their activation, the classical and alternative pathways."
+},
+{
+"start": 822.52,
+"end": 828.36,
+"text": "Compliment consists of a group of about 25 serum proteins which are important in the control"
+},
+{
+"start": 828.36,
+"end": 831.04,
+"text": "of inflammation."
+},
+{
+"start": 831.04,
+"end": 836.44,
+"text": "Compliment proteins are present in the circulation in an inactive form."
+},
+{
+"start": 836.44,
+"end": 844.96,
+"text": "The activation of complement occurs in a sequential manner with each activated component catalyzing"
+},
+{
+"start": 844.96,
+"end": 848.36,
+"text": "the activation of the next component."
+},
+{
+"start": 848.36,
+"end": 853.04,
+"text": "This results in an amplification of the response."
+},
+{
+"start": 853.04,
+"end": 860.64,
+"text": "There are two different complement pathways, the classical pathway and the alternative pathway."
+},
+{
+"start": 860.64,
+"end": 867.16,
+"text": "Both of these pathways go on to activate the common or membrane attack pathway."
+},
+{
+"start": 867.16,
+"end": 874.36,
+"text": "The classical pathway is initiated by antigen antibody complexes whilst the alternative pathway"
+},
+{
+"start": 874.36,
+"end": 881.12,
+"text": "is continuously and spontaneously activated by insoluble polysaccharides and non-self"
+},
+{
+"start": 881.12,
+"end": 883.32,
+"text": "cells."
+},
+{
+"start": 883.32,
+"end": 889.28,
+"text": "Through a number of steps both of these pathways produce complement C3."
+},
+{
+"start": 889.28,
+"end": 899.2,
+"text": "When activated C3 produces C3 alpha and C3 beta, C3 beta goes on to cleave C5 into C5 alpha"
+},
+{
+"start": 899.2,
+"end": 902.28,
+"text": "and C5 beta."
+},
+{
+"start": 902.28,
+"end": 911.6,
+"text": "The formed C5 beta combines with C6, C7, C8 and C9 to produce a membrane attack complex"
+},
+{
+"start": 911.6,
+"end": 916.28,
+"text": "that damages cell membranes."
+},
+{
+"start": 916.28,
+"end": 922.72,
+"text": "What are the functions of complement?"
+},
+{
+"start": 922.72,
+"end": 929.2,
+"text": "In summary, the complement system coats bacteria and immune complexes, activates phagocytosis"
+},
+{
+"start": 929.2,
+"end": 932.36,
+"text": "and destroys target cells."
+},
+{
+"start": 932.36,
+"end": 936.92,
+"text": "The different components of the complement system have different functions."
+},
+{
+"start": 936.92,
+"end": 944.68,
+"text": "The C3 alpha and C5 alpha fragments are responsible for releasing anaphylactoxins which cause"
+},
+{
+"start": 944.68,
+"end": 951.0,
+"text": "smooth muscle contraction, histamine release and increased vascular permeability and therefore"
+},
+{
+"start": 951.0,
+"end": 953.6,
+"text": "inflammation."
+},
+{
+"start": 953.6,
+"end": 961.44,
+"text": "In C1, C2 and C3 are responsible for opsonization which is the coating of bacteria so that they"
+},
+{
+"start": 961.44,
+"end": 968.48,
+"text": "can attract and bind to phagocytotic cells so they are more easily ingested."
+},
+{
+"start": 968.48,
+"end": 975.72,
+"text": "The membrane attack complex disrupts the cell membrane phospholipids to allow osmotic cytolysis."
+}
+]

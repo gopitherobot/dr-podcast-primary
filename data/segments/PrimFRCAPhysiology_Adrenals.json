@@ -1,0 +1,792 @@
+[
+{
+"start": 0.0,
+"end": 17.1,
+"text": "This is not a hard question, so the examiners will expect a well-organized answer."
+},
+{
+"start": 17.1,
+"end": 21.96,
+"text": "For those of you who like mnemonics, I remember the layers of the cortex, outside to inside"
+},
+{
+"start": 21.96,
+"end": 30.96,
+"text": "as GFR, for zona glomerulosa, zona fasciculata, and zona reticularis, and the hormone production"
+},
+{
+"start": 30.96,
+"end": 41.46,
+"text": "from these different cortex layers, again outside to in, as ACTH for aldosterone, cortisol, testosterone,"
+},
+{
+"start": 41.46,
+"end": 46.22,
+"text": "and the H is for hormones."
+},
+{
+"start": 46.22,
+"end": 52.72,
+"text": "The adrenals are a pair of triangular glands that are situated at the superior pole of each kidney."
+},
+{
+"start": 52.72,
+"end": 59.72,
+"text": "Similar to the kidneys, they are retroperitoneal and encased in a protective fat pad."
+},
+{
+"start": 59.72,
+"end": 66.32,
+"text": "In adults, they measure approximately 5 cm by 2.5 cm by 1 cm, and are found at the level"
+},
+{
+"start": 66.32,
+"end": 68.96,
+"text": "of the 12th thoracic vertebra."
+},
+{
+"start": 68.96,
+"end": 75.22,
+"text": "They are each formed of two distinct parts, with different embryological origins, an outer"
+},
+{
+"start": 75.22,
+"end": 78.52,
+"text": "cortex, and an inner medulla."
+},
+{
+"start": 78.52,
+"end": 85.32,
+"text": "The cortex forms 70% of the gland by volume, and is subdivided into three distinct sections,"
+},
+{
+"start": 85.32,
+"end": 92.82,
+"text": "which from outermost to innermost are the zona glomerulosa, the zona fasciculata, and the"
+},
+{
+"start": 92.82,
+"end": 96.42,
+"text": "zona reticularis."
+},
+{
+"start": 96.42,
+"end": 102.62,
+"text": "The medulla makes up the remaining 30% of the gland, and is essentially a modified sympathetic"
+},
+{
+"start": 102.62,
+"end": 109.62,
+"text": "ganglion, formed of hormone-producing chromafin cells."
+},
+{
+"start": 109.62,
+"end": 115.02,
+"text": "Which hormones are synthesised by the adrenal cortex?"
+},
+{
+"start": 115.02,
+"end": 122.42,
+"text": "The zona glomerulosa makes up 15% of the adrenal gland by volume, and secretes aldosterone."
+},
+{
+"start": 122.42,
+"end": 128.74,
+"text": "The zona vesiculata makes up 50% of the adrenal gland, and secretes mainly cortisol with some"
+},
+{
+"start": 128.74,
+"end": 131.62,
+"text": "sex steroid production."
+},
+{
+"start": 131.62,
+"end": 138.6,
+"text": "Finally, the innermost zona reticularis makes up 7% of the gland, and mainly secretes sex"
+},
+{
+"start": 138.6,
+"end": 143.3,
+"text": "steroids and a small amount of cortisol."
+},
+{
+"start": 143.3,
+"end": 148.9,
+"text": "What can you tell me about steroid hormone synthesis?"
+},
+{
+"start": 148.9,
+"end": 153.38,
+"text": "Although you will not be expected to know every step in the synthesis of corticosteroids,"
+},
+{
+"start": 153.38,
+"end": 157.7,
+"text": "it is worth knowing a brief outline as this has come up in the past."
+},
+{
+"start": 157.7,
+"end": 162.26,
+"text": "It would be easier to present this as a flow diagram in the exam."
+},
+{
+"start": 162.26,
+"end": 166.86,
+"text": "It is possible that this could appear in a pharmacology viver, as a tomodate suppresses"
+},
+{
+"start": 166.86,
+"end": 172.86,
+"text": "steroid synthesis by inhibiting 21 beta and 11 beta hydroxylase."
+},
+{
+"start": 172.86,
+"end": 177.38,
+"text": "You should also be able to draw a steroid nucleus, not difficult if you remember it is"
+},
+{
+"start": 177.38,
+"end": 183.22,
+"text": "basically two hexacarbon rings, then a step up to another hexacarbon ring and a pentacarbon"
+},
+{
+"start": 183.22,
+"end": 184.22,
+"text": "ring."
+},
+{
+"start": 184.22,
+"end": 187.7,
+"text": "Think of blockbusters."
+},
+{
+"start": 187.7,
+"end": 193.78,
+"text": "All corticosteroids are synthesized in the adrenal cortex from cholesterol."
+},
+{
+"start": 193.78,
+"end": 199.58,
+"text": "Cholesterol is a 27-carbon molecule, which is broken down in a series of enzymatic reactions"
+},
+{
+"start": 199.58,
+"end": 206.38,
+"text": "to form firstly, pregnant alone, via the action of cholesterol desmalase."
+},
+{
+"start": 206.38,
+"end": 215.02,
+"text": "In the zone of a ciculata, pregnant alone is converted by the enzymes 17A hydroxylase,"
+},
+{
+"start": 215.02,
+"end": 222.66,
+"text": "followed by 21 beta and 11 beta hydroxylase, to form cortisol."
+},
+{
+"start": 222.66,
+"end": 227.34,
+"text": "Pregnant alone is then converted into progesterone."
+},
+{
+"start": 227.34,
+"end": 236.1,
+"text": "Progesterone is also acted on by 17A hydroxylase in the zona reticularis, to form the sex steroids."
+},
+{
+"start": 237.1,
+"end": 245.9,
+"text": "In the zona glomerolosa, progesterone is further converted via deoxy corticosterone to corticosterone,"
+},
+{
+"start": 245.9,
+"end": 251.86,
+"text": "again under the actions of 21 beta and 11 beta hydroxylase."
+},
+{
+"start": 251.86,
+"end": 259.3,
+"text": "And then onto aldosterone by aldosterone synthase."
+},
+{
+"start": 259.3,
+"end": 264.1,
+"text": "Can you describe the actions of glucocorticoids?"
+},
+{
+"start": 264.1,
+"end": 268.82,
+"text": "The actions of cortisol are quite wide-ranging, so it is really important to classify them"
+},
+{
+"start": 268.82,
+"end": 270.82,
+"text": "so you don't forget anything."
+},
+{
+"start": 270.82,
+"end": 277.42,
+"text": "Personally, I break them down into catabolic effects, cardiovascular, anti-inflammatory,"
+},
+{
+"start": 277.42,
+"end": 279.18,
+"text": "and others."
+},
+{
+"start": 279.18,
+"end": 284.18,
+"text": "This is a physiology virus, so the examiners shouldn't be looking for adrenal pathophysiology."
+},
+{
+"start": 284.18,
+"end": 291.62,
+"text": "For example, what happens in cushing or addescence, even though you probably know that well."
+},
+{
+"start": 291.62,
+"end": 298.7,
+"text": "Well makes up 95% of total glucocorticoid activity, and is known as the stress hormone."
+},
+{
+"start": 298.7,
+"end": 302.22,
+"text": "Its actions can be divided into several main groups."
+},
+{
+"start": 302.22,
+"end": 310.42,
+"text": "Firstly, catabolic effects, protein catabolism, gluconeogenesis, and the mobilization of adipose"
+},
+{
+"start": 310.42,
+"end": 317.46,
+"text": "stores are all promoted, so cortisol has an anti-insulin effect, increasing the supply"
+},
+{
+"start": 317.46,
+"end": 320.66,
+"text": "of glucose to the body's tissues."
+},
+{
+"start": 320.66,
+"end": 324.26,
+"text": "Secondly, the cardiovascular effects."
+},
+{
+"start": 324.26,
+"end": 329.14,
+"text": "Cortisol is essential for the normal cardiovascular response to stress, and is therefore said"
+},
+{
+"start": 329.14,
+"end": 335.66,
+"text": "to have a permissive effect on the peripheral vascular response to vasoconstrictors."
+},
+{
+"start": 335.66,
+"end": 339.1,
+"text": "Next comes cortisol's anti-inflammatory effects."
+},
+{
+"start": 339.1,
+"end": 345.06,
+"text": "It is a potent anti-inflammatory agent by various mechanisms, including reducing neutrophil"
+},
+{
+"start": 345.06,
+"end": 353.82,
+"text": "and macrophage, migration, and cytokine production, and stabilizing lysosomal membranes."
+},
+{
+"start": 353.82,
+"end": 358.18,
+"text": "This is obviously its main use therapeutically."
+},
+{
+"start": 358.18,
+"end": 364.02,
+"text": "Other effects include mineralocorticoid activity, so cortisol can act on the distal tubule in"
+},
+{
+"start": 364.02,
+"end": 370.06,
+"text": "the kidney, causing an increase in sodium, and therefore water reabsorption, and increased"
+},
+{
+"start": 370.06,
+"end": 372.26,
+"text": "potassium excretion."
+},
+{
+"start": 373.26,
+"end": 380.34,
+"text": "Finally, cortisol also acts on the thyroid axis, inhibiting the conversion of T4 to the"
+},
+{
+"start": 380.34,
+"end": 384.18,
+"text": "active form T3."
+},
+{
+"start": 384.18,
+"end": 388.7,
+"text": "How is cortisol secretion regulated?"
+},
+{
+"start": 388.7,
+"end": 394.7,
+"text": "You must be able to draw a simple diagram demonstrating negative feedback in the endocrine system."
+},
+{
+"start": 394.7,
+"end": 401.34,
+"text": "This is very likely to form part of a vivro question on adrenal, thyroid, or parathyroid physiology."
+},
+{
+"start": 401.34,
+"end": 408.42,
+"text": "In this case, this is of course the hypothalamic, pituitary, adrenal, or HPA axis."
+},
+{
+"start": 408.42,
+"end": 413.86,
+"text": "However, remember also that cortisol is the stress hormone, so you must also mention the"
+},
+{
+"start": 413.86,
+"end": 422.7,
+"text": "factors that cause CRH secretion, namely stress, as well as the normal diurnal variation."
+},
+{
+"start": 422.7,
+"end": 428.06,
+"text": "Cortisol output is 15 to 30 milligrams per day, and the most important stimulus for its"
+},
+{
+"start": 428.06,
+"end": 435.66,
+"text": "secretion from the adrenal cortex is the release of adrenocorticotrophic hormone or ACTH."
+},
+{
+"start": 435.66,
+"end": 439.02,
+"text": "This arises from the anterior pituitary gland."
+},
+{
+"start": 439.02,
+"end": 451.26,
+"text": "ACTH release is itself stimulated by corticotrophic hormone CRH, which is released by the hypothalamus."
+},
+{
+"start": 451.26,
+"end": 459.46,
+"text": "Cortisol then exerts a negative feedback on both ACTH and CRH release."
+},
+{
+"start": 459.46,
+"end": 466.42,
+"text": "CRH release depends on various factors, including stress, time of day, and as I've just mentioned"
+},
+{
+"start": 466.42,
+"end": 469.86,
+"text": "the levels of cortisol in the blood."
+},
+{
+"start": 469.86,
+"end": 475.46,
+"text": "Time of day is important as CRH release is modulated by a normal circadian pattern, so"
+},
+{
+"start": 475.46,
+"end": 482.5,
+"text": "that cortisol levels peak early in the morning and reach a trough in the middle of the night."
+},
+{
+"start": 482.5,
+"end": 487.02,
+"text": "Stress refers to physiological stressors on the body, which can take many forms including"
+},
+{
+"start": 487.02,
+"end": 494.7,
+"text": "pain, infection, inflammation, anxiety, and extremes of temperature."
+},
+{
+"start": 494.7,
+"end": 500.06,
+"text": "What can you tell me about the action of mineral or corticoids?"
+},
+{
+"start": 500.06,
+"end": 501.98,
+"text": "Don't be put off by this question."
+},
+{
+"start": 501.98,
+"end": 506.9,
+"text": "This is basically asking about Aldosterone, likewise you may be asked to compare cortic"
+},
+{
+"start": 506.9,
+"end": 512.3,
+"text": "steroid and mineral or corticoid actions."
+},
+{
+"start": 512.3,
+"end": 517.3,
+"text": "Aldosterone accounts for the majority of the mineral or corticoid action in the body, about"
+},
+{
+"start": 517.3,
+"end": 522.9,
+"text": "95%, with the remainder being made up by cortisol."
+},
+{
+"start": 522.9,
+"end": 528.42,
+"text": "Aldosterone's main action is to increase sodium reabsorption in the kidneys, gut, sweat,"
+},
+{
+"start": 528.42,
+"end": 530.26,
+"text": "and saliva."
+},
+{
+"start": 530.26,
+"end": 536.06,
+"text": "This is most obvious in the kidney where Aldosterone acts on the distal convoluted tubule, stimulating"
+},
+{
+"start": 536.06,
+"end": 542.82,
+"text": "sodium ions to be actively reabsorbed into the blood, taking water passively with them"
+},
+{
+"start": 542.82,
+"end": 546.9,
+"text": "and therefore causing an increase in blood volume."
+},
+{
+"start": 546.9,
+"end": 552.22,
+"text": "The sodium ions are exchanged for potassium and hydrogen ions, so that the sodium excretion"
+},
+{
+"start": 552.22,
+"end": 557.94,
+"text": "is decreased whereas potassium and hydrogen ion excretion is increased, which can lead"
+},
+{
+"start": 557.94,
+"end": 563.02,
+"text": "to hypokalemia and a metabolic alkalosis."
+},
+{
+"start": 563.02,
+"end": 568.74,
+"text": "Aldosterone actually acts in three different ways on the distal convoluted tubule."
+},
+{
+"start": 568.74,
+"end": 572.14,
+"text": "It increases the number of sodium channels."
+},
+{
+"start": 572.14,
+"end": 580.02,
+"text": "It increases sodium potassium, ATPase, activity, and it stimulates activity in the mitochondria"
+},
+{
+"start": 580.02,
+"end": 584.3,
+"text": "responsible for powering these reactions."
+},
+{
+"start": 584.3,
+"end": 588.14,
+"text": "Hydrogen also acts throughout the body at a cellular level, increasing the activity"
+},
+{
+"start": 588.14,
+"end": 594.34,
+"text": "of sodium potassium ATPase so that the concentration of extracellular sodium increases and the"
+},
+{
+"start": 594.34,
+"end": 601.3,
+"text": "concentration of intracellular potassium increases and vice versa."
+},
+{
+"start": 601.3,
+"end": 606.26,
+"text": "How is Aldosterone secretion regulated?"
+},
+{
+"start": 606.26,
+"end": 611.78,
+"text": "You must be able to explain the renin, angiotensin, and adosterone system succinctly as it comes"
+},
+{
+"start": 611.78,
+"end": 617.14,
+"text": "up in so many physiology and pharmacology vivor questions."
+},
+{
+"start": 617.14,
+"end": 621.02,
+"text": "There are three ways in which Aldosterone secretion is regulated."
+},
+{
+"start": 621.02,
+"end": 625.58,
+"text": "The most important is the renin, angiotensin, Aldosterone system."
+},
+{
+"start": 625.58,
+"end": 631.26,
+"text": "A decrease in extracellular sodium content, or extracellular fluid volume, is detected"
+},
+{
+"start": 631.26,
+"end": 636.86,
+"text": "by the juxtaglomera apparatus in the distal convoluted tubule in the kidney and causes"
+},
+{
+"start": 636.86,
+"end": 640.14,
+"text": "the release of the hormone renin."
+},
+{
+"start": 640.14,
+"end": 646.62,
+"text": "Angiotensin acts on angiotensinogen produced in the liver to convert it to angiotensin 1,"
+},
+{
+"start": 646.62,
+"end": 653.3,
+"text": "which is then converted to angiotensin 2 in the lungs by angiotensin converting enzyme."
+},
+{
+"start": 653.3,
+"end": 658.3,
+"text": "Angiotensin 2 has many actions, including promoting the release of aldosterone from the"
+},
+{
+"start": 658.3,
+"end": 660.54,
+"text": "zonoclameralosa."
+},
+{
+"start": 660.54,
+"end": 665.46,
+"text": "It also stimulates the production of more aldosterone as little is stored in the adrenal"
+},
+{
+"start": 665.46,
+"end": 667.46,
+"text": "glands."
+},
+{
+"start": 667.46,
+"end": 673.62,
+"text": "The second aldosterone regulator is plasma-potassium concentration."
+},
+{
+"start": 673.62,
+"end": 680.06,
+"text": "Hypocalemia acts to increase aldosterone secretion directly from the adrenal cortex and hypocalemia"
+},
+{
+"start": 680.06,
+"end": 682.7,
+"text": "decreases its secretion."
+},
+{
+"start": 682.7,
+"end": 689.38,
+"text": "Finally, ACTH production by the anterior pituitary as part of the hypothalamic pituitary adrenal"
+},
+{
+"start": 689.38,
+"end": 695.62,
+"text": "axis is not thought to be very important in the normal regulation of aldosterone secretion,"
+},
+{
+"start": 695.62,
+"end": 699.38,
+"text": "but it may play a minor role."
+},
+{
+"start": 704.66,
+"end": 711.9,
+"text": "it or distribute it on amongst your friends you'll be breaking the law and could be prosecuted."
+},
+{
+"start": 711.9,
+"end": 715.9,
+"text": "What can you tell me about the adrenal medulla?"
+},
+{
+"start": 715.9,
+"end": 720.3,
+"text": "The adrenal medulla is the innermost part of the adrenal gland, comprising as I've said"
+},
+{
+"start": 720.3,
+"end": 723.66,
+"text": "before 30% of its volume."
+},
+{
+"start": 723.66,
+"end": 729.06,
+"text": "Its embryological origin is from the neural crest and it is formed from hormone-producing"
+},
+{
+"start": 729.06,
+"end": 731.34,
+"text": "chromophin cells."
+},
+{
+"start": 731.34,
+"end": 735.82,
+"text": "It is essentially a modified sympathetic ganglion."
+},
+{
+"start": 735.82,
+"end": 743.98,
+"text": "It is responsible for producing catecholamines, namely dopamine, noradrenaline and adrenaline."
+},
+{
+"start": 743.98,
+"end": 751.22,
+"text": "Catecholamine secretion is stimulated by the activation of the sympathetic nervous system."
+},
+{
+"start": 751.22,
+"end": 758.78,
+"text": "Use the various amino acid precursors and describe the steps in catecholamine synthesis."
+},
+{
+"start": 758.78,
+"end": 763.06,
+"text": "You do need to know these and be able to present them as a flow diagram to talk through in"
+},
+{
+"start": 763.06,
+"end": 764.06,
+"text": "the viva."
+},
+{
+"start": 764.06,
+"end": 768.66,
+"text": "It is very important to point out that the rate limiting step is the conversion of tyrosine"
+},
+{
+"start": 768.66,
+"end": 772.1,
+"text": "to dopa so the examiners know that you know."
+},
+{
+"start": 772.1,
+"end": 777.02,
+"text": "You might score extra brownie points if you can draw tyrosine or indeed all the precursors"
+},
+{
+"start": 777.02,
+"end": 782.7,
+"text": "and catecholamines, but I have to admit that I have never learnt this."
+},
+{
+"start": 782.7,
+"end": 788.9,
+"text": "The precursor for all catecholamines is tyrosine, which undergoes a series of enzyme-catalyzed"
+},
+{
+"start": 788.9,
+"end": 797.22,
+"text": "steps involving hydroxylation and decoboxylation to form the catecholamines."
+},
+{
+"start": 797.22,
+"end": 807.1,
+"text": "Dopanine is first converted to dihydroxyphenylalanoline, dopa, by tyrosine decoboxylase."
+},
+{
+"start": 807.1,
+"end": 811.54,
+"text": "This is the rate limiting step in catecholamine synthesis."
+},
+{
+"start": 811.54,
+"end": 817.98,
+"text": "Dopa is then converted by dopa decoboxylase to dopamine, which is further converted to"
+},
+{
+"start": 817.98,
+"end": 821.66,
+"text": "noradrenaline by dopamine betahydroxylase."
+},
+{
+"start": 822.14,
+"end": 834.26,
+"text": "Finally, noradrenaline is converted to adrenaline or epinephrine by phenylethanolamine n-methyltransferase"
+},
+{
+"start": 834.26,
+"end": 836.54,
+"text": "or p-n-m-t."
+},
+{
+"start": 836.54,
+"end": 841.9,
+"text": "This final reaction can only take place in the adrenal medulla."
+},
+{
+"start": 841.9,
+"end": 849.26,
+"text": "In adults, which is produced in greater quantity, adrenaline or noradrenaline?"
+},
+{
+"start": 849.26,
+"end": 854.62,
+"text": "This is a gift question and you must know it."
+},
+{
+"start": 854.62,
+"end": 861.1,
+"text": "Adrenaline is produced in greater quantities, forming approximately 80% of output, whilst noradrenaline"
+},
+{
+"start": 861.1,
+"end": 865.94,
+"text": "forms 20% of adrenal medulla output."
+},
+{
+"start": 865.94,
+"end": 873.06,
+"text": "Does the adrenal medulla secrete any other substances, apart from adrenalin and noradrenaline?"
+},
+{
+"start": 873.06,
+"end": 876.58,
+"text": "This is small print and probably a 2 plus question, so don't worry if you don't know"
+},
+{
+"start": 876.66,
+"end": 879.66,
+"text": "the answer."
+},
+{
+"start": 879.66,
+"end": 887.06,
+"text": "Yes, the adrenal medulla also secrete small quantities of dopamine, chromogranin-A, acetylcholine,"
+},
+{
+"start": 887.06,
+"end": 888.06,
+"text": "and metinkephalin."
+}
+]

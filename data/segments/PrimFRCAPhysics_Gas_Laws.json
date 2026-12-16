@@ -1,0 +1,702 @@
+[
+{
+"start": 0.0,
+"end": 6.32,
+"text": "Gas laws."
+},
+{
+"start": 6.32,
+"end": 10.48,
+"text": "You will be expected to be able to competently discuss the gas laws."
+},
+{
+"start": 10.48,
+"end": 14.48,
+"text": "They are very straightforward, but are the sort of thing that you can get confused about"
+},
+{
+"start": 14.48,
+"end": 17.68,
+"text": "when you're put under pressure, pardon the pun."
+},
+{
+"start": 17.68,
+"end": 22.28,
+"text": "Make sure you read them through the night before your exam."
+},
+{
+"start": 22.28,
+"end": 28.24,
+"text": "What are the differences between a solid, a liquid and a gas?"
+},
+{
+"start": 28.24,
+"end": 32.12,
+"text": "You may not have been expecting a question like this, and you may have to return to your"
+},
+{
+"start": 32.12,
+"end": 33.52,
+"text": "A-level chemistry."
+},
+{
+"start": 33.52,
+"end": 38.12,
+"text": "Do not try to make your answer too complicated, they just want a simple answer."
+},
+{
+"start": 38.12,
+"end": 43.36,
+"text": "If you can, draw a diagram to accompany your answer."
+},
+{
+"start": 43.36,
+"end": 50.36,
+"text": "All substances are composed of atoms or compounds of atoms called molecules."
+},
+{
+"start": 50.36,
+"end": 55.64,
+"text": "In solids, the atoms or molecules are arranged in a tight lattice."
+},
+{
+"start": 55.64,
+"end": 60.16,
+"text": "There are strong forces between all the molecules in the lattice."
+},
+{
+"start": 60.16,
+"end": 66.36,
+"text": "What is interesting, and you may not necessarily expect, is that all the molecules are continuously"
+},
+{
+"start": 66.36,
+"end": 71.6,
+"text": "in motion, oscillating about a mean position."
+},
+{
+"start": 71.6,
+"end": 76.84,
+"text": "In a liquid, the molecules have much more energy than in a solid, and the molecules are free"
+},
+{
+"start": 76.84,
+"end": 79.44,
+"text": "to move throughout the liquid."
+},
+{
+"start": 79.44,
+"end": 84.36,
+"text": "There are still forces between the molecules, however these forces are much weaker than in"
+},
+{
+"start": 84.36,
+"end": 86.24,
+"text": "a solid."
+},
+{
+"start": 86.24,
+"end": 93.2,
+"text": "These forces of attraction are called van der Waal forces."
+},
+{
+"start": 93.2,
+"end": 98.54,
+"text": "If heat is added to a liquid, the molecules gain more kinetic energy."
+},
+{
+"start": 98.54,
+"end": 103.86,
+"text": "As more heat is added, enough energy is gained so that the molecules can escape the van der"
+},
+{
+"start": 103.86,
+"end": 105.8,
+"text": "Waal forces."
+},
+{
+"start": 105.8,
+"end": 113.16,
+"text": "This creates a gas or vapor, where the molecules are free to move individually."
+},
+{
+"start": 113.16,
+"end": 116.8,
+"text": "What is Boil's law?"
+},
+{
+"start": 116.8,
+"end": 123.28,
+"text": "This perfect gas law, like all the others, needs to just roll off your tongue."
+},
+{
+"start": 123.28,
+"end": 126.76,
+"text": "Boil's law is the first perfect gas law."
+},
+{
+"start": 126.76,
+"end": 133.46,
+"text": "It states that at a constant temperature, the volume of a fixed mass of gas is inversely"
+},
+{
+"start": 133.46,
+"end": 136.2,
+"text": "proportional to its pressure."
+},
+{
+"start": 136.2,
+"end": 145.68,
+"text": "Therefore, at a constant temperature, V is proportional to 1 over P. This can be rearranged"
+},
+{
+"start": 145.68,
+"end": 152.96,
+"text": "so that the volume multiplied by pressure is equal to a constant."
+},
+{
+"start": 152.96,
+"end": 158.24,
+"text": "Can you tell me a clinical application of Boil's law?"
+},
+{
+"start": 158.24,
+"end": 163.72,
+"text": "Knowledge of Boil's law allows us to calculate the amount of oxygen available from an oxygen"
+},
+{
+"start": 163.72,
+"end": 164.72,
+"text": "cylinder."
+},
+{
+"start": 165.08,
+"end": 170.04,
+"text": "Boil's law states that PV is equal to a constant."
+},
+{
+"start": 170.04,
+"end": 180.44,
+"text": "So it follows that P1 multiplied by V1 is equal to P2 multiplied by V2."
+},
+{
+"start": 180.44,
+"end": 190.04,
+"text": "When full, a size E oxygen cylinder has a pressure of 13,700 kilopascals and an internal volume"
+},
+{
+"start": 190.04,
+"end": 192.48,
+"text": "of 10 litres."
+},
+{
+"start": 192.48,
+"end": 200.08,
+"text": "This pressure is gauge pressure, so the atmospheric pressure of 101 kilopascals must be included"
+},
+{
+"start": 200.08,
+"end": 203.0,
+"text": "to make the absolute pressure."
+},
+{
+"start": 203.0,
+"end": 209.56,
+"text": "Remember, absolute pressure equals gauge pressure plus atmospheric pressure."
+},
+{
+"start": 209.56,
+"end": 219.4,
+"text": "So P1 equals 13,801 kilopascals, whilst V1 equals 10 litres."
+},
+{
+"start": 219.4,
+"end": 225.64,
+"text": "When the oxygen is released from the cylinder, it is released at atmospheric pressure 101"
+},
+{
+"start": 225.64,
+"end": 227.2,
+"text": "kilopascals."
+},
+{
+"start": 227.2,
+"end": 229.36,
+"text": "This is P2."
+},
+{
+"start": 229.36,
+"end": 236.48,
+"text": "By rearranging the formula, we are able to work out the only variable we don't know, V2."
+},
+{
+"start": 236.48,
+"end": 243.8,
+"text": "Therefore, at atmospheric pressure, the volume of oxygen available from a full size E oxygen"
+},
+{
+"start": 243.88,
+"end": 250.16,
+"text": "cylinder is 1,380 litres."
+},
+{
+"start": 250.16,
+"end": 253.68,
+"text": "What is Charles' law?"
+},
+{
+"start": 253.68,
+"end": 257.84,
+"text": "Charles' law is the second perfect gas law."
+},
+{
+"start": 257.84,
+"end": 266.48,
+"text": "It states that at a constant pressure, the volume of a gas is proportional to the absolute temperature."
+},
+{
+"start": 266.48,
+"end": 277.08,
+"text": "So V is proportional to T. Put a different way, V over T is equal to a constant."
+},
+{
+"start": 277.08,
+"end": 281.24,
+"text": "What is the universal gas law?"
+},
+{
+"start": 281.24,
+"end": 287.28,
+"text": "Boils in Charles' law can be combined together to form the universal gas law."
+},
+{
+"start": 287.28,
+"end": 294.52,
+"text": "The universal gas law states that pressure, multiplied by volume, is equal to the number"
+},
+{
+"start": 294.52,
+"end": 302.8,
+"text": "of moles of a gas, multiplied by the universal gas constant, multiplied by the temperature,"
+},
+{
+"start": 302.8,
+"end": 312.44,
+"text": "or PV equals NRT, where N is the number of moles of a gas, and R is the universal gas"
+},
+{
+"start": 312.44,
+"end": 315.68,
+"text": "constant."
+},
+{
+"start": 315.68,
+"end": 320.2,
+"text": "What is the third perfect gas law?"
+},
+{
+"start": 320.2,
+"end": 325.92,
+"text": "The third perfect gas law is sometimes called Gay-Lusac's law."
+},
+{
+"start": 325.92,
+"end": 332.64,
+"text": "This law states that at a constant volume, the absolute pressure of a given gas is directly"
+},
+{
+"start": 332.64,
+"end": 341.88,
+"text": "proportional to the absolute temperature, thus P is proportional to T, or P over T is equal"
+},
+{
+"start": 341.88,
+"end": 345.2,
+"text": "to a constant."
+},
+{
+"start": 345.2,
+"end": 350.96,
+"text": "What is the clinical application of the third perfect gas law?"
+},
+{
+"start": 350.96,
+"end": 357.04,
+"text": "A hydrogen thermometer relies on the third gas law for temperature measurement."
+},
+{
+"start": 357.04,
+"end": 362.84,
+"text": "When a constant volume of hydrogen is heated, it results in a rising pressure."
+},
+{
+"start": 362.84,
+"end": 368.36,
+"text": "This pressure change can be accurately recorded, and it gives a measure of the absolute temperature"
+},
+{
+"start": 368.36,
+"end": 371.56,
+"text": "increase."
+},
+{
+"start": 371.56,
+"end": 376.2,
+"text": "What is definition of critical temperature?"
+},
+{
+"start": 376.2,
+"end": 382.8,
+"text": "The critical temperature is the temperature above which a gas cannot be liquefied regardless"
+},
+{
+"start": 382.8,
+"end": 387.04,
+"text": "of how much pressure is applied."
+},
+{
+"start": 387.04,
+"end": 391.08,
+"text": "What is the critical pressure?"
+},
+{
+"start": 391.08,
+"end": 398.0,
+"text": "It is the pressure needed to liquefy the gas at its critical temperature."
+},
+{
+"start": 398.0,
+"end": 402.24,
+"text": "What is the difference between a gas and a vapor?"
+},
+{
+"start": 402.24,
+"end": 407.56,
+"text": "A gas is above its critical temperature, whilst the vapor is a substance in its gaseous"
+},
+{
+"start": 407.56,
+"end": 412.36,
+"text": "form at a temperature under its critical temperature."
+},
+{
+"start": 412.36,
+"end": 418.68,
+"text": "This means a gas cannot be liquefied, despite how much pressure is applied, whereas a vapor"
+},
+{
+"start": 418.68,
+"end": 423.24,
+"text": "can be liquefied with increased pressure."
+},
+{
+"start": 423.24,
+"end": 427.96,
+"text": "What is Dalton's law of partial pressures?"
+},
+{
+"start": 427.96,
+"end": 433.48,
+"text": "Dalton's law of partial pressures states that in a mixture of gases, the pressure each gas"
+},
+{
+"start": 433.48,
+"end": 439.04,
+"text": "exerts is the same as it would exert if it alone occupied the same volume."
+},
+{
+"start": 439.04,
+"end": 450.48,
+"text": "For example, a cylinder filled with air is composed of 20.93% oxygen and 79.07% nitrogen."
+},
+{
+"start": 450.48,
+"end": 456.2,
+"text": "The full cylinder of air has an ambient pressure of 100 kilopascals."
+},
+{
+"start": 456.2,
+"end": 463.04,
+"text": "According to Dalton's law, it is clear that the oxygen exerts 20.93 kilopascals, whilst"
+},
+{
+"start": 463.04,
+"end": 469.24,
+"text": "the nitrogen exerts 79.07 kilopascals."
+},
+{
+"start": 469.24,
+"end": 476.36,
+"text": "Dalton's law is also relevant for the partial pressures of the different gases in the alveoli."
+},
+{
+"start": 486.0,
+"end": 489.28,
+"text": "What is Henry's law?"
+},
+{
+"start": 489.28,
+"end": 494.16,
+"text": "When a liquid is placed in a closed container, an equilibrium will be established between"
+},
+{
+"start": 494.16,
+"end": 498.08,
+"text": "the vapor of the liquid and the liquid itself."
+},
+{
+"start": 498.08,
+"end": 503.08,
+"text": "In addition, there is normally another gas present above the surface of the liquid, often"
+},
+{
+"start": 503.08,
+"end": 504.52,
+"text": "nitrogen."
+},
+{
+"start": 504.56,
+"end": 510.04,
+"text": "Again, with time, an equilibrium will form between molecules of nitrogen dissolved within"
+},
+{
+"start": 510.04,
+"end": 512.72,
+"text": "the liquid and as a gas."
+},
+{
+"start": 512.72,
+"end": 518.08,
+"text": "Henry's law states that at a particular temperature, the amount of gas dissolved in"
+},
+{
+"start": 518.08,
+"end": 525.8,
+"text": "a liquid is proportional to the partial pressure of the gas in equilibrium with the liquid."
+},
+{
+"start": 525.8,
+"end": 529.8,
+"text": "When is Henry's law important?"
+},
+{
+"start": 529.8,
+"end": 534.88,
+"text": "Henry's law is important when considering hyperbaric oxygen therapy."
+},
+{
+"start": 534.88,
+"end": 541.6,
+"text": "According to Henry's law, the amount of molecules of gas, in this case oxygen, that will dissolve"
+},
+{
+"start": 541.6,
+"end": 547.84,
+"text": "in the solvent, in this example, the plasma, is directly proportional to the partial pressure"
+},
+{
+"start": 547.84,
+"end": 551.72,
+"text": "of the gas at the surface of the liquid."
+},
+{
+"start": 551.72,
+"end": 557.24,
+"text": "At atmospheric pressure and breathing air, the amount of dissolved oxygen carried by the"
+},
+{
+"start": 557.24,
+"end": 560.84,
+"text": "blood is very low and normally insignificant."
+},
+{
+"start": 560.84,
+"end": 566.88,
+"text": "However, if the patient is exposed to three atmospheres of pressure, the amount of oxygen"
+},
+{
+"start": 566.88,
+"end": 572.2,
+"text": "dissolved in the blood increases dramatically, according to Henry's law."
+},
+{
+"start": 572.2,
+"end": 576.04,
+"text": "Henry's law is also important for divers."
+},
+{
+"start": 576.04,
+"end": 582.32,
+"text": "Recreational divers use compressed air mixtures, which they breathe at hyperbaric pressures."
+},
+{
+"start": 582.32,
+"end": 588.32,
+"text": "Because every 10 meters they descend, the pressure increases by one atmosphere."
+},
+{
+"start": 588.32,
+"end": 593.72,
+"text": "Breathing these gases under pressure causes the tissues to become saturated with nitrogen."
+},
+{
+"start": 593.72,
+"end": 599.68,
+"text": "Then, if the diver ascends too quickly, the partial pressure of the nitrogen in the tissues"
+},
+{
+"start": 599.68,
+"end": 605.28,
+"text": "will exceed the ambient pressure, so the nitrogen will come out of solution of small bubbles"
+},
+{
+"start": 605.28,
+"end": 610.88,
+"text": "into the joints in circulation, causing a condition called decompression sickness or the"
+},
+{
+"start": 610.88,
+"end": 613.32,
+"text": "bend."
+},
+{
+"start": 613.32,
+"end": 618.0,
+"text": "What is Avogadro's constant?"
+},
+{
+"start": 618.0,
+"end": 624.96,
+"text": "Avogadro's constant states that equal molar volumes of all gases under standard temperature"
+},
+{
+"start": 624.96,
+"end": 628.76,
+"text": "and pressure will occupy the same volume."
+},
+{
+"start": 628.76,
+"end": 635.32,
+"text": "However, because the molecular weights of different gases varies, the actual mass of the different"
+},
+{
+"start": 635.32,
+"end": 637.72,
+"text": "gases is different."
+},
+{
+"start": 637.72,
+"end": 643.18,
+"text": "So it is more convenient to express the quantity of the gas in the number of molecules."
+},
+{
+"start": 643.18,
+"end": 645.96,
+"text": "This is called the mole."
+},
+{
+"start": 645.96,
+"end": 651.56,
+"text": "A mole is the quantity of a substance that contains the same number of molecules as there"
+},
+{
+"start": 651.56,
+"end": 658.16,
+"text": "are atoms in 0.012 grams of carbon 12."
+},
+{
+"start": 658.16,
+"end": 667.6,
+"text": "This number is 6.02 times 10 to the 23 molecules, and is known as Avogadro's number."
+},
+{
+"start": 667.6,
+"end": 675.28,
+"text": "So one mole of any gas at standard temperature and pressure will contain 6.02 times 10 to"
+},
+{
+"start": 675.28,
+"end": 682.32,
+"text": "the 23 molecules, and will occupy 22.4 litres."
+},
+{
+"start": 682.32,
+"end": 687.48,
+"text": "How many molecules are there and 32 grams of oxygen?"
+},
+{
+"start": 687.48,
+"end": 693.12,
+"text": "The molecular weight of oxygen is 32.32 grams."
+},
+{
+"start": 693.12,
+"end": 700.28,
+"text": "So according to Avogadro's constant, this will contain one mole, or 6.02 times 10 to"
+},
+{
+"start": 700.28,
+"end": 703.96,
+"text": "the 23 molecules."
+},
+{
+"start": 703.96,
+"end": 709.96,
+"text": "When is Avogadro's hypothesis used in anesthetic practice?"
+},
+{
+"start": 709.96,
+"end": 714.6,
+"text": "Avogadro's law is used to calibrate an anesthetic vaporiser."
+},
+{
+"start": 714.6,
+"end": 721.68,
+"text": "On a very basic level, imagine you have a vaporiser containing 20ml of cevafluorane, with a steady"
+},
+{
+"start": 721.68,
+"end": 727.6,
+"text": "stream of oxygen flowing into the vaporiser, completely vaporising the cevafluorane into"
+},
+{
+"start": 727.6,
+"end": 732.44,
+"text": "224 litres of oxygen."
+},
+{
+"start": 732.44,
+"end": 739.88,
+"text": "The density of cevafluorane is 1 gram per mil, and the molecular weight is 200."
+},
+{
+"start": 739.88,
+"end": 746.72,
+"text": "So one mole of cevafluorane is 200 grams, and according to Avogadro's hypothesis, will"
+},
+{
+"start": 746.72,
+"end": 750.28,
+"text": "occupy 22.4 litres."
+},
+{
+"start": 750.28,
+"end": 756.92,
+"text": "We only have 20 ml of cevafluorane, which is equivalent to 1 tenth of a mole of cevafluorane."
+},
+{
+"start": 756.92,
+"end": 764.68,
+"text": "So we'll occupy 1 tenth of 22.4 litres, which is 2.24 litres."
+},
+{
+"start": 764.68,
+"end": 772.16,
+"text": "This 2.24 litres of cevafluorane is vaporised into 224 litres of oxygen."
+},
+{
+"start": 772.16,
+"end": 781.04,
+"text": "So the concentration of cevafluorane will be 2.24 divided by 224, which is 1 per cent."
+}
+]

@@ -1,0 +1,657 @@
+[
+{
+"start": 0.0,
+"end": 13.36,
+"text": "pressure measurement can you define pressure pressure is the four supplied per unit area"
+},
+{
+"start": 13.36,
+"end": 21.24,
+"text": "the SI unit of pressure is the Pascal PA but as this represents a very small pressure"
+},
+{
+"start": 21.24,
+"end": 26.72,
+"text": "pressure is commonly expressed in killer Pascal's"
+},
+{
+"start": 26.72,
+"end": 34.52,
+"text": "how do you define a Pascal one Pascal is defined as a force of one Newton acting"
+},
+{
+"start": 34.52,
+"end": 44.88,
+"text": "over an area of one square meter what is force force is defined as that which"
+},
+{
+"start": 44.88,
+"end": 53.6,
+"text": "changes or tends to change the state of rest or motion of a body how can force"
+},
+{
+"start": 53.6,
+"end": 61.88,
+"text": "be measured force is measured in newtons one Newton is the force that will"
+},
+{
+"start": 61.88,
+"end": 67.92,
+"text": "accelerate a mass of one kilogram by one meter per second per second or one"
+},
+{
+"start": 67.92,
+"end": 74.12,
+"text": "Newton is equal to one kilogram per square meter the force of gravity"
+},
+{
+"start": 74.12,
+"end": 82.52,
+"text": "accelerates a body in freefall by 9.81 meters per second squared therefore the"
+},
+{
+"start": 82.52,
+"end": 89.92,
+"text": "force of gravity on the body is 9.8 newtons this force is known as one"
+},
+{
+"start": 89.92,
+"end": 99.88,
+"text": "kilogram weight one Newton is equal to one divided by 9.81 kilogram weight i.e."
+},
+{
+"start": 99.88,
+"end": 107.28,
+"text": "102 gram weight what are the other units of pressure and how are the units"
+},
+{
+"start": 107.28,
+"end": 114.6,
+"text": "into converted the other units of pressure are bar dimes per square"
+},
+{
+"start": 114.6,
+"end": 122.44,
+"text": "centimeter pounds per square inch tor centimeter of water millimeter of"
+},
+{
+"start": 122.44,
+"end": 131.28,
+"text": "mercury kilogram per centimeter squared and atmosphere one bar is equal in"
+},
+{
+"start": 131.28,
+"end": 142.16,
+"text": "pressure to 100 kilopascals 14.5 pounds per square inch 750 tor and 10 to the"
+},
+{
+"start": 142.16,
+"end": 148.8,
+"text": "power 6 dimes per centimeter squared a standard atmosphere is the pressure of"
+},
+{
+"start": 148.8,
+"end": 157.48,
+"text": "101.325 kilopascals therefore one atmosphere is roughly the same as one"
+},
+{
+"start": 157.48,
+"end": 165.82,
+"text": "bar one kilopascal is equal to 7.5 millimeters of mercury and therefore one"
+},
+{
+"start": 165.82,
+"end": 174.48,
+"text": "bar is equal to 750 millimeters of mercury one kilopascal is equal to 10.2"
+},
+{
+"start": 174.48,
+"end": 180.88,
+"text": "centimeters of water therefore one centimeter of water is equal to 98"
+},
+{
+"start": 180.88,
+"end": 186.8,
+"text": "kilopascals can you give some clinical implications of force and"
+},
+{
+"start": 186.8,
+"end": 194.04,
+"text": "pressure the first example is that of the relative difficulty of injecting a"
+},
+{
+"start": 194.04,
+"end": 200.96,
+"text": "liquid from a large syringe and a small syringe pressure is equal to force"
+},
+{
+"start": 200.96,
+"end": 206.76,
+"text": "divided by area the pressure developed in the syringe depends upon the force"
+},
+{
+"start": 206.76,
+"end": 214.48,
+"text": "applied and to the area over which it is applied i.e. the area of the plunger if"
+},
+{
+"start": 214.48,
+"end": 219.96,
+"text": "the force exerted by the thumb on the two syringes is similar a greater pressure is"
+},
+{
+"start": 219.96,
+"end": 225.4,
+"text": "generated in the smaller syringe compared to the large syringe as the area of the"
+},
+{
+"start": 225.4,
+"end": 230.72,
+"text": "plunger in the small syringe is less than that of the large syringe if the"
+},
+{
+"start": 230.72,
+"end": 236.56,
+"text": "diameter or radius of the plunger in the large syringe is twice that of the small"
+},
+{
+"start": 236.56,
+"end": 242.36,
+"text": "syringe the area of the large plunger will be four times more than the small"
+},
+{
+"start": 242.4,
+"end": 249.44,
+"text": "plunger as area is proportional to the square of the radius this means that the"
+},
+{
+"start": 249.44,
+"end": 254.56,
+"text": "pressure in the large syringe will be four times less compared to the pressure"
+},
+{
+"start": 254.56,
+"end": 259.8,
+"text": "in the small syringe for the same applied force if thumb pressure on a"
+},
+{
+"start": 259.8,
+"end": 265.32,
+"text": "syringe produces a force of 25 newtons the pressure generated in a two mil"
+},
+{
+"start": 265.32,
+"end": 271.32,
+"text": "syringe will be around 500 kilopascals which is five times the atmospheric"
+},
+{
+"start": 271.32,
+"end": 276.28,
+"text": "pressure it is easy to produce accidental extra"
+},
+{
+"start": 276.28,
+"end": 281.92,
+"text": "vaseation of drugs while injecting at such high pressures with the same force"
+},
+{
+"start": 281.92,
+"end": 289.28,
+"text": "on a 20 mil syringe the pressure generated is around 100 kilopascals though"
+},
+{
+"start": 289.28,
+"end": 293.6,
+"text": "this is lower than the pressure generated by a two mil syringe it is"
+},
+{
+"start": 293.6,
+"end": 298.18,
+"text": "still six times higher than the typical systolic blood pressure of 16"
+},
+{
+"start": 298.18,
+"end": 304.12,
+"text": "kilopascals this is of relevance when doing the technique of intravenous"
+},
+{
+"start": 304.12,
+"end": 308.9,
+"text": "regional anesthesia where a torn decay is raised above the systolic blood"
+},
+{
+"start": 308.9,
+"end": 313.3,
+"text": "pressure to prevent systemic effects of the local anesthetic injected into the"
+},
+{
+"start": 313.3,
+"end": 319.54,
+"text": "limb during injection the pressures in the vein can be very high and the"
+},
+{
+"start": 319.54,
+"end": 323.46,
+"text": "protection from the torn decay may be inadequate if a vein close to the"
+},
+{
+"start": 323.46,
+"end": 331.82,
+"text": "torn decay is used can you give some other examples an example of pressure"
+},
+{
+"start": 331.82,
+"end": 337.06,
+"text": "generated as a result of force acting over an area is the formation of bed"
+},
+{
+"start": 337.06,
+"end": 342.7,
+"text": "soils in an immobilized patient the patient's weight acting over a small"
+},
+{
+"start": 342.7,
+"end": 349.06,
+"text": "area such as the sacrum can lead to high pressure if this pressure is higher"
+},
+{
+"start": 349.06,
+"end": 353.98,
+"text": "than the typical systolic blood pressure of 16 kilopascals the blood"
+},
+{
+"start": 353.98,
+"end": 360.42,
+"text": "supplied to the area is cut off and pressure sores develop to understand"
+},
+{
+"start": 360.42,
+"end": 363.46,
+"text": "the following examples you will need to have an understanding of"
+},
+{
+"start": 363.46,
+"end": 370.86,
+"text": "expiratory values and the oxygen failure warning device please refer to a diagram"
+},
+{
+"start": 370.86,
+"end": 376.86,
+"text": "pressure relief valves and expiratory valves on anesthetic breathing systems are"
+},
+{
+"start": 376.9,
+"end": 382.94,
+"text": "other examples the pressure generated by gases in the breathing circuit act over"
+},
+{
+"start": 382.94,
+"end": 388.1,
+"text": "the area of the disk of the expiratory valve which exerts an upward force on"
+},
+{
+"start": 388.1,
+"end": 394.7,
+"text": "the disc if this force is greater than the downward force exerted by the spring"
+},
+{
+"start": 394.7,
+"end": 401.14,
+"text": "of the expiratory valve the disc rises and releases gases pressure reducing valves"
+},
+{
+"start": 401.62,
+"end": 407.22,
+"text": "or pressure regulators used in anesthetic machines and end-to-ox valves also work"
+},
+{
+"start": 407.22,
+"end": 411.3,
+"text": "by balancing the force of a spring against that from the pressure on a"
+},
+{
+"start": 411.3,
+"end": 417.18,
+"text": "diaphragm the oxygen failure warning device works on the same principle when"
+},
+{
+"start": 417.18,
+"end": 422.14,
+"text": "the oxygen pressure falls below a set minimum value the force acting on the"
+},
+{
+"start": 422.14,
+"end": 427.1,
+"text": "diaphragm fails to hold it against a spring this causes the diaphragm to move"
+},
+{
+"start": 427.14,
+"end": 432.94,
+"text": "down and oxygen leaks past a small valve to blow the whistle warning of failing"
+},
+{
+"start": 432.94,
+"end": 439.62,
+"text": "oxygen pressure what is the relationship between gauge pressure and absolute"
+},
+{
+"start": 439.62,
+"end": 448.94,
+"text": "pressure absolute pressure is equal to gauge pressure plus atmospheric pressure"
+},
+{
+"start": 448.94,
+"end": 454.34,
+"text": "when the pressure is measured relative to atmospheric pressure the value obtained"
+},
+{
+"start": 454.38,
+"end": 460.98,
+"text": "is called gauge pressure absolute pressure is zero referenced against a"
+},
+{
+"start": 460.98,
+"end": 468.26,
+"text": "perfect vacuum so it is equal to gauge pressure plus atmospheric pressure for"
+},
+{
+"start": 468.26,
+"end": 476.1,
+"text": "example when an oxygen cylinder is full the gauge reads 137 bar when the"
+},
+{
+"start": 476.1,
+"end": 482.18,
+"text": "cylinder is empty the gauge reads zero bar but the cylinder still contains"
+},
+{
+"start": 482.22,
+"end": 487.58,
+"text": "oxygen at atmospheric pressure of one bar unless the cylinder has been"
+},
+{
+"start": 487.58,
+"end": 493.94,
+"text": "completely emptied by applying vacuum hence the true or absolute pressure in an"
+},
+{
+"start": 493.94,
+"end": 503.42,
+"text": "empty cylinder is one bar and for a full cylinder is 138 bar ventilator and"
+},
+{
+"start": 503.42,
+"end": 508.78,
+"text": "gas cylinder pressures arterial blood pressure and venous pressure are all"
+},
+{
+"start": 509.26,
+"end": 515.42,
+"text": "gauge pressures the gauge pressure above or below the existing atmospheric pressure"
+},
+{
+"start": 515.42,
+"end": 521.42,
+"text": "is recorded in all these cases atmospheric pressure is an absolute"
+},
+{
+"start": 521.42,
+"end": 526.9,
+"text": "pressure measurement atmospheric pressure on the surface of the earth is due to"
+},
+{
+"start": 526.9,
+"end": 532.38,
+"text": "the gravitational force on the air molecules thus the atmospheric pressure"
+},
+{
+"start": 532.38,
+"end": 537.26,
+"text": "will depend on the density of air which in turn depends on the altitude and"
+},
+{
+"start": 537.26,
+"end": 543.44,
+"text": "weather conditions at that point remember folks this material belongs to"
+},
+{
+"start": 543.44,
+"end": 548.18,
+"text": "dr podcast limited and if you copy it to sell it or distribute it on amongst"
+},
+{
+"start": 548.18,
+"end": 554.18,
+"text": "your friends you'll be breaking the law and could be prosecuted what is the"
+},
+{
+"start": 554.18,
+"end": 560.34,
+"text": "principle of a manometer the force of gravity acting on the liquid molecules"
+},
+{
+"start": 560.34,
+"end": 565.62,
+"text": "gives rise to a pressure this depends on the height of the liquid above the"
+},
+{
+"start": 565.62,
+"end": 570.7,
+"text": "point of measurement a manometer consists of a column of fluid in a tube"
+},
+{
+"start": 570.7,
+"end": 575.62,
+"text": "which can be used to measure pressure the height of the fluid column is"
+},
+{
+"start": 575.62,
+"end": 580.94,
+"text": "independent of the cross-sectional area of the tube the pressure exerted by a"
+},
+{
+"start": 580.94,
+"end": 588.1,
+"text": "column of water 10.2 centimeters high is one kilopascal the top of the"
+},
+{
+"start": 588.1,
+"end": 593.98,
+"text": "manometer tube should be open to the atmosphere mercury manometers used for"
+},
+{
+"start": 593.98,
+"end": 598.1,
+"text": "blood pressure measurement have a disc of permeable material at the top to"
+},
+{
+"start": 598.1,
+"end": 604.54,
+"text": "prevent spillage if this disc is blocked by dirt or grease faulty readings may"
+},
+{
+"start": 604.54,
+"end": 615.22,
+"text": "result what is the advantage of using a mercury manometer mercury is 13.6 times"
+},
+{
+"start": 615.22,
+"end": 623.22,
+"text": "denser than water so the force exerted by its weight is 13.6 times higher"
+},
+{
+"start": 623.22,
+"end": 628.1,
+"text": "higher pressures can be measured with a shorter column of mercury compared with"
+},
+{
+"start": 628.1,
+"end": 633.66,
+"text": "a column of water because a pressure of one kilopascal which supports 7.5"
+},
+{
+"start": 633.66,
+"end": 640.26,
+"text": "millimeters of mercury will support a 10.2 centimeter column of water mercury is"
+},
+{
+"start": 640.26,
+"end": 647.02,
+"text": "used in manometers measuring up to one atmosphere i.e. one bar or 100 kilopascals"
+},
+{
+"start": 647.1,
+"end": 654.86,
+"text": "which is 750 millimeters of mercury the units of bar and kilopascal are not"
+},
+{
+"start": 654.86,
+"end": 661.54,
+"text": "affected by changes in temperature or gravitational force what is the effect"
+},
+{
+"start": 661.54,
+"end": 668.86,
+"text": "of a slope in the manometer tube if a manometer tube is tilted the liquid"
+},
+{
+"start": 668.86,
+"end": 673.78,
+"text": "rises along it until the necessary vertical height is reached a sloped"
+},
+{
+"start": 673.78,
+"end": 679.54,
+"text": "manometer is used in sensitive pressure gauges what is the difference"
+},
+{
+"start": 679.54,
+"end": 687.14,
+"text": "between a barometer and a manometer a mercury barometer is used to measure the"
+},
+{
+"start": 687.14,
+"end": 692.62,
+"text": "atmospheric pressure the column of mercury is sealed and a vacuum is"
+},
+{
+"start": 692.62,
+"end": 697.9,
+"text": "present above the column of mercury so that the absolute atmospheric pressure is"
+},
+{
+"start": 697.98,
+"end": 703.9,
+"text": "recorded the vacuum above the mercury column is called toricellian vacuum and"
+},
+{
+"start": 703.9,
+"end": 710.86,
+"text": "contains mercury vapor at saturated vapor pressure what would happen to the"
+},
+{
+"start": 710.86,
+"end": 715.14,
+"text": "meniscus of a mercury barometer if a few drops of isoflurane were introduced"
+},
+{
+"start": 715.14,
+"end": 721.78,
+"text": "into the vacuum above it if a small amount of any liquid is introduced above"
+},
+{
+"start": 721.78,
+"end": 726.7,
+"text": "the column a pressure is exerted due to the saturated vapor pressure of that"
+},
+{
+"start": 726.74,
+"end": 732.5,
+"text": "substance at that particular temperature this will cause the meniscus to fall by a"
+},
+{
+"start": 732.5,
+"end": 737.9,
+"text": "level which corresponds to the saturated vapor pressure of that substance at one"
+},
+{
+"start": 737.9,
+"end": 743.54,
+"text": "atmosphere the height of the mercury column is 760 millimeters of mercury"
+},
+{
+"start": 743.54,
+"end": 751.46,
+"text": "isoflurane has a saturated vapor pressure of 250 millimeters of mercury if a few"
+},
+{
+"start": 751.46,
+"end": 756.54,
+"text": "drops of isoflurane are introduced into the vacuum the mercury column would"
+},
+{
+"start": 756.54,
+"end": 762.54,
+"text": "fall by 250 millimeters of mercury thus the final height of the column would be"
+},
+{
+"start": 762.54,
+"end": 771.1,
+"text": "510 millimeters of mercury what is a board on gauge and how does it work a"
+},
+{
+"start": 771.1,
+"end": 777.7,
+"text": "board engage consists of a coiled tube with a pointer which moves on a calibrated"
+},
+{
+"start": 777.7,
+"end": 782.78,
+"text": "scale when subjected to pressure increasing pressure causes the tube to"
+},
+{
+"start": 782.78,
+"end": 789.02,
+"text": "uncoil and this moves the pointer via an amplification gear over a scale on the"
+},
+{
+"start": 789.02,
+"end": 795.02,
+"text": "dial this type of gauge is used for measurement of high pressures such as"
+},
+{
+"start": 795.02,
+"end": 799.02,
+"text": "gas cylinder pressures where the required height of the fluid column would be"
+},
+{
+"start": 799.02,
+"end": 803.46,
+"text": "impractically high the advantage of board engages over"
+},
+{
+"start": 803.46,
+"end": 810.3,
+"text": "monometers is that there is no liquid to spill what is differential pressure"
+},
+{
+"start": 810.3,
+"end": 815.7,
+"text": "measurement differential pressure measurement is the measurement of the"
+},
+{
+"start": 815.7,
+"end": 821.14,
+"text": "difference in pressure between two points for example between two points in"
+},
+{
+"start": 821.14,
+"end": 825.82,
+"text": "the anesthetic breathing system differential pressure gauges have two in"
+},
+{
+"start": 825.82,
+"end": 830.74,
+"text": "let ports each connected to one of the volumes whose pressure is to be monitored"
+}
+]

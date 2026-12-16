@@ -1,0 +1,307 @@
+[
+{
+"start": 0.0,
+"end": 4.0,
+"text": "defibrillator."
+},
+{
+"start": 4.0,
+"end": 7.0,
+"text": "Start with a short and snappy broad definition."
+},
+{
+"start": 7.0,
+"end": 12.0,
+"text": "Remember to define the SI units and write down the equation for capacitance."
+},
+{
+"start": 12.0,
+"end": 19.0,
+"text": "This will convey lots of information in a short space of time and demonstrate good understanding."
+},
+{
+"start": 19.0,
+"end": 25.0,
+"text": "Capacitance is a measure of the ability of an object to store electrical charge."
+},
+{
+"start": 25.0,
+"end": 30.0,
+"text": "It is defined as the charge stored by an object per voltage difference across it."
+},
+{
+"start": 30.0,
+"end": 34.0,
+"text": "The SI unit of capacitance is the farad."
+},
+{
+"start": 34.0,
+"end": 43.0,
+"text": "One farad denotes the capacity to store one coulomb of charge when a potential difference of one volt is applied."
+},
+{
+"start": 43.0,
+"end": 54.0,
+"text": "So the equation would be capacitance in farads equals charge in coulombs divided by potential difference in volts."
+},
+{
+"start": 54.0,
+"end": 61.0,
+"text": "What is a capacitor? Give an example of its importance in clinical practice."
+},
+{
+"start": 61.0,
+"end": 70.0,
+"text": "A capacitor is an electrical component made up of two conducting plates that are separated by an insulator."
+},
+{
+"start": 70.0,
+"end": 74.0,
+"text": "At this point you could draw the electrical symbol."
+},
+{
+"start": 74.0,
+"end": 83.0,
+"text": "The electrical symbol for a capacitor is denoted by two vertical lines to represent the conducting plates that are separated by a space to represent the insulator."
+},
+{
+"start": 83.0,
+"end": 93.0,
+"text": "A capacitor will become charged when a potential difference exists across it, but it will not allow direct current to flow."
+},
+{
+"start": 93.0,
+"end": 98.0,
+"text": "The charge stored by a capacitor may then be discharged."
+},
+{
+"start": 98.0,
+"end": 105.0,
+"text": "Alternating current induces repeated charging and discharging of a capacitor."
+},
+{
+"start": 106.0,
+"end": 114.0,
+"text": "In this case a potential difference always exists, current will flow across the capacitor."
+},
+{
+"start": 114.0,
+"end": 120.0,
+"text": "In clinical practice a capacitor is an essential electrical component of the defibrillator."
+},
+{
+"start": 120.0,
+"end": 130.0,
+"text": "It allows charge to be stored and then released in a controlled fashion, providing optimum conditions for defibrillation of the Markardium."
+},
+{
+"start": 131.0,
+"end": 136.0,
+"text": "What factors improve the ability of a capacitor to store charge?"
+},
+{
+"start": 136.0,
+"end": 144.0,
+"text": "The amount of energy stored by a capacitor depends on its capacitance, the charge and the potential difference that exists."
+},
+{
+"start": 144.0,
+"end": 156.0,
+"text": "If the potential difference across a capacitor is increased, the energy required to store the same amount of charge in that capacitor will also be increased."
+},
+{
+"start": 156.0,
+"end": 161.0,
+"text": "How do you calculate the stored energy in a capacitor?"
+},
+{
+"start": 161.0,
+"end": 179.0,
+"text": "Stored energy may be calculated from the equation energy e equals a half times q, which represents the charge in Coulomb's times v, which represents the potential difference in volts."
+},
+{
+"start": 179.0,
+"end": 187.0,
+"text": "Can you give an example of interference caused by capacitance in the operating theatre environment?"
+},
+{
+"start": 187.0,
+"end": 196.0,
+"text": "Capacitance may cause interference on the ECG trace due to alternating current passing from the operating theatre light to the patient."
+},
+{
+"start": 196.0,
+"end": 203.0,
+"text": "This is because the light acts as one plate of the capacitor and the patient acts as the other."
+},
+{
+"start": 204.0,
+"end": 207.0,
+"text": "The air gap between the two is the insulator."
+},
+{
+"start": 207.0,
+"end": 218.0,
+"text": "A small amount of 50 Hz alternating current passes from the lamp to the patient, resulting in interference seen on the ECG."
+},
+{
+"start": 218.0,
+"end": 227.0,
+"text": "Within a capacitor, electrons cannot be conducted directly across the insulator or gap between the two conducting plates."
+},
+{
+"start": 227.0,
+"end": 240.0,
+"text": "When direct current is applied to an uncharged capacitor, some current will flirt first to charge up the capacitor plates, but will die away as the capacitor becomes fully charged."
+},
+{
+"start": 240.0,
+"end": 251.0,
+"text": "When alternating current is applied to the capacitor, there will be a continuous flow of current as the capacitor is being continuously charged and discharged."
+},
+{
+"start": 251.0,
+"end": 255.0,
+"text": "What is inductance?"
+},
+{
+"start": 255.0,
+"end": 267.0,
+"text": "Inductance is defined as the capacity for an electromotive force to be induced in an electrical circuit by a changing current flowing in that circuit or in a neighbouring one."
+},
+{
+"start": 267.0,
+"end": 278.0,
+"text": "Inductance is therefore based on electromagnetic effects and can also lead to interference in biological electrical signals."
+},
+{
+"start": 279.0,
+"end": 285.0,
+"text": "What is an inductor? Give an example of its importance in clinical practice."
+},
+{
+"start": 285.0,
+"end": 295.0,
+"text": "An inductor is an electrical component that induces an electromotive force in an electrical circuit by changing the current flowing in that circuit."
+},
+{
+"start": 295.0,
+"end": 302.0,
+"text": "It is typically a coil of wire as indicated by its electrical symbol."
+},
+{
+"start": 302.0,
+"end": 307.0,
+"text": "An inductor is an essential electrical component of a defibrillator."
+},
+{
+"start": 307.0,
+"end": 313.0,
+"text": "It ensures that the electrical pulse delivered to the patient has the optimum shape and duration."
+},
+{
+"start": 313.0,
+"end": 324.0,
+"text": "When the defibrillator is discharged, the inductor absorbs some of the energy stored in the capacitor so that not all of the stored energy is delivered to the patient."
+},
+{
+"start": 335.0,
+"end": 340.0,
+"text": "What is a defibrillator? How does it work?"
+},
+{
+"start": 340.0,
+"end": 348.0,
+"text": "A defibrillator is a piece of electrical equipment that is used in the treatment of ventricular fibrillation and for electrical cardioversion."
+},
+{
+"start": 348.0,
+"end": 355.0,
+"text": "It is a device that enables electrical charge to be stored and then delivered to the patient in a controlled fashion."
+},
+{
+"start": 355.0,
+"end": 359.0,
+"text": "The defibrillator is essentially made up of two separate circuits."
+},
+{
+"start": 359.0,
+"end": 365.0,
+"text": "One is for charging and the other is for discharging, with a switch to flip between the two."
+},
+{
+"start": 365.0,
+"end": 373.0,
+"text": "There is another switch in the discharging circuit on the paddles to initiate the delivery of the charge."
+},
+{
+"start": 373.0,
+"end": 385.0,
+"text": "It is very helpful to draw a diagram of the basic electrical circuit found in a defibrillator, as this will convey the information more concisely and illustrate good understanding."
+},
+{
+"start": 385.0,
+"end": 397.0,
+"text": "The charging circuit contains a power source, either from mains electricity or a battery, and a rectifier or diode to convert alternating current into direct current."
+},
+{
+"start": 397.0,
+"end": 404.0,
+"text": "The potential difference supplied from the power source to the circuit is 5,000 volts direct current."
+},
+{
+"start": 404.0,
+"end": 409.0,
+"text": "The charging circuit also contains a capacitor to store the charge."
+},
+{
+"start": 409.0,
+"end": 416.0,
+"text": "Once the capacitor is fully charged, a switch then flips down from this circuit to the discharging circuit."
+},
+{
+"start": 416.0,
+"end": 428.0,
+"text": "The discharging circuit contains an inductor, the patient by contact with two paddles on the chest and a switch on the paddles to complete the circuit."
+},
+{
+"start": 428.0,
+"end": 434.0,
+"text": "Only when the paddle switch is activated will the stored energy be released from the capacitor."
+},
+{
+"start": 435.0,
+"end": 445.0,
+"text": "This charge then passes through an inductor, which functions to oppose a sudden change in current flow and slow down rapid discharge from the capacitor."
+},
+{
+"start": 445.0,
+"end": 456.0,
+"text": "The inductor therefore ensures that the electrical pulse delivered to the patient has the optimum shape and duration to reduce the likelihood of burns and for effective defibrillation."
+},
+{
+"start": 456.0,
+"end": 466.0,
+"text": "The inductor absorbs some of the electrical charge such that the amount of delivered charge is always less than the stored charge."
+},
+{
+"start": 466.0,
+"end": 472.0,
+"text": "How do monophasic differ from biophasic defibrillators?"
+},
+{
+"start": 472.0,
+"end": 482.0,
+"text": "A monophasic defibrillator produces a single pulse of current, known as a monophasic waveform, that travels in one direction through the chest."
+},
+{
+"start": 482.0,
+"end": 493.0,
+"text": "A biophasic defibrillator produces two consecutive pulses of current, where current travels first in one direction and then in the other through the chest."
+},
+{
+"start": 493.0,
+"end": 504.0,
+"text": "Research has demonstrated that biophasic defibrillators achieve successful defibrillation of the markardium at a lower energy threshold than monophasic ones."
+}
+]

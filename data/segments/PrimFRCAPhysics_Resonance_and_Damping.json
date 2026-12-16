@@ -1,0 +1,422 @@
+[
+{
+"start": 0.0,
+"end": 11.48,
+"text": "This is a popular topic that is often asked in both the Oscar and Viva. The key to any"
+},
+{
+"start": 11.48,
+"end": 16.64,
+"text": "questions on this subject is a solid understanding of the basic principle and applying this to"
+},
+{
+"start": 16.64,
+"end": 22.12,
+"text": "examples in practice. This topic is usually asked as part of a discussion on invasive"
+},
+{
+"start": 22.12,
+"end": 28.88,
+"text": "pressure monitoring. With any question, think before you speak though not for too long"
+},
+{
+"start": 28.88,
+"end": 33.96,
+"text": "about the best way to structure your answer. Often questions will be asked in such a way"
+},
+{
+"start": 33.96,
+"end": 39.4,
+"text": "that this will be obvious. However if this isn't the case, start with a simple structure."
+},
+{
+"start": 39.4,
+"end": 44.24,
+"text": "This gives you time to think and compose yourself and allows room for expanding your answers"
+},
+{
+"start": 44.24,
+"end": 50.68,
+"text": "when asked. Often the examiners will start with a nice gentle introduction question to"
+},
+{
+"start": 50.68,
+"end": 56.72,
+"text": "get things going. This will usually involve asking you to give a definition of something."
+},
+{
+"start": 56.72,
+"end": 62.4,
+"text": "If not, they usually will want you to start with a simple answer."
+},
+{
+"start": 62.4,
+"end": 69.4,
+"text": "What is natural or resonant frequency? This is the frequency that a system will oscillate"
+},
+{
+"start": 69.4,
+"end": 75.76,
+"text": "at if disturbed and left alone. Imagine a jelly on a plate. If you disturb the plate"
+},
+{
+"start": 75.76,
+"end": 83.56,
+"text": "the jelly will wobble or oscillate at a unique frequency. This is its natural frequency. If"
+},
+{
+"start": 83.56,
+"end": 90.92,
+"text": "damping is low it will also be close to its resonant frequency. An invasive pressure"
+},
+{
+"start": 90.92,
+"end": 97.6,
+"text": "monitoring system has a resonant frequency too. This is an important feature as it can influence"
+},
+{
+"start": 97.6,
+"end": 103.96,
+"text": "its response as a monitoring system. Its natural frequency can amplify pressure signals by"
+},
+{
+"start": 103.96,
+"end": 111.8,
+"text": "up to 40%. By designing the system with a natural frequency 10 times that of the fundamental"
+},
+{
+"start": 111.8,
+"end": 117.92,
+"text": "frequency to be measured, i.e. the heart rate, you can avoid the unwanted amplification"
+},
+{
+"start": 117.92,
+"end": 124.04,
+"text": "and distortion of the signals associated with them coinciding. If the natural frequency"
+},
+{
+"start": 124.04,
+"end": 130.04,
+"text": "of the measuring system falls below 40 hertz then it will start to coincide with the harmonics"
+},
+{
+"start": 130.04,
+"end": 136.0,
+"text": "within the arterial waveform. This will cause distortion of the pressure waveform and affect"
+},
+{
+"start": 136.0,
+"end": 145.52,
+"text": "the reading. What affects the natural frequency of an invasive monitoring system? In this question"
+},
+{
+"start": 145.52,
+"end": 149.44,
+"text": "you must demonstrate that you know the key features in the design of invasive monitoring"
+},
+{
+"start": 149.44,
+"end": 156.56,
+"text": "equipment. The natural frequency increases with the diameter of the catheter lumen. They"
+},
+{
+"start": 156.56,
+"end": 163.52,
+"text": "are directly proportional. In addition the natural frequency is inversely proportional to the"
+},
+{
+"start": 163.56,
+"end": 170.6,
+"text": "square root of the length of the tubing. Compliance and fluid density. That is why the"
+},
+{
+"start": 170.6,
+"end": 177.8,
+"text": "arterial line setup is relatively short, wide and stiff. This ensures the natural frequency"
+},
+{
+"start": 177.8,
+"end": 184.8,
+"text": "is maintained about 10 times the fundamental frequency and avoids distortion of signals."
+},
+{
+"start": 184.8,
+"end": 192.44,
+"text": "What do we mean by resonance and damping? This appears a difficult question at first"
+},
+{
+"start": 192.44,
+"end": 197.16,
+"text": "but by keeping it simple and providing definitions you can demonstrate a basic understanding that"
+},
+{
+"start": 197.16,
+"end": 203.6,
+"text": "can be developed if asked and they may not ask."
+},
+{
+"start": 203.6,
+"end": 208.92,
+"text": "Resonance is the tendency of a system to oscillate at maximum amplitude whereas damping"
+},
+{
+"start": 208.92,
+"end": 215.4,
+"text": "is the tendency to resist oscillations. A system that is resonating will see an increase"
+},
+{
+"start": 215.4,
+"end": 220.88,
+"text": "in the amplitude of its oscillations whereas in a damped system the stored energy in the"
+},
+{
+"start": 220.88,
+"end": 228.36,
+"text": "system is dissipated resulting in a reduction in the amplitude of its oscillations. For example,"
+},
+{
+"start": 228.36,
+"end": 234.0,
+"text": "if you shake the jelly at a frequency that coincides with its natural frequency the jelly"
+},
+{
+"start": 234.0,
+"end": 241.4,
+"text": "will start to resonate and the oscillation amplitude or wobble factor will increase."
+},
+{
+"start": 241.4,
+"end": 245.32,
+"text": "If you leave the jelly alone it will settle and the oscillations will eventually return"
+},
+{
+"start": 245.32,
+"end": 252.04,
+"text": "to their starting point. The time taken for this is determined by damping."
+},
+{
+"start": 252.04,
+"end": 257.56,
+"text": "Steadying the plate with your hand reduces the amplitude of the oscillations and the jelly"
+},
+{
+"start": 257.56,
+"end": 265.4,
+"text": "quickly returns to its resting state. Your hand is resisting or damping the oscillations"
+},
+{
+"start": 265.4,
+"end": 271.8,
+"text": "by dissipating the energy in the system. An overdamped system will stop very quickly with"
+},
+{
+"start": 271.84,
+"end": 279.96,
+"text": "minimal oscillations. An underdamped system will stop more slowly."
+},
+{
+"start": 292.28,
+"end": 299.8,
+"text": "occur in your practice? Invasive pressure monitoring is a good example of damping and resonance"
+},
+{
+"start": 299.8,
+"end": 307.0,
+"text": "in practice. Both arterial and central venous pressure monitoring have a diaphragm transducer"
+},
+{
+"start": 307.0,
+"end": 314.28,
+"text": "that is disturbed by the pressure waves oscillating in a column of fluid. The oscillations are converted"
+},
+{
+"start": 314.28,
+"end": 320.76,
+"text": "to an electrical signal that is displayed as a pressure trace on a screen. The accuracy"
+},
+{
+"start": 320.76,
+"end": 327.36,
+"text": "of the monitoring signal is affected by both resonance and damping. The effects of resonance"
+},
+{
+"start": 327.36,
+"end": 333.04,
+"text": "should hopefully be removed by ensuring the natural frequency of both the hydraulic and"
+},
+{
+"start": 333.04,
+"end": 339.68,
+"text": "electronic systems is 10 times that of the fundamental frequency being measured. If the"
+},
+{
+"start": 339.68,
+"end": 344.48,
+"text": "natural frequency of the measurement system and the frequency of the fundamental harmonic of"
+},
+{
+"start": 344.48,
+"end": 351.76,
+"text": "the waveform being measured approach one another, the pressure waves coincide and amplify the waveform"
+},
+{
+"start": 351.84,
+"end": 358.56,
+"text": "amplitude. Damping will smooth out the trace displayed on the monitor as the oscillation"
+},
+{
+"start": 358.56,
+"end": 364.08,
+"text": "amplitude is reduced. This can be caused by anything that affects transmission of arterial"
+},
+{
+"start": 364.08,
+"end": 371.44,
+"text": "pressure to the transducer. Common causes include blood clots, air bubbles and kinked cannuli."
+},
+{
+"start": 373.44,
+"end": 376.08,
+"text": "What are some of the main causes of damping in a system?"
+},
+{
+"start": 376.88,
+"end": 383.52,
+"text": "The main causes of damping include cannuli that are kinked or contain blood clots, as well as"
+},
+{
+"start": 383.52,
+"end": 390.4,
+"text": "air bubbles in the tubing. Excessively compliant or long tubing and a soft diaphragm can also"
+},
+{
+"start": 390.4,
+"end": 397.04,
+"text": "damp a monitoring system. Standard tubing length should not exceed 120 centimeters,"
+},
+{
+"start": 397.84,
+"end": 405.12,
+"text": "whilst diameter should be 1.5 to 3 millimeters. All these factors will dissipate the energy"
+},
+{
+"start": 405.2,
+"end": 412.4,
+"text": "of the oscillations and smooth out the trace. What would you see in a system that was overdamped?"
+},
+{
+"start": 414.56,
+"end": 420.32,
+"text": "In overdamped pressure monitoring systems, a disturbance due to a pressure wave will have its"
+},
+{
+"start": 420.32,
+"end": 427.52,
+"text": "energy dissipated and the extent of the oscillations will be reduced. The trace will appear smooth and"
+},
+{
+"start": 427.52,
+"end": 436.16,
+"text": "flat. An overdamped pressure trace will underestimate systolic blood pressure and overestimate diastolic"
+},
+{
+"start": 436.16,
+"end": 440.48,
+"text": "pressure. Mean arterial pressure, however, will be unaffected."
+},
+{
+"start": 442.72,
+"end": 445.04,
+"text": "What would you see in a system that was undidamped?"
+},
+{
+"start": 446.24,
+"end": 451.84,
+"text": "In an undidamped pressure monitoring system, the disturbance by the pressure wave will take a long"
+},
+{
+"start": 451.84,
+"end": 458.4,
+"text": "time to return to steady state because the oscillations will have resonated, creating large"
+},
+{
+"start": 458.4,
+"end": 466.16,
+"text": "amplitude waves displaying extremes of pressure. An underdamped pressure trace will overestimate"
+},
+{
+"start": 466.16,
+"end": 472.4,
+"text": "systolic blood pressure and underestimate diastolic pressure. Mean arterial pressure will be unaffected."
+},
+{
+"start": 474.4,
+"end": 477.76,
+"text": "What is optimal damping? How would you check for this?"
+},
+{
+"start": 477.76,
+"end": 484.4,
+"text": "A balance needs to be established between excessive resonance and excessive damping."
+},
+{
+"start": 485.12,
+"end": 490.56,
+"text": "If a system is undidamped, the time taken for the system to respond to a disturbance will be prolonged."
+},
+{
+"start": 491.68,
+"end": 497.92,
+"text": "It will be affected by resonance. If you flush an arterial line, it should oscillate for two to"
+},
+{
+"start": 497.92,
+"end": 504.72,
+"text": "three cycles before settling. These cycles are seen as transduced pressure sine waves on the monitor."
+},
+{
+"start": 505.6,
+"end": 512.72,
+"text": "This is optimal damping and has a value of 0.64. An underdamped system will oscillate for greater"
+},
+{
+"start": 512.72,
+"end": 518.32,
+"text": "than three cycles before settling, whereas an overdamped system may not oscillate at all."
+},
+{
+"start": 518.32,
+"end": 523.52,
+"text": "A flush should be with normal saline at 300 millimetres of mercury."
+},
+{
+"start": 525.52,
+"end": 526.88,
+"text": "What is critical damping?"
+},
+{
+"start": 528.72,
+"end": 533.2,
+"text": "Critical damping occurs when there are no oscillations in response to a disturbance."
+},
+{
+"start": 533.2,
+"end": 535.84,
+"text": "Disturbance. It is given a value of 1."
+},
+{
+"start": 537.36,
+"end": 542.96,
+"text": "This is the extreme extent of overdampling. It is seen when the arterial line is flushed"
+},
+{
+"start": 542.96,
+"end": 548.56,
+"text": "or the connector is switched off. That's all the energy of the arterial pressure oscillations"
+},
+{
+"start": 548.56,
+"end": 558.48,
+"text": "is dissipated. There is no pressure waveform displayed."
+}
+]

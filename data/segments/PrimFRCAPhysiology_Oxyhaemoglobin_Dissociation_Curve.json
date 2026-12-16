@@ -1,0 +1,662 @@
+[
+{
+"start": 0.0,
+"end": 10.38,
+"text": "Oxy-hemoglobin dissociation curve Understanding of oxygen delivery and consumption"
+},
+{
+"start": 10.38,
+"end": 16.4,
+"text": "is an integral part of anesthesia. Therefore, this is a pass-fail question. Examiners will"
+},
+{
+"start": 16.4,
+"end": 22.04,
+"text": "expect you to know this topic very well, so make sure that you do."
+},
+{
+"start": 22.04,
+"end": 25.52,
+"text": "How is oxygen transporting the body?"
+},
+{
+"start": 25.52,
+"end": 33.98,
+"text": "99% of oxygen is transported by binding to hemoglobin, and 1% is dissolved in solution."
+},
+{
+"start": 33.98,
+"end": 44.24,
+"text": "The oxygen content of blood is about 200 ml per litre for arterial blood at 97% saturation."
+},
+{
+"start": 44.24,
+"end": 49.6,
+"text": "What equation is used to calculate the oxygen content of blood?"
+},
+{
+"start": 49.6,
+"end": 53.8,
+"text": "This is a crucial equation which you must know well. Practice writing it out as you"
+},
+{
+"start": 53.8,
+"end": 56.9,
+"text": "talk about it."
+},
+{
+"start": 56.9,
+"end": 63.02,
+"text": "This is the oxygen flux equation. It states that the oxygen content of blood is the sum"
+},
+{
+"start": 63.02,
+"end": 69.78,
+"text": "of the partial pressure of oxygen in the blood multiplied by 0.03 added to the hemoglobin"
+},
+{
+"start": 69.78,
+"end": 80.22,
+"text": "concentration multiplied by percentage saturation multiplied by 1.34 which is Houghner's constant."
+},
+{
+"start": 80.22,
+"end": 84.98,
+"text": "What is the hemoglobin molecule composed of?"
+},
+{
+"start": 84.98,
+"end": 90.22,
+"text": "Hemoglobin is composed of a globin molecule with a hematy. The globin molecule is made"
+},
+{
+"start": 90.22,
+"end": 98.56,
+"text": "up of four polypeptide subunits in pairs. The hematy contains iron in the ferrous state"
+},
+{
+"start": 98.56,
+"end": 107.54,
+"text": "and a protoporphyrin ring. One hematy containing one iron atom is conjugated to each polypeptide,"
+},
+{
+"start": 107.54,
+"end": 114.12,
+"text": "and each hematy can bind one molecule of oxygen. Thus, a molecule of hemoglobin can"
+},
+{
+"start": 114.12,
+"end": 118.26,
+"text": "bind four molecules of oxygen."
+},
+{
+"start": 118.26,
+"end": 123.14,
+"text": "What different types of hemoglobin molecules do you know of?"
+},
+{
+"start": 123.14,
+"end": 130.12,
+"text": "The structure of the globin chains can vary. In HBA, or adult hemoglobin, the globin portion"
+},
+{
+"start": 130.12,
+"end": 134.44,
+"text": "consists of two alpha and two beta chains."
+},
+{
+"start": 134.44,
+"end": 145.04,
+"text": "Fetal hemoglobin, or HBF, contains two alpha and two gamma chains. HBA2 is present in 2-3%"
+},
+{
+"start": 145.04,
+"end": 153.2,
+"text": "of the population and contains two alpha and two delta chains. In health, HBF is replaced"
+},
+{
+"start": 153.2,
+"end": 158.04,
+"text": "by a HBA within six months of birth."
+},
+{
+"start": 158.04,
+"end": 162.8,
+"text": "What disorders of hemoglobin synthesis can occur?"
+},
+{
+"start": 162.8,
+"end": 168.14,
+"text": "There can be reduced production of normal globin chains, such as thalassemia, and there"
+},
+{
+"start": 168.14,
+"end": 175.2,
+"text": "can be production of abnormal globin chains, such as happens in sickle salinemia."
+},
+{
+"start": 175.2,
+"end": 180.76,
+"text": "Tell me more about thalassemia and sickle salinemia."
+},
+{
+"start": 180.76,
+"end": 186.96,
+"text": "Thalassemia results from reduced synthesis of alpha or beta chains. In thalassemia major,"
+},
+{
+"start": 186.96,
+"end": 192.8,
+"text": "the patient is home as I-goat and there is no production of HBA. This results in severe"
+},
+{
+"start": 192.8,
+"end": 199.28,
+"text": "anemia and is usually fatal before adulthood. In thalassemia minor, there is usually only"
+},
+{
+"start": 199.28,
+"end": 206.32,
+"text": "mild anemia as the patient is heterozygous and can produce some HBA. Sickle salinemia occurs"
+},
+{
+"start": 206.32,
+"end": 212.6,
+"text": "when abnormal beta chains are produced. The abnormal beta chain contains valine instead"
+},
+{
+"start": 212.6,
+"end": 219.16,
+"text": "of glutamic acid. This substitution causes the deoxygenated hemoglobin chains to polymerise"
+},
+{
+"start": 219.16,
+"end": 224.72,
+"text": "and precipitate within red blood cells, resulting in distortion and increased red blood cell"
+},
+{
+"start": 224.72,
+"end": 231.54,
+"text": "rigidity. These distorted red blood cells impede blood flow and increase blood viscosity."
+},
+{
+"start": 231.54,
+"end": 239.0,
+"text": "This can result in capillary and venous thrombosis and organ infarction. It can also cause gallstones"
+},
+{
+"start": 239.08,
+"end": 246.12,
+"text": "due to increased bilirubin concentration and bony deformity due to increased erythropoiesis."
+},
+{
+"start": 246.12,
+"end": 252.72,
+"text": "Sickle cell crises occur following vascular occlusion and can be extremely painful."
+},
+{
+"start": 252.72,
+"end": 259.36,
+"text": "Homozygotes are said to have sickle cell disease and possess only HBS, but heterozygotes are said"
+},
+{
+"start": 259.36,
+"end": 266.84,
+"text": "to have sickle cell trait and have both normal HBA and abnormal HBA. Sickle cell trait is"
+},
+{
+"start": 266.84,
+"end": 273.52,
+"text": "mostly asymptomatic. It is most common in West Central Africa and parts of India and"
+},
+{
+"start": 273.52,
+"end": 281.16,
+"text": "Saudi Arabia. The incidence of sickle cell disease in the black UK population is 1% and"
+},
+{
+"start": 281.16,
+"end": 288.66,
+"text": "the incidence of sickle cell trait is 10%. If you're feeling really confident you could"
+},
+{
+"start": 288.66,
+"end": 296.64,
+"text": "continue to talk about the anesthetic considerations of sickle cell. Preoperatively, all the"
+},
+{
+"start": 296.64,
+"end": 302.44,
+"text": "races mentioned above should be screened for sickle cell with a sickled ex test and electrophoresis."
+},
+{
+"start": 302.44,
+"end": 309.24,
+"text": "Patients with severe disease with end organ failure should be investigated appropriately and"
+},
+{
+"start": 309.24,
+"end": 315.72,
+"text": "optimized in cases of renal and respiratory impairment. Exchange transfusion is sometimes"
+},
+{
+"start": 315.72,
+"end": 323.44,
+"text": "performed before major surgery to reduce the amount of HBS. During anesthesia, hypoxemia,"
+},
+{
+"start": 323.44,
+"end": 331.44,
+"text": "hypothermia, dehydration and acidosis should be prevented at all times. Frequent arterial blood"
+},
+{
+"start": 331.44,
+"end": 338.36,
+"text": "gases should be performed. Tornocase should be avoided in sickle cell disease. Postoperatively,"
+},
+{
+"start": 338.36,
+"end": 344.32,
+"text": "patients should ideally be nursed in a high dependency area and oxygen should be administered"
+},
+{
+"start": 344.32,
+"end": 352.12,
+"text": "for 24 hours and they should be kept well hydrated and warm. Day case surgery is not appropriate."
+},
+{
+"start": 352.12,
+"end": 359.4,
+"text": "Postoperative analgesia can sometimes be difficult to manage as frequent sicklers can be very tolerant"
+},
+{
+"start": 374.4,
+"end": 382.04,
+"text": "You should be able to draw the oxyhemoglobin dissociation curve effortlessly so make sure"
+},
+{
+"start": 382.04,
+"end": 388.76,
+"text": "you practice, label the axis accurately and always begin the curve by plotting the key points."
+},
+{
+"start": 388.76,
+"end": 393.52,
+"text": "If the examiners see you know it well they will be less likely to ask you sticky questions"
+},
+{
+"start": 393.52,
+"end": 399.8,
+"text": "about huffness constant. The units for PO2 should preferably be in kilopascals but you"
+},
+{
+"start": 399.8,
+"end": 407.32,
+"text": "would not fail for using millimetres of mercury. The oxyhemoglobin dissociation curve is a plot"
+},
+{
+"start": 407.32,
+"end": 414.28,
+"text": "of the oxygen saturation of hemoglobin against the partial pressure of oxygen for normal hemoglobin"
+},
+{
+"start": 414.28,
+"end": 424.4,
+"text": "at 37 degrees C at a normal PO2. What is the shape of the oxyhemoglobin dissociation curve"
+},
+{
+"start": 424.4,
+"end": 432.64,
+"text": "and what is its significance? The oxyhemoglobin dissociation curve is sigmoid in shape. This"
+},
+{
+"start": 432.68,
+"end": 438.68,
+"text": "reflects the increased affinity of hemoglobin for oxygen as each successive oxygen molecule"
+},
+{
+"start": 438.68,
+"end": 443.76,
+"text": "binds to it. This is termed co-operative binding."
+},
+{
+"start": 443.76,
+"end": 453.16,
+"text": "Arterial blood saturations are usually above 97%. This corresponds to a PO2 of 13.3 kilopascals"
+},
+{
+"start": 453.16,
+"end": 460.16,
+"text": "and is on the flat part of the curve. In venous blood the saturations are about 75%. This"
+},
+{
+"start": 460.2,
+"end": 467.12,
+"text": "corresponds to the start of the steep part of the curve and a PO2 of 5.3 kilopascals."
+},
+{
+"start": 467.12,
+"end": 474.12,
+"text": "Clinically the sigmoid shape is important because a small drop in PO2 at normal oxygen levels"
+},
+{
+"start": 474.6,
+"end": 480.32,
+"text": "causes only a slight fall in arterial saturation of oxygen because the curve is flat at this"
+},
+{
+"start": 480.32,
+"end": 487.16,
+"text": "point. However in disease states where oxygen levels are already low and on the steep part"
+},
+{
+"start": 487.16,
+"end": 494.16,
+"text": "of the curve the same fall in PO2 will cause a sharp fall in saturation of oxygen."
+},
+{
+"start": 495.12,
+"end": 502.12,
+"text": "What is the P50? The P50 is the point on the oxyhemoglobin dissociation curve where the"
+},
+{
+"start": 503.0,
+"end": 510.0,
+"text": "hemoglobin is 50% saturated and corresponds to a PO2 of 3.5 kilopascals. The P50 is the point"
+},
+{
+"start": 510.64,
+"end": 517.64,
+"text": "which best describes the position of the curve. The examiners will expect you to continue to"
+},
+{
+"start": 520.0,
+"end": 527.0,
+"text": "talk about the P50 and what shifts the oxyhemoglobin dissociation curve to the right and to the left."
+},
+{
+"start": 527.0,
+"end": 532.56,
+"text": "You should practice talking and drawing at the same time to make best use of time. If you"
+},
+{
+"start": 532.56,
+"end": 536.72,
+"text": "know this topic you should be able to answer everything quickly allowing the examiners to"
+},
+{
+"start": 536.76,
+"end": 542.2,
+"text": "move on to other things and collect as many points as possible."
+},
+{
+"start": 542.2,
+"end": 549.2,
+"text": "The curve will shift to the right in acidosis, hypoxia, high levels of 2-3 dpg, hyperthermia"
+},
+{
+"start": 551.32,
+"end": 558.32,
+"text": "and hypercapnia. This causes lower saturation levels for the same PO2 resulting in oxygen"
+},
+{
+"start": 559.04,
+"end": 566.04,
+"text": "being offloaded more easily to surrounding tissues. Physiologically this ensures greater"
+},
+{
+"start": 566.04,
+"end": 571.28,
+"text": "tissue oxygenation in states of reduced tissue perfusion."
+},
+{
+"start": 571.28,
+"end": 578.28,
+"text": "The curve will shift to the left in the opposite situations i.e. alkalosis and hypothermia."
+},
+{
+"start": 578.92,
+"end": 585.92,
+"text": "In addition, the curve for fetal hemoglobin, carboxyhemoglobin and meth hemoglobin will move"
+},
+{
+"start": 585.92,
+"end": 590.92,
+"text": "the curve to the left because they all have a higher affinity for oxygen."
+},
+{
+"start": 591.92,
+"end": 597.92,
+"text": "In HBF, this ensures that oxygen is readily transferred from the maternal blood to the"
+},
+{
+"start": 597.92,
+"end": 602.92,
+"text": "fetal blood. It also results in the fetus tolerating greater levels of acidosis."
+},
+{
+"start": 604.92,
+"end": 606.92,
+"text": "What is the Bohr effect?"
+},
+{
+"start": 608.92,
+"end": 614.92,
+"text": "The Bohr effect is the resultant shift in the oxyhemoglobin dissociation curve to the right"
+},
+{
+"start": 614.92,
+"end": 619.92,
+"text": "following a rise in PCO2 and or a fall in the pH."
+},
+{
+"start": 621.92,
+"end": 624.92,
+"text": "What is 2-3 diphosphoglycerate?"
+},
+{
+"start": 626.92,
+"end": 633.92,
+"text": "2-3 dpg is a molecule formed by red blood cells during glycolysis which binds strongly"
+},
+{
+"start": 633.92,
+"end": 636.92,
+"text": "to the beta chains of deoxygenated hemoglobin."
+},
+{
+"start": 637.92,
+"end": 643.92,
+"text": "It reduces oxygen binding and shifts the oxyhemoglobin dissociation curve to the right."
+},
+{
+"start": 644.92,
+"end": 655.92,
+"text": "Levels are increased by anemia, alkalosis, chronic hypoxemia, high altitude, exercise, pregnancy and hyperthyroidism."
+},
+{
+"start": 656.92,
+"end": 662.92,
+"text": "Levels are reduced in stored blood due to the acidosis and following transfusion of packed"
+},
+{
+"start": 662.92,
+"end": 668.92,
+"text": "red cells, it takes up to 24 hours to restore 2-3 dpg levels."
+},
+{
+"start": 669.92,
+"end": 673.92,
+"text": "What is the affinity for oxygen for carboxyhemoglobin?"
+},
+{
+"start": 675.92,
+"end": 681.92,
+"text": "Carbon monoxide has 250 times more affinity for hemoglobin than oxygen."
+},
+{
+"start": 682.92,
+"end": 688.92,
+"text": "Therefore, in carbon monoxide poisoning, carbon monoxide binds tightly to hemoglobin"
+},
+{
+"start": 688.92,
+"end": 692.92,
+"text": "in place of oxygen, thus resulting in hypoxia."
+},
+{
+"start": 694.92,
+"end": 697.92,
+"text": "Tell me more about carbon monoxide poisoning."
+},
+{
+"start": 699.92,
+"end": 706.92,
+"text": "Carbon monoxide poisoning results from inhaling fumes from car exhausts, coal and gas fires."
+},
+{
+"start": 706.92,
+"end": 709.92,
+"text": "It is an odourless and colourless gas."
+},
+{
+"start": 709.92,
+"end": 715.92,
+"text": "It is not directly toxic, but when present in large amounts it causes tissue ischemia"
+},
+{
+"start": 715.92,
+"end": 718.92,
+"text": "by reducing oxygen carriage in the blood."
+},
+{
+"start": 719.92,
+"end": 726.92,
+"text": "Carbon monoxide values in the blood are normally less than 2% in non-smokers and 5-6% in smokers."
+},
+{
+"start": 726.92,
+"end": 733.92,
+"text": "At 10-30% mild symptoms start to occur and above 60% symptoms are very severe."
+},
+{
+"start": 734.92,
+"end": 741.92,
+"text": "Mild symptoms include headache, weakness, dizziness and GI tract disturbance."
+},
+{
+"start": 742.92,
+"end": 747.92,
+"text": "In severe cases, convulsions, coma and death can result."
+},
+{
+"start": 748.92,
+"end": 753.92,
+"text": "Patients with carbon monoxide poisoning are sometimes said to have a cherry red appearance."
+},
+{
+"start": 754.92,
+"end": 759.92,
+"text": "Pulse oximetry in carbon monoxide poisoning is misleading, as it will give a high reading"
+},
+{
+"start": 759.92,
+"end": 766.92,
+"text": "despite profound hypoxia, as carboxy hemoglobin is interpreted as oxygenated hemoglobin."
+},
+{
+"start": 767.92,
+"end": 771.92,
+"text": "Carbon monoxide poisoning is treated with oxygen therapy."
+},
+{
+"start": 772.92,
+"end": 778.92,
+"text": "Its half-life in air is 4 hours, and with 100% oxygen it is reduced to 1 hour."
+},
+{
+"start": 779.92,
+"end": 785.92,
+"text": "Hyperbaric oxygen can be used to reduce the half-life to less than 30 minutes and is recommended"
+},
+{
+"start": 785.92,
+"end": 792.92,
+"text": "in patients with convulsions, arrhythmias, in pregnancy and where levels are above 40%."
+},
+{
+"start": 793.92,
+"end": 797.92,
+"text": "Neurological problems can persist in severe cases."
+},
+{
+"start": 798.92,
+"end": 801.92,
+"text": "What is met hemoglobinemia?"
+},
+{
+"start": 802.92,
+"end": 812.92,
+"text": "Meth hemoglobinemia is the presence of circulating hemoglobin in which the iron atom is in the ferric state, i.e. Fe3+."
+},
+{
+"start": 813.92,
+"end": 815.92,
+"text": "Normally levels are less than 1%."
+},
+{
+"start": 816.92,
+"end": 822.92,
+"text": "These levels can rise due to congenital defects or following administration of certain drugs."
+},
+{
+"start": 823.92,
+"end": 829.92,
+"text": "Congenital methemoglobinemia is caused by a deficiency of enzymes that normally convert"
+},
+{
+"start": 830.92,
+"end": 833.92,
+"text": "methemoglobin back into hemoglobin."
+},
+{
+"start": 834.92,
+"end": 842.92,
+"text": "Drugs which cause methemoglobinemia include prylocaine, quinolones, nitrites and sulfonomides."
+},
+{
+"start": 844.92,
+"end": 851.92,
+"text": "If you know more about methemoglobin then keep talking, or you can stop here and wait for the examiner to ask further questions."
+},
+{
+"start": 853.92,
+"end": 858.92,
+"text": "Meth hemoglobin is dark and gives patients a cyanosed look."
+},
+{
+"start": 859.92,
+"end": 864.92,
+"text": "It causes pulse oximetry to be inaccurate and readings tend towards 85%."
+},
+{
+"start": 865.92,
+"end": 875.92,
+"text": "It is less able to bind oxygen, but is then also less likely to offload oxygen, hence shifting the oxy hemoglobin dissociation curve to the left."
+},
+{
+"start": 876.92,
+"end": 881.92,
+"text": "At levels over 20%, symptoms start to occur."
+},
+{
+"start": 882.92,
+"end": 885.92,
+"text": "These include headache and shortness of breath."
+},
+{
+"start": 886.92,
+"end": 893.92,
+"text": "Meth hemoglobinemia is treated with reducing agents such as methylene blue or ascorbic acid."
+}
+]

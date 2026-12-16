@@ -1,0 +1,642 @@
+[
+{
+"start": 0.0,
+"end": 8.84,
+"text": "Nitrous Oxide. What are the uses of nitrous oxide?"
+},
+{
+"start": 8.84,
+"end": 13.28,
+"text": "Define and keep your answer concise."
+},
+{
+"start": 13.28,
+"end": 19.76,
+"text": "Nitrous oxide is an inorganic gas with a number of uses. It is used as adjunct to general"
+},
+{
+"start": 19.76,
+"end": 25.52,
+"text": "anesthesia, as an analgesic during labour or other painful procedures, and it can also"
+},
+{
+"start": 25.52,
+"end": 28.48,
+"text": "be used for cryotherapy."
+},
+{
+"start": 28.48,
+"end": 32.8,
+"text": "Do you know when it was first used and by whom?"
+},
+{
+"start": 32.8,
+"end": 37.32,
+"text": "This is unlikely to be a pass-fail question, but a bit of background knowledge can only"
+},
+{
+"start": 37.32,
+"end": 40.36,
+"text": "impress the examiners."
+},
+{
+"start": 40.36,
+"end": 46.76,
+"text": "Joseph Priestley, an English chemist, first produced nitrous oxide in 1772. Humphrey Davey"
+},
+{
+"start": 46.76,
+"end": 55.64,
+"text": "investigated it further in 1799. Davey wrote a book about it and noted its analgesic properties."
+},
+{
+"start": 55.64,
+"end": 62.0,
+"text": "She was first used for dental extractions in 1844 by Wells. But due to the discovery"
+},
+{
+"start": 62.0,
+"end": 69.8,
+"text": "of chloroform, it was not used much again until 1863, when it was reintroduced by Colton."
+},
+{
+"start": 69.8,
+"end": 73.96,
+"text": "How is nitrous oxide manufactured?"
+},
+{
+"start": 73.96,
+"end": 80.72,
+"text": "Nitrous oxide is manufactured by heating ammonium nitrate to 250 degrees Celsius. The equation"
+},
+{
+"start": 80.72,
+"end": 90.64,
+"text": "showing this reaction is ammonia forms nitrous oxide and two molecules of water. The temperature"
+},
+{
+"start": 90.64,
+"end": 96.88,
+"text": "must be carefully controlled or a number of contaminants may be produced during the process."
+},
+{
+"start": 96.88,
+"end": 105.52,
+"text": "These contaminants are ammonia, nitrogen, nitric oxide, nitrogen dioxide. If inhaled, these"
+},
+{
+"start": 105.6,
+"end": 111.08,
+"text": "are irritant to the airways initially, but cause pulmonary edema several hours later and"
+},
+{
+"start": 111.08,
+"end": 118.64,
+"text": "may go on to cause destructive pulmonary fibrosis after two to three weeks. The contaminants are"
+},
+{
+"start": 118.64,
+"end": 125.96,
+"text": "actively removed in the manufacture of nitrous oxide by passage through scrubbers."
+},
+{
+"start": 125.96,
+"end": 134.24,
+"text": "How is nitrous oxide stored? Nitrous oxide is stored in French blue cylinders as a liquid"
+},
+{
+"start": 134.28,
+"end": 141.28,
+"text": "with its vapor on top. In hospitals, nitrous oxide is kept in large cylinders in two manifolds."
+},
+{
+"start": 141.28,
+"end": 149.24,
+"text": "The gauge pressure is 4,400 kilopascals, which does not represent the cylinder content until"
+},
+{
+"start": 149.24,
+"end": 155.56,
+"text": "all the remaining nitrous oxide is in the gaseous phase. Liquids are less compressible"
+},
+{
+"start": 155.56,
+"end": 163.4,
+"text": "and gas, so the cylinder should only be partially filled. What is the filling ratio?"
+},
+{
+"start": 163.4,
+"end": 168.4,
+"text": "The filling ratio is the weight of fluid in the cylinder divided by the weight of water"
+},
+{
+"start": 168.4,
+"end": 175.8,
+"text": "required to fill the cylinder. For nitrous oxide in the United Kingdom, it is 0.75, but"
+},
+{
+"start": 175.8,
+"end": 183.4,
+"text": "in hotter climates, it is 0.67 to avoid explosions. Tell me the physical properties"
+},
+{
+"start": 183.4,
+"end": 192.2,
+"text": "of nitrous oxide. Nitrous oxide is a colourless gas with a sweet smell. It is non-flammable"
+},
+{
+"start": 192.2,
+"end": 199.08,
+"text": "but does support combustion. It has a molecular weight of 44, a boiling point of minus 88"
+},
+{
+"start": 199.08,
+"end": 205.72,
+"text": "degrees Celsius, a critical temperature of 36.5 degrees Celsius and a critical pressure"
+},
+{
+"start": 205.72,
+"end": 214.72,
+"text": "of 72 bar. It has an MAC of 105%. The oil gas solubility coefficient is 1.4 and the blood"
+},
+{
+"start": 214.72,
+"end": 224.8,
+"text": "gas solubility coefficient is 0.47. What are the advantages of nitrous oxide? Nitrous"
+},
+{
+"start": 224.8,
+"end": 229.92,
+"text": "oxide has several advantages. It is a potent analgesic and offers better pain relief in"
+},
+{
+"start": 229.92,
+"end": 236.32,
+"text": "labour than pethidine. It is a weak anesthetic and in concentrations of above 80% will render"
+},
+{
+"start": 236.32,
+"end": 245.56,
+"text": "most subjects unconscious. It only has an MAC of 105%, but in combination with its analgesic"
+},
+{
+"start": 245.56,
+"end": 252.68,
+"text": "properties, it reduces the MAC of other volatile anesthetics and is a useful carrier gas for"
+},
+{
+"start": 252.68,
+"end": 259.32,
+"text": "the more potent anesthetics. Due to low blood gas partition coefficient of nitrous oxide of"
+},
+{
+"start": 259.32,
+"end": 267.68,
+"text": "0.47, it has a rapid onset and equilibration. Due to this rapid uptake from the alveoli,"
+},
+{
+"start": 267.68,
+"end": 272.92,
+"text": "it increases the alveolar concentration of other agents, therefore accelerating the induction"
+},
+{
+"start": 272.92,
+"end": 282.2,
+"text": "of anesthesia via the second gas effect. What are the disadvantages of nitrous oxide? Nitrous"
+},
+{
+"start": 282.2,
+"end": 288.36,
+"text": "oxide has several disadvantages. It has a very high diffusing capacity, 25 times that"
+},
+{
+"start": 288.36,
+"end": 295.08,
+"text": "of nitrogen. This means in non-compliant air-filled cavities, such as the middle ear,"
+},
+{
+"start": 295.08,
+"end": 301.76,
+"text": "it will increase the pressure rapidly by diffusing into the cavity. In compliant air-filled cavities"
+},
+{
+"start": 301.76,
+"end": 309.08,
+"text": "such as pneumothorices or bowel, it will diffuse in and increase the volume. For example, after"
+},
+{
+"start": 309.08,
+"end": 319.04,
+"text": "four hours of breathing 66% nitrous oxide, the bowel cavity will have expanded by 200%."
+},
+{
+"start": 319.04,
+"end": 324.72,
+"text": "Another disadvantage of nitrous oxide is its emetic effect. This is caused by a combination"
+},
+{
+"start": 324.72,
+"end": 330.76,
+"text": "of its effect on opioid receptors, its sympathomimetic effect as well as its effect on bowel"
+},
+{
+"start": 330.76,
+"end": 337.28,
+"text": "distention. Nitrous oxide also has toxic effects, which include bone marrow suppression"
+},
+{
+"start": 337.28,
+"end": 344.8,
+"text": "and neurotoxicity. Due to the second gas effect, it causes diffusion hypoxia. However, this"
+},
+{
+"start": 344.8,
+"end": 350.24,
+"text": "doesn't normally present a significant clinical problem, as it may be resolved with supplemental"
+},
+{
+"start": 350.24,
+"end": 357.48,
+"text": "oxygen. Nitrous oxide, in common with volatile agents, causes respiratory depression with"
+},
+{
+"start": 357.48,
+"end": 364.56,
+"text": "an increased rate to compensate for a reduced tidal volume. It is also negatively inotropic"
+},
+{
+"start": 364.56,
+"end": 371.32,
+"text": "and may exacerbate any ischemic heart disease. Nitrous oxide makes up one percent of the"
+},
+{
+"start": 371.32,
+"end": 377.92,
+"text": "global greenhouse gases, so pollution is another disadvantage."
+},
+{
+"start": 377.92,
+"end": 384.96,
+"text": "How can the analgesic effects of nitrous oxide be explained? Nitrous oxide may exert its"
+},
+{
+"start": 385.04,
+"end": 390.6,
+"text": "analgesic effects in several ways. It acts on opioid receptors and has the potency of"
+},
+{
+"start": 390.6,
+"end": 397.08,
+"text": "morphine for a short time. It may act also by modulation of endorphins and encephalins"
+},
+{
+"start": 397.08,
+"end": 403.12,
+"text": "within the central nervous system, possibly through its stimulatory effect to dopaminergic"
+},
+{
+"start": 403.12,
+"end": 410.36,
+"text": "neurons, which may then cause release of these endogenous opioid peptides. This would explain"
+},
+{
+"start": 410.36,
+"end": 418.0,
+"text": "why it is possible to partially antagonise the effects of nitrous oxide within the loxone."
+},
+{
+"start": 418.0,
+"end": 424.96,
+"text": "It is thought nitrous oxide may activate a supraspinal descending pain inhibition system, releasing"
+},
+{
+"start": 424.96,
+"end": 432.04,
+"text": "encephalins from interneurones in the substantia gelatinosa of the spinal cord. These encephalins"
+},
+{
+"start": 432.04,
+"end": 437.72,
+"text": "inhibit pain transmission by substance P synapses."
+},
+{
+"start": 437.72,
+"end": 447.96,
+"text": "What is entonox? Entonox is a 50-50 mixture of nitrous oxide and oxygen."
+},
+{
+"start": 447.96,
+"end": 453.92,
+"text": "Tell me more about the storage, properties and uses of entonox."
+},
+{
+"start": 453.92,
+"end": 459.12,
+"text": "Entonox is used for analgesia in labour and during other painful procedures. It is stored"
+},
+{
+"start": 459.12,
+"end": 469.32,
+"text": "in French blue cylinders with white and blue solders at a pressure of 13,700 kilopascals."
+},
+{
+"start": 469.32,
+"end": 474.84,
+"text": "The critical temperature of nitrous oxide is 36.5 degrees celsius, but in the mixture"
+},
+{
+"start": 474.84,
+"end": 482.8,
+"text": "with oxygen this is lowered to minus 5.5 degrees celsius. This is called the pseudocritical"
+},
+{
+"start": 482.8,
+"end": 490.2,
+"text": "temperature. Therefore, below this temperature, liquefaction and separation occur, resulting"
+},
+{
+"start": 490.2,
+"end": 496.72,
+"text": "in a mixture of nitrous oxide with about 20% dissolved oxygen and a gas mixture of a high"
+},
+{
+"start": 496.72,
+"end": 502.64,
+"text": "concentration of oxygen above the liquid. This is potentially dangerous as the oxygen"
+},
+{
+"start": 502.64,
+"end": 508.88,
+"text": "is drawn off first, then the remaining dissolved oxygen comes out of solution and eventually"
+},
+{
+"start": 508.88,
+"end": 515.36,
+"text": "a hypoxic mixture is delivered close to 100% nitrous oxide."
+},
+{
+"start": 515.36,
+"end": 522.16,
+"text": "This separation is most likely to occur at a pressure of 117 bar. When the delivery is"
+},
+{
+"start": 522.16,
+"end": 528.48,
+"text": "via a pipeline at 4 bar, the pseudocritical temperature is less than negative 30 degrees"
+},
+{
+"start": 528.48,
+"end": 532.76,
+"text": "celsius. To prevent these problems occurring, cylinders"
+},
+{
+"start": 532.76,
+"end": 537.6,
+"text": "should be stored horizontally to increase the area for diffusion and at temperatures"
+},
+{
+"start": 537.6,
+"end": 544.16,
+"text": "above 5 degrees celsius before use. A dip tube can also be used in the cylinders with"
+},
+{
+"start": 544.16,
+"end": 549.48,
+"text": "its tip ending in the liquid phase causing this to be used first, preventing delivery"
+},
+{
+"start": 549.48,
+"end": 556.28,
+"text": "of less than 20% oxygen. Remember folks, this material belongs to Doctor"
+},
+{
+"start": 556.28,
+"end": 561.56,
+"text": "Podcast Ltd and if you copy it to sell it or distribute it on amongst your friends, you'll"
+},
+{
+"start": 561.56,
+"end": 566.16,
+"text": "be breaking the law and could be prosecuted."
+},
+{
+"start": 566.16,
+"end": 571.08,
+"text": "What is the pointing effect?"
+},
+{
+"start": 571.08,
+"end": 576.08,
+"text": "The pointing effect refers to the bubbling of oxygen through liquid nitrous oxide, with"
+},
+{
+"start": 576.08,
+"end": 582.08,
+"text": "vaporization of the liquid to form gaseous mixtures of entanox. The two gases dissolve"
+},
+{
+"start": 582.08,
+"end": 586.24,
+"text": "into each other and behave differently as a mixture than you would expect from knowing"
+},
+{
+"start": 586.24,
+"end": 591.28,
+"text": "their individual properties."
+},
+{
+"start": 591.28,
+"end": 596.32,
+"text": "Explain the concentration effect."
+},
+{
+"start": 596.32,
+"end": 601.72,
+"text": "The concentration effect is the greater rate of increase in the alveolar concentration"
+},
+{
+"start": 601.72,
+"end": 606.76,
+"text": "when compared to the inspired concentration of nitrous oxide when high concentrations"
+},
+{
+"start": 606.76,
+"end": 613.32,
+"text": "are inspired. This effect is only applicable to nitrous oxide because only nitrous oxide"
+},
+{
+"start": 613.32,
+"end": 618.0,
+"text": "gets used in sufficiently high concentrations to demonstrate it."
+},
+{
+"start": 618.0,
+"end": 623.04,
+"text": "The principle underlying the concentration effect is the large gradient generated by"
+},
+{
+"start": 623.04,
+"end": 629.76,
+"text": "high concentrations of nitrous oxide because of its ability to diffuse so rapidly."
+},
+{
+"start": 629.76,
+"end": 636.16,
+"text": "As it fills the alveolar, large amounts rapidly diffuse into the pulmonary capillaries, therefore"
+},
+{
+"start": 636.16,
+"end": 643.2,
+"text": "drawing gas from the conducting airways into the alveolar in order to keep the volume constant."
+},
+{
+"start": 643.2,
+"end": 647.0,
+"text": "Ventilation is increased to supply this extra volume."
+},
+{
+"start": 647.0,
+"end": 653.0,
+"text": "This causes the alveolar concentrations to change more rapidly when the nitrous concentrations"
+},
+{
+"start": 653.0,
+"end": 657.44,
+"text": "are higher."
+},
+{
+"start": 657.44,
+"end": 662.04,
+"text": "Explain the second gas effect."
+},
+{
+"start": 662.04,
+"end": 668.2,
+"text": "The second gas effect is due to the concentration effect. Another gas such as oxygen or a volatile"
+},
+{
+"start": 668.2,
+"end": 674.16,
+"text": "agent used alongside high concentrations of nitrous oxide will be concentrated in the"
+},
+{
+"start": 674.16,
+"end": 682.4,
+"text": "alveolus for two reasons. Firstly, due to the rapid uptake of nitrous oxide and secondly"
+},
+{
+"start": 682.4,
+"end": 688.96,
+"text": "due to the increased ventilation. The result is that induction time is shorter due to increased"
+},
+{
+"start": 688.96,
+"end": 698.44,
+"text": "concentrations of volatile agents and there are also increased oxygen levels."
+},
+{
+"start": 698.44,
+"end": 703.44,
+"text": "Explain diffusion hypoxia."
+},
+{
+"start": 703.44,
+"end": 708.8,
+"text": "Hydrogen hypoxia is the reverse of the second gas effect. At the end of anesthesia when the"
+},
+{
+"start": 708.8,
+"end": 714.76,
+"text": "patient ceases to inhale nitrous oxide as the anesthetic gases are turned off, the volume"
+},
+{
+"start": 714.76,
+"end": 720.68,
+"text": "of nitrous oxide diffusing from the blood into the alveolus is greater than the volume of"
+},
+{
+"start": 720.68,
+"end": 726.68,
+"text": "the gas diffusing from the alveolus to the blood. This results in a dilution of the oxygen"
+},
+{
+"start": 726.68,
+"end": 734.76,
+"text": "in the alveolus and potential hypoxia. However, if the patient is switched onto 100% oxygen"
+},
+{
+"start": 734.76,
+"end": 740.56,
+"text": "at the end of the anesthetic, this does not have an impact. It would be clinically important"
+},
+{
+"start": 740.56,
+"end": 747.96,
+"text": "if the patient was switched to air at the end of anesthesia."
+},
+{
+"start": 747.96,
+"end": 754.52,
+"text": "What do you know about the toxic effects of nitrous oxide?"
+},
+{
+"start": 754.52,
+"end": 760.08,
+"text": "This oxide inhibits the enzyme methionine synthetase. This enzyme is responsible for"
+},
+{
+"start": 760.08,
+"end": 768.76,
+"text": "the synthesis of methionine, thymeidine and tetrahydrofolate. It does this by oxidizing"
+},
+{
+"start": 768.76,
+"end": 777.68,
+"text": "the cobalt atom in vitamin B12 and vitamin B12 is a cofactor for the enzyme. These effects"
+},
+{
+"start": 777.68,
+"end": 785.48,
+"text": "have been shown to occur after 40 minutes of breathing nitrous oxide."
+},
+{
+"start": 785.48,
+"end": 791.6,
+"text": "Methionine is a precursor of myelin and low levels of methionine can cause subacute degeneration"
+},
+{
+"start": 791.6,
+"end": 799.08,
+"text": "of the cord in B12 deficiency and dorsal column impairment acutely."
+},
+{
+"start": 799.08,
+"end": 805.64,
+"text": "Tetrahydrofolate is important in nucleotide and DNA synthesis and this is why nitrous"
+},
+{
+"start": 805.64,
+"end": 813.48,
+"text": "oxide can lead to megaloblastic anemia in B12 and folate deficiency."
+},
+{
+"start": 813.48,
+"end": 821.24,
+"text": "Nitrous oxide is thought to be teratogenic although this has been proven in rats not humans."
+},
+{
+"start": 821.24,
+"end": 828.0,
+"text": "This may be due to its effects on methionine synthetase in combination with its alpha-adrena"
+},
+{
+"start": 828.0,
+"end": 835.56,
+"text": "receptor agonism which has been associated with developmental disorders such as cytosinversus."
+},
+{
+"start": 835.56,
+"end": 842.68,
+"text": "The toxic effects may be reversed with phalinic acid which provides another source of tetrahydrofolate."
+}
+]

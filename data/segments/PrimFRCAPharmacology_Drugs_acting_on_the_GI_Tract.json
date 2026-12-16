@@ -1,0 +1,597 @@
+[
+{
+"start": 0.0,
+"end": 5.0,
+"text": "Drugs acting on the GI tract"
+},
+{
+"start": 5.0,
+"end": 10.0,
+"text": "Classified drugs acting on the GI tract"
+},
+{
+"start": 10.0,
+"end": 17.0,
+"text": "Drugs that act on the GI tract can be broadly classified into four main categories"
+},
+{
+"start": 17.0,
+"end": 20.0,
+"text": "Drugs that affect gastric acid secretion"
+},
+{
+"start": 20.0,
+"end": 23.0,
+"text": "Drugs which affect gastric motility"
+},
+{
+"start": 23.0,
+"end": 28.0,
+"text": "Antacids and drugs that act as mucosal protectors"
+},
+{
+"start": 29.0,
+"end": 34.0,
+"text": "Drugs that affect gastric acid secretion can be further subclassified"
+},
+{
+"start": 34.0,
+"end": 37.0,
+"text": "depending on their mechanism of action"
+},
+{
+"start": 37.0,
+"end": 44.0,
+"text": "such as H2 receptor antagonists, proton pump inhibitors and prostaglandin analogs"
+},
+{
+"start": 44.0,
+"end": 48.0,
+"text": "Tell me about antacids"
+},
+{
+"start": 48.0,
+"end": 53.0,
+"text": "Antacids are used to relieve the symptoms of dyspepsia and gastroesophageal reflux"
+},
+{
+"start": 53.0,
+"end": 57.0,
+"text": "by neutralizing the gastric acidity"
+},
+{
+"start": 57.0,
+"end": 66.0,
+"text": "There are different types of antacids, magnesium containing antacids, aluminium containing antacids and sodium citrate"
+},
+{
+"start": 66.0,
+"end": 73.0,
+"text": "Aluminium and magnesium containing antacids are useful because neither of them are absorbed from the gut"
+},
+{
+"start": 73.0,
+"end": 78.0,
+"text": "and as they are relatively insoluble in water they have a long duration of action"
+},
+{
+"start": 78.0,
+"end": 83.0,
+"text": "However, aluminium containing antacids can produce constipation"
+},
+{
+"start": 83.0,
+"end": 88.0,
+"text": "and whilst magnesium containing antacids can cause diarrhea"
+},
+{
+"start": 88.0,
+"end": 95.0,
+"text": "Sodium citrate has a very short duration of action so must be given less than ten minutes before the start of surgery"
+},
+{
+"start": 95.0,
+"end": 102.0,
+"text": "It is however commonly used to neutralize gastric acidity prior to emergency cesarean section"
+},
+{
+"start": 102.0,
+"end": 105.0,
+"text": "Tell me how gastric acid is produced"
+},
+{
+"start": 105.0,
+"end": 111.0,
+"text": "This question will be much easier to answer if you draw a simple diagram of a parietal cell"
+},
+{
+"start": 111.0,
+"end": 114.0,
+"text": "marking on the basal lateral and apical membranes"
+},
+{
+"start": 114.0,
+"end": 120.0,
+"text": "Remember, the basal lateral membrane is the membrane that is in contact with the systemic blood supply"
+},
+{
+"start": 120.0,
+"end": 125.0,
+"text": "and the apical membrane is the membrane that is in contact with the stomach lumen"
+},
+{
+"start": 125.0,
+"end": 131.0,
+"text": "You should also include on your diagram muscarinic, histamine and gastrin receptors"
+},
+{
+"start": 131.0,
+"end": 134.0,
+"text": "which are also present on the basal lateral membrane"
+},
+{
+"start": 134.0,
+"end": 139.0,
+"text": "Gastric acid is secreted by the parietal cells of the stomach"
+},
+{
+"start": 139.0,
+"end": 145.0,
+"text": "It is estimated that two litres of acid can be produced by the parietal cells each day"
+},
+{
+"start": 145.0,
+"end": 156.0,
+"text": "and the hydrogen ion concentration is about 1 million times higher than that in the blood with a pH between 1 and 3.5"
+},
+{
+"start": 156.0,
+"end": 162.0,
+"text": "Chondioxide diffuses into the cell from the blood through the basal lateral membrane"
+},
+{
+"start": 162.0,
+"end": 169.0,
+"text": "The carbon dioxide combines with water under the action of carbonic anhydrase to produce carbonic acid"
+},
+{
+"start": 169.0,
+"end": 174.0,
+"text": "The carbonic acid then dissociates into bicarbonate and hydrogen ions"
+},
+{
+"start": 174.0,
+"end": 181.0,
+"text": "At the apical membrane, these intracellular hydrogen ions are exchanged for extracellular potassium ions"
+},
+{
+"start": 181.0,
+"end": 186.0,
+"text": "in a process that requires energy produced from ATP"
+},
+{
+"start": 186.0,
+"end": 191.0,
+"text": "This exchange is achieved using a hydrogen-potassium ATPase protein"
+},
+{
+"start": 191.0,
+"end": 194.0,
+"text": "often called the proton pump"
+},
+{
+"start": 194.0,
+"end": 200.0,
+"text": "At the basal lateral membrane, the bicarbonate ions are rapidly exchanged for chloride ions"
+},
+{
+"start": 200.0,
+"end": 205.0,
+"text": "These chloride ions then leak down their concentration gradient into the gastric lumen"
+},
+{
+"start": 205.0,
+"end": 210.0,
+"text": "where they combine with the hydrogen ions to produce hydrochloric acid"
+},
+{
+"start": 210.0,
+"end": 214.0,
+"text": "What causes gastric acid secretion?"
+},
+{
+"start": 214.0,
+"end": 216.0,
+"text": "Try and keep your answer simple"
+},
+{
+"start": 216.0,
+"end": 221.0,
+"text": "Work through the three different phases of gastric acid secretion in a logical manner"
+},
+{
+"start": 221.0,
+"end": 229.0,
+"text": "The three main stimulators for gastric acid that you must mention are acetylcholine, histamine and gastrin"
+},
+{
+"start": 229.0,
+"end": 234.0,
+"text": "There are three different phases of gastric acid secretion"
+},
+{
+"start": 234.0,
+"end": 239.0,
+"text": "The catholic phase, the gastric phase and the intestinal phase"
+},
+{
+"start": 240.0,
+"end": 247.0,
+"text": "The catholic phase occurs due to the sight, smell, taste and mastication of food"
+},
+{
+"start": 247.0,
+"end": 250.0,
+"text": "At this stage, there is no food in the stomach"
+},
+{
+"start": 250.0,
+"end": 254.0,
+"text": "and the gastric acid secretion is brought about by the vagus nerve"
+},
+{
+"start": 254.0,
+"end": 260.0,
+"text": "which releases acetylcholine which acts on the musculic receptors on the basal lateral membrane"
+},
+{
+"start": 260.0,
+"end": 266.0,
+"text": "and through second messenger systems stimulate gastric acid secretion"
+},
+{
+"start": 266.0,
+"end": 273.0,
+"text": "vagal stimulation also causes the release of gastrin from G cells in the anterum of a stomach"
+},
+{
+"start": 273.0,
+"end": 279.0,
+"text": "Gastrin is released into the bloodstream and when it reaches the parietal cells"
+},
+{
+"start": 279.0,
+"end": 282.0,
+"text": "it too stimulates gastric acid secretion"
+},
+{
+"start": 282.0,
+"end": 290.0,
+"text": "In addition, both vagal activity and gastrin stimulate the release of histamine from mast cells"
+},
+{
+"start": 290.0,
+"end": 295.0,
+"text": "which acts on histamine receptors on the basal lateral membrane of the parietal cell"
+},
+{
+"start": 295.0,
+"end": 302.0,
+"text": "and through the use of second messenger system stimulates gastric acid secretion"
+},
+{
+"start": 302.0,
+"end": 310.0,
+"text": "During the gastric phase, food directly stimulates the parietal cells to secrete acid"
+},
+{
+"start": 310.0,
+"end": 314.0,
+"text": "Whole proteins do not affect the secretion of gastric acid"
+},
+{
+"start": 314.0,
+"end": 322.0,
+"text": "It is only their breakdown products such as peptides and amino acids which stimulate gastric acid secretion"
+},
+{
+"start": 323.0,
+"end": 330.0,
+"text": "In addition, mechanoreceptors in the gastric wall are stretched due to the distention of the stomach when food enters"
+},
+{
+"start": 330.0,
+"end": 336.0,
+"text": "This stimulates the vagus nerve and again causes the release of acetylcholine"
+},
+{
+"start": 336.0,
+"end": 340.0,
+"text": "which in turn stimulates the release of gastrin and histamine"
+},
+{
+"start": 340.0,
+"end": 344.0,
+"text": "Acid is then secreted into the gastric lumen"
+},
+{
+"start": 344.0,
+"end": 350.0,
+"text": "A low pH in chalumony will inhibit gastric acid secretion"
+},
+{
+"start": 350.0,
+"end": 357.0,
+"text": "So when there has been no food in the stomach for a long period of time, the parietal cells will stop producing acid"
+},
+{
+"start": 357.0,
+"end": 367.0,
+"text": "In contrast, when food enters the stomach and as a result, the pH rises, more gastric acid will be produced"
+},
+{
+"start": 367.0,
+"end": 376.0,
+"text": "In the intestinal phase, the duodenum becomes distended as chime passes from the stomach into the small intestine"
+},
+{
+"start": 376.0,
+"end": 381.0,
+"text": "This stimulates a number of reflexes that inhibit gastric acid secretion"
+},
+{
+"start": 381.0,
+"end": 385.0,
+"text": "Several hormones are responsible for these reflexes"
+},
+{
+"start": 385.0,
+"end": 393.0,
+"text": "Secretin is released in response to fatty acids and a low pH in the duodenum and enters the bloodstream"
+},
+{
+"start": 393.0,
+"end": 398.0,
+"text": "When secretin reaches the stomach, it inhibits the release of gastrin"
+},
+{
+"start": 398.0,
+"end": 404.0,
+"text": "The presence of fatty acids in the duodenum also stimulates the release of two polypeptides"
+},
+{
+"start": 404.0,
+"end": 413.0,
+"text": "called gastric inhibitory peptide and colycystokinin, which both inhibit the release of gastrin and acid"
+},
+{
+"start": 413.0,
+"end": 419.0,
+"text": "Which drugs do we commonly use to reduce gastric acid secretion?"
+},
+{
+"start": 419.0,
+"end": 426.0,
+"text": "Remember to listen to the question, they are specifically asking about drugs which reduce gastric acid secretion"
+},
+{
+"start": 426.0,
+"end": 432.0,
+"text": "So don't start talking about ant-assids which neutralize gastric acid"
+},
+{
+"start": 432.0,
+"end": 444.0,
+"text": "We commonly use histamine 2 antagonists such as rhenitidine and proton pump inhibitors such as emeprazole, lansoprazole and pantoprazole"
+},
+{
+"start": 444.0,
+"end": 454.0,
+"text": "As we've already mentioned, acetylcholine and gastrin indirectly stimulate gastric acid secretion by releasing histamine from adjacent paracrine cells"
+},
+{
+"start": 454.0,
+"end": 467.0,
+"text": "The histamine binds to histamine 2 receptors on the vasolateral membrane of the packcrine cells and stimulate gastric acid secretion through the use of the second messenger cyclic AMP system"
+},
+{
+"start": 467.0,
+"end": 480.0,
+"text": "Histamine 2 receptor antagonists prevent histamine from stimulating the release of gastric acid by antagonizing the histamine receptor on the vasolateral membranes of gastric parietal cells"
+},
+{
+"start": 481.0,
+"end": 491.0,
+"text": "Proton pump inhibitors reversibly block the hydrogen-potassium ATPase pump and therefore block the final common pathway of gastric acid secretion"
+},
+{
+"start": 491.0,
+"end": 496.0,
+"text": "and can produce complete aclorhydra"
+},
+{
+"start": 496.0,
+"end": 500.0,
+"text": "What are the unwanted side effects of sametidine?"
+},
+{
+"start": 500.0,
+"end": 508.0,
+"text": "Although sametidine is no longer used very often as there are more potent H2 antagonists with less side effects"
+},
+{
+"start": 508.0,
+"end": 511.0,
+"text": "you will still be expected to know the side effects"
+},
+{
+"start": 511.0,
+"end": 521.0,
+"text": "Remember when you are discussing side effects of drugs try to go through in a systematic approach starting with the most important side effects"
+},
+{
+"start": 521.0,
+"end": 534.0,
+"text": "Sametidine inhibits hepatic cytochrome P450 and as a result will slow down the metabolism of many commonly used drugs that rely on this enzyme system for their metabolism"
+},
+{
+"start": 534.0,
+"end": 551.0,
+"text": "Examples of drugs whose actions may become prolonged when used in conjunction with sametidine include warfarin, phenytoin, lignicane, propranolol, diazepam and aminophilin"
+},
+{
+"start": 551.0,
+"end": 562.0,
+"text": "Endocrine effects of sametidine include antigenic effects such as gynecomastia, impotence and a reduced sperm count"
+},
+{
+"start": 563.0,
+"end": 571.0,
+"text": "Sametidine also has effects in the central nervous system such as hallucinations, confusion and seizures"
+},
+{
+"start": 571.0,
+"end": 577.0,
+"text": "However these effects are normally only seen when levels are really high"
+},
+{
+"start": 577.0,
+"end": 589.0,
+"text": "If sametidine is infused rapidly intravenously then histamine two receptors in the heart may be blocked causing bradicardia and hypotension"
+},
+{
+"start": 589.0,
+"end": 594.0,
+"text": "What is the role of prostaglandins and gastric acid secretion?"
+},
+{
+"start": 594.0,
+"end": 605.0,
+"text": "Local mediators such as prostaglandin E2 and prostaglandin I2 are released when gastric mucosa is damaged"
+},
+{
+"start": 605.0,
+"end": 616.0,
+"text": "They stimulate the production of a mucous layer that coats the gastric epithelial cells and protects the cells from further damage or auto digestion"
+},
+{
+"start": 616.0,
+"end": 626.0,
+"text": "The prostaglandins also stimulate the production of bicarbonate which helps to neutralize the acidity of the gastric lumen"
+},
+{
+"start": 631.0,
+"end": 639.0,
+"text": "and if you copy it to sell it or distribute it on amongst your friends you'll be breaking the law and could be prosecuted"
+},
+{
+"start": 639.0,
+"end": 642.0,
+"text": "Do we use any prostaglandin analogs?"
+},
+{
+"start": 642.0,
+"end": 649.0,
+"text": "Yes, we use misop prostil in the prevention and treatment of nonsteroidal anti-inflammatory induced ulcers"
+},
+{
+"start": 649.0,
+"end": 660.0,
+"text": "Because misop prostil is a prostaglandin analog it stimulates the secretion of the mucous layer therefore protecting the gastric mucosa"
+},
+{
+"start": 660.0,
+"end": 666.0,
+"text": "Which other drugs do we use that protect the gastric mucosa?"
+},
+{
+"start": 666.0,
+"end": 672.0,
+"text": "We also use a drug called sucral fate that forms a viscous barrier over the stomach lumen"
+},
+{
+"start": 672.0,
+"end": 680.0,
+"text": "It adheres preferentially to ulcerated regions via ionic binding so it protects against further damage"
+},
+{
+"start": 680.0,
+"end": 688.0,
+"text": "It is consequently used in the treatment of pectic ulcer disease and for the prevention of stress ulceration in the critically ill"
+},
+{
+"start": 688.0,
+"end": 692.0,
+"text": "What do you mean by prokinetic drugs?"
+},
+{
+"start": 693.0,
+"end": 700.0,
+"text": "Prokinetic drugs are drugs which stimulate gastric motility by increasing the contraction of the stomach wall"
+},
+{
+"start": 700.0,
+"end": 705.0,
+"text": "and enhancing the emptying of the stomach into the small intestine"
+},
+{
+"start": 705.0,
+"end": 709.0,
+"text": "Why do anesthetists use prokinetic drugs?"
+},
+{
+"start": 709.0,
+"end": 717.0,
+"text": "Anesthetists use prokinetic drugs to speed up gastric motility and to reduce the risk of gastric aspiration"
+},
+{
+"start": 717.0,
+"end": 726.0,
+"text": "They are used in patients who are at risk of aspiration due to gastric stasis often as a result of autonomic neuropathy"
+},
+{
+"start": 726.0,
+"end": 732.0,
+"text": "in patients with diabetes mellitus or in patients who have a hiatus hernia"
+},
+{
+"start": 732.0,
+"end": 736.0,
+"text": "Metochlopramide is one of the most frequently used prokinetics"
+},
+{
+"start": 736.0,
+"end": 745.0,
+"text": "It acts as an antagonist of peripheral dopaminergic receptors and selectively stimulated gastric muscarinic receptors"
+},
+{
+"start": 746.0,
+"end": 753.0,
+"text": "An unwanted side effect of metochlopramide in the young and the elderly are extra pyramidal effects"
+},
+{
+"start": 753.0,
+"end": 759.0,
+"text": "such as achinesia and the oculogiric crisis"
+},
+{
+"start": 759.0,
+"end": 766.0,
+"text": "In the intensive care setting the antibiotic erythromycin is also commonly used as a prokinetic"
+},
+{
+"start": 766.0,
+"end": 770.0,
+"text": "erythromycin is an agonist of the motilin's receptor"
+},
+{
+"start": 770.0,
+"end": 777.0,
+"text": "Motilin is a powerful prokinetic which acts on the motilin receptor in the gastric mucosa"
+},
+{
+"start": 777.0,
+"end": 782.0,
+"text": "This acts via a G protein to produce gastric motility"
+}
+]

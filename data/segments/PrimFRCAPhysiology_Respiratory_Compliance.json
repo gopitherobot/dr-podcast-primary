@@ -1,0 +1,577 @@
+[
+{
+"start": 0.0,
+"end": 7.0,
+"text": "Respiratory compliance and surface tension."
+},
+{
+"start": 7.0,
+"end": 13.0,
+"text": "What is compliance?"
+},
+{
+"start": 13.0,
+"end": 17.0,
+"text": "To answer this question you should draw a pressure volume curve."
+},
+{
+"start": 17.0,
+"end": 23.0,
+"text": "You should practice drawing this curve so you can draw it quickly and easily when answering a question on respiratory compliance."
+},
+{
+"start": 23.0,
+"end": 30.0,
+"text": "Remember to label your axis and draw on an appropriate scale."
+},
+{
+"start": 30.0,
+"end": 34.0,
+"text": "Compliance is the change in volume for a pressure change across the lung."
+},
+{
+"start": 34.0,
+"end": 42.0,
+"text": "Therefore compliance is how easily the lungs expand and it represents the slope of the pressure volume curve."
+},
+{
+"start": 42.0,
+"end": 49.0,
+"text": "The normal expanding pressures of the lung are between minus 5 to minus 10 centimeters of water."
+},
+{
+"start": 49.0,
+"end": 57.0,
+"text": "At these pressures the slope of the pressure volume curve is steep so for a small change in pressure there is a large change in volume."
+},
+{
+"start": 57.0,
+"end": 62.0,
+"text": "Therefore at these pressures the lung is remarkably compliant."
+},
+{
+"start": 62.0,
+"end": 69.0,
+"text": "The compliance of the normal lung is about 200 milliliters per centimeter of water pressure."
+},
+{
+"start": 69.0,
+"end": 78.0,
+"text": "At higher expanding pressures the lung is stiffer and much less compliant as demonstrated by the flatter part of the curve."
+},
+{
+"start": 78.0,
+"end": 87.0,
+"text": "What are the two major components influencing respiratory compliance?"
+},
+{
+"start": 87.0,
+"end": 95.0,
+"text": "The two main components of respiratory compliance are lung compliance and thoracic wall compliance."
+},
+{
+"start": 95.0,
+"end": 107.0,
+"text": "The lung compliance is determined by the elastic recoil properties of the pulmonary connective tissue and the surface tension at the fluid air interface within the alveoli."
+},
+{
+"start": 107.0,
+"end": 113.0,
+"text": "The lungs expand in response to the pressure gradient across its surface."
+},
+{
+"start": 113.0,
+"end": 119.0,
+"text": "This is called the transpulmonary pressure and it is produced by the respiratory muscles."
+},
+{
+"start": 119.0,
+"end": 126.0,
+"text": "Transpulmonary pressure is the difference between alveolar pressure and intraplural pressure."
+},
+{
+"start": 127.0,
+"end": 140.0,
+"text": "Alveolar pressures during quiet ventilation may be approximated to atmospheric pressure so transpulmonary pressure equates to intraplural pressure."
+},
+{
+"start": 140.0,
+"end": 147.0,
+"text": "The lung compliance at FRC is 200 milliliters per centimeter of water."
+},
+{
+"start": 148.0,
+"end": 153.0,
+"text": "At high transmural pressures the lung compliance drops."
+},
+{
+"start": 153.0,
+"end": 160.0,
+"text": "This is because the elastic fibres are fully stretched close to their elastic limit."
+},
+{
+"start": 160.0,
+"end": 168.0,
+"text": "The compliance of the chest wall at FRC is also found to be 200 milliliters per centimeter of water."
+},
+{
+"start": 168.0,
+"end": 178.0,
+"text": "The chest wall compliance may be reduced by diseases such as ankylosing spondylitis where the chest wall becomes virtually rigid."
+},
+{
+"start": 178.0,
+"end": 186.0,
+"text": "In the respiratory system the lungs and thoracic cage work together during inspiration and expiration."
+},
+{
+"start": 186.0,
+"end": 194.0,
+"text": "The respiratory compliance is therefore the combination of the lung and chest wall compliances."
+},
+{
+"start": 194.0,
+"end": 205.0,
+"text": "The reciprocal of the total respiratory compliance is equal to 1 over the lung compliance plus 1 over the chest wall compliance."
+},
+{
+"start": 205.0,
+"end": 215.0,
+"text": "The effect of combining the lung and chest wall compliances gives a pressure volume curve for the overall respiratory system."
+},
+{
+"start": 215.0,
+"end": 228.0,
+"text": "From this curve it can be seen that the FRC compliance of the total respiratory system is less than that of the individual compliances."
+},
+{
+"start": 228.0,
+"end": 233.0,
+"text": "What is the normal intraplural pressure?"
+},
+{
+"start": 234.0,
+"end": 245.0,
+"text": "The intraplural pressure is normally negative due to the lungs natural tendency to collapse inwards and the chest wall's tendency to spring outwards."
+},
+{
+"start": 245.0,
+"end": 261.0,
+"text": "In the erect posture at normal resting volume the intraplural pressure at the apex is 10 centimeters of water and at the base it is minus 2.5 centimeters of water."
+},
+{
+"start": 262.0,
+"end": 266.0,
+"text": "The intraplural pressure becomes more negative during normal ventilation."
+},
+{
+"start": 266.0,
+"end": 276.0,
+"text": "It normally changes by 3 to 4 centimeters of water unless the inspiration is particularly forceful or the airway resistance increases."
+},
+{
+"start": 276.0,
+"end": 285.0,
+"text": "During expiration the intraplural pressure returns to normal unless expiration is forced or resistance is increased."
+},
+{
+"start": 285.0,
+"end": 295.0,
+"text": "During forced expiration the intraplural pressure may even exceed zero and hence airway pressure."
+},
+{
+"start": 295.0,
+"end": 301.0,
+"text": "What is the difference between static and dynamic compliance?"
+},
+{
+"start": 301.0,
+"end": 307.0,
+"text": "It will help your answer to draw a volume pressure curve for both static and dynamic compliance."
+},
+{
+"start": 307.0,
+"end": 312.0,
+"text": "This will help demonstrate the difference between the two."
+},
+{
+"start": 312.0,
+"end": 319.0,
+"text": "Static and dynamic compliance represent two different methods of determining compliance."
+},
+{
+"start": 319.0,
+"end": 327.0,
+"text": "Static compliance is the volume change per unit change in distending pressure when there is no air flow."
+},
+{
+"start": 327.0,
+"end": 341.0,
+"text": "The distending pressure is the transpulmonary pressure which during quiet breathing is equal to the intraplural pressure because alveolar pressure is the same as atmospheric pressure."
+},
+{
+"start": 341.0,
+"end": 346.0,
+"text": "Therefore to determine the compliance we need to know the intraplural pressure."
+},
+{
+"start": 346.0,
+"end": 352.0,
+"text": "We can estimate intraplural pressure by measuring esophageal pressure."
+},
+{
+"start": 352.0,
+"end": 358.0,
+"text": "This is done by asking the subject to swallow a small balloon on the end of a catheter."
+},
+{
+"start": 358.0,
+"end": 367.0,
+"text": "The subject takes a maximal inspiration and then breathes out into a spirometer in steps of 500 milliliters."
+},
+{
+"start": 367.0,
+"end": 374.0,
+"text": "The lungs are given a few seconds to stabilize after each exhalation and then the esophageal pressures are recorded."
+},
+{
+"start": 374.0,
+"end": 380.0,
+"text": "This process is repeated until the patient has breathed out their total lung capacity."
+},
+{
+"start": 380.0,
+"end": 386.0,
+"text": "These measurements can then be used to produce a static pressure volume curve."
+},
+{
+"start": 386.0,
+"end": 392.0,
+"text": "The lung compliance at specific lung volumes may be calculated by the slope of the curve."
+},
+{
+"start": 392.0,
+"end": 405.0,
+"text": "In dynamic compliance the pressure volume curve is plotted continuously throughout the respiratory cycle during spontaneous breathing or mechanical ventilation."
+},
+{
+"start": 405.0,
+"end": 415.0,
+"text": "The pressures recorded in dynamic compliance for a given volume are always higher than those recorded in static compliance."
+},
+{
+"start": 415.0,
+"end": 422.0,
+"text": "And as a consequence the lung compliance found to be lower."
+},
+{
+"start": 422.0,
+"end": 427.0,
+"text": "What factors influence compliance?"
+},
+{
+"start": 427.0,
+"end": 433.0,
+"text": "Remember to always first classify your answer."
+},
+{
+"start": 433.0,
+"end": 438.0,
+"text": "Compliance is influenced by physiological and pathological factors."
+},
+{
+"start": 438.0,
+"end": 444.0,
+"text": "Physiological factors which alter compliance include posture, age and pregnancy."
+},
+{
+"start": 444.0,
+"end": 451.0,
+"text": "The lungs are much more compliant when the patient is upright and it declines when the patient becomes supine."
+},
+{
+"start": 451.0,
+"end": 454.0,
+"text": "Compliance is reduced at the extremes of age."
+},
+{
+"start": 454.0,
+"end": 461.0,
+"text": "In pregnancy the FRC is reduced and in turn the lungs become less compliant."
+},
+{
+"start": 461.0,
+"end": 466.0,
+"text": "Pathological factors can both increase and decrease lung compliance."
+},
+{
+"start": 466.0,
+"end": 474.0,
+"text": "Diseases which decrease the compliance of the lung include pulmonary fibrosis where there is an increase in lung fibrous tissue,"
+},
+{
+"start": 474.0,
+"end": 481.0,
+"text": "acute respiratory distress syndrome and pulmonary edema which prevents the inflation of some alveoli."
+},
+{
+"start": 481.0,
+"end": 492.0,
+"text": "At electasis where greater pressures are required to recruit alveoli and increase pulmonary venous pressure where the lungs become engorged with blood."
+},
+{
+"start": 493.0,
+"end": 504.0,
+"text": "A disease which increases lung compliance is pulmonary emphysema where there is an alteration in the elastic tissue of the lung."
+},
+{
+"start": 517.0,
+"end": 521.0,
+"text": "What is hysteresis?"
+},
+{
+"start": 521.0,
+"end": 533.0,
+"text": "When the pressure volume curve is plotted for both inspiration and expiration the curve does not follow the same trace but instead forms a loop where the return path differs from the first."
+},
+{
+"start": 533.0,
+"end": 536.0,
+"text": "This loop is known as hysteresis."
+},
+{
+"start": 536.0,
+"end": 545.0,
+"text": "Hysteresis describes a process in which a measurement or electrical signal differs according to whether the value is rising or falling."
+},
+{
+"start": 545.0,
+"end": 551.0,
+"text": "Hysteresis normally results from the absorption of energy for example due to friction."
+},
+{
+"start": 551.0,
+"end": 557.0,
+"text": "The area of the loop represents the amount of energy expended or wasted as heat."
+},
+{
+"start": 557.0,
+"end": 566.0,
+"text": "In the lung this lost energy is used as the elastic tissue stretch and then recoil and as airway resistances overcome."
+},
+{
+"start": 567.0,
+"end": 579.0,
+"text": "A factor that reduces this wasted energy and thus improves the efficiency of the breathing cycle is the reduction of alveolar surface tension by surfactant."
+},
+{
+"start": 579.0,
+"end": 585.0,
+"text": "What causes surface tension in the alveoli?"
+},
+{
+"start": 586.0,
+"end": 589.0,
+"text": "The alveoli are lined by a thin layer of fluid."
+},
+{
+"start": 589.0,
+"end": 601.0,
+"text": "This fluid contributes to the surface tension acting on the alveoli because the attractive forces between these water molecules is greater than the attractive forces at the air fluid interface."
+},
+{
+"start": 601.0,
+"end": 608.0,
+"text": "This results in the liquid surface area becoming as small as possible and tending to collapse the alveolus."
+},
+{
+"start": 609.0,
+"end": 613.0,
+"text": "This behavior can be seen when blowing a soap bubble on the end of a tube."
+},
+{
+"start": 613.0,
+"end": 623.0,
+"text": "The liquid molecules in the surface of the bubble have much stronger attractive forces than the force between the liquid and the air at the liquid air interface."
+},
+{
+"start": 623.0,
+"end": 636.0,
+"text": "This means that the surface of the bubble contracts as much as possible which creates a sphere that has the smallest surface area for a given volume of air and generates a pressure within the bubble."
+},
+{
+"start": 638.0,
+"end": 644.0,
+"text": "How can you predict the pressure inside a bubble or alveoli?"
+},
+{
+"start": 644.0,
+"end": 649.0,
+"text": "With this question they are testing your knowledge and understanding of Laplace law."
+},
+{
+"start": 649.0,
+"end": 657.0,
+"text": "First state Laplace's law and then explain how this equates to the lung."
+},
+{
+"start": 657.0,
+"end": 667.0,
+"text": "Laplace's law states that the pressure in a bubble or alveoli is proportional to four times the surface tension divided by the radius of the bubble."
+},
+{
+"start": 667.0,
+"end": 677.0,
+"text": "Therefore P equals four T over R. This means that internal pressure is proportional to one over the radius."
+},
+{
+"start": 677.0,
+"end": 685.0,
+"text": "From this law it can be seen that an alveolus with a small radius will have a greater pressure inside it than a larger alveolus."
+},
+{
+"start": 685.0,
+"end": 689.0,
+"text": "Now imagine these alveoli are connected together."
+},
+{
+"start": 689.0,
+"end": 696.0,
+"text": "Because the smaller alveolus has a higher pressure inside it it will tend to collapse into the larger alveolus."
+},
+{
+"start": 696.0,
+"end": 709.0,
+"text": "In addition the inward force created by the surface tension will also tend to suck fluid into the alveoli. This is called transudation."
+},
+{
+"start": 709.0,
+"end": 714.0,
+"text": "How are these problems minimised in the lung?"
+},
+{
+"start": 714.0,
+"end": 721.0,
+"text": "In the lung the problems of surface tension are overcome by the production of surfactant by type 2 numerocytes."
+},
+{
+"start": 721.0,
+"end": 735.0,
+"text": "Surfactant is a mixture of phospholipids of which dipalmitol phosphatyl dicholine often abbreviated to DPPC is the most important constituent."
+},
+{
+"start": 735.0,
+"end": 744.0,
+"text": "The molecules of DPPC are hydrophobic at one end and hydrophilic at the other end."
+},
+{
+"start": 744.0,
+"end": 750.0,
+"text": "As a result they align themselves over the surface of the liquid which lines the alveoli."
+},
+{
+"start": 750.0,
+"end": 759.0,
+"text": "Their intermolecular repulsive forces oppose the normal attractive forces between the liquid molecules so reducing the surface tension."
+},
+{
+"start": 759.0,
+"end": 768.0,
+"text": "If the alveolus shrink then the molecules of surfactant become closer together and consequently repel each other more."
+},
+{
+"start": 768.0,
+"end": 775.0,
+"text": "This further reduces the surface tension and helps prevent the alveoli from collapsing."
+},
+{
+"start": 776.0,
+"end": 781.0,
+"text": "What's the physiological advantages of surfactant?"
+},
+{
+"start": 782.0,
+"end": 793.0,
+"text": "Surfactant lowers the surface tension in the alveoli and as a result increases the compliance of the lung and reduces the work we cried to expand the lung with each breath."
+},
+{
+"start": 793.0,
+"end": 798.0,
+"text": "Surfactant also increases the stability of the alveoli."
+},
+{
+"start": 798.0,
+"end": 805.0,
+"text": "We have already mentioned that the pressure generated by the surface forces of the alveoli is inversely proportional to the radius."
+},
+{
+"start": 805.0,
+"end": 813.0,
+"text": "So, if the surface tensions are the same then the pressure in the small alveoli is greater than the pressure in the large alveoli."
+},
+{
+"start": 813.0,
+"end": 823.0,
+"text": "However, if surfactant is present the surface tension in a small alveoli is much smaller than the surface tension in the large alveoli."
+},
+{
+"start": 823.0,
+"end": 834.0,
+"text": "This reduces the tendency for the small alveoli to empty into the large alveoli and overall the alveoli are more stable."
+},
+{
+"start": 834.0,
+"end": 841.0,
+"text": "Surfactant also prevents the transudation of fluid into the alveoli from the surrounding capillaries."
+},
+{
+"start": 841.0,
+"end": 852.0,
+"text": "We previously mentioned how the surface tension forces in the alveoli not only tend to collapse the alveoli but also tend to suck fluid into the alveoli spaces from the capillaries."
+},
+{
+"start": 852.0,
+"end": 862.0,
+"text": "Surfactant reduces these surface tension forces and therefore helps to keep the alveoli dry."
+},
+{
+"start": 862.0,
+"end": 868.0,
+"text": "What are the consequences of the loss of surfactant?"
+},
+{
+"start": 868.0,
+"end": 873.0,
+"text": "Base your answer to this question on the three functions of surfactants that you have already mentioned."
+},
+{
+"start": 873.0,
+"end": 880.0,
+"text": "It is also worth mentioning infant respiratory distress syndrome in your answer."
+},
+{
+"start": 880.0,
+"end": 892.0,
+"text": "Without surfactant your lungs would be non-compliant with areas of atelectasis and a tendency to pulmonary edema because the alveoli will become filled with transudate."
+},
+{
+"start": 892.0,
+"end": 898.0,
+"text": "These are the pathophysiological features of infant respiratory distress syndrome."
+},
+{
+"start": 898.0,
+"end": 907.0,
+"text": "Infant respiratory distress syndrome is a syndrome which occurs when babies are born prematurely before adequate levels of surfactant are produced."
+},
+{
+"start": 908.0,
+"end": 917.0,
+"text": "Ideally this condition is prevented by giving maternal steroids prior to delivery which induces the production of fetal surfactant."
+},
+{
+"start": 917.0,
+"end": 926.0,
+"text": "However this is not always achievable and it is now possible to treat these infants by instilling synthesized surfactant into their lungs."
+}
+]

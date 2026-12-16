@@ -36,13 +36,11 @@ The Primary FRCA oral exam is a clinical viva — examiners ask questions and ca
 
 ## How to Use
 
-1. Clone this repository
-2. Add your own MP3 audio files to the root directory (filenames must match the transcript JSON files in `transcripts/`)
-3. Open `players/index.html` in any browser
+1. Open the live site: https://gopitherobot.github.io/dr-podcast-primary/players/ (or clone and open `players/index.html`)
 4. Click a topic → the interactive player opens
 5. Press play — the transcript follows along automatically
 
-> **Note:** MP3 audio files are not included in this repository (too large). The transcripts and HTML players are fully included.
+> The MP3 audio files are included at the repository root.
 
 ## Project Structure
 
@@ -55,7 +53,7 @@ The Primary FRCA oral exam is a clinical viva — examiners ask questions and ca
 │   └── *.txt                       ← Plain text transcripts
 ├── transcribe_all.py               ← Whisper transcription script
 ├── generate_interactive_players.py ← First-pass player generator
-├── regenerate_qa_players.py        ← Q&A layout generator (run this to rebuild)
+├── regenerate_qa_players.py        ← old v1 generator (superseded by tools/build.py)
 └── Primary FRCA_Complete_Revision_Guide.pdf
 ```
 
@@ -79,3 +77,29 @@ python transcribe_all.py
 - **Transcription:** [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (OpenAI Whisper, base.en model)
 - **Players:** Pure HTML/CSS/JS — no dependencies, works offline
 - **Audio sync:** HTML5 `<audio>` `timeupdate` event with `data-start`/`data-end` attributes
+
+## Player features (v2)
+
+- **Viva Q&A layout**: the transcript is split into examiner questions and candidate answers at sentence level. Click any sentence to jump the audio there.
+- **Revision notes tab** and a **downloadable PDF** per topic (notes + complete transcript), where notes exist.
+- **Resume** where you stopped, a **listened ✓** on each topic, and progress per category on the index page.
+- **Speed** 0.75–2×, **±15 s** skip, **autoplay next topic**, previous/next links.
+- **Lock-screen and headphone controls** (Media Session).
+- **Auto-scroll toggle**: auto-scroll also pauses for 8 s whenever you scroll yourself.
+- **Practice mode**: blurs the answers so you can answer out loud first.
+- **Keyboard**: Space play/pause · ←/→ 5 s (Shift 30 s) · [ ] speed · / search · n/p next/previous topic.
+
+Progress is stored in your browser only (localStorage).
+
+## Rebuilding
+
+```
+python3 tools/build.py          # rebuild all player pages + index
+python3 tools/build.py --pdf    # also render pdf/<slug>.pdf (needs pandoc + Chrome/Chromium)
+```
+
+- `data/topics.json`: topic list (slug, audio file, category, title)
+- `data/segments/<slug>.json`: timed Whisper segments
+- `notes/<slug>.md`: revision notes (Markdown)
+- `tools/corrections.py`: fixes for Whisper mis-hearings of medical terms
+- `tools/recut.py`: sentence timing + examiner-question detection

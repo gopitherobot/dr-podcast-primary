@@ -1,0 +1,722 @@
+[
+{
+"start": 0.0,
+"end": 10.0,
+"text": "Lasers and diaphragmy. What does laser stand for?"
+},
+{
+"start": 10.0,
+"end": 18.0,
+"text": "Laser stands for Light Amplification and Stimulated Emission of Radiation."
+},
+{
+"start": 18.0,
+"end": 21.0,
+"text": "How do lasers work?"
+},
+{
+"start": 21.0,
+"end": 27.0,
+"text": "A basic diagram may help you keep your answer concise and clear."
+},
+{
+"start": 27.0,
+"end": 40.0,
+"text": "Lasers have three basic components. An excitation energy source, such as a flash lamp, a continuous light source, a diode or another laser."
+},
+{
+"start": 40.0,
+"end": 49.0,
+"text": "A LASING medium, which could be gas, liquid or solid, and an optical resonator and outlet coupler."
+},
+{
+"start": 49.0,
+"end": 56.0,
+"text": "The LASING medium gives the laser its name, for example a carbon dioxide laser."
+},
+{
+"start": 56.0,
+"end": 64.0,
+"text": "The medium contains unexcited molecules, otherwise known as molecules in their ground state."
+},
+{
+"start": 64.0,
+"end": 69.0,
+"text": "The excitation energy source is used to excite these molecules."
+},
+{
+"start": 69.0,
+"end": 79.0,
+"text": "Some of the excited molecules then spontaneously decay back to their ground state and thereby release a photon in a random direction."
+},
+{
+"start": 79.0,
+"end": 82.0,
+"text": "This is known as a random emission."
+},
+{
+"start": 82.0,
+"end": 91.0,
+"text": "The photon is reflected within the optical resonator back into the LASING medium, where it may collide with another excited atom."
+},
+{
+"start": 91.0,
+"end": 99.0,
+"text": "Such a collision causes the excited atom to decay back to its ground state, releasing two photons."
+},
+{
+"start": 99.0,
+"end": 109.0,
+"text": "These two photons are then parallel, in step with each other or coherent and of the same wavelength or monochromatic."
+},
+{
+"start": 109.0,
+"end": 118.0,
+"text": "This process, emitting parallel, coherent, monochromatic light energy, is known as stimulated emission."
+},
+{
+"start": 118.0,
+"end": 127.0,
+"text": "When the LASING medium contains molecules mostly in their excited state, a cascade occurs leading to amplification of light energy."
+},
+{
+"start": 128.0,
+"end": 140.0,
+"text": "The laser energy is then delivered to a target area by a delivery system, such as a glass fiber, a fiber optic cable or metal tubing containing mirrors to reflect the light."
+},
+{
+"start": 140.0,
+"end": 148.0,
+"text": "When the light energy strikes the tissues, it is reflected, scattered and transmitted to deeper tissues or absorbed."
+},
+{
+"start": 148.0,
+"end": 154.0,
+"text": "It is when absorbed light is converted to heat that a clinical effect is produced."
+},
+{
+"start": 154.0,
+"end": 162.0,
+"text": "Different tissue types absorb light of different wavelengths, which is determined by their chemical structure."
+},
+{
+"start": 162.0,
+"end": 172.0,
+"text": "Therefore lasers at particular wavelengths will target specific tissues, and it is the wavelengths that define lasers."
+},
+{
+"start": 172.0,
+"end": 177.0,
+"text": "What different types of lasers do you know?"
+},
+{
+"start": 177.0,
+"end": 182.0,
+"text": "Learn some common examples, their wavelengths and uses."
+},
+{
+"start": 182.0,
+"end": 185.0,
+"text": "The carbon dioxide laser."
+},
+{
+"start": 185.0,
+"end": 196.0,
+"text": "This has a long wavelength of 10,600 nanometers, which is in the far infrared spectrum and is preferentially absorbed by water."
+},
+{
+"start": 196.0,
+"end": 202.0,
+"text": "It penetrates to a shallow depth so tissue damage can be observed."
+},
+{
+"start": 202.0,
+"end": 211.0,
+"text": "An example of its use would be in resecting tumours of the airway, as it is as effective as a scalpel and achieves hemostasis."
+},
+{
+"start": 211.0,
+"end": 217.0,
+"text": "The ND, YAG, neodymium, atrium, aluminium, garnet laser."
+},
+{
+"start": 217.0,
+"end": 227.0,
+"text": "This has a wavelength of 1064 or 1320 nanometers, which is in the near infrared spectrum."
+},
+{
+"start": 227.0,
+"end": 234.0,
+"text": "It has good tissue penetration and is transmitted through clear fluids and absorbed by dark matter."
+},
+{
+"start": 234.0,
+"end": 245.0,
+"text": "It is therefore good for use in cutting and coagulation of tissues, in vascular malformations and ophthalmic surgery, and for black tattoo removal."
+},
+{
+"start": 245.0,
+"end": 248.0,
+"text": "The pulsed dye laser."
+},
+{
+"start": 248.0,
+"end": 254.0,
+"text": "This has a wavelength of 577 to 585 nanometers."
+},
+{
+"start": 254.0,
+"end": 265.0,
+"text": "This targets red blood cells and is therefore useful for treating port wine skin lesions, while causing minimal scarring to the dermis where the energy is dissipated."
+},
+{
+"start": 265.0,
+"end": 268.0,
+"text": "The argon laser."
+},
+{
+"start": 268.0,
+"end": 279.0,
+"text": "This has a wavelength of 488 and 514 nanometers, which is in the blue green spectrum. It is used in retinal surgery."
+},
+{
+"start": 279.0,
+"end": 288.0,
+"text": "There are many other types of lasers, such as the er, YAG, HO YAG, Ruby and KTP lasers."
+},
+{
+"start": 288.0,
+"end": 293.0,
+"text": "What are the risks of using lasers?"
+},
+{
+"start": 293.0,
+"end": 298.0,
+"text": "There are general risks and specific anesthetic risks."
+},
+{
+"start": 298.0,
+"end": 308.0,
+"text": "The general risks are electrocution or burns from power supplies, burns to skin, clothes or other objects and eye injury."
+},
+{
+"start": 308.0,
+"end": 324.0,
+"text": "The parallel output beam of most lasers is focused using a lens. This results in a high power density at the point of focus, but provides a safety mechanism as the beam diverges beyond this point, so reducing the power density."
+},
+{
+"start": 324.0,
+"end": 336.0,
+"text": "The lens of the eye can refocus stray light onto the retina, resulting in painless retinal burns, which leave a permanent blind spot in the visual field."
+},
+{
+"start": 336.0,
+"end": 346.0,
+"text": "The specific anesthetic risks are in upper airway surgery, when the tracheal tube can be ignited and an airway fire in shoes."
+},
+{
+"start": 346.0,
+"end": 352.0,
+"text": "What safety precautions should be taken when using lasers?"
+},
+{
+"start": 352.0,
+"end": 363.0,
+"text": "A designated laser safety officer should be present at all times when lasers are in use, and an illuminating sign should be displayed outside the theatre."
+},
+{
+"start": 363.0,
+"end": 367.0,
+"text": "Eye protection must be worn when lasers are in use."
+},
+{
+"start": 367.0,
+"end": 375.0,
+"text": "Different wavelengths require different types of protection, so goggles must be appropriate for the wavelength of the laser in use."
+},
+{
+"start": 375.0,
+"end": 379.0,
+"text": "Side shields should be present on the goggles."
+},
+{
+"start": 379.0,
+"end": 384.0,
+"text": "The patient's eyes must also be appropriately protected."
+},
+{
+"start": 384.0,
+"end": 394.0,
+"text": "The patient's skin should be covered with non-combustible drapes, and tissue adjacent to the site of surgery should be protected with damp swabs."
+},
+{
+"start": 394.0,
+"end": 397.0,
+"text": "Skin preps should be non-flammable."
+},
+{
+"start": 397.0,
+"end": 406.0,
+"text": "Medical instruments used alongside lasers should have matte rather than shiny surfaces to reduce the risks of reflection."
+},
+{
+"start": 407.0,
+"end": 418.0,
+"text": "Nitrous oxide and oxygen support combustion, so inspired oxygen concentrations of less than 30% are recommended, in either nitrogen or helium."
+},
+{
+"start": 418.0,
+"end": 428.0,
+"text": "Plastic and rubber materials can be ignited by laser, so special laser-resistant endotracheal tubes made of flexible stainless steel are available."
+},
+{
+"start": 428.0,
+"end": 432.0,
+"text": "These have twin cuffs that are filled with saline, not air."
+},
+{
+"start": 432.0,
+"end": 437.0,
+"text": "Methylene blue can be added to the saline, so puncture is obvious."
+},
+{
+"start": 437.0,
+"end": 441.0,
+"text": "How does diaphragmy work?"
+},
+{
+"start": 441.0,
+"end": 446.0,
+"text": "Define and classify, then go on to answer the question."
+},
+{
+"start": 446.0,
+"end": 454.0,
+"text": "Diaphragmy is a piece of electro-surgical equipment used to cut, destroy and coagulate tissues during surgery."
+},
+{
+"start": 454.0,
+"end": 459.0,
+"text": "It has two forms, monopolar and bipolar diaphragmy."
+},
+{
+"start": 459.0,
+"end": 470.0,
+"text": "They both work on the principle of passing an electrical current through tissues, and the heating effect causes the cutting or coagulation required."
+},
+{
+"start": 470.0,
+"end": 478.0,
+"text": "Can you explain the basic electrical principles behind this, and why patients are not electrocuted by diaphragmy?"
+},
+{
+"start": 478.0,
+"end": 483.0,
+"text": "When a voltage is applied across a conductor, a current flows."
+},
+{
+"start": 483.0,
+"end": 492.0,
+"text": "In the use of diaphragmy, a voltage is supplied via electrodes across the body, which becomes part of the circuit and current flows through it."
+},
+{
+"start": 492.0,
+"end": 500.0,
+"text": "This current either heats or causes other physiological effects, which depend on the frequency of the driving voltage."
+},
+{
+"start": 500.0,
+"end": 511.0,
+"text": "Direct current or low frequency alternating current, such as the UK main supply, which is at 50 Hz, have effects proportional to the size of the current."
+},
+{
+"start": 511.0,
+"end": 521.0,
+"text": "For example, low currents cause tingling and pain, and high currents cause muscle stimulation and ventricular fibrillation."
+},
+{
+"start": 521.0,
+"end": 527.0,
+"text": "High frequency voltages have increased heating effects and decreased stimulation."
+},
+{
+"start": 527.0,
+"end": 537.0,
+"text": "Frequencies above 100 kHz have entirely heating properties and no stimulation, and this effect in the body is called diaphragmy."
+},
+{
+"start": 537.0,
+"end": 544.0,
+"text": "For surgical diaphragmy, an alternating current with frequencies of 0.5 to 1 MHz are used."
+},
+{
+"start": 544.0,
+"end": 552.0,
+"text": "There are no physiological effects on skeletal and cardiac muscle at such high frequencies, and electrocution doesn't occur."
+},
+{
+"start": 552.0,
+"end": 560.0,
+"text": "How the heating effect is used depends on the electrodes and the current density."
+},
+{
+"start": 560.0,
+"end": 566.0,
+"text": "Define current density and explain why it is important in diaphragmy."
+},
+{
+"start": 566.0,
+"end": 570.0,
+"text": "The current density is the current per unit area."
+},
+{
+"start": 570.0,
+"end": 582.0,
+"text": "If the current flows in a large material, the heating effect will be minimal or absent, but if the same current flows in a small material, the heating effect will be large."
+},
+{
+"start": 582.0,
+"end": 590.0,
+"text": "In other words, the resistance of the material is proportional to its size, so small material has a large resistance."
+},
+{
+"start": 590.0,
+"end": 601.0,
+"text": "The heating power is the product of current squared and resistance, which shows for the same current material with a high resistance will have a greater heating power."
+},
+{
+"start": 601.0,
+"end": 614.0,
+"text": "In surgical diaphragmy, when one or both electrodes are very small pointed surgical instruments, they will have a high current density, so can be used to cut or coagulate tissue accurately."
+},
+{
+"start": 615.0,
+"end": 625.0,
+"text": "This is an active or live electrode, and may have a heating power of up to 200 watts, with a current density of 10 amps per centimetre squared."
+},
+{
+"start": 625.0,
+"end": 638.0,
+"text": "In monopolar diaphragmy, there is one live electrode, and the other is a neutral plate which has a much larger surface area, and therefore lower current density, so no heating occurs."
+},
+{
+"start": 648.0,
+"end": 653.0,
+"text": "What's the different electrode systems?"
+},
+{
+"start": 653.0,
+"end": 657.0,
+"text": "There are monopolar and bipolar diaphragmy systems."
+},
+{
+"start": 658.0,
+"end": 666.0,
+"text": "Monopolar diaphragmy has two connections to the patient, an active cutting or coagulation electrode, and a neutral plate."
+},
+{
+"start": 666.0,
+"end": 674.0,
+"text": "Current passes through both, but the current density at the active electrode is very high, and so high temperatures are generated."
+},
+{
+"start": 674.0,
+"end": 682.0,
+"text": "At the neutral plate, the current density is dispersed over a larger area, and so heating doesn't occur."
+},
+{
+"start": 682.0,
+"end": 685.0,
+"text": "The patient forms a major part of the circuit."
+},
+{
+"start": 685.0,
+"end": 692.0,
+"text": "The neutral plate, and therefore the patient, are kept at earth potential, reducing the risk of stray capacitance."
+},
+{
+"start": 692.0,
+"end": 699.0,
+"text": "However, modern diaphragmy machines incorporate isolating capacitors to reduce this problem."
+},
+{
+"start": 699.0,
+"end": 706.0,
+"text": "A floating or earth free circuit can also be used to prevent this problem."
+},
+{
+"start": 706.0,
+"end": 712.0,
+"text": "Bipolar diaphragmy consists of two small electrodes, both with high current densities,"
+},
+{
+"start": 712.0,
+"end": 716.0,
+"text": "and the body does not form a major part of the circuit."
+},
+{
+"start": 716.0,
+"end": 721.0,
+"text": "The electrodes are normally incorporated in a pair of forceps."
+},
+{
+"start": 721.0,
+"end": 727.0,
+"text": "This type of diaphragmy has good coagulation properties, but not such good cutting ability,"
+},
+{
+"start": 727.0,
+"end": 732.0,
+"text": "and low power is used, which limits its coagulation abilities to small vessels."
+},
+{
+"start": 732.0,
+"end": 736.0,
+"text": "The circuit is not earth."
+},
+{
+"start": 736.0,
+"end": 741.0,
+"text": "Explain the different effects of diaphragmy and how these are achieved."
+},
+{
+"start": 741.0,
+"end": 747.0,
+"text": "Diaphragmy can be used for its cutting or coagulation effect."
+},
+{
+"start": 747.0,
+"end": 754.0,
+"text": "Cutting is achieved by a fine arc between a very small active electrode and the tissues."
+},
+{
+"start": 754.0,
+"end": 758.0,
+"text": "It produces a rapid heating of the tissues over a small area."
+},
+{
+"start": 758.0,
+"end": 764.0,
+"text": "The waveform for cutting diaphragmy is a continuous high frequency sine wave"
+},
+{
+"start": 764.0,
+"end": 773.0,
+"text": "at a voltage of 250 to 3000 volts and a frequency typically around 0.5 megahertz."
+},
+{
+"start": 773.0,
+"end": 777.0,
+"text": "Diagrams of different waveforms would help to illustrate your answer."
+},
+{
+"start": 777.0,
+"end": 784.0,
+"text": "Learn the diagrams for the cutting, coagulation and blending modes of diaphragmy."
+},
+{
+"start": 785.0,
+"end": 789.0,
+"text": "Coagulation is achieved by spray and desiccation."
+},
+{
+"start": 789.0,
+"end": 796.0,
+"text": "Spray coagulation results from arcing from the electrode tip, charring surrounding tissues."
+},
+{
+"start": 796.0,
+"end": 799.0,
+"text": "Usually the electrode is a spatula or a ball."
+},
+{
+"start": 799.0,
+"end": 805.0,
+"text": "Higher voltages are required to produce arcing between a blunt electrode and the tissues."
+},
+{
+"start": 805.0,
+"end": 808.0,
+"text": "Vultages of up to 9 kilovolts are used."
+},
+{
+"start": 808.0,
+"end": 812.0,
+"text": "Damped or pulsed waveforms are used for coagulation."
+},
+{
+"start": 812.0,
+"end": 816.0,
+"text": "Typically at frequencies of 1 to 1.5 megahertz."
+},
+{
+"start": 816.0,
+"end": 822.0,
+"text": "The waveform can be active for as little as 6% of the complete cycle."
+},
+{
+"start": 822.0,
+"end": 831.0,
+"text": "Desiccation or contact coagulation in which the tissues are heated by contact between the active electrode and the tissues."
+},
+{
+"start": 831.0,
+"end": 838.0,
+"text": "Tissue temperature increases and intracellular water evaporates and tissues become dried out."
+},
+{
+"start": 839.0,
+"end": 844.0,
+"text": "Waveform isn't critical and lower voltages and heating power is used."
+},
+{
+"start": 845.0,
+"end": 851.0,
+"text": "Blended modes of diaphragmy are used to provide a mixture of cutting and coagulation."
+},
+{
+"start": 851.0,
+"end": 861.0,
+"text": "The waves can be pulsed 50% on and 50% off or 25% on and 75% off or other combinations."
+},
+{
+"start": 861.0,
+"end": 867.0,
+"text": "Less active waveforms result in better coagulation, the more active the better cutting."
+},
+{
+"start": 869.0,
+"end": 872.0,
+"text": "What's the potential hazards of diaphragmy?"
+},
+{
+"start": 873.0,
+"end": 876.0,
+"text": "Start your answer by classifying the hazards."
+},
+{
+"start": 878.0,
+"end": 887.0,
+"text": "There are electrical problems, problems of diathermy interference and problems with diathermy smoke and tissue damage."
+},
+{
+"start": 888.0,
+"end": 897.0,
+"text": "Old diathermy machines used to have the neutral plate at earth potential, but earthing the patient is not advisable for electrical safety reasons."
+},
+{
+"start": 898.0,
+"end": 907.0,
+"text": "Modern diathermy machines have circuits that are completely isolated by either an isolating capacitor or they have floating circuits."
+},
+{
+"start": 907.0,
+"end": 916.0,
+"text": "There is still a problem of stray capacitance, which is when small currents may pass between two parallel plates of a capacitor at higher frequencies,"
+},
+{
+"start": 916.0,
+"end": 920.0,
+"text": "and stray circuits form causing burns."
+},
+{
+"start": 920.0,
+"end": 926.0,
+"text": "This will occur if there is a poor connection with a neutral plate and the current takes the easiest route."
+},
+{
+"start": 926.0,
+"end": 935.0,
+"text": "Burns may also occur when the neutral plate has a poor connection with the patient, so increasing current density at the points of contact."
+},
+{
+"start": 935.0,
+"end": 944.0,
+"text": "The neutral plate must therefore be securely attached and no other objects should be touching the patient when diathermy is in use."
+},
+{
+"start": 945.0,
+"end": 953.0,
+"text": "Lower frequencies also help to reduce this, so 500 kHz is now used instead of up to 2 MHz."
+},
+{
+"start": 954.0,
+"end": 961.0,
+"text": "Radio waves are used in diathermy, so sensitive monitors can receive such signals and interference occurs."
+},
+{
+"start": 961.0,
+"end": 969.0,
+"text": "Interference can also occur with cardiac pacemaker function, so the neutral plate should be positioned far away from the pacemaker,"
+},
+{
+"start": 969.0,
+"end": 974.0,
+"text": "or only short bursts of monopolar diathermy used."
+},
+{
+"start": 974.0,
+"end": 982.0,
+"text": "Diathermy smoke has become a major pollutant of the operating theatre environment, causing potential hazard to health."
+},
+{
+"start": 982.0,
+"end": 991.0,
+"text": "It has been shown to cause inflammatory changes to the respiratory tract, and may contain viable cells resulting in dissemination of disease."
+},
+{
+"start": 991.0,
+"end": 997.0,
+"text": "Surgical masks are not adequate protection, so suctioning devices are recommended."
+},
+{
+"start": 997.0,
+"end": 1005.0,
+"text": "Diathermy should not be used on delicate end arteries, or it can lead to ischemia and infarction."
+},
+{
+"start": 1005.0,
+"end": 1009.0,
+"text": "How can diathermy interference be avoided?"
+},
+{
+"start": 1010.0,
+"end": 1018.0,
+"text": "Interference can be avoided by positioning monitors as far away from diathermy as possible, and by the use of electrical filters."
+},
+{
+"start": 1018.0,
+"end": 1029.0,
+"text": "Patient monitoring leads are covered by a sheath of woven metal which is earthed, so interference currents are induced in this filter, and not the signal leads."
+},
+{
+"start": 1030.0,
+"end": 1033.0,
+"text": "What is the signal-to-noise ratio?"
+},
+{
+"start": 1034.0,
+"end": 1042.0,
+"text": "Interference in electrical waveforms from capacitance and inductance effect from other sources is known as noise."
+},
+{
+"start": 1042.0,
+"end": 1051.0,
+"text": "The signal-to-noise ratio is a way of measuring whether the noise is a practical problem, as it relates the magnitude of the noise to that of the signal."
+},
+{
+"start": 1051.0,
+"end": 1057.0,
+"text": "A low signal-to-noise ratio may present a problem in distortion of the signal."
+},
+{
+"start": 1058.0,
+"end": 1065.0,
+"text": "Amplification of the waveform will not improve things, as the signal and noise will be amplified by the same factor."
+},
+{
+"start": 1065.0,
+"end": 1075.0,
+"text": "Elimination of the source of the noise, differential amplifiers, or electronic filters can be used in such circumstances to improve the signal-to-noise ratio."
+}
+]

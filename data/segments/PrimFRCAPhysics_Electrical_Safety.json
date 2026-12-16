@@ -1,0 +1,912 @@
+[
+{
+"start": 0.0,
+"end": 11.2,
+"text": "In this topic, you will be asked about the electrical risks to patients and how they"
+},
+{
+"start": 11.2,
+"end": 17.0,
+"text": "are minimised. But as a prelude to this discussion, you may be asked to define some basic electrical"
+},
+{
+"start": 17.0,
+"end": 19.8,
+"text": "terms."
+},
+{
+"start": 19.8,
+"end": 23.92,
+"text": "What is electrical current?"
+},
+{
+"start": 23.92,
+"end": 29.12,
+"text": "Electrical current is the flow of electrons through a conductor, past a given point per"
+},
+{
+"start": 29.12,
+"end": 34.72,
+"text": "unit time. It is measured in amperes."
+},
+{
+"start": 34.72,
+"end": 38.24,
+"text": "What is resistance?"
+},
+{
+"start": 38.24,
+"end": 44.96,
+"text": "This is the opposition to a flow of direct current along a conductor. It is not frequency"
+},
+{
+"start": 44.96,
+"end": 50.04,
+"text": "dependent and is measured in ohms."
+},
+{
+"start": 50.04,
+"end": 53.8,
+"text": "Can you define ohms law?"
+},
+{
+"start": 53.8,
+"end": 61.08,
+"text": "Ohms law states that the current I, flowing through a resistance R, is proportional to"
+},
+{
+"start": 61.08,
+"end": 70.64,
+"text": "the potential difference V across it. So V equals I times R."
+},
+{
+"start": 70.64,
+"end": 74.0,
+"text": "What is impedance?"
+},
+{
+"start": 74.0,
+"end": 79.68,
+"text": "The impedance is an equivalent concept to resistance and is the opposition to current"
+},
+{
+"start": 79.68,
+"end": 86.72,
+"text": "flow in an alternating current circuit. Unlike resistance, impedance does vary with the"
+},
+{
+"start": 86.72,
+"end": 95.16,
+"text": "frequency of the current. Conductors have low impedance and insulators have high impedance."
+},
+{
+"start": 95.16,
+"end": 102.12,
+"text": "High frequency alternating current passes more easily through capacitors, whereas low frequency"
+},
+{
+"start": 102.12,
+"end": 109.92,
+"text": "current passes more easily through inductors. Impedance is measured like resistance in"
+},
+{
+"start": 109.92,
+"end": 114.4,
+"text": "ohms but has the symbol Z."
+},
+{
+"start": 114.4,
+"end": 120.08,
+"text": "What are sources of electrical interference in biological signals?"
+},
+{
+"start": 120.08,
+"end": 126.76,
+"text": "Think of this in terms of external i.e. AC mains current and internal causes i.e. skeletal"
+},
+{
+"start": 126.76,
+"end": 133.44,
+"text": "muscle action potentials caused by the moving or shivering of the patient."
+},
+{
+"start": 133.44,
+"end": 140.28,
+"text": "Electrical interference can be due to external or patient causes. Interference from external"
+},
+{
+"start": 140.28,
+"end": 147.84,
+"text": "causes is mainly due to the AC mains current, which may be responsible for capacitive coupling."
+},
+{
+"start": 147.84,
+"end": 153.92,
+"text": "This occurs when a live conductor lying close to the patient forms one plate and the patient"
+},
+{
+"start": 153.92,
+"end": 161.16,
+"text": "forms the other plate. The circuit is completed because both plates are connected to Earth."
+},
+{
+"start": 161.16,
+"end": 166.84,
+"text": "The alternating positive and negative current in the live lead causes a similarly alternating"
+},
+{
+"start": 166.84,
+"end": 173.4,
+"text": "charge on the other plate, which is seen as a 50 Hz signal on the recording electrodes,"
+},
+{
+"start": 173.4,
+"end": 180.4,
+"text": "for example the ECG. This can be resolved by either increasing the distance between the patient"
+},
+{
+"start": 180.4,
+"end": 186.04,
+"text": "and the live conductor, or by shielding the two plates of the capacitor with an Earth"
+},
+{
+"start": 186.04,
+"end": 193.24,
+"text": "screen. This reduces the effect of the capacitive coupling by discharging the charge from the"
+},
+{
+"start": 193.24,
+"end": 201.04,
+"text": "live plate to Earth. Electrode leads are screened by having a wire mesh covering which is connected"
+},
+{
+"start": 201.04,
+"end": 207.88,
+"text": "to Earth, so interference currents are induced here and not in the signal leads."
+},
+{
+"start": 207.88,
+"end": 214.12,
+"text": "One method of removing this interference is to use a differential operational amplifier."
+},
+{
+"start": 214.12,
+"end": 221.32,
+"text": "A differential amplifier has two inputs. One of these input signals is inverted and therefore"
+},
+{
+"start": 221.32,
+"end": 227.6,
+"text": "when the two inputs are added together the signal common to both inputs is eliminated."
+},
+{
+"start": 227.6,
+"end": 235.04,
+"text": "This is termed common mode rejection. Interference from patient causes is due to the presence"
+},
+{
+"start": 235.04,
+"end": 241.84,
+"text": "of other electrical activity. The most common reason for this is skeletal muscle activity,"
+},
+{
+"start": 241.84,
+"end": 247.72,
+"text": "for example caused by movement or shivering. It is important to try to maximise the signal"
+},
+{
+"start": 247.72,
+"end": 254.36,
+"text": "that is measured by reducing movement and keeping the patient warm."
+},
+{
+"start": 254.36,
+"end": 259.4,
+"text": "What mechanisms are there for electrical safety in theatre?"
+},
+{
+"start": 259.4,
+"end": 265.0,
+"text": "Classify this answer in terms of those involving the main supply and those involving the patient."
+},
+{
+"start": 265.0,
+"end": 274.48,
+"text": "Those involving the main supply include isolation transformers. These can supply all outlets"
+},
+{
+"start": 274.48,
+"end": 281.24,
+"text": "of a theatre suite and can be used in individual pieces of equipment. The theory is that patients"
+},
+{
+"start": 281.24,
+"end": 289.88,
+"text": "are not directly connected to Earth via electrodes, e.g. in ECG and plates, for example in diothermy,"
+},
+{
+"start": 289.88,
+"end": 295.32,
+"text": "but via transformers within each piece of equipment. Current can not therefore reach"
+},
+{
+"start": 295.32,
+"end": 301.88,
+"text": "Earth via the patient if contact with a live supply occurs. However faults in one piece"
+},
+{
+"start": 301.88,
+"end": 308.52,
+"text": "of equipment may disrupt power to other pieces of equipment. Problems can also arise if several"
+},
+{
+"start": 308.52,
+"end": 314.24,
+"text": "pieces of equipment, each with small leakage currents are used together, as when combined"
+},
+{
+"start": 314.24,
+"end": 318.72,
+"text": "this can be enough to cut off the power."
+},
+{
+"start": 318.72,
+"end": 324.92,
+"text": "Leakage current monitors Line isolation monitors continuously monitor"
+},
+{
+"start": 324.92,
+"end": 331.88,
+"text": "the impedance from all lines to the ground and indicate the potential for current to flow."
+},
+{
+"start": 331.88,
+"end": 337.6,
+"text": "If this potential is too high, current flows to the ground and the circuit breaks or an"
+},
+{
+"start": 337.6,
+"end": 345.0,
+"text": "alarm is sounded. Leakage current monitors are sensitive to a few milliamps."
+},
+{
+"start": 345.0,
+"end": 351.84,
+"text": "Residual current devices These detect any imbalances of current and any differences in"
+},
+{
+"start": 351.84,
+"end": 358.48,
+"text": "magnetic flux between the neutral and live lines. If imbalance occurs, they break the"
+},
+{
+"start": 358.48,
+"end": 361.68,
+"text": "circuit."
+},
+{
+"start": 361.68,
+"end": 367.64,
+"text": "Earth leakage circuit breaker These measure the Earth current directly. They"
+},
+{
+"start": 367.64,
+"end": 374.2,
+"text": "detect even a small current at Earth, which may be as little as 30 milliamps, and if present,"
+},
+{
+"start": 374.2,
+"end": 379.2,
+"text": "break the circuit causing an alarm to sound."
+},
+{
+"start": 379.2,
+"end": 385.88,
+"text": "Those involving the patient include Isolating the patient from Earth, the option most commonly"
+},
+{
+"start": 385.96,
+"end": 393.92,
+"text": "used. Ensuring that the patient is not in contact with metal conductors. Isolating electrical"
+},
+{
+"start": 393.92,
+"end": 399.14,
+"text": "components that are in direct contact with the patient. This is possible using battery"
+},
+{
+"start": 399.14,
+"end": 407.16,
+"text": "powered equipment or using isolating transformers. Ensuring that the diothermy electrode plates"
+},
+{
+"start": 407.16,
+"end": 414.16,
+"text": "are properly and uniformly applied to the patient. Using isolated capacitors in the diothermy"
+},
+{
+"start": 414.16,
+"end": 421.08,
+"text": "circuit, which provide high impedance to the low mains frequency, 50 hertz and low impedance"
+},
+{
+"start": 421.08,
+"end": 427.36,
+"text": "to high diothermy frequency, 1 megahertz."
+},
+{
+"start": 437.24,
+"end": 441.68,
+"text": "Provide the main types of electrical equipment."
+},
+{
+"start": 441.68,
+"end": 447.0,
+"text": "Classify this answer based on class and type. Learn how to draw the symbols and draw them"
+},
+{
+"start": 447.0,
+"end": 455.0,
+"text": "for the examiners. Equipment is classified based on the degree of protection or based on the"
+},
+{
+"start": 455.0,
+"end": 463.44,
+"text": "maximum permissible leakage current. Based on the degree of protection, class 1. This has"
+},
+{
+"start": 463.44,
+"end": 466.76,
+"text": "no specific symbol."
+},
+{
+"start": 466.76,
+"end": 473.16,
+"text": "Class 1 equipment only offers basic protection. Any conducting part that is accessible to"
+},
+{
+"start": 473.16,
+"end": 480.88,
+"text": "the user, for example the casing, must be earth and must be insulated from the main supply."
+},
+{
+"start": 480.88,
+"end": 486.2,
+"text": "There are fuses on the live and neutral supply in the equipment, as well as the third fuse"
+},
+{
+"start": 486.2,
+"end": 493.28,
+"text": "on the live wire in the mains plug. If a fault occurs, this fuse melts and disconnects the"
+},
+{
+"start": 493.28,
+"end": 500.0,
+"text": "electrical circuit, therefore providing protection against electric shock. Current will be conducted"
+},
+{
+"start": 500.0,
+"end": 505.28,
+"text": "through the low resistance earth wire causing the fuse to blow and removal of the current"
+},
+{
+"start": 505.28,
+"end": 511.08,
+"text": "source or leakage current. Class 2."
+},
+{
+"start": 511.08,
+"end": 518.0,
+"text": "This has a symbol of a square within a square. This equipment has double or reinforced insulation"
+},
+{
+"start": 518.0,
+"end": 523.52,
+"text": "that protects all the accessible parts, i.e. there is no possibility that a person will"
+},
+{
+"start": 523.52,
+"end": 530.24,
+"text": "touch a conducting part. An earth wire is not required."
+},
+{
+"start": 530.24,
+"end": 532.04,
+"text": "Class 3."
+},
+{
+"start": 532.04,
+"end": 538.56,
+"text": "This equipment does not need potentials greater than 24 volts alternating current or 50 volts"
+},
+{
+"start": 538.56,
+"end": 547.32,
+"text": "direct current. The voltage used is known as safety extra low voltage, SELV. There is"
+},
+{
+"start": 547.32,
+"end": 553.16,
+"text": "no risk of gross electrocution, but microshock is still possible as leakage currents may"
+},
+{
+"start": 553.16,
+"end": 560.44,
+"text": "flow to earth if insulation of live circuits deteriorates. This equipment may have an internal"
+},
+{
+"start": 560.44,
+"end": 569.28,
+"text": "power source, a battery or may be connected to the main supply by a step down transformer."
+},
+{
+"start": 569.28,
+"end": 576.36,
+"text": "Next on maximum permissible leakage currents, type B."
+},
+{
+"start": 576.36,
+"end": 581.88,
+"text": "This has the symbol of a small black figure. Think of B for body. If it is defibrillated"
+},
+{
+"start": 581.88,
+"end": 587.0,
+"text": "protected, the figure is enclosed within the symbol for capacitor plates. It can be from"
+},
+{
+"start": 587.0,
+"end": 595.68,
+"text": "class 1, 2 or 3, but maximum leakage current must not exceed 100 microamps. These can come"
+},
+{
+"start": 595.76,
+"end": 601.16,
+"text": "into contact with the body, but it is not considered safe for direct connection to the"
+},
+{
+"start": 601.16,
+"end": 607.36,
+"text": "heart. Type Bf. This has the symbol of a small black figure"
+},
+{
+"start": 607.36,
+"end": 613.08,
+"text": "enclosed within a square. If it is defibrillated protected, the square is enclosed within the"
+},
+{
+"start": 613.08,
+"end": 618.84,
+"text": "symbol for capacitor plates. This is similar to type B equipment, but the"
+},
+{
+"start": 618.84,
+"end": 625.12,
+"text": "part applied to the patient is isolated from all other parts of the equipment. Maximum"
+},
+{
+"start": 625.2,
+"end": 632.68,
+"text": "leakage current is also 100 microamps. It is safer than type B, but still not safe enough"
+},
+{
+"start": 632.68,
+"end": 641.64,
+"text": "for direct connection to the heart. Type Cf. This has the symbol of a heart within a square."
+},
+{
+"start": 641.64,
+"end": 647.08,
+"text": "Think of C for cardiac. If it is defibrillated protected, the square is enclosed within the"
+},
+{
+"start": 647.08,
+"end": 652.56,
+"text": "symbol for capacitor plates. This equipment is considered safe for direct"
+},
+{
+"start": 652.64,
+"end": 659.48,
+"text": "cardiac connection, for example thermodilution catheters. There is no risk of electrocution"
+},
+{
+"start": 659.48,
+"end": 665.72,
+"text": "by leakage currents. The maximum leakage current is less than 10 microamps. This provides"
+},
+{
+"start": 665.72,
+"end": 670.72,
+"text": "a high degree of protection against electrical shock."
+},
+{
+"start": 670.72,
+"end": 676.76,
+"text": "What factors determine the extent of injury following an electric shock?"
+},
+{
+"start": 676.76,
+"end": 680.88,
+"text": "There are six main aspects related to the current that determine the extent of injury"
+},
+{
+"start": 680.88,
+"end": 686.2,
+"text": "after an electric shock. These include the amount, type and frequency of the current,"
+},
+{
+"start": 686.2,
+"end": 692.84,
+"text": "the current pathway, the current density and the duration of application."
+},
+{
+"start": 692.84,
+"end": 699.04,
+"text": "An electric shock can occur whenever a person completes an electric circuit. For current"
+},
+{
+"start": 699.04,
+"end": 704.72,
+"text": "to flow, the individual must be in contact with the circuit at two points, with a potential"
+},
+{
+"start": 704.72,
+"end": 711.04,
+"text": "difference between the points. The extent of the injury is determined by"
+},
+{
+"start": 711.04,
+"end": 716.96,
+"text": "the amount of current, the type of current, the frequency of the current, the current"
+},
+{
+"start": 716.96,
+"end": 723.48,
+"text": "density, the current pathway and the duration of application."
+},
+{
+"start": 723.48,
+"end": 731.04,
+"text": "In the UK, main supplies are maintained at a voltage of approximately 240 volts. Ohm's"
+},
+{
+"start": 731.04,
+"end": 738.36,
+"text": "law states that current flow is inversely proportional to impedance. Therefore, a high"
+},
+{
+"start": 738.36,
+"end": 744.04,
+"text": "impedance will reduce the current flow and a low impedance will allow an increase in"
+},
+{
+"start": 744.04,
+"end": 750.28,
+"text": "current flow. The main source of impedance is the skin resistance, which can vary from"
+},
+{
+"start": 750.28,
+"end": 757.64,
+"text": "a few thousand ohms per square centimetre to 1 million ohms per square centimetre. Impedance"
+},
+{
+"start": 757.72,
+"end": 764.64,
+"text": "is greatest when the skin is dry. Wet skin has low impedance and encourages the flow of"
+},
+{
+"start": 764.64,
+"end": 771.8,
+"text": "current. Electric shock can occur with both alternating and direct current. The direct"
+},
+{
+"start": 771.8,
+"end": 778.44,
+"text": "current required to cause ventricular fibrillation is 500 milliamps and is considerably higher"
+},
+{
+"start": 778.44,
+"end": 783.8,
+"text": "than the alternating current required, which is 100 milliamps."
+},
+{
+"start": 783.8,
+"end": 789.8,
+"text": "The current frequency is also important, with 50 hertz, the frequency of alternating"
+},
+{
+"start": 789.8,
+"end": 798.2,
+"text": "current in the UK being the most lethal frequency. At this frequency, high voltages can be generated,"
+},
+{
+"start": 798.2,
+"end": 803.4,
+"text": "which can be transmitted along power lines economically and can readily be transformed."
+},
+{
+"start": 803.4,
+"end": 811.32,
+"text": "However, ion flux across all cell membranes will be disrupted, forcing ions in both directions."
+},
+{
+"start": 811.32,
+"end": 817.04,
+"text": "To higher the frequency, the less dangerous it becomes, and above 100 hertz, there is"
+},
+{
+"start": 817.04,
+"end": 824.72,
+"text": "no fibrillatory potential at all. Current density is the amount of current flowing"
+},
+{
+"start": 824.72,
+"end": 830.96,
+"text": "divided by the cross-sectional area through which it flows. In the body, the current usually"
+},
+{
+"start": 830.96,
+"end": 838.12,
+"text": "diffuses in all directions. Large currents, or small contact areas, result in high current"
+},
+{
+"start": 838.12,
+"end": 844.32,
+"text": "density. Maximum effect on the heart is seen with the greatest current density passing"
+},
+{
+"start": 844.32,
+"end": 850.2,
+"text": "through the heart. Therefore, a current passing from one arm to the other has a greater effect"
+},
+{
+"start": 850.2,
+"end": 855.76,
+"text": "than one passing through the feet. In electrocution, there is additional thermal"
+},
+{
+"start": 855.76,
+"end": 862.08,
+"text": "energy caused as the electrical energy dissipates through the tissues. The severity of the electrical"
+},
+{
+"start": 862.12,
+"end": 868.8,
+"text": "burn is directly proportional to the current density and its duration of application. The"
+},
+{
+"start": 868.8,
+"end": 874.56,
+"text": "longer the duration of current flow, the more damage caused to tissues in the current path."
+},
+{
+"start": 874.56,
+"end": 882.56,
+"text": "What are the effects at different current levels in AC main shock at 50 hertz?"
+},
+{
+"start": 882.56,
+"end": 892.04,
+"text": "10 microamps is the absolute safety value for cardiac connections. 100 microamps can"
+},
+{
+"start": 892.04,
+"end": 899.76,
+"text": "cause microshock and ventricular fibrillation if directly connected to the heart. 1 milliamp"
+},
+{
+"start": 899.76,
+"end": 907.24,
+"text": "is the threshold for feeling and causes a tingling sensation. 5 milliamps causes pain"
+},
+{
+"start": 907.24,
+"end": 916.36,
+"text": "and is the maximum safe current. 8 milliamps causes burns. 15 milliamps causes tonic muscle"
+},
+{
+"start": 916.36,
+"end": 924.52,
+"text": "contraction and the victim is unable to let go. 50 milliamps causes severe pain and possibly"
+},
+{
+"start": 924.52,
+"end": 930.8,
+"text": "respiratory arrest. Over 100 milliamps causes ventricular fibrillation."
+},
+{
+"start": 930.8,
+"end": 940.68,
+"text": "What is microshock? Under normal circumstances, gross electric shock caused by energy applied"
+},
+{
+"start": 940.68,
+"end": 946.96,
+"text": "to the surface of the body requires currents of around 100 milliamps. However, currents"
+},
+{
+"start": 946.96,
+"end": 953.0,
+"text": "as small as 50 to 100 microamps are sufficient to cause ventricular fibrillation if delivered"
+},
+{
+"start": 953.0,
+"end": 960.08,
+"text": "directly to the heart. This phenomenon is known as microshock and will only occur if specific"
+},
+{
+"start": 960.08,
+"end": 967.6,
+"text": "circumstances arise. It requires electrical contact applied directly over a small area"
+},
+{
+"start": 967.6,
+"end": 975.84,
+"text": "of ventricle i.e. a high current density which can be earthed through the patient. Microshock"
+},
+{
+"start": 975.84,
+"end": 982.04,
+"text": "can occur if an intracardiac catheter is faulty or if a staff member holding an intracardiac"
+},
+{
+"start": 982.04,
+"end": 987.96,
+"text": "device is simultaneously touching a leaking source and therefore completing an electric"
+},
+{
+"start": 987.96,
+"end": 995.92,
+"text": "circuit. Such potential sources of microshock include central venous catheters, pulmonary"
+},
+{
+"start": 995.96,
+"end": 1002.72,
+"text": "artery catheters, pacing wires and esophageal temperature probes in the lower third of the"
+},
+{
+"start": 1002.72,
+"end": 1009.36,
+"text": "esophagus. Avoiding the use of conducting solutions like saline in intracardiac lines"
+},
+{
+"start": 1009.36,
+"end": 1017.72,
+"text": "will reduce the risk. How can we prevent electrocution and theatre?"
+},
+{
+"start": 1017.72,
+"end": 1023.96,
+"text": "The use of appropriate equipment in good working order with proper maintenance. The use of"
+},
+{
+"start": 1023.96,
+"end": 1030.72,
+"text": "an isolated patient circuit with no earth connection to the patient. Ensuring optimum"
+},
+{
+"start": 1030.72,
+"end": 1037.92,
+"text": "design of earthing circuits for equipment. The use of circuit breakers. Ensuring that"
+},
+{
+"start": 1037.92,
+"end": 1045.84,
+"text": "electrical equipment, plugs etc. are not placed on the floor where solutions may fall on them."
+},
+{
+"start": 1045.84,
+"end": 1053.56,
+"text": "Ensuring cracked humidity in theatre. Wearing suitable footwear to optimise impedance."
+},
+{
+"start": 1053.56,
+"end": 1062.96,
+"text": "The use of anti-static flooring. Tell me more about anti-static precautions."
+},
+{
+"start": 1062.96,
+"end": 1069.28,
+"text": "Think about the theatre environment, i.e. the humidity, the materials and equipment used,"
+},
+{
+"start": 1069.28,
+"end": 1076.32,
+"text": "the flooring and even the shoes you wear. Anti-static measures are used in operating"
+},
+{
+"start": 1076.32,
+"end": 1084.96,
+"text": "theatres to prevent build-up of static electricity with the potential for sparks, fires and explosions."
+},
+{
+"start": 1084.96,
+"end": 1090.96,
+"text": "Surfaces and materials should have appropriately low electrical impedance which allows leakage"
+},
+{
+"start": 1090.96,
+"end": 1098.32,
+"text": "of charge to earth but not so low as to allow electrocution and electrical burns. Sparks"
+},
+{
+"start": 1098.32,
+"end": 1104.28,
+"text": "are more likely to occur if the theatre is cold and dry, therefore relative humidity should"
+},
+{
+"start": 1104.28,
+"end": 1111.56,
+"text": "be kept greater than 50% and room temperature should exceed 20 degrees C. Materials such"
+},
+{
+"start": 1111.56,
+"end": 1118.68,
+"text": "as wool, nylon and silk should be avoided as they may generate static charge. Cotton"
+},
+{
+"start": 1118.68,
+"end": 1125.32,
+"text": "blankets and clothing are ideal. Anti-static rubber-containing carbon should be used for"
+},
+{
+"start": 1125.32,
+"end": 1132.52,
+"text": "tubing etc. It is black in colour with yellow labels and has a resistance of 100,000 to"
+},
+{
+"start": 1132.52,
+"end": 1140.4,
+"text": "10 million ohms per centimetre. Anti-static precautions also involve the use of a terrazzo"
+},
+{
+"start": 1140.4,
+"end": 1146.64,
+"text": "floor which are stone pieces embedded in cement and polished. The resistance should"
+},
+{
+"start": 1146.64,
+"end": 1155.52,
+"text": "be 20,000 to 5 million ohms between 2.60 centimetres apart. This ensures that you don't provide"
+},
+{
+"start": 1155.52,
+"end": 1161.04,
+"text": "so low an impedance to the floor that high currents may flow to it and not to provide"
+},
+{
+"start": 1161.04,
+"end": 1167.28,
+"text": "so high an impedance that sparks may find another pathway to earth."
+},
+{
+"start": 1167.28,
+"end": 1172.4,
+"text": "In addition, trolleys and other equipment should have conducting wheels and staff should"
+},
+{
+"start": 1172.4,
+"end": 1179.72,
+"text": "wear anti-static shoes. However, the need for expensive anti-static flooring and other"
+},
+{
+"start": 1179.72,
+"end": 1185.96,
+"text": "precautions is questionable. Flammable anesthetic agents such as cyclopropane and ether and"
+},
+{
+"start": 1186.0,
+"end": 1191.24,
+"text": "not in use anymore. And although fires may still occur with substances such as alcohol"
+},
+{
+"start": 1191.24,
+"end": 1198.52,
+"text": "skin preparation, ignition is usually caused by a high energy source such as laser or diathermy"
+},
+{
+"start": 1198.52,
+"end": 1200.32,
+"text": "rather than static electricity."
+}
+]
